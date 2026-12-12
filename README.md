@@ -126,4 +126,10 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 
 [Model card](models/bikeshare-daily-ridge-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/43950e2f77182587027074c677b93d8471856577/releases/bikeshare-daily-ridge/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/43950e2f77182587027074c677b93d8471856577/releases/bikeshare-daily-ridge/StackWeft-bikeshare-daily-ridge-v0.1.0.zip)
 
+### Review Sentiment Transfer · v0.1.0
+
+**Cross-domain text sentiment** · 733/994 held-out Yelp reviews correct versus 676/994 for the smaller text baseline.
+
+[Model card](models/review-sentiment-transfer-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/66ae3872c02e934d19e19bff62bb112e76e0ede5/releases/review-sentiment-transfer/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/66ae3872c02e934d19e19bff62bb112e76e0ede5/releases/review-sentiment-transfer/StackWeft-review-sentiment-transfer-v0.1.0.zip)
+
 <!-- stackweft-model-library:end -->

@@ -172,6 +172,15 @@
       "sha256": "62b309100c8c05b808cc5017bda2fd916f47e58693b270f88a22a0b3c0473349",
       "tests": 42,
       "commit": "8c16954b87c8d44918e69a4c89ad44b2a5968b11"
+    },
+    {
+      "id": "review-sentiment-transfer",
+      "version": "0.1.0",
+      "source": "releases/review-sentiment-transfer/v0.1.0",
+      "zip": "releases/review-sentiment-transfer/StackWeft-review-sentiment-transfer-v0.1.0.zip",
+      "sha256": "8314c9bf36f4c8018be03d65701c57e32bd6fd9d44154d1f79566c29079b8357",
+      "tests": 6,
+      "commit": "66ae3872c02e934d19e19bff62bb112e76e0ede5"
     }
   ]
 }

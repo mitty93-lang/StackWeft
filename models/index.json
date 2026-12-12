@@ -311,6 +311,37 @@
       "output": "Estimated daily number of rentals",
       "use": "Historical day-ahead demand benchmark",
       "limits": "One historical network; rolling observed lags. The recommended method on this benchmark remains yesterday’s count."
+    },
+    {
+      "id": "review-sentiment-transfer-v0.1.0",
+      "name": "Review Sentiment Transfer",
+      "version": "0.1.0",
+      "status": "Historical cross-domain benchmark",
+      "architecture": "Hashed Bernoulli naive Bayes; 4,096 int8 token-presence coefficients",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "66ae3872c02e934d19e19bff62bb112e76e0ede5",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/66ae3872c02e934d19e19bff62bb112e76e0ede5/releases/review-sentiment-transfer/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "62c11cf88daf4ee7af027d861526a7d3e67d79805318b733e30e9fdd0b755a53",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/66ae3872c02e934d19e19bff62bb112e76e0ede5/releases/review-sentiment-transfer/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/66ae3872c02e934d19e19bff62bb112e76e0ede5/releases/review-sentiment-transfer/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/66ae3872c02e934d19e19bff62bb112e76e0ede5/releases/review-sentiment-transfer/StackWeft-review-sentiment-transfer-v0.1.0.zip",
+      "archive_sha256": "8314c9bf36f4c8018be03d65701c57e32bd6fd9d44154d1f79566c29079b8357",
+      "training_records": 1570,
+      "validation_records": 406,
+      "held_out_records": 994,
+      "held_out_split_sha256": "53a36aa21ab02d1ba240056142d1ec0f705e32d013c5c9a60f7dad7f8a657285",
+      "held_out_correct": 733,
+      "baseline_correct": 676,
+      "data": "UCI Sentiment Labelled Sentences",
+      "data_source": "https://doi.org/10.24432/C57604",
+      "data_license": "CC BY 4.0",
+      "runtime": "Python 3.10+ standard-library training and inference",
+      "complete_weights": true,
+      "run": "python inference.py verified-run/weights.json verified-run/example.json",
+      "inputs": "An English review sentence as a UTF-8 JSON string",
+      "output": "positive or negative",
+      "use": "Historical transfer benchmark across review sources",
+      "limits": "English excerpts, no neutral class, no claims outside the three source domains."
     }
   ]
 }

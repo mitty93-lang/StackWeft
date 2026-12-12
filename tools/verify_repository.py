@@ -79,6 +79,19 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("review-sentiment-transfer-"):
+        module = import_local("stackweft_validation_review", release / "inference.py")
+        report = json.loads((weights.parent / "evaluation.json").read_bytes())
+        require(all(sha((weights.parent / (k + ".tsv")).read_bytes()) == v
+                    for k, v in report["dataset_sha256"].items()), "Review corpus changed")
+        test = module.split(module.data(weights.parent))["test"]
+        require(module.fingerprint(test) == report["splits"]["test"]["sha256"] ==
+                entry["held_out_split_sha256"], "Review holdout changed")
+        observed = module.replay(weights.parent)["test"]
+        require(observed == report["model"]["test"] and observed["records"] ==
+                entry["held_out_records"] and observed["correct"] == entry["held_out_correct"],
+                "Review card disagrees with replay")
+        return
     if case.startswith("bikeshare-daily-ridge-"):
         module = import_local("stackweft_validation_bikeshare", release / "inference.py")
         report = json.loads((weights.parent / "evaluation.json").read_bytes())
