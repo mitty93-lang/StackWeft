@@ -1,0 +1,9 @@
+StackWeft Catalogue v0.1.8
+Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC
+
+R&D and initial verification: v0.1.7 had six evaluation and assurance categories with no named examples. All 37 baseline tests passed. Checked seven provider or research sources.
+Creation and refinement: added current source records and a filtered provider matrix. The first vendor comparison separates the two audit providers and deduplicates offering IDs across categories.
+Retesting: regenerated the complete catalogue byte for byte and checked the provider-category-offering triples against all live records.
+Optimization: one membership pass over 77 associations instead of 12,489 category-offering comparisons for an unfiltered nested loop. Tests check output against the direct reference set.
+Hardening: incompatible modes and formats fail; empty scope returns a zero-count object. Existing evidence and coverage modes remain supported.
+Final testing: all 42 tests passed in source and clean extraction. Two ZIP builds produced identical bytes.
