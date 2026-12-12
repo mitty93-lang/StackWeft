@@ -34,3 +34,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Auto MPG Ridge model card](models/auto-mpg-ridge-v0.1.0/MODEL-CARD.md)
 
 - [Industrial, logistics and mobility source records](releases/catalogue/v0.1.5/industrial-sources.json)
+
+- [Seeds Discriminant model card](models/seeds-discriminant-v0.1.0/MODEL-CARD.md)

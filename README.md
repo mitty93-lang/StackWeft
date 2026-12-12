@@ -96,4 +96,10 @@ Compare a neighbor-based classifier against the frozen Gaussian baseline. [Model
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/auto-mpg-ridge-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/df09ce271938aa17921a9896ad7e9bc48b2352d0/releases/auto-mpg-ridge/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/df09ce271938aa17921a9896ad7e9bc48b2352d0/releases/auto-mpg-ridge/StackWeft-auto-mpg-ridge-v0.1.0.zip)
 
+### Seeds Discriminant · v0.1.0
+
+**Historical wheat classification** · **40/42 held out** versus **38/42** for nearest centroid.
+
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/seeds-discriminant-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/0231b07a0866de8f4ee64df5645353d33b16ff46/releases/seeds-discriminant/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/0231b07a0866de8f4ee64df5645353d33b16ff46/releases/seeds-discriminant/StackWeft-seeds-discriminant-v0.1.0.zip)
+
 <!-- stackweft-model-library:end -->

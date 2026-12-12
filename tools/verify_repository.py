@@ -79,6 +79,20 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("seeds-discriminant-"):
+        module = import_local("stackweft_validation_seeds",release / "inference.py")
+        report = json.loads((weights.parent / "evaluation.json").read_bytes())
+        holdout = (weights.parent / "test.json").read_bytes()
+        require(sha(holdout) == report["splits"]["test"]["sha256"] == entry["held_out_split_sha256"],
+                "Seeds holdout hash changed")
+        measured = module.replay(weights.parent)["test"]
+        rows = json.loads(holdout)
+        predictor = module.load(weights)
+        hits = sum(module.predict(predictor,features)==label for features,label in rows)
+        require(hits == measured["correct"] == entry["held_out_correct"] and
+                len(rows) == measured["records"] == entry["held_out_records"],
+                "Seeds card disagrees with inference")
+        return
     if case.startswith("auto-mpg-ridge-"):
         module = import_local("stackweft_validation_auto_mpg", release / "inference.py")
         report = json.loads((weights.parent / "evaluation.json").read_bytes())

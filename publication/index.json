@@ -118,6 +118,15 @@
       "sha256": "bdbed0e4b8a1c84d8736092b735f9b025607b8029f70a262258a82967a272380",
       "tests": 27,
       "commit": "29dfeb53edc9b174af5cd9d2abdcd4ee752a3b76"
+    },
+    {
+      "id": "seeds-discriminant",
+      "version": "0.1.0",
+      "source": "releases/seeds-discriminant/v0.1.0",
+      "zip": "releases/seeds-discriminant/StackWeft-seeds-discriminant-v0.1.0.zip",
+      "sha256": "405ae1a93205af296704446a8ee254cda2c9af399b680737cd1f0d043b8ba714",
+      "tests": 7,
+      "commit": "0231b07a0866de8f4ee64df5645353d33b16ff46"
     }
   ]
 }
