@@ -2,7 +2,8 @@
 
 StackWeft is an AI industry catalogue and open-weight model project by Synthicsoft Labs LLC.
 
-- [Latest catalogue](releases/catalogue/v0.1.8/catalogue-v0.1.8.json)
+- [Latest catalogue](releases/catalogue/v0.1.9/catalogue-v0.1.9.json)
+- [Developer platform and integration source records](releases/catalogue/v0.1.9/developer-sources.json)
 - [Model registry](models/index.json)
 - [Release index](publication/index.json)
 - [Model release standard](project/model-release-standard.md)

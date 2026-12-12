@@ -181,6 +181,15 @@
       "sha256": "8314c9bf36f4c8018be03d65701c57e32bd6fd9d44154d1f79566c29079b8357",
       "tests": 6,
       "commit": "66ae3872c02e934d19e19bff62bb112e76e0ede5"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.9",
+      "source": "releases/catalogue/v0.1.9",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.9.zip",
+      "sha256": "da45f4a059ae48aa9cabd6eac92625c30a7e99605068be8c43fcae3945f44ceb",
+      "tests": 48,
+      "commit": "7a47f49ce353c71f17af8d944876e0c40af60826"
     }
   ]
 }
