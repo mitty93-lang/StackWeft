@@ -79,6 +79,18 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("pulsar-candidate-ranker-"):
+        module = import_local("stackweft_validation_pulsar", release / "inference.py")
+        report = json.loads((weights.parent / "evaluation.json").read_bytes())
+        demo = module.read(weights.parent / "example.json")
+        observed = module.infer(module.validate(model), demo)
+        require(observed == module.read(weights.parent / "example-result.json"), "Pulsar model example disagrees")
+        measured = report["measured"]["held_out"]
+        require(report["splits"]["test"]["sha256"] == entry["held_out_split_sha256"] and
+                measured["int16"]["records"] == entry["held_out_records"] and
+                measured["int16"]["correct"] == entry["held_out_correct"] and
+                measured["single_feature"]["correct"] == entry["baseline_correct"], "Pulsar card disagrees with receipt")
+        return
     if case.startswith("review-sentiment-transfer-"):
         module = import_local("stackweft_validation_review", release / "inference.py")
         report = json.loads((weights.parent / "evaluation.json").read_bytes())

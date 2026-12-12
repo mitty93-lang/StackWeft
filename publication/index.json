@@ -190,6 +190,15 @@
       "sha256": "da45f4a059ae48aa9cabd6eac92625c30a7e99605068be8c43fcae3945f44ceb",
       "tests": 48,
       "commit": "7a47f49ce353c71f17af8d944876e0c40af60826"
+    },
+    {
+      "id": "pulsar-candidate-ranker",
+      "version": "0.1.0",
+      "source": "releases/pulsar-candidate-ranker/v0.1.0",
+      "zip": "releases/pulsar-candidate-ranker/StackWeft-pulsar-candidate-ranker-v0.1.0.zip",
+      "sha256": "4a7930a7a1723f7104ce5d6fdf5a13953b6169b38581faab09262d4e2c6d8403",
+      "tests": 7,
+      "commit": "1c1ae8506ecd76cb720045cb56fa144a70f253c0"
     }
   ]
 }

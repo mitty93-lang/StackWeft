@@ -43,3 +43,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Concrete Mix Ridge model card](models/concrete-mix-ridge-v0.1.0/MODEL-CARD.md)
 - [Bikeshare Daily Ridge model card](models/bikeshare-daily-ridge-v0.1.0/MODEL-CARD.md)
 - [Review Sentiment Transfer model card](models/review-sentiment-transfer-v0.1.0/MODEL-CARD.md)
+
+- [Pulsar Candidate Ranker v0.1.0 model card](models/pulsar-candidate-ranker-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/1c1ae8506ecd76cb720045cb56fa144a70f253c0/releases/pulsar-candidate-ranker/v0.1.0/verified-run/weights.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/1c1ae8506ecd76cb720045cb56fa144a70f253c0/releases/pulsar-candidate-ranker/StackWeft-pulsar-candidate-ranker-v0.1.0.zip)

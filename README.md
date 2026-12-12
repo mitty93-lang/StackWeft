@@ -134,4 +134,10 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 
 [Model card](models/review-sentiment-transfer-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/66ae3872c02e934d19e19bff62bb112e76e0ede5/releases/review-sentiment-transfer/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/66ae3872c02e934d19e19bff62bb112e76e0ede5/releases/review-sentiment-transfer/StackWeft-review-sentiment-transfer-v0.1.0.zip)
 
+### Pulsar Candidate Ranker v0.1.0
+
+Historical HTRU2 benchmark: 302/362 pulsars found with 47 false positives. The single-feature baseline found 291 with 26 false positives and retained higher F1.
+
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/pulsar-candidate-ranker-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/1c1ae8506ecd76cb720045cb56fa144a70f253c0/releases/pulsar-candidate-ranker/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/1c1ae8506ecd76cb720045cb56fa144a70f253c0/releases/pulsar-candidate-ranker/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/1c1ae8506ecd76cb720045cb56fa144a70f253c0/releases/pulsar-candidate-ranker/StackWeft-pulsar-candidate-ranker-v0.1.0.zip)
+
 <!-- stackweft-model-library:end -->
