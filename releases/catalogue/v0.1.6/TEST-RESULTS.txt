@@ -1,0 +1,10 @@
+StackWeft Catalogue v0.1.6
+Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC
+
+KAIROS R&D: SW-19 had zero named offerings across six categories at the v0.1.5 baseline. Seven provider-published offering sources were checked; this release ships original classification metadata and links, not provider files.
+ATHOS creation and initial testing: baseline 27 tests passed. Exact SW-19-03 query returned an empty list; the CLI did not support category-level citation export.
+ALETHEIA verification: compared category records with provider descriptions; checked mapping IDs and calendar dates and regenerated the full catalogue from its six offering inputs.
+KAIROS improvement and ALETHEIA retest: a dedicated evidence format exports only matching source/category pairs. Updated regeneration inputs and inventory assertions after their first failures; 30 tests passed.
+ATHOS optimization: a bounded 512-entry hostname cache reduces host parses from 63 to 60 for the complete real catalogue on a cold export; filtering preserves the exact matching source.
+ATHOS hardening: three malformed observation date variants initially passed the validator; strict ISO calendar validation now rejects them.
+ALETHEIA final: 32 release tests pass, exact regeneration matches, including all seven creative-media rows. Rebuild and public readback use SHA256SUMS. See the public release index for the pinned artifact.
