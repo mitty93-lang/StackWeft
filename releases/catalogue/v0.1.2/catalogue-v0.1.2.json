@@ -1,0 +1,2513 @@
+{
+  "schema": "stackweft.market-catalogue.v1",
+  "version": "0.1.2",
+  "coverage": "All-industry taxonomy with named offerings maintained separately.",
+  "sources": {
+    "OECD-MARKETS": {
+      "publisher": "OECD",
+      "title": "Artificial Intelligence markets",
+      "url": "https://www.oecd.org/en/publications/artificial-intelligence-markets_d531d73f-en/full-report.html",
+      "role": "Value-chain structure; hardware, cloud, data, models and applications"
+    },
+    "OECD-INFRA": {
+      "publisher": "OECD",
+      "title": "Competition in artificial intelligence infrastructure",
+      "url": "https://www.oecd.org/en/publications/2025/11/competition-in-artificial-intelligence-infrastructure_69319aee.html",
+      "role": "Physical infrastructure and cloud compute layers"
+    },
+    "OECD-AGENTS": {
+      "publisher": "OECD",
+      "title": "Competition and agentic AI",
+      "url": "https://www.oecd.org/en/publications/competition-and-agentic-ai_d1a3ee15-en/full-report/component-3.html",
+      "role": "Agentic systems, inputs and distribution"
+    },
+    "HAI-INDEX": {
+      "publisher": "Stanford HAI",
+      "title": "2026 AI Index Report",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+      "role": "Technical modalities, application sectors, science and education"
+    },
+    "NIST-PROFILE": {
+      "publisher": "NIST",
+      "title": "Artificial Intelligence Risk Management Framework: Generative AI Profile",
+      "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+      "role": "Lifecycle governance, evaluation and risk management"
+    }
+  },
+  "categories": [
+    {
+      "id": "SW-01-01",
+      "domain": "Compute and silicon",
+      "type": "product",
+      "name": "Training accelerators",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-INFRA",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-01-02",
+      "domain": "Compute and silicon",
+      "type": "product",
+      "name": "Inference accelerators",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-INFRA",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-01-03",
+      "domain": "Compute and silicon",
+      "type": "product",
+      "name": "Edge NPUs",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-INFRA",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-01-04",
+      "domain": "Compute and silicon",
+      "type": "product",
+      "name": "CPU runtimes",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-INFRA",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-01-05",
+      "domain": "Compute and silicon",
+      "type": "service",
+      "name": "Silicon design and packaging",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-INFRA",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-01-06",
+      "domain": "Compute and silicon",
+      "type": "product",
+      "name": "AI server systems",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-INFRA",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-02-01",
+      "domain": "Cloud and data center infrastructure",
+      "type": "service",
+      "name": "GPU cloud rental",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-INFRA",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-02-02",
+      "domain": "Cloud and data center infrastructure",
+      "type": "service",
+      "name": "Managed clusters",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-INFRA",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-02-03",
+      "domain": "Cloud and data center infrastructure",
+      "type": "product",
+      "name": "On-premises AI appliances",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-INFRA",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-02-04",
+      "domain": "Cloud and data center infrastructure",
+      "type": "service",
+      "name": "Colocation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-INFRA",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-02-05",
+      "domain": "Cloud and data center infrastructure",
+      "type": "tool",
+      "name": "Cluster orchestration",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-INFRA",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-02-06",
+      "domain": "Cloud and data center infrastructure",
+      "type": "product",
+      "name": "Power, cooling and high-speed networking systems",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-INFRA",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-03-01",
+      "domain": "Data sourcing and rights",
+      "type": "service",
+      "name": "Licensed datasets",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-03-02",
+      "domain": "Data sourcing and rights",
+      "type": "resource",
+      "name": "Public data collections",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-03-03",
+      "domain": "Data sourcing and rights",
+      "type": "service",
+      "name": "Data brokerage",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-03-04",
+      "domain": "Data sourcing and rights",
+      "type": "tool",
+      "name": "Rights and consent registries",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-03-05",
+      "domain": "Data sourcing and rights",
+      "type": "service",
+      "name": "Data provenance services",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-03-06",
+      "domain": "Data sourcing and rights",
+      "type": "service",
+      "name": "Collection agreements",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-04-01",
+      "domain": "Data processing and stewardship",
+      "type": "tool",
+      "name": "ETL and ingestion",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-04-02",
+      "domain": "Data processing and stewardship",
+      "type": "tool",
+      "name": "Data deduplication",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-04-03",
+      "domain": "Data processing and stewardship",
+      "type": "tool",
+      "name": "Privacy-preserving transformations",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-04-04",
+      "domain": "Data processing and stewardship",
+      "type": "tool",
+      "name": "Dataset versioning",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-04-05",
+      "domain": "Data processing and stewardship",
+      "type": "tool",
+      "name": "Data quality validation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-04-06",
+      "domain": "Data processing and stewardship",
+      "type": "service",
+      "name": "Managed data stewardship",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-05-01",
+      "domain": "Labeling and synthetic data",
+      "type": "service",
+      "name": "Annotation workforces",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-05-02",
+      "domain": "Labeling and synthetic data",
+      "type": "tool",
+      "name": "Labeling platforms",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-05-03",
+      "domain": "Labeling and synthetic data",
+      "type": "service",
+      "name": "Expert feedback",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-05-04",
+      "domain": "Labeling and synthetic data",
+      "type": "tool",
+      "name": "Synthetic data generators",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-05-05",
+      "domain": "Labeling and synthetic data",
+      "type": "product",
+      "name": "Simulation data platforms",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-05-06",
+      "domain": "Labeling and synthetic data",
+      "type": "service",
+      "name": "Preference dataset creation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-06-01",
+      "domain": "Research and model development",
+      "type": "resource",
+      "name": "Research benchmarks",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-06-02",
+      "domain": "Research and model development",
+      "type": "resource",
+      "name": "Model architecture libraries",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-06-03",
+      "domain": "Research and model development",
+      "type": "tool",
+      "name": "Experiment tracking",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-06-04",
+      "domain": "Research and model development",
+      "type": "tool",
+      "name": "Distributed training",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-06-05",
+      "domain": "Research and model development",
+      "type": "tool",
+      "name": "Fine-tuning and adaptation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-06-06",
+      "domain": "Research and model development",
+      "type": "service",
+      "name": "Model development contracting",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-07-01",
+      "domain": "Model products and access",
+      "type": "product",
+      "name": "Hosted foundation models",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-07-02",
+      "domain": "Model products and access",
+      "type": "product",
+      "name": "Task-specific models",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-07-03",
+      "domain": "Model products and access",
+      "type": "resource",
+      "name": "Open-weight model releases",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-07-04",
+      "domain": "Model products and access",
+      "type": "service",
+      "name": "Model API access",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-07-05",
+      "domain": "Model products and access",
+      "type": "product",
+      "name": "Multimodal models",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-07-06",
+      "domain": "Model products and access",
+      "type": "product",
+      "name": "Small and edge models",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-08-01",
+      "domain": "Predictive and decision intelligence",
+      "type": "product",
+      "name": "Forecasting systems",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-08-02",
+      "domain": "Predictive and decision intelligence",
+      "type": "product",
+      "name": "Recommendation and ranking",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-08-03",
+      "domain": "Predictive and decision intelligence",
+      "type": "product",
+      "name": "Anomaly detection",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-08-04",
+      "domain": "Predictive and decision intelligence",
+      "type": "product",
+      "name": "Optimization platforms",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-08-05",
+      "domain": "Predictive and decision intelligence",
+      "type": "tool",
+      "name": "AutoML",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-08-06",
+      "domain": "Predictive and decision intelligence",
+      "type": "service",
+      "name": "Decision system implementation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-09-01",
+      "domain": "Inference and performance",
+      "type": "tool",
+      "name": "Inference engines",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-09-02",
+      "domain": "Inference and performance",
+      "type": "tool",
+      "name": "Quantization and compilation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-09-03",
+      "domain": "Inference and performance",
+      "type": "tool",
+      "name": "Batch and cache orchestration",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-09-04",
+      "domain": "Inference and performance",
+      "type": "product",
+      "name": "Inference gateways",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-09-05",
+      "domain": "Inference and performance",
+      "type": "service",
+      "name": "Managed serving",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-09-06",
+      "domain": "Inference and performance",
+      "type": "service",
+      "name": "On-device model optimization",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-09-07",
+      "domain": "Inference and performance",
+      "type": "tool",
+      "name": "Model-serving infrastructure",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-10-01",
+      "domain": "Developer platforms and integration",
+      "type": "tool",
+      "name": "SDKs and API clients",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-10-02",
+      "domain": "Developer platforms and integration",
+      "type": "tool",
+      "name": "Prompt versioning",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-10-03",
+      "domain": "Developer platforms and integration",
+      "type": "tool",
+      "name": "Application frameworks",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-10-04",
+      "domain": "Developer platforms and integration",
+      "type": "tool",
+      "name": "Agent workflow frameworks",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-10-05",
+      "domain": "Developer platforms and integration",
+      "type": "tool",
+      "name": "Tool and connector registries",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-10-06",
+      "domain": "Developer platforms and integration",
+      "type": "service",
+      "name": "Integration engineering",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-11-01",
+      "domain": "Retrieval and enterprise knowledge",
+      "type": "product",
+      "name": "Vector databases",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-11-02",
+      "domain": "Retrieval and enterprise knowledge",
+      "type": "tool",
+      "name": "Hybrid retrieval",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-11-03",
+      "domain": "Retrieval and enterprise knowledge",
+      "type": "service",
+      "name": "Managed ingestion pipelines",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-11-04",
+      "domain": "Retrieval and enterprise knowledge",
+      "type": "product",
+      "name": "Enterprise search",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-11-05",
+      "domain": "Retrieval and enterprise knowledge",
+      "type": "product",
+      "name": "Knowledge graph platforms",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-11-06",
+      "domain": "Retrieval and enterprise knowledge",
+      "type": "tool",
+      "name": "Context assembly",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-12-01",
+      "domain": "AI operations and reliability",
+      "type": "product",
+      "name": "Model observability",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-12-02",
+      "domain": "AI operations and reliability",
+      "type": "tool",
+      "name": "Tracing and logging",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-12-03",
+      "domain": "AI operations and reliability",
+      "type": "tool",
+      "name": "Cost and capacity accounting",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-12-04",
+      "domain": "AI operations and reliability",
+      "type": "tool",
+      "name": "Fallback and routing infrastructure",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-12-05",
+      "domain": "AI operations and reliability",
+      "type": "service",
+      "name": "Managed AI operations",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-12-06",
+      "domain": "AI operations and reliability",
+      "type": "service",
+      "name": "Incident support",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "OECD-MARKETS",
+        "OECD-AGENTS"
+      ]
+    },
+    {
+      "id": "SW-13-01",
+      "domain": "Evaluation, verification and assurance",
+      "type": "tool",
+      "name": "Evaluation harnesses",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-13-02",
+      "domain": "Evaluation, verification and assurance",
+      "type": "resource",
+      "name": "Benchmark datasets",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-13-03",
+      "domain": "Evaluation, verification and assurance",
+      "type": "service",
+      "name": "Independent audits",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-13-04",
+      "domain": "Evaluation, verification and assurance",
+      "type": "service",
+      "name": "Expert output review",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-13-05",
+      "domain": "Evaluation, verification and assurance",
+      "type": "product",
+      "name": "Test management platforms",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-13-06",
+      "domain": "Evaluation, verification and assurance",
+      "type": "tool",
+      "name": "Regression and canary evaluation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-14-01",
+      "domain": "Security, safety and privacy",
+      "type": "product",
+      "name": "AI security gateways",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-14-02",
+      "domain": "Security, safety and privacy",
+      "type": "tool",
+      "name": "Policy enforcement",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-14-03",
+      "domain": "Security, safety and privacy",
+      "type": "service",
+      "name": "Authorized adversarial assessment",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-14-04",
+      "domain": "Security, safety and privacy",
+      "type": "tool",
+      "name": "Privacy and redaction tools",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-14-05",
+      "domain": "Security, safety and privacy",
+      "type": "tool",
+      "name": "Content integrity and provenance",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-14-06",
+      "domain": "Security, safety and privacy",
+      "type": "service",
+      "name": "Safety evaluation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-15-01",
+      "domain": "Governance, compliance and legal",
+      "type": "product",
+      "name": "AI inventory services",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-15-02",
+      "domain": "Governance, compliance and legal",
+      "type": "tool",
+      "name": "Risk and change registers",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-15-03",
+      "domain": "Governance, compliance and legal",
+      "type": "service",
+      "name": "Impact assessment",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-15-04",
+      "domain": "Governance, compliance and legal",
+      "type": "service",
+      "name": "Legal and licensing services",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-15-05",
+      "domain": "Governance, compliance and legal",
+      "type": "service",
+      "name": "Certification and certification readiness",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-15-06",
+      "domain": "Governance, compliance and legal",
+      "type": "product",
+      "name": "Model and data documentation platforms",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "NIST-PROFILE",
+        "HAI-INDEX"
+      ]
+    },
+    {
+      "id": "SW-16-01",
+      "domain": "Personal and workplace productivity",
+      "type": "product",
+      "name": "General assistants",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-16-02",
+      "domain": "Personal and workplace productivity",
+      "type": "product",
+      "name": "Meeting assistants",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-16-03",
+      "domain": "Personal and workplace productivity",
+      "type": "product",
+      "name": "Document authoring",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-16-04",
+      "domain": "Personal and workplace productivity",
+      "type": "product",
+      "name": "Personal knowledge management",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-16-05",
+      "domain": "Personal and workplace productivity",
+      "type": "product",
+      "name": "Language translation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-16-06",
+      "domain": "Personal and workplace productivity",
+      "type": "service",
+      "name": "Customized productivity deployment",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-17-01",
+      "domain": "Software engineering and IT",
+      "type": "product",
+      "name": "Coding assistants",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-17-02",
+      "domain": "Software engineering and IT",
+      "type": "product",
+      "name": "Software testing support",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-17-03",
+      "domain": "Software engineering and IT",
+      "type": "product",
+      "name": "IT operations assistants",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-17-04",
+      "domain": "Software engineering and IT",
+      "type": "product",
+      "name": "Developer documentation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-17-05",
+      "domain": "Software engineering and IT",
+      "type": "product",
+      "name": "Code migration tools",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-17-06",
+      "domain": "Software engineering and IT",
+      "type": "service",
+      "name": "Engineering workflow rollout",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-18-01",
+      "domain": "Marketing, commerce and sales",
+      "type": "product",
+      "name": "Ad creation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-18-02",
+      "domain": "Marketing, commerce and sales",
+      "type": "product",
+      "name": "Lead and account research",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-18-03",
+      "domain": "Marketing, commerce and sales",
+      "type": "product",
+      "name": "Retail recommendations",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-18-04",
+      "domain": "Marketing, commerce and sales",
+      "type": "product",
+      "name": "Catalog enrichment",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-18-05",
+      "domain": "Marketing, commerce and sales",
+      "type": "product",
+      "name": "Customer support automation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-18-06",
+      "domain": "Marketing, commerce and sales",
+      "type": "service",
+      "name": "Campaign services",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-19-01",
+      "domain": "Creative media and entertainment",
+      "type": "product",
+      "name": "Image and design generation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-19-02",
+      "domain": "Creative media and entertainment",
+      "type": "product",
+      "name": "Audio and music generation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-19-03",
+      "domain": "Creative media and entertainment",
+      "type": "product",
+      "name": "Video and animation creation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-19-04",
+      "domain": "Creative media and entertainment",
+      "type": "product",
+      "name": "Games and interactive media",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-19-05",
+      "domain": "Creative media and entertainment",
+      "type": "tool",
+      "name": "Editing and localization",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-19-06",
+      "domain": "Creative media and entertainment",
+      "type": "service",
+      "name": "Studio production assistance",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-20-01",
+      "domain": "Education and labor development",
+      "type": "product",
+      "name": "Intelligent tutoring",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-20-02",
+      "domain": "Education and labor development",
+      "type": "product",
+      "name": "Learning management add-ons",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-20-03",
+      "domain": "Education and labor development",
+      "type": "product",
+      "name": "Training simulation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-20-04",
+      "domain": "Education and labor development",
+      "type": "product",
+      "name": "Accessibility assistance",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-20-05",
+      "domain": "Education and labor development",
+      "type": "service",
+      "name": "Curriculum development",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-20-06",
+      "domain": "Education and labor development",
+      "type": "service",
+      "name": "AI skills and workforce training",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-21-01",
+      "domain": "Health and life sciences",
+      "type": "product",
+      "name": "Clinical documentation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-21-02",
+      "domain": "Health and life sciences",
+      "type": "product",
+      "name": "Medical imaging support",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-21-03",
+      "domain": "Health and life sciences",
+      "type": "product",
+      "name": "Hospital operations analytics",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-21-04",
+      "domain": "Health and life sciences",
+      "type": "product",
+      "name": "Drug discovery informatics",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-21-05",
+      "domain": "Health and life sciences",
+      "type": "service",
+      "name": "Validated workflow integration",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-21-06",
+      "domain": "Health and life sciences",
+      "type": "resource",
+      "name": "Biomedical datasets",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-22-01",
+      "domain": "Finance, insurance and legal services",
+      "type": "product",
+      "name": "Fraud and anomaly detection",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-22-02",
+      "domain": "Finance, insurance and legal services",
+      "type": "product",
+      "name": "Risk analytics",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-22-03",
+      "domain": "Finance, insurance and legal services",
+      "type": "product",
+      "name": "Claims and document processing",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-22-04",
+      "domain": "Finance, insurance and legal services",
+      "type": "product",
+      "name": "Financial reporting assistants",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-22-05",
+      "domain": "Finance, insurance and legal services",
+      "type": "product",
+      "name": "Legal research systems",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-22-06",
+      "domain": "Finance, insurance and legal services",
+      "type": "service",
+      "name": "Compliance and validation services",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-23-01",
+      "domain": "Industrial, logistics and mobility",
+      "type": "product",
+      "name": "Predictive maintenance",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-23-02",
+      "domain": "Industrial, logistics and mobility",
+      "type": "product",
+      "name": "Industrial vision",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-23-03",
+      "domain": "Industrial, logistics and mobility",
+      "type": "product",
+      "name": "Supply chain forecasting",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-23-04",
+      "domain": "Industrial, logistics and mobility",
+      "type": "product",
+      "name": "Fleet management",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-23-05",
+      "domain": "Industrial, logistics and mobility",
+      "type": "product",
+      "name": "Autonomous mobility software",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-23-06",
+      "domain": "Industrial, logistics and mobility",
+      "type": "service",
+      "name": "Systems integration",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-24-01",
+      "domain": "Robotics, edge and physical automation",
+      "type": "product",
+      "name": "Robotics stacks",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-24-02",
+      "domain": "Robotics, edge and physical automation",
+      "type": "product",
+      "name": "Vision and sensing systems",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-24-03",
+      "domain": "Robotics, edge and physical automation",
+      "type": "product",
+      "name": "Edge robotics inference",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-24-04",
+      "domain": "Robotics, edge and physical automation",
+      "type": "tool",
+      "name": "Simulation and digital twins",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-24-05",
+      "domain": "Robotics, edge and physical automation",
+      "type": "product",
+      "name": "Warehouse and field robotics",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-24-06",
+      "domain": "Robotics, edge and physical automation",
+      "type": "service",
+      "name": "Field maintenance and deployment",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-25-01",
+      "domain": "Agriculture, energy and environment",
+      "type": "product",
+      "name": "Precision agriculture",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-25-02",
+      "domain": "Agriculture, energy and environment",
+      "type": "product",
+      "name": "Grid management analytics",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-25-03",
+      "domain": "Agriculture, energy and environment",
+      "type": "product",
+      "name": "Climate and weather modeling",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-25-04",
+      "domain": "Agriculture, energy and environment",
+      "type": "product",
+      "name": "Remote sensing",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-25-05",
+      "domain": "Agriculture, energy and environment",
+      "type": "product",
+      "name": "Environmental monitoring",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-25-06",
+      "domain": "Agriculture, energy and environment",
+      "type": "service",
+      "name": "Deployment and verification",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-26-01",
+      "domain": "Science, engineering and public services",
+      "type": "product",
+      "name": "Scientific discovery aids",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-26-02",
+      "domain": "Science, engineering and public services",
+      "type": "product",
+      "name": "Engineering design aids",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-26-03",
+      "domain": "Science, engineering and public services",
+      "type": "product",
+      "name": "GIS and planning assistance",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-26-04",
+      "domain": "Science, engineering and public services",
+      "type": "product",
+      "name": "Public service support",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-26-05",
+      "domain": "Science, engineering and public services",
+      "type": "service",
+      "name": "Scientific computing services",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-26-06",
+      "domain": "Science, engineering and public services",
+      "type": "resource",
+      "name": "Open science tools and repositories",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-27-01",
+      "domain": "Defense and emergency response market",
+      "type": "service",
+      "name": "Defensive systems assurance",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-27-02",
+      "domain": "Defense and emergency response market",
+      "type": "product",
+      "name": "Emergency logistics planning",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-27-03",
+      "domain": "Defense and emergency response market",
+      "type": "product",
+      "name": "Search-and-rescue support",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-27-04",
+      "domain": "Defense and emergency response market",
+      "type": "product",
+      "name": "Non-operational training simulation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-27-05",
+      "domain": "Defense and emergency response market",
+      "type": "service",
+      "name": "Procurement and oversight",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-27-06",
+      "domain": "Defense and emergency response market",
+      "type": "resource",
+      "name": "Public market research",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-28-01",
+      "domain": "Accessibility and inclusion",
+      "type": "product",
+      "name": "Assistive reading and captioning",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-28-02",
+      "domain": "Accessibility and inclusion",
+      "type": "product",
+      "name": "Speech communication aids",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-28-03",
+      "domain": "Accessibility and inclusion",
+      "type": "product",
+      "name": "Visual assistance",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-28-04",
+      "domain": "Accessibility and inclusion",
+      "type": "product",
+      "name": "Accessible interfaces",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-28-05",
+      "domain": "Accessibility and inclusion",
+      "type": "service",
+      "name": "Accessibility auditing",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-28-06",
+      "domain": "Accessibility and inclusion",
+      "type": "resource",
+      "name": "Multilingual and inclusive test collections",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-29-01",
+      "domain": "Commercial channels and professional services",
+      "type": "product",
+      "name": "Model and app marketplaces",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-29-02",
+      "domain": "Commercial channels and professional services",
+      "type": "service",
+      "name": "Consulting and strategy",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-29-03",
+      "domain": "Commercial channels and professional services",
+      "type": "service",
+      "name": "Managed AI transformation",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-29-04",
+      "domain": "Commercial channels and professional services",
+      "type": "service",
+      "name": "Procurement and vendor selection",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-29-05",
+      "domain": "Commercial channels and professional services",
+      "type": "service",
+      "name": "Support subscriptions",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-29-06",
+      "domain": "Commercial channels and professional services",
+      "type": "resource",
+      "name": "Open-source communities and standards",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-30-01",
+      "domain": "Consumer devices and embedded products",
+      "type": "product",
+      "name": "AI-enabled phones and computers",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-30-02",
+      "domain": "Consumer devices and embedded products",
+      "type": "product",
+      "name": "Wearables and smart accessories",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-30-03",
+      "domain": "Consumer devices and embedded products",
+      "type": "product",
+      "name": "Home assistants",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-30-04",
+      "domain": "Consumer devices and embedded products",
+      "type": "product",
+      "name": "Smart appliances",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-30-05",
+      "domain": "Consumer devices and embedded products",
+      "type": "product",
+      "name": "Connected vehicle consumer features",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    },
+    {
+      "id": "SW-30-06",
+      "domain": "Consumer devices and embedded products",
+      "type": "service",
+      "name": "Device support and subscriptions",
+      "research_state": "category_seed",
+      "implementation_state": "not_started",
+      "domain_references": [
+        "HAI-INDEX",
+        "OECD-MARKETS"
+      ]
+    }
+  ],
+  "offerings": [
+    {
+      "id": "SWO-0001",
+      "name": "H100 Tensor Core GPU",
+      "provider": "NVIDIA",
+      "category_ids": [
+        "SW-01-01",
+        "SW-01-02"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://www.nvidia.com/en-us/data-center/h100/"
+    },
+    {
+      "id": "SWO-0002",
+      "name": "Amazon EC2 P5",
+      "provider": "Amazon Web Services",
+      "category_ids": [
+        "SW-02-01"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://aws.amazon.com/ec2/instance-types/p5/"
+    },
+    {
+      "id": "SWO-0003",
+      "name": "Datasets library",
+      "provider": "Hugging Face",
+      "category_ids": [
+        "SW-04-01"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://huggingface.co/docs/datasets/index"
+    },
+    {
+      "id": "SWO-0004",
+      "name": "vLLM",
+      "provider": "vLLM project",
+      "category_ids": [
+        "SW-09-01"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://docs.vllm.ai/en/latest/"
+    },
+    {
+      "id": "SWO-0005",
+      "name": "MLflow",
+      "provider": "MLflow project",
+      "category_ids": [
+        "SW-06-03",
+        "SW-12-02"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://mlflow.org/docs/latest/"
+    },
+    {
+      "id": "SWO-0006",
+      "name": "Ray Train",
+      "provider": "Ray project",
+      "category_ids": [
+        "SW-06-04"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://docs.ray.io/en/latest/train/index.html"
+    },
+    {
+      "id": "SWO-0007",
+      "name": "Label Studio",
+      "provider": "Label Studio project",
+      "category_ids": [
+        "SW-05-02"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://labelstud.io/guide/"
+    },
+    {
+      "id": "SWO-0008",
+      "name": "GitHub Copilot",
+      "provider": "GitHub",
+      "category_ids": [
+        "SW-17-01"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://docs.github.com/en/copilot/get-started/about-github-copilot"
+    },
+    {
+      "id": "SWO-0009",
+      "name": "PyTorch",
+      "provider": "PyTorch Foundation",
+      "category_ids": [
+        "SW-06-02"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://pytorch.org/"
+    },
+    {
+      "id": "SWO-0010",
+      "name": "TensorFlow",
+      "provider": "TensorFlow project",
+      "category_ids": [
+        "SW-06-02"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://www.tensorflow.org/"
+    },
+    {
+      "id": "SWO-0011",
+      "name": "JAX",
+      "provider": "JAX project",
+      "category_ids": [
+        "SW-06-02"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://docs.jax.dev/en/latest/"
+    },
+    {
+      "id": "SWO-0012",
+      "name": "DVC",
+      "provider": "Iterative",
+      "category_ids": [
+        "SW-04-04"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://dvc.org/doc"
+    },
+    {
+      "id": "SWO-0013",
+      "name": "KServe",
+      "provider": "KServe project",
+      "category_ids": [
+        "SW-09-07"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://kserve.github.io/website/"
+    },
+    {
+      "id": "SWO-0014",
+      "name": "ONNX Runtime",
+      "provider": "ONNX Runtime project",
+      "category_ids": [
+        "SW-09-01"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://onnxruntime.ai/"
+    },
+    {
+      "id": "SWO-0015",
+      "name": "OpenVINO",
+      "provider": "Intel",
+      "category_ids": [
+        "SW-09-06"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://docs.openvino.ai/"
+    },
+    {
+      "id": "SWO-0016",
+      "name": "Airflow",
+      "provider": "Apache Software Foundation",
+      "category_ids": [
+        "SW-04-01"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://airflow.apache.org/"
+    },
+    {
+      "id": "SWO-0017",
+      "name": "UCI Machine Learning Repository",
+      "provider": "University of California, Irvine",
+      "category_ids": [
+        "SW-03-02"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://archive.ics.uci.edu/"
+    },
+    {
+      "id": "SWO-0018",
+      "name": "MLPerf Inference",
+      "provider": "MLCommons",
+      "category_ids": [
+        "SW-06-01"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://mlcommons.org/benchmarks/inference/"
+    },
+    {
+      "id": "SWO-0019",
+      "name": "Whisper",
+      "provider": "OpenAI",
+      "category_ids": [
+        "SW-07-02"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://github.com/openai/whisper"
+    },
+    {
+      "id": "SWO-0020",
+      "name": "LibreTranslate",
+      "provider": "LibreTranslate project",
+      "category_ids": [
+        "SW-16-05"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://libretranslate.com/"
+    },
+    {
+      "id": "SWO-0021",
+      "name": "OpenCV",
+      "provider": "OpenCV project",
+      "category_ids": [
+        "SW-24-02"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://opencv.org/"
+    },
+    {
+      "id": "SWO-0022",
+      "name": "Apache Spark MLlib",
+      "provider": "Apache Software Foundation",
+      "category_ids": [
+        "SW-06-02"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://spark.apache.org/mllib/"
+    },
+    {
+      "id": "SWO-0023",
+      "name": "ROS 2",
+      "provider": "ROS community",
+      "category_ids": [
+        "SW-24-01"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://github.com/ros2/ros2"
+    },
+    {
+      "id": "SWO-0024",
+      "name": "MONAI",
+      "provider": "Project MONAI",
+      "category_ids": [
+        "SW-21-02"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://github.com/Project-MONAI/MONAI"
+    },
+    {
+      "id": "SWO-0025",
+      "name": "Qdrant",
+      "provider": "Qdrant",
+      "category_ids": [
+        "SW-11-01",
+        "SW-11-02"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://qdrant.tech/documentation/overview/",
+      "capability_sources": {
+        "SW-11-01": "https://qdrant.tech/documentation/overview/",
+        "SW-11-02": "https://qdrant.tech/documentation/search/hybrid-queries/"
+      }
+    },
+    {
+      "id": "SWO-0026",
+      "name": "Elasticsearch",
+      "provider": "Elastic",
+      "category_ids": [
+        "SW-11-02",
+        "SW-11-04"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://www.elastic.co/enterprise-search",
+      "capability_sources": {
+        "SW-11-02": "https://www.elastic.co/docs/solutions/search/hybrid-search",
+        "SW-11-04": "https://www.elastic.co/enterprise-search"
+      }
+    },
+    {
+      "id": "SWO-0027",
+      "name": "Amazon Bedrock Knowledge Bases",
+      "provider": "Amazon Web Services",
+      "category_ids": [
+        "SW-11-03",
+        "SW-11-06"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html",
+      "capability_sources": {
+        "SW-11-03": "https://docs.aws.amazon.com/bedrock/latest/userguide/kb-how-data.html",
+        "SW-11-06": "https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html"
+      }
+    },
+    {
+      "id": "SWO-0028",
+      "name": "Neo4j AuraDB",
+      "provider": "Neo4j",
+      "category_ids": [
+        "SW-11-05"
+      ],
+      "observed_on": "2026-12-12",
+      "source_url": "https://neo4j.com/product/auradb/",
+      "capability_sources": {
+        "SW-11-05": "https://neo4j.com/product/auradb/"
+      }
+    }
+  ]
+}
