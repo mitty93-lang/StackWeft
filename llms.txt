@@ -1,0 +1,6 @@
+# StackWeft
+
+AI industry catalogue and model lab by Synthicsoft Labs LLC.
+
+- [AI industry catalogue](releases/catalogue/v0.1.0/README.md) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.0.zip) · 7 tests passed
+- [Model lab and baseline weights](releases/model-lab/v0.1.0/README.md) · [ZIP](releases/model-lab/StackWeft-model-lab-v0.1.0.zip) · 6 tests passed

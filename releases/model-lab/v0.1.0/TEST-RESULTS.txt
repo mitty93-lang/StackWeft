@@ -1,0 +1,11 @@
+test_cli (test_lab.Tests.test_cli) ... ok
+test_deterministic_weights (test_lab.Tests.test_deterministic_weights) ... ok
+test_invalid_alpha (test_lab.Tests.test_invalid_alpha) ... ok
+test_no_overwrite (test_lab.Tests.test_no_overwrite) ... ok
+test_reject_overlap (test_lab.Tests.test_reject_overlap) ... ok
+test_train_eval (test_lab.Tests.test_train_eval) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.039s
+
+OK

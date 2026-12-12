@@ -1,0 +1,10 @@
+[
+ {"id":"SWO-0001","name":"H100 Tensor Core GPU","provider":"NVIDIA","category_ids":["SW-01-01","SW-01-02"],"observed_on":"2026-12-12","source_url":"https://www.nvidia.com/en-us/data-center/h100/"},
+ {"id":"SWO-0002","name":"Amazon EC2 P5","provider":"Amazon Web Services","category_ids":["SW-02-01"],"observed_on":"2026-12-12","source_url":"https://aws.amazon.com/ec2/instance-types/p5/"},
+ {"id":"SWO-0003","name":"Datasets library","provider":"Hugging Face","category_ids":["SW-04-01"],"observed_on":"2026-12-12","source_url":"https://huggingface.co/docs/datasets/index"},
+ {"id":"SWO-0004","name":"vLLM","provider":"vLLM project","category_ids":["SW-09-01"],"observed_on":"2026-12-12","source_url":"https://docs.vllm.ai/en/latest/"},
+ {"id":"SWO-0005","name":"MLflow","provider":"MLflow project","category_ids":["SW-06-03","SW-12-02"],"observed_on":"2026-12-12","source_url":"https://mlflow.org/docs/latest/"},
+ {"id":"SWO-0006","name":"Ray Train","provider":"Ray project","category_ids":["SW-06-04"],"observed_on":"2026-12-12","source_url":"https://docs.ray.io/en/latest/train/index.html"},
+ {"id":"SWO-0007","name":"Label Studio","provider":"Label Studio project","category_ids":["SW-05-02"],"observed_on":"2026-12-12","source_url":"https://labelstud.io/guide/"},
+ {"id":"SWO-0008","name":"GitHub Copilot","provider":"GitHub","category_ids":["SW-17-01"],"observed_on":"2026-12-12","source_url":"https://docs.github.com/en/copilot/get-started/about-github-copilot"}
+]

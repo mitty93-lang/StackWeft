@@ -1,0 +1,9 @@
+{
+  "name": "StackWeft",
+  "repository": "https://github.com/mitty93-lang/StackWeft",
+  "branch": "main",
+  "publisher": "Synthicsoft Labs LLC",
+  "license": "MIT",
+  "cadence_minutes": 30,
+  "catalogue": "releases/catalogue/v0.1.0/catalogue-v0.1.0.json"
+}

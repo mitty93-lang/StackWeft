@@ -1,0 +1,18 @@
+{"text":"GPU accelerator chips train neural networks","label":"compute"}
+{"text":"cloud GPU capacity cluster inference servers","label":"compute"}
+{"text":"hardware silicon network acceleration","label":"compute"}
+{"text":"GPU server allocation compute power","label":"compute"}
+{"text":"cluster compute accelerator scheduling","label":"compute"}
+{"text":"training compute chips and memory","label":"compute"}
+{"text":"annotate data with human labels","label":"data"}
+{"text":"data pipeline deduplicates and validates records","label":"data"}
+{"text":"dataset licensing tracks collection provenance","label":"data"}
+{"text":"labeling service reviews dataset quality","label":"data"}
+{"text":"synthetic data generator produces tabular records","label":"data"}
+{"text":"dataset registry tracks data sources and consent","label":"data"}
+{"text":"customer service chatbot drafts a reply","label":"applications"}
+{"text":"meeting assistant writes a concise summary","label":"applications"}
+{"text":"coding assistant explains a software change","label":"applications"}
+{"text":"video editor generates subtitles for viewers","label":"applications"}
+{"text":"creative assistant produces concept images","label":"applications"}
+{"text":"customer support assistant sorts incoming requests","label":"applications"}
