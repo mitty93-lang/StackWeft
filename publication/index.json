@@ -46,6 +46,15 @@
       "sha256": "e2ea3970b0dc9ddeece1b2d258c1e8c5ede30ce338a8af274af2fada3591d4f3",
       "tests": 6,
       "commit": "1848979155100c9a9507effde49acbd27909b023"
+    },
+    {
+      "id": "digit-prototypes-u8",
+      "version": "0.1.0",
+      "source": "releases/digit-prototypes-u8/v0.1.0",
+      "zip": "releases/digit-prototypes-u8/StackWeft-digit-prototypes-u8-v0.1.0.zip",
+      "sha256": "71e7e9157b6a4a0d00e6e283c9319288a13fcd0eb81f2784197989d7802a448b",
+      "tests": 6,
+      "commit": "41a74fb2a9037a136c45a64ca571a70414c9ebc5"
     }
   ]
 }

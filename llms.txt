@@ -16,3 +16,6 @@ StackWeft is an AI industry catalogue and open-weight model project by Synthicso
 - [Wine Nearest Neighbors model card](models/wine-nearest-neighbors-v0.1.0/MODEL-CARD.md)
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+
+- [Digit Prototypes 8-bit model card](models/digit-prototypes-u8-v0.1.0/MODEL-CARD.md)
+- [R&D and release sequence](project/rd-procedure.md)

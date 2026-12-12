@@ -78,7 +78,16 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
-    if case.startswith("ai-industry-text-nb-"):
+    if case.startswith("digit-prototypes-u8-"):
+        module = import_local("stackweft_validation_digits", release / "inference.py")
+        result = module.evaluate(model, release / "verified-run/held-out-data.b64")
+        report = json.loads((release / "verified-run/evaluation.json").read_text())
+        require(result == report["test"], "published digit holdout result changed")
+        require(report["splits"]["test"]["sha256"] == entry["held_out_split_sha256"], "digit holdout split hash changed")
+        require(result["correct"] == entry["held_out_correct"] and result["total"] == entry["held_out_records"],
+                "digit model card score does not match inference")
+        return
+    elif case.startswith("ai-industry-text-nb-"):
         module = import_local("stackweft_validation_lab", release / "lab.py")
         held, _, _ = module.read(release / "eval.jsonl")
         prep = module.prepare(model)

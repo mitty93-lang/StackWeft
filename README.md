@@ -6,7 +6,7 @@ StackWeft maps AI products, tools, resources and services across the full indust
 ## Start here
 
 - [Current industry catalogue](releases/catalogue/v0.1.1/README.md) · [JSON](releases/catalogue/v0.1.1/catalogue-v0.1.1.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.1.zip)
-- [Model library](#model-library) · [Model release standard](project/model-release-standard.md)
+- [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
 Run from a checkout with Python 3.10 or newer:
@@ -56,6 +56,12 @@ Compare class-centroid distances against the selected benchmark model. [Model ca
 **Experiment · not promoted** · Standardized Euclidean nearest neighbors, k=1 · **30/34** held out
 
 Compare a neighbor-based classifier against the frozen Gaussian baseline. [Model card](models/wine-nearest-neighbors-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/1848979155100c9a9507effde49acbd27909b023/releases/real-data-neighbors/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/1848979155100c9a9507effde49acbd27909b023/releases/real-data-neighbors/StackWeft-real-data-neighbors-v0.1.0.zip)
+
+### Digit Prototypes 8-bit · v0.1.0
+
+**Measured UCI digit classifier** · 80 complete uint8 prototypes · **1,720/1,797** held-out digits correct.
+
+[Model card](models/digit-prototypes-u8-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/41a74fb2a9037a136c45a64ca571a70414c9ebc5/releases/digit-prototypes-u8/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/41a74fb2a9037a136c45a64ca571a70414c9ebc5/releases/digit-prototypes-u8/StackWeft-digit-prototypes-u8-v0.1.0.zip) · [Cycle evidence](https://github.com/mitty93-lang/StackWeft/blob/41a74fb2a9037a136c45a64ca571a70414c9ebc5/releases/digit-prototypes-u8/v0.1.0/cycle-evidence.json)
 
 [Machine-readable model registry](models/index.json) · [Model release requirements](project/model-release-standard.md)
 <!-- stackweft-model-library:end -->
