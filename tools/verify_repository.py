@@ -87,6 +87,16 @@ def model_inference(entry, weights):
         require(result["correct"] == entry["held_out_correct"] and result["total"] == entry["held_out_records"],
                 "digit model card score does not match inference")
         return
+    elif case.startswith("digit-mlp-q16-"):
+        module = import_local("stackweft_validation_mlp_digits", release / "inference.py")
+        packet = release / "verified-run/held-out-data.b64"
+        report = json.loads((release / "verified-run/evaluation.json").read_text())
+        result = module.evaluate(model, packet)
+        require(module.fingerprint(module.evaluation_rows(packet)) == report["splits"]["test"]["sha256"] ==
+                entry["held_out_split_sha256"], "neural digits holdout fingerprint changed")
+        require(result == report["test"] and result["correct"] == entry["held_out_correct"] and
+                result["total"] == entry["held_out_records"], "neural digits score changed")
+        return
     elif case.startswith("ai-industry-text-nb-"):
         module = import_local("stackweft_validation_lab", release / "lab.py")
         held, _, _ = module.read(release / "eval.jsonl")

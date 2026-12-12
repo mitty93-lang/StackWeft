@@ -24,3 +24,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Catalogue coverage report](releases/coverage-audit/v0.1.0/coverage-receipt.json)
 
 - [Retrieval and enterprise knowledge source records](releases/catalogue/v0.1.2/retrieval-sources.json)
+
+- [Digit MLP Q16 model card](models/digit-mlp-q16-v0.1.0/MODEL-CARD.md)

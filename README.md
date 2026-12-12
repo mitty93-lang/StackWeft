@@ -71,5 +71,11 @@ Compare a neighbor-based classifier against the frozen Gaussian baseline. [Model
 
 [Model card](models/digit-prototypes-u8-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/41a74fb2a9037a136c45a64ca571a70414c9ebc5/releases/digit-prototypes-u8/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/41a74fb2a9037a136c45a64ca571a70414c9ebc5/releases/digit-prototypes-u8/StackWeft-digit-prototypes-u8-v0.1.0.zip) · [Cycle evidence](https://github.com/mitty93-lang/StackWeft/blob/41a74fb2a9037a136c45a64ca571a70414c9ebc5/releases/digit-prototypes-u8/v0.1.0/cycle-evidence.json)
 
+### Digit MLP Q16 · v0.1.0
+
+**1,726/1,797 held-out digits correct (96.05%)** · 48-unit neural classifier · 7,220 raw weight bytes. The smaller prototype model remains available.
+
+[Model card](models/digit-mlp-q16-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/fbbb2aa8b5cd9e4ffe51d4449c32699cb011b813/releases/digit-mlp-q16/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/fbbb2aa8b5cd9e4ffe51d4449c32699cb011b813/releases/digit-mlp-q16/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/fbbb2aa8b5cd9e4ffe51d4449c32699cb011b813/releases/digit-mlp-q16/StackWeft-digit-mlp-q16-v0.1.0.zip)
+
 [Machine-readable model registry](models/index.json) · [Model release requirements](project/model-release-standard.md)
 <!-- stackweft-model-library:end -->

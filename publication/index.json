@@ -73,6 +73,15 @@
       "sha256": "645ed43e75bb61413a7b68675eabf9ab3d827afbb81642d64147483e860f4061",
       "tests": 11,
       "commit": "9366f6668bbda4b4e2232915f13647456fa707bd"
+    },
+    {
+      "id": "digit-mlp-q16",
+      "version": "0.1.0",
+      "source": "releases/digit-mlp-q16/v0.1.0",
+      "zip": "releases/digit-mlp-q16/StackWeft-digit-mlp-q16-v0.1.0.zip",
+      "sha256": "3e65bb196b8c755c3826bf36ac7db3b2e67d48296942be95604b5bf39ad37554",
+      "tests": 7,
+      "commit": "fbbb2aa8b5cd9e4ffe51d4449c32699cb011b813"
     }
   ]
 }
