@@ -1,0 +1,9 @@
+StackWeft Catalogue Coverage Audit v0.1.0
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+KAIROS R&D: SW-27-06, using the exact MIT-licensed StackWeft v0.1.0 and v0.1.1 snapshots.
+ATHOS creation and initial tests: Three totals and consistency tests passed; record-change test found no per-ID comparison.
+ALETHEIA verification: Independently compared record IDs from the two sources. SW-09-07 and SWO-0009 through SWO-0024 were new.
+Improvement and retest: Added stable-ID comparison for new, removed and changed records. Four tests passed.
+Optimization: Grouped categories with one traversal instead of a full scan per domain. The real-snapshot report remained byte-identical.
+Hardening: Bounded file reads, required the catalogue schema, rejected duplicate JSON keys and IDs, checked category references and HTTPS source URL syntax. The CLI makes no source requests.
+Final retest: Nine tests passed and the final report matched the optimized report byte for byte.

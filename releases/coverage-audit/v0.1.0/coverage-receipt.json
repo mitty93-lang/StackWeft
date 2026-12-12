@@ -1,0 +1,810 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "baseline": {
+    "by_domain": [
+      {
+        "categories": 6,
+        "domain": "AI operations and reliability",
+        "gaps": [
+          "SW-12-01",
+          "SW-12-03",
+          "SW-12-04",
+          "SW-12-05",
+          "SW-12-06"
+        ],
+        "mapped": 1
+      },
+      {
+        "categories": 6,
+        "domain": "Accessibility and inclusion",
+        "gaps": [
+          "SW-28-01",
+          "SW-28-02",
+          "SW-28-03",
+          "SW-28-04",
+          "SW-28-05",
+          "SW-28-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Agriculture, energy and environment",
+        "gaps": [
+          "SW-25-01",
+          "SW-25-02",
+          "SW-25-03",
+          "SW-25-04",
+          "SW-25-05",
+          "SW-25-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Cloud and data center infrastructure",
+        "gaps": [
+          "SW-02-02",
+          "SW-02-03",
+          "SW-02-04",
+          "SW-02-05",
+          "SW-02-06"
+        ],
+        "mapped": 1
+      },
+      {
+        "categories": 6,
+        "domain": "Commercial channels and professional services",
+        "gaps": [
+          "SW-29-01",
+          "SW-29-02",
+          "SW-29-03",
+          "SW-29-04",
+          "SW-29-05",
+          "SW-29-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Compute and silicon",
+        "gaps": [
+          "SW-01-03",
+          "SW-01-04",
+          "SW-01-05",
+          "SW-01-06"
+        ],
+        "mapped": 2
+      },
+      {
+        "categories": 6,
+        "domain": "Consumer devices and embedded products",
+        "gaps": [
+          "SW-30-01",
+          "SW-30-02",
+          "SW-30-03",
+          "SW-30-04",
+          "SW-30-05",
+          "SW-30-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Creative media and entertainment",
+        "gaps": [
+          "SW-19-01",
+          "SW-19-02",
+          "SW-19-03",
+          "SW-19-04",
+          "SW-19-05",
+          "SW-19-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Data processing and stewardship",
+        "gaps": [
+          "SW-04-02",
+          "SW-04-03",
+          "SW-04-04",
+          "SW-04-05",
+          "SW-04-06"
+        ],
+        "mapped": 1
+      },
+      {
+        "categories": 6,
+        "domain": "Data sourcing and rights",
+        "gaps": [
+          "SW-03-01",
+          "SW-03-02",
+          "SW-03-03",
+          "SW-03-04",
+          "SW-03-05",
+          "SW-03-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Defense and emergency response market",
+        "gaps": [
+          "SW-27-01",
+          "SW-27-02",
+          "SW-27-03",
+          "SW-27-04",
+          "SW-27-05",
+          "SW-27-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Developer platforms and integration",
+        "gaps": [
+          "SW-10-01",
+          "SW-10-02",
+          "SW-10-03",
+          "SW-10-04",
+          "SW-10-05",
+          "SW-10-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Education and labor development",
+        "gaps": [
+          "SW-20-01",
+          "SW-20-02",
+          "SW-20-03",
+          "SW-20-04",
+          "SW-20-05",
+          "SW-20-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Evaluation, verification and assurance",
+        "gaps": [
+          "SW-13-01",
+          "SW-13-02",
+          "SW-13-03",
+          "SW-13-04",
+          "SW-13-05",
+          "SW-13-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Finance, insurance and legal services",
+        "gaps": [
+          "SW-22-01",
+          "SW-22-02",
+          "SW-22-03",
+          "SW-22-04",
+          "SW-22-05",
+          "SW-22-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Governance, compliance and legal",
+        "gaps": [
+          "SW-15-01",
+          "SW-15-02",
+          "SW-15-03",
+          "SW-15-04",
+          "SW-15-05",
+          "SW-15-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Health and life sciences",
+        "gaps": [
+          "SW-21-01",
+          "SW-21-02",
+          "SW-21-03",
+          "SW-21-04",
+          "SW-21-05",
+          "SW-21-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Industrial, logistics and mobility",
+        "gaps": [
+          "SW-23-01",
+          "SW-23-02",
+          "SW-23-03",
+          "SW-23-04",
+          "SW-23-05",
+          "SW-23-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Inference and performance",
+        "gaps": [
+          "SW-09-02",
+          "SW-09-03",
+          "SW-09-04",
+          "SW-09-05",
+          "SW-09-06"
+        ],
+        "mapped": 1
+      },
+      {
+        "categories": 6,
+        "domain": "Labeling and synthetic data",
+        "gaps": [
+          "SW-05-01",
+          "SW-05-03",
+          "SW-05-04",
+          "SW-05-05",
+          "SW-05-06"
+        ],
+        "mapped": 1
+      },
+      {
+        "categories": 6,
+        "domain": "Marketing, commerce and sales",
+        "gaps": [
+          "SW-18-01",
+          "SW-18-02",
+          "SW-18-03",
+          "SW-18-04",
+          "SW-18-05",
+          "SW-18-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Model products and access",
+        "gaps": [
+          "SW-07-01",
+          "SW-07-02",
+          "SW-07-03",
+          "SW-07-04",
+          "SW-07-05",
+          "SW-07-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Personal and workplace productivity",
+        "gaps": [
+          "SW-16-01",
+          "SW-16-02",
+          "SW-16-03",
+          "SW-16-04",
+          "SW-16-05",
+          "SW-16-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Predictive and decision intelligence",
+        "gaps": [
+          "SW-08-01",
+          "SW-08-02",
+          "SW-08-03",
+          "SW-08-04",
+          "SW-08-05",
+          "SW-08-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Research and model development",
+        "gaps": [
+          "SW-06-01",
+          "SW-06-02",
+          "SW-06-05",
+          "SW-06-06"
+        ],
+        "mapped": 2
+      },
+      {
+        "categories": 6,
+        "domain": "Retrieval and enterprise knowledge",
+        "gaps": [
+          "SW-11-01",
+          "SW-11-02",
+          "SW-11-03",
+          "SW-11-04",
+          "SW-11-05",
+          "SW-11-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Robotics, edge and physical automation",
+        "gaps": [
+          "SW-24-01",
+          "SW-24-02",
+          "SW-24-03",
+          "SW-24-04",
+          "SW-24-05",
+          "SW-24-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Science, engineering and public services",
+        "gaps": [
+          "SW-26-01",
+          "SW-26-02",
+          "SW-26-03",
+          "SW-26-04",
+          "SW-26-05",
+          "SW-26-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Security, safety and privacy",
+        "gaps": [
+          "SW-14-01",
+          "SW-14-02",
+          "SW-14-03",
+          "SW-14-04",
+          "SW-14-05",
+          "SW-14-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Software engineering and IT",
+        "gaps": [
+          "SW-17-02",
+          "SW-17-03",
+          "SW-17-04",
+          "SW-17-05",
+          "SW-17-06"
+        ],
+        "mapped": 1
+      }
+    ],
+    "categories": 180,
+    "domains": 30,
+    "mapped_categories": 10,
+    "mapped_domains": 8,
+    "offerings": 8,
+    "sha256": "84595abc271cae6971954d697227d22ee44fa7b477225872bf6b896a76d02ad3",
+    "version": "0.1.0"
+  },
+  "changes": {
+    "added_categories": [
+      "SW-09-07"
+    ],
+    "added_offerings": [
+      "SWO-0009",
+      "SWO-0010",
+      "SWO-0011",
+      "SWO-0012",
+      "SWO-0013",
+      "SWO-0014",
+      "SWO-0015",
+      "SWO-0016",
+      "SWO-0017",
+      "SWO-0018",
+      "SWO-0019",
+      "SWO-0020",
+      "SWO-0021",
+      "SWO-0022",
+      "SWO-0023",
+      "SWO-0024"
+    ],
+    "changed_categories": [],
+    "changed_offerings": [],
+    "removed_categories": [],
+    "removed_offerings": []
+  },
+  "current": {
+    "by_domain": [
+      {
+        "categories": 6,
+        "domain": "AI operations and reliability",
+        "gaps": [
+          "SW-12-01",
+          "SW-12-03",
+          "SW-12-04",
+          "SW-12-05",
+          "SW-12-06"
+        ],
+        "mapped": 1
+      },
+      {
+        "categories": 6,
+        "domain": "Accessibility and inclusion",
+        "gaps": [
+          "SW-28-01",
+          "SW-28-02",
+          "SW-28-03",
+          "SW-28-04",
+          "SW-28-05",
+          "SW-28-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Agriculture, energy and environment",
+        "gaps": [
+          "SW-25-01",
+          "SW-25-02",
+          "SW-25-03",
+          "SW-25-04",
+          "SW-25-05",
+          "SW-25-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Cloud and data center infrastructure",
+        "gaps": [
+          "SW-02-02",
+          "SW-02-03",
+          "SW-02-04",
+          "SW-02-05",
+          "SW-02-06"
+        ],
+        "mapped": 1
+      },
+      {
+        "categories": 6,
+        "domain": "Commercial channels and professional services",
+        "gaps": [
+          "SW-29-01",
+          "SW-29-02",
+          "SW-29-03",
+          "SW-29-04",
+          "SW-29-05",
+          "SW-29-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Compute and silicon",
+        "gaps": [
+          "SW-01-03",
+          "SW-01-04",
+          "SW-01-05",
+          "SW-01-06"
+        ],
+        "mapped": 2
+      },
+      {
+        "categories": 6,
+        "domain": "Consumer devices and embedded products",
+        "gaps": [
+          "SW-30-01",
+          "SW-30-02",
+          "SW-30-03",
+          "SW-30-04",
+          "SW-30-05",
+          "SW-30-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Creative media and entertainment",
+        "gaps": [
+          "SW-19-01",
+          "SW-19-02",
+          "SW-19-03",
+          "SW-19-04",
+          "SW-19-05",
+          "SW-19-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Data processing and stewardship",
+        "gaps": [
+          "SW-04-02",
+          "SW-04-03",
+          "SW-04-05",
+          "SW-04-06"
+        ],
+        "mapped": 2
+      },
+      {
+        "categories": 6,
+        "domain": "Data sourcing and rights",
+        "gaps": [
+          "SW-03-01",
+          "SW-03-03",
+          "SW-03-04",
+          "SW-03-05",
+          "SW-03-06"
+        ],
+        "mapped": 1
+      },
+      {
+        "categories": 6,
+        "domain": "Defense and emergency response market",
+        "gaps": [
+          "SW-27-01",
+          "SW-27-02",
+          "SW-27-03",
+          "SW-27-04",
+          "SW-27-05",
+          "SW-27-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Developer platforms and integration",
+        "gaps": [
+          "SW-10-01",
+          "SW-10-02",
+          "SW-10-03",
+          "SW-10-04",
+          "SW-10-05",
+          "SW-10-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Education and labor development",
+        "gaps": [
+          "SW-20-01",
+          "SW-20-02",
+          "SW-20-03",
+          "SW-20-04",
+          "SW-20-05",
+          "SW-20-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Evaluation, verification and assurance",
+        "gaps": [
+          "SW-13-01",
+          "SW-13-02",
+          "SW-13-03",
+          "SW-13-04",
+          "SW-13-05",
+          "SW-13-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Finance, insurance and legal services",
+        "gaps": [
+          "SW-22-01",
+          "SW-22-02",
+          "SW-22-03",
+          "SW-22-04",
+          "SW-22-05",
+          "SW-22-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Governance, compliance and legal",
+        "gaps": [
+          "SW-15-01",
+          "SW-15-02",
+          "SW-15-03",
+          "SW-15-04",
+          "SW-15-05",
+          "SW-15-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Health and life sciences",
+        "gaps": [
+          "SW-21-01",
+          "SW-21-03",
+          "SW-21-04",
+          "SW-21-05",
+          "SW-21-06"
+        ],
+        "mapped": 1
+      },
+      {
+        "categories": 6,
+        "domain": "Industrial, logistics and mobility",
+        "gaps": [
+          "SW-23-01",
+          "SW-23-02",
+          "SW-23-03",
+          "SW-23-04",
+          "SW-23-05",
+          "SW-23-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 7,
+        "domain": "Inference and performance",
+        "gaps": [
+          "SW-09-02",
+          "SW-09-03",
+          "SW-09-04",
+          "SW-09-05"
+        ],
+        "mapped": 3
+      },
+      {
+        "categories": 6,
+        "domain": "Labeling and synthetic data",
+        "gaps": [
+          "SW-05-01",
+          "SW-05-03",
+          "SW-05-04",
+          "SW-05-05",
+          "SW-05-06"
+        ],
+        "mapped": 1
+      },
+      {
+        "categories": 6,
+        "domain": "Marketing, commerce and sales",
+        "gaps": [
+          "SW-18-01",
+          "SW-18-02",
+          "SW-18-03",
+          "SW-18-04",
+          "SW-18-05",
+          "SW-18-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Model products and access",
+        "gaps": [
+          "SW-07-01",
+          "SW-07-03",
+          "SW-07-04",
+          "SW-07-05",
+          "SW-07-06"
+        ],
+        "mapped": 1
+      },
+      {
+        "categories": 6,
+        "domain": "Personal and workplace productivity",
+        "gaps": [
+          "SW-16-01",
+          "SW-16-02",
+          "SW-16-03",
+          "SW-16-04",
+          "SW-16-06"
+        ],
+        "mapped": 1
+      },
+      {
+        "categories": 6,
+        "domain": "Predictive and decision intelligence",
+        "gaps": [
+          "SW-08-01",
+          "SW-08-02",
+          "SW-08-03",
+          "SW-08-04",
+          "SW-08-05",
+          "SW-08-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Research and model development",
+        "gaps": [
+          "SW-06-05",
+          "SW-06-06"
+        ],
+        "mapped": 4
+      },
+      {
+        "categories": 6,
+        "domain": "Retrieval and enterprise knowledge",
+        "gaps": [
+          "SW-11-01",
+          "SW-11-02",
+          "SW-11-03",
+          "SW-11-04",
+          "SW-11-05",
+          "SW-11-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Robotics, edge and physical automation",
+        "gaps": [
+          "SW-24-03",
+          "SW-24-04",
+          "SW-24-05",
+          "SW-24-06"
+        ],
+        "mapped": 2
+      },
+      {
+        "categories": 6,
+        "domain": "Science, engineering and public services",
+        "gaps": [
+          "SW-26-01",
+          "SW-26-02",
+          "SW-26-03",
+          "SW-26-04",
+          "SW-26-05",
+          "SW-26-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Security, safety and privacy",
+        "gaps": [
+          "SW-14-01",
+          "SW-14-02",
+          "SW-14-03",
+          "SW-14-04",
+          "SW-14-05",
+          "SW-14-06"
+        ],
+        "mapped": 0
+      },
+      {
+        "categories": 6,
+        "domain": "Software engineering and IT",
+        "gaps": [
+          "SW-17-02",
+          "SW-17-03",
+          "SW-17-04",
+          "SW-17-05",
+          "SW-17-06"
+        ],
+        "mapped": 1
+      }
+    ],
+    "categories": 181,
+    "domains": 30,
+    "mapped_categories": 21,
+    "mapped_domains": 13,
+    "offerings": 24,
+    "sha256": "2d4d314d94efba37454df0a1354440a5a253fb02e4e35f59b267d8d389a1c007",
+    "version": "0.1.1"
+  },
+  "delta": {
+    "categories": 1,
+    "domains": 0,
+    "mapped_categories": 11,
+    "mapped_domains": 5,
+    "offerings": 16
+  },
+  "schema": "stackweft.coverage-audit.v1"
+}
