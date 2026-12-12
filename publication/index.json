@@ -55,6 +55,15 @@
       "sha256": "71e7e9157b6a4a0d00e6e283c9319288a13fcd0eb81f2784197989d7802a448b",
       "tests": 6,
       "commit": "41a74fb2a9037a136c45a64ca571a70414c9ebc5"
+    },
+    {
+      "id": "coverage-audit",
+      "version": "0.1.0",
+      "source": "releases/coverage-audit/v0.1.0",
+      "zip": "releases/coverage-audit/StackWeft-coverage-audit-v0.1.0.zip",
+      "sha256": "e3caa8a36fd4b502a327c0292993207c666c935d725399ca566e00c0cd1cec2f",
+      "tests": 9,
+      "commit": "09ffdf2a6061313afa3f99a0fd14957f894f2ee4"
     }
   ]
 }

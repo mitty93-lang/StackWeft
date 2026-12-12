@@ -19,3 +19,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [Digit Prototypes 8-bit model card](models/digit-prototypes-u8-v0.1.0/MODEL-CARD.md)
 - [R&D and release sequence](project/rd-procedure.md)
+
+- [Catalogue coverage audit](releases/coverage-audit/v0.1.0/README.md)
+- [Catalogue coverage report](releases/coverage-audit/v0.1.0/coverage-receipt.json)

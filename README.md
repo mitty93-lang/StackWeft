@@ -18,6 +18,10 @@ python tools/verify_repository.py --deep
 
 The deep check verifies each ZIP, reruns all release tests, loads the published weights, and reproduces the held-out scores. See [contributor instructions](CONTRIBUTING.md) for release verification and attribution.
 
+## Catalogue coverage audit
+
+[Coverage Audit v0.1.0](releases/coverage-audit/v0.1.0/README.md) compares catalogue snapshots and lists categories without a named offering. In v0.1.1, 21 of 181 categories link to a named offering. [JSON report](releases/coverage-audit/v0.1.0/coverage-receipt.json) · [ZIP](releases/coverage-audit/StackWeft-coverage-audit-v0.1.0.zip)
+
 ## Real-data benchmark
 
 [Gaussian naive Bayes and nearest centroid](releases/real-data-benchmark/v0.1.0/README.md) each scored **33/34** on the held-out UCI Wine split. Gaussian naive Bayes scored **34/34** on validation versus **33/34** for nearest centroid and remains the selected baseline. The [nearest-neighbor iteration](releases/real-data-neighbors/v0.1.0/README.md) scored **30/34** on the same test split. See the individual cards for weights and data provenance.
