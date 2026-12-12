@@ -1,0 +1,144 @@
+"""Validate and query a StackWeft catalogue JSON file without network access."""
+import argparse,csv,json,re,sys
+from collections import Counter
+from pathlib import Path
+from urllib.parse import urlsplit
+TYPES={"product","service","tool","resource"}
+LIMIT=16*1024*1024
+
+
+def unique(fields):
+    result={}
+    for key,value in fields:
+        if key in result:
+            raise ValueError("duplicate JSON key")
+        result[key]=value
+    return result
+
+
+def valid_url(value):
+    if not isinstance(value,str) or any(c.isspace() or ord(c)<33 or ord(c)==127 for c in value) or chr(92) in value:
+        return False
+    try:
+        parts=urlsplit(value)
+        if parts.scheme!="https" or parts.username is not None or parts.password is not None:
+            return False
+        source_hostname(parts.hostname)
+        return parts.port in (None,443)
+    except ValueError:
+        return False
+
+
+HOST_LABEL=re.compile(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?")
+
+
+def source_hostname(value):
+    if not isinstance(value,str) or len(value)>253 or "." not in value or any(
+        not HOST_LABEL.fullmatch(label) for label in value.split(".")
+    ):
+        raise ValueError("source host must be a DNS hostname, without a URL, port or wildcard")
+    return value.lower()
+
+
+def citation_hosts(row, matching_ids=None):
+    citations=row.get("capability_sources")
+    if matching_ids is None:
+        urls=set(citations.values()) if citations else set()
+        urls.add(row["source_url"])
+    elif citations is None:
+        urls={row["source_url"]}
+    else:
+        urls={citations[k] for k in matching_ids}
+    return {urlsplit(url).hostname for url in urls}
+
+
+def read_catalogue(path):
+    if not path.is_file():
+        raise ValueError("catalogue must be a regular file")
+    with path.open("rb") as stream:
+        raw=stream.read(LIMIT+1)
+    if len(raw)>LIMIT:
+        raise ValueError("catalogue exceeds 16 MiB")
+    return validate(json.loads(raw.decode("utf-8"),object_pairs_hook=unique))
+
+def distinct(items,label):
+    keys=set()
+    for row in items:
+        if not isinstance(row,dict) or not isinstance(row.get("id"),str) or not row["id"].strip() or row["id"] in keys:
+            raise ValueError("invalid or duplicate "+label+" ID")
+        keys.add(row["id"])
+    return keys
+
+def validate(d):
+    if not isinstance(d,dict) or d.get("schema")!="stackweft.market-catalogue.v1":
+        raise ValueError("unsupported schema")
+    cats=d.get("categories"); offerings=d.get("offerings"); sources=d.get("sources")
+    if not isinstance(cats,list) or not cats or not isinstance(offerings,list) or not isinstance(sources,dict):
+        raise ValueError("expected categories, offerings and sources")
+    keys=distinct(cats,"category");distinct(offerings,"offering")
+    for row in cats:
+        if row.get("type") not in TYPES or not all(isinstance(row.get(k),str) and row[k].strip() for k in ("domain","name")):
+            raise ValueError("invalid category metadata")
+        refs=row.get("domain_references")
+        if not isinstance(refs,list) or not refs or any(k not in sources for k in refs):
+            raise ValueError("unknown domain reference: "+row["id"])
+    for row in offerings:
+        refs=row.get("category_ids")
+        url=row.get("source_url")
+        if not isinstance(refs,list) or not refs or any(not isinstance(k,str) or k not in keys for k in refs) or len(set(refs))!=len(refs):
+            raise ValueError("unknown category in offering")
+        if not valid_url(url):
+            raise ValueError("offering requires a public HTTPS source")
+        if not all(isinstance(row.get(k),str) and row[k].strip() for k in ("name","provider","observed_on")):
+            raise ValueError("incomplete offering provenance")
+        if "capability_sources" in row:
+            citations=row["capability_sources"]
+            if not isinstance(citations,dict) or citations.keys()!=set(refs) or not all(valid_url(link) for link in citations.values()):
+                raise ValueError("capability citations must match the offering categories")
+    return d
+
+def select(d,text="",domain="",kind=None,category=None):
+    terms=text.casefold().split()
+    candidates=d["categories"]
+    if category is not None:
+        chosen=next((c for c in candidates if c["id"]==category),None)
+        if chosen is None:
+            raise ValueError("unknown category ID: "+category)
+        candidates=[chosen]
+    return [r for r in candidates if (not kind or r["type"]==kind) and
+            domain.casefold() in r["domain"].casefold() and
+            all(t in (r["id"]+" "+r["name"]+" "+r["domain"]).casefold() for t in terms)]
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--catalogue",type=Path,default=Path(__file__).with_name("catalogue-v0.1.4.json"))
+    p.add_argument("--search",default="");p.add_argument("--domain",default="");p.add_argument("--type",choices=sorted(TYPES))
+    p.add_argument("--category",help="exact stable category ID")
+    p.add_argument("--source-host",help="filter offerings by an exact citation hostname")
+    p.add_argument("--offerings",action="store_true",help="query named offering records rather than categories")
+    p.add_argument("--format",choices=("json","csv","summary"),default="summary")
+    args=p.parse_args()
+    try:
+        host=source_hostname(args.source_host) if args.source_host is not None else None
+        if host and not args.offerings:
+            raise ValueError("--source-host requires --offerings")
+        d=read_catalogue(args.catalogue)
+        rows=select(d,"" if args.offerings else args.search,args.domain,args.type,args.category)
+        if args.offerings:
+            ids={r["id"] for r in rows};terms=args.search.casefold().split()
+            rows=[o for o in d["offerings"] if ids.intersection(o["category_ids"]) and all(t in (o["name"]+" "+o["provider"]).casefold() for t in terms)]
+            if host:
+                scoped = bool(args.category is not None or args.domain or args.type)
+                rows=[o for o in rows if host in citation_hosts(o, ids.intersection(o["category_ids"]) if scoped else None)]
+    except (OSError,ValueError,TypeError,RecursionError) as e:
+        print(f"catalogue error: {e}",file=sys.stderr);return 2
+    if args.format=="csv":
+        w=csv.DictWriter(sys.stdout,fieldnames=("id","name","provider","observed_on","source_url") if args.offerings else ("id","domain","type","name"),extrasaction="ignore",lineterminator="\n")
+        w.writeheader();w.writerows(rows)
+    elif args.format=="json":print(json.dumps(rows,indent=2,ensure_ascii=False))
+    elif args.offerings:print(json.dumps({"matching_offerings":len(rows)},indent=2))
+    else:print(json.dumps({"matching_categories":len(rows),"matching_domains":len({r["domain"] for r in rows}),
+                           "category_types":dict(Counter(r["type"] for r in rows)),"named_offerings":len(d["offerings"])},indent=2))
+    return 0
+
+if __name__=="__main__":sys.exit(main())
