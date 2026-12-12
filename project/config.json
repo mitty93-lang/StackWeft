@@ -5,7 +5,7 @@
   "publisher": "Synthicsoft Labs LLC",
   "license": "MIT",
   "cadence_minutes": 30,
-  "catalogue": "releases/catalogue/v0.1.4/catalogue-v0.1.4.json",
+  "catalogue": "releases/catalogue/v0.1.5/catalogue-v0.1.5.json",
   "project_attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
   "model_registry": "models/index.json",
   "model_release_standard": "project/model-release-standard.md",
