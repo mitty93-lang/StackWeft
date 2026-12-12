@@ -1,0 +1,49 @@
+[
+  {
+    "id": "SWO-0025",
+    "name": "Qdrant",
+    "provider": "Qdrant",
+    "category_ids": ["SW-11-01", "SW-11-02"],
+    "observed_on": "2026-12-12",
+    "source_url": "https://qdrant.tech/documentation/overview/",
+    "capability_sources": {
+      "SW-11-01": "https://qdrant.tech/documentation/overview/",
+      "SW-11-02": "https://qdrant.tech/documentation/search/hybrid-queries/"
+    }
+  },
+  {
+    "id": "SWO-0026",
+    "name": "Elasticsearch",
+    "provider": "Elastic",
+    "category_ids": ["SW-11-02", "SW-11-04"],
+    "observed_on": "2026-12-12",
+    "source_url": "https://www.elastic.co/enterprise-search",
+    "capability_sources": {
+      "SW-11-02": "https://www.elastic.co/docs/solutions/search/hybrid-search",
+      "SW-11-04": "https://www.elastic.co/enterprise-search"
+    }
+  },
+  {
+    "id": "SWO-0027",
+    "name": "Amazon Bedrock Knowledge Bases",
+    "provider": "Amazon Web Services",
+    "category_ids": ["SW-11-03", "SW-11-06"],
+    "observed_on": "2026-12-12",
+    "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html",
+    "capability_sources": {
+      "SW-11-03": "https://docs.aws.amazon.com/bedrock/latest/userguide/kb-how-data.html",
+      "SW-11-06": "https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html"
+    }
+  },
+  {
+    "id": "SWO-0028",
+    "name": "Neo4j AuraDB",
+    "provider": "Neo4j",
+    "category_ids": ["SW-11-05"],
+    "observed_on": "2026-12-12",
+    "source_url": "https://neo4j.com/product/auradb/",
+    "capability_sources": {
+      "SW-11-05": "https://neo4j.com/product/auradb/"
+    }
+  }
+]

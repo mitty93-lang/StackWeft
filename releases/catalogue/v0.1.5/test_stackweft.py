@@ -1,0 +1,147 @@
+import json,subprocess,sys,unittest
+from pathlib import Path
+from stackweft import select,validate
+from init_catalogue import generate,load_offerings
+ROOT=Path(__file__).parent
+class Tests(unittest.TestCase):
+    def setUp(self):self.d=validate(json.loads((ROOT/"catalogue-v0.1.5.json").read_text()))
+    def test_data_reproduction(self):
+        self.assertEqual(self.d,generate((ROOT/"seed.txt").read_text(),load_offerings(ROOT)))
+    def test_observed_inventory(self):
+        self.assertEqual((len({x["domain"] for x in self.d["categories"]}),len(self.d["categories"]),len(self.d["offerings"])),(30,181,48))
+        self.assertEqual(len({x["source_url"] for x in self.d["offerings"]}),48)
+    def test_retained_initial_offer(self):
+        self.assertEqual(self.d["offerings"][0]["id"],"SWO-0001")
+        self.assertEqual(self.d["offerings"][0]["provider"],"NVIDIA")
+    def test_model_serving_category(self):
+        self.assertEqual(select(self.d,"model-serving")[0]["id"],"SW-09-07")
+    def test_offering_cli(self):
+        r=subprocess.run([sys.executable,str(ROOT/"stackweft.py"),"--offerings","--search","monai","--format","json"],capture_output=True,text=True)
+        self.assertEqual(r.returncode,0,r.stderr)
+        self.assertEqual(json.loads(r.stdout)[0]["source_url"],"https://github.com/Project-MONAI/MONAI")
+    def test_domain_cli(self):
+        r=subprocess.run([sys.executable,str(ROOT/"stackweft.py"),"--offerings","--domain","inference","--format","csv"],capture_output=True,text=True)
+        self.assertEqual(r.returncode,0,r.stderr)
+        self.assertIn("ONNX Runtime",r.stdout)
+    def test_hybrid_offerings(self):
+        r=subprocess.run([sys.executable,str(ROOT/"stackweft.py"),"--offerings","--category","SW-11-02","--format","json"],capture_output=True,text=True,check=True)
+        self.assertEqual({row["name"] for row in json.loads(r.stdout)},{"Qdrant","Elasticsearch"})
+
+    def test_unknown_exact_category(self):
+        r=subprocess.run([sys.executable,str(ROOT/"stackweft.py"),"--category","SW-11","--format","json"],capture_output=True,text=True)
+        self.assertEqual(r.returncode,2)
+        self.assertEqual(r.stdout,"")
+
+    def test_retention(self):
+        baseline=json.loads((ROOT/"offerings_seed.json").read_text())
+        self.assertEqual(self.d["offerings"][:len(baseline)],baseline)
+
+    def test_retrieval_category_provenance(self):
+        rows=self.d["offerings"][24:28]
+        self.assertEqual({c for o in rows for c in o["capability_sources"]},{f"SW-11-{i:02d}" for i in range(1,7)})
+        for o in rows:
+            self.assertEqual(set(o["capability_sources"]),set(o["category_ids"]))
+
+    def test_detect_missing_capability_source(self):
+        del self.d["offerings"][24]["capability_sources"]["SW-11-02"]
+        with self.assertRaisesRegex(ValueError,"capability citations"):
+            validate(self.d)
+    def test_accessibility_provenance(self):
+        rows=self.d["offerings"][28:35]
+        self.assertEqual(len(rows),7)
+        self.assertEqual({c for o in rows for c in o["capability_sources"]},{f"SW-28-{i:02d}" for i in range(1,7)})
+
+    def test_source_host_and_category_cli(self):
+        cmd=[sys.executable,str(ROOT/"stackweft.py"),"--offerings","--domain","accessibility","--source-host","SUPPORT.APPLE.COM","--format","json"]
+        r=subprocess.run(cmd,capture_output=True,text=True,check=True)
+        self.assertEqual({o["name"] for o in json.loads(r.stdout)},{"Apple Live Captions","Voice Control for Mac"})
+        specific=subprocess.run([*cmd,"--category","SW-28-01"],capture_output=True,text=True,check=True)
+        self.assertEqual([o["name"] for o in json.loads(specific.stdout)],["Apple Live Captions"])
+
+    def test_host_matches_secondary_citation(self):
+        cmd=[sys.executable,str(ROOT/"stackweft.py"),"--offerings","--source-host","news.microsoft.com","--format","json"]
+        r=subprocess.run(cmd,capture_output=True,text=True,check=True)
+        self.assertIn("Seeing AI",{o["name"] for o in json.loads(r.stdout)})
+
+    def test_host_argument_rejects_urls_and_wildcards(self):
+        cmd=[sys.executable,str(ROOT/"stackweft.py"),"--offerings","--source-host"]
+        for arg in ("https://support.apple.com","*.apple.com","support.apple.com:443"):
+            with self.subTest(arg=arg):
+                r=subprocess.run([*cmd,arg],capture_output=True,text=True)
+                self.assertEqual(r.returncode,2)
+                self.assertFalse(r.stdout)
+
+    def test_host_does_not_match_suffix(self):
+        cmd=[sys.executable,str(ROOT/"stackweft.py"),"--offerings","--source-host","apple.com","--format","json"]
+        r=subprocess.run(cmd,capture_output=True,text=True,check=True)
+        self.assertEqual(json.loads(r.stdout),[])
+
+    def test_education_covers_six_categories(self):
+        rows=self.d["offerings"][35:41]
+        self.assertEqual(len(rows),6)
+        self.assertEqual({c for o in rows for c in o["capability_sources"]},{f"SW-20-{i:02d}" for i in range(1,7)})
+
+    def test_exact_category_rejects_unrelated_host(self):
+        cmd=[sys.executable,str(ROOT/"stackweft.py"),"--offerings","--category","SW-20-01",
+             "--source-host","support.khanacademy.org","--format","json"]
+        r=subprocess.run(cmd,capture_output=True,text=True,check=True)
+        self.assertEqual(json.loads(r.stdout),[])
+
+    def test_exact_category_accepts_its_own_host(self):
+        cmd=[sys.executable,str(ROOT/"stackweft.py"),"--offerings","--category","SW-20-05",
+             "--source-host","support.khanacademy.org","--format","json"]
+        r=subprocess.run(cmd,capture_output=True,text=True,check=True)
+        self.assertEqual([row["name"] for row in json.loads(r.stdout)],["Khanmigo"])
+
+    def test_legacy_offering_uses_primary_host(self):
+        cmd=[sys.executable,str(ROOT/"stackweft.py"),"--offerings","--search","monai",
+             "--source-host","github.com","--format","json"]
+        r=subprocess.run(cmd,capture_output=True,text=True,check=True)
+        self.assertEqual([row["id"] for row in json.loads(r.stdout)],
+                         [o["id"] for o in self.d["offerings"] if o["name"]=="MONAI"])
+
+
+    def test_malformed_citation_is_rejected(self):
+        o=self.d["offerings"][35]
+        o["capability_sources"]["SW-20-05"]="https://support.khanacademy.org:65536"
+        with self.assertRaisesRegex(ValueError,"capability citations"):
+            validate(self.d)
+
+    def test_domain_only_retains_both_education_citations(self):
+        cmd=[sys.executable,str(ROOT/"stackweft.py"),"--offerings","--domain","education",
+             "--source-host","support.khanacademy.org","--format","json"]
+        r=subprocess.run(cmd,capture_output=True,text=True,check=True)
+        self.assertEqual([o["name"] for o in json.loads(r.stdout)],["Khanmigo"])
+
+    def test_industrial_category_citations(self):
+        rows=self.d["offerings"][41:]
+        self.assertEqual(len(rows),7)
+        self.assertEqual({c for o in rows for c in o["capability_sources"]},{f"SW-23-{i:02d}" for i in range(1,7)})
+
+    def test_availability_filter_returns_documented_record(self):
+        cmd=[sys.executable,str(ROOT/"stackweft.py"),"--offerings","--domain","industrial",
+             "--availability","existing_customers_only","--format","json"]
+        r=subprocess.run(cmd,capture_output=True,text=True,check=True)
+        self.assertEqual([row["name"] for row in json.loads(r.stdout)],["Amazon Monitron"])
+
+    def test_unrecorded_is_not_general_availability(self):
+        cmd=[sys.executable,str(ROOT/"stackweft.py"),"--offerings","--domain","industrial",
+             "--availability","unrecorded","--format","json"]
+        r=subprocess.run(cmd,capture_output=True,text=True,check=True)
+        rows=json.loads(r.stdout)
+        self.assertEqual(len(rows),6)
+        self.assertTrue(all("availability" not in o for o in rows))
+
+    def test_availability_rejects_bad_evidence(self):
+        for change in ({"source_url":"http://aws.amazon.com"},{"effective_on":"2027-01-01"},
+                       {"effective_on":"2024-02-30"},{"state":"unrecorded"},{"state":[]}):
+            with self.subTest(change=change):
+                d=json.loads((ROOT/"catalogue-v0.1.5.json").read_text())
+                d["offerings"][-1]["availability"].update(change)
+                with self.assertRaises(ValueError):
+                    validate(d)
+
+    def test_availability_requires_offering_mode(self):
+        r=subprocess.run([sys.executable,str(ROOT/"stackweft.py"),"--availability","unrecorded"],
+                         capture_output=True,text=True)
+        self.assertEqual((r.returncode,r.stdout),(2,""))
