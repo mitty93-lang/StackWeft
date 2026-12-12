@@ -1,0 +1,41 @@
+{
+  "schema": "stackweft.seeds-discriminant.v1",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "license": "MIT",
+  "dataset": "https://doi.org/10.24432/C5H30K",
+  "classes": [
+    "Kama",
+    "Rosa",
+    "Canadian"
+  ],
+  "features": [
+    "area",
+    "perimeter",
+    "compactness",
+    "length",
+    "width",
+    "asymmetry",
+    "groove_length"
+  ],
+  "means": [
+    14.798015873015874,
+    14.5418253968254,
+    0.8699769841269839,
+    5.623182539682541,
+    3.249349206349206,
+    3.714897619047618,
+    5.400849206349206
+  ],
+  "scales": [
+    2.9462661384332214,
+    1.3293287486151362,
+    0.02378349822313587,
+    0.4557800465205211,
+    0.3768633560934743,
+    1.4847362485279139,
+    0.5019921909760723
+  ],
+  "shrinkage": 0.005,
+  "encoding": "float32-le/base64",
+  "scores": "CuccwEelnMDk4cQ/gNO5P6lK9UDdlig7/XXDv1ch7MDrAqzAwtOVQBd2mkCUeoC/8hS4wCLk4z/rD8u+QBViQP93mMC1MFo+kK7LwLFj5b7e1vS/bjjkv/g59j9uLXZA"
+}

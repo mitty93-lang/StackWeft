@@ -1,0 +1,219 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "source_url": "https://archive.ics.uci.edu/static/public/236/seeds.zip",
+  "source_sha256": "1f3f83c0d8485ae9148061389d19628607e3f5660e3d6f40ec9102fb398bb12f",
+  "dataset_license": "CC BY 4.0",
+  "split_seed": "stackweft-seeds-split-v1",
+  "dropped_duplicates": 0,
+  "source_rows": 210,
+  "splits": {
+    "train": {
+      "records": 126,
+      "sha256": "7fa8adab68c68af05a33d63a0fbc1709ee3a113fbc0a1014ee8a0e3015f2afdf"
+    },
+    "validation": {
+      "records": 42,
+      "sha256": "2ef0f1bbca53ba1fc49cf249030fff195d9c751be0804970c1bced0cbec9bc57"
+    },
+    "test": {
+      "records": 42,
+      "sha256": "d7c5110cf8308472b6ed10a49f870e8a0a15a45c0701ce826ce6b14c44b22b19"
+    }
+  },
+  "selected_shrinkage": 0.005,
+  "validation_trials": [
+    {
+      "shrinkage": 1.0,
+      "metrics": {
+        "records": 42,
+        "correct": 38,
+        "confusion": [
+          [
+            11,
+            2,
+            1
+          ],
+          [
+            0,
+            14,
+            0
+          ],
+          [
+            1,
+            0,
+            13
+          ]
+        ]
+      }
+    },
+    {
+      "shrinkage": 0.1,
+      "metrics": {
+        "records": 42,
+        "correct": 39,
+        "confusion": [
+          [
+            12,
+            1,
+            1
+          ],
+          [
+            0,
+            14,
+            0
+          ],
+          [
+            1,
+            0,
+            13
+          ]
+        ]
+      }
+    },
+    {
+      "shrinkage": 0.02,
+      "metrics": {
+        "records": 42,
+        "correct": 39,
+        "confusion": [
+          [
+            12,
+            1,
+            1
+          ],
+          [
+            0,
+            14,
+            0
+          ],
+          [
+            1,
+            0,
+            13
+          ]
+        ]
+      }
+    },
+    {
+      "shrinkage": 0.005,
+      "metrics": {
+        "records": 42,
+        "correct": 40,
+        "confusion": [
+          [
+            14,
+            0,
+            0
+          ],
+          [
+            0,
+            13,
+            1
+          ],
+          [
+            1,
+            0,
+            13
+          ]
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "train": {
+      "records": 126,
+      "correct": 123,
+      "confusion": [
+        [
+          40,
+          2,
+          0
+        ],
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          1,
+          0,
+          41
+        ]
+      ]
+    },
+    "validation": {
+      "records": 42,
+      "correct": 40,
+      "confusion": [
+        [
+          14,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          1
+        ],
+        [
+          1,
+          0,
+          13
+        ]
+      ]
+    },
+    "test": {
+      "records": 42,
+      "correct": 40,
+      "confusion": [
+        [
+          14,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          0
+        ],
+        [
+          2,
+          0,
+          12
+        ]
+      ]
+    }
+  },
+  "baseline_test": {
+    "records": 42,
+    "correct": 38,
+    "confusion": [
+      [
+        13,
+        0,
+        1
+      ],
+      [
+        0,
+        14,
+        0
+      ],
+      [
+        3,
+        0,
+        11
+      ]
+    ]
+  },
+  "float32_bytes": 96,
+  "float64_bytes": 192,
+  "validation_predictions_preserved": 42,
+  "weights_sha256": "cc15163cabda13186aeb3cfc4219cba6f866670e658a5bb3958e20b28428ab8f",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "system": "Linux",
+    "machine": "x86_64",
+    "compute": "CPU; one BLAS thread"
+  }
+}
