@@ -1,0 +1,13 @@
+{
+  "id": "catalogue",
+  "version": "v0.1.1",
+  "sha256": "0b6be709b46a5ad24ac3e10f88867e7f31dc17500bd24418035ef42e1632b344",
+  "zip_path": "releases/catalogue/StackWeft-catalogue-v0.1.1.zip",
+  "source": "releases/catalogue/v0.1.1",
+  "tests": 6,
+  "expected_parent": "c6af7b339143bc99b029b4e6c5ada8af76e03094",
+  "domains": 30,
+  "categories": 181,
+  "named_offerings": 24,
+  "added_source_verified_offerings": 16
+}
