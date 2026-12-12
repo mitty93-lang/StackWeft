@@ -1,0 +1,204 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "dataset": {
+    "archive_sha256": "ba442c076dd22a8952700f26e38499fc1806037dcf7bea0e125e6bfba393f379",
+    "conflicting_feature_groups": 0,
+    "csv_sha256": "b13b4d8929e96ecd196e464c1c8a454c3ac2ffa631015f6388957531a9923f59",
+    "license": "CC BY 4.0",
+    "source": "https://archive.ics.uci.edu/static/public/372/htru2.zip",
+    "source_records": 17898,
+    "unique_usable": 17898
+  },
+  "measured": {
+    "held_out": {
+      "float": {
+        "correct": 3508,
+        "f1": 0.84950774,
+        "fn": 60,
+        "fp": 47,
+        "precision": 0.86532951,
+        "recall": 0.83425414,
+        "records": 3615,
+        "tn": 3206,
+        "tp": 302
+      },
+      "int16": {
+        "correct": 3508,
+        "f1": 0.84950774,
+        "fn": 60,
+        "fp": 47,
+        "precision": 0.86532951,
+        "recall": 0.83425414,
+        "records": 3615,
+        "tn": 3206,
+        "tp": 302
+      },
+      "majority": {
+        "correct": 3253,
+        "f1": 0.0,
+        "fn": 362,
+        "fp": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "records": 3615,
+        "tn": 3253,
+        "tp": 0
+      },
+      "single_feature": {
+        "correct": 3518,
+        "f1": 0.85714286,
+        "fn": 71,
+        "fp": 26,
+        "precision": 0.91798107,
+        "recall": 0.8038674,
+        "records": 3615,
+        "tn": 3227,
+        "tp": 291
+      }
+    },
+    "train": {
+      "float": {
+        "correct": 10527,
+        "f1": 0.86396677,
+        "fn": 152,
+        "fp": 110,
+        "precision": 0.88322718,
+        "recall": 0.84552846,
+        "records": 10789,
+        "tn": 9695,
+        "tp": 832
+      },
+      "int16": {
+        "correct": 10527,
+        "f1": 0.86396677,
+        "fn": 152,
+        "fp": 110,
+        "precision": 0.88322718,
+        "recall": 0.84552846,
+        "records": 10789,
+        "tn": 9695,
+        "tp": 832
+      },
+      "majority": {
+        "correct": 9805,
+        "f1": 0.0,
+        "fn": 984,
+        "fp": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "records": 10789,
+        "tn": 9805,
+        "tp": 0
+      },
+      "single_feature": {
+        "correct": 10546,
+        "f1": 0.86743044,
+        "fn": 189,
+        "fp": 54,
+        "precision": 0.93639576,
+        "recall": 0.80792683,
+        "records": 10789,
+        "tn": 9751,
+        "tp": 795
+      }
+    }
+  },
+  "model": "pulsar-candidate-ranker-v0.1.0",
+  "python": "3.12.16",
+  "raw_coefficient_bytes": {
+    "binary64": 1032,
+    "int16": 258
+  },
+  "selected_architecture": "histogram_logistic",
+  "splits": {
+    "test": {
+      "positive": 362,
+      "records": 3615,
+      "sha256": "d80bc385f685682c5224b73a4d599165ddbbb4eb94052774c1d0aa4db29c577d"
+    },
+    "train": {
+      "positive": 984,
+      "records": 10789,
+      "sha256": "04d408485a9be08eb302aa2a2c8e90c217740e656040a74a2c1f1c39c203ab0b"
+    },
+    "validation": {
+      "positive": 293,
+      "records": 3494,
+      "sha256": "3f01b906e6c30ee528f52d3b1541acc7ed2c607eb614ae71c6c6dea56a25d9fb"
+    }
+  },
+  "thresholds": {
+    "float_log_odds": -0.7947700490175196,
+    "int16": -1629,
+    "profile_excess_kurtosis": 1.223184514
+  },
+  "validation": {
+    "float_calibrated": {
+      "correct": 3415,
+      "f1": 0.86495726,
+      "fn": 40,
+      "fp": 39,
+      "precision": 0.86643836,
+      "recall": 0.86348123,
+      "records": 3494,
+      "tn": 3162,
+      "tp": 253
+    },
+    "float_default": {
+      "correct": 3414,
+      "f1": 0.85239852,
+      "fn": 62,
+      "fp": 18,
+      "precision": 0.92771084,
+      "recall": 0.7883959,
+      "records": 3494,
+      "tn": 3183,
+      "tp": 231
+    },
+    "float_int16_agreement": 3494,
+    "histogram_logistic_calibrated": {
+      "correct": 3415,
+      "f1": 0.86495726,
+      "fn": 40,
+      "fp": 39,
+      "precision": 0.86643836,
+      "recall": 0.86348123,
+      "records": 3494,
+      "tn": 3162,
+      "tp": 253
+    },
+    "histogram_nb_calibrated": {
+      "correct": 3415,
+      "f1": 0.85867621,
+      "fn": 53,
+      "fp": 26,
+      "precision": 0.90225564,
+      "recall": 0.81911263,
+      "records": 3494,
+      "tn": 3175,
+      "tp": 240
+    },
+    "int16": {
+      "correct": 3415,
+      "f1": 0.86495726,
+      "fn": 40,
+      "fp": 39,
+      "precision": 0.86643836,
+      "recall": 0.86348123,
+      "records": 3494,
+      "tn": 3162,
+      "tp": 253
+    },
+    "single_feature": {
+      "correct": 3430,
+      "f1": 0.88405797,
+      "fn": 49,
+      "fp": 15,
+      "precision": 0.94208494,
+      "recall": 0.83276451,
+      "records": 3494,
+      "tn": 3186,
+      "tp": 244
+    }
+  }
+}
