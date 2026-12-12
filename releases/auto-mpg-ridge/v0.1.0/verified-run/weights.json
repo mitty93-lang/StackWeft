@@ -1,0 +1,35 @@
+{
+  "schema": "stackweft.auto-mpg-regression.v1",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "license": "MIT",
+  "dataset": "https://doi.org/10.24432/C5859H",
+  "degree": 2,
+  "ridge_alpha": 1.0,
+  "features": [
+    "cylinders",
+    "displacement",
+    "horsepower",
+    "weight",
+    "acceleration",
+    "model_year",
+    "origin"
+  ],
+  "means": [
+    5.784172661870503,
+    213.71762589928056,
+    112.27338129496403,
+    3125.23381294964,
+    15.185971223021575,
+    74.11870503597122
+  ],
+  "scales": [
+    1.7496663193822646,
+    109.81157969290598,
+    40.9378025782253,
+    893.5981582082001,
+    2.7285693986411013,
+    2.579026316332262
+  ],
+  "encoding": "float32-le/base64",
+  "coefficients": "WdeVQQygmDzOuva/728CwNk9NMC1h4i/VSqbP4emir+B8q48+b/fvurdTb7yA7E+GzZQP1ayez8QEiW/Vfu6v/qbqz/CC4y/zD/WP8zPJz85aqm/E9WwP3q1HL/e9QA/rP0Zv9P/E7+mDSi/ENMWOxgrWD8/Rfm+SNo0PyQV0j7U1DG/83Axv9eujL9RMN6+Z1MHPzUekz/dwuk/wDQyP3UIF719QMW+h6aKvwAAAACB8q48"
+}
