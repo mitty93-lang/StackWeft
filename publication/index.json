@@ -136,6 +136,15 @@
       "sha256": "366549831619f89fbf60cfe6bdfb741ece5470c648bc4dadc3cf0e5eda35ad2c",
       "tests": 32,
       "commit": "71a841eb50da4679049ebd6380123e48485a35e2"
+    },
+    {
+      "id": "concrete-mix-ridge",
+      "version": "0.1.0",
+      "source": "releases/concrete-mix-ridge/v0.1.0",
+      "zip": "releases/concrete-mix-ridge/StackWeft-concrete-mix-ridge-v0.1.0.zip",
+      "sha256": "6b261fb6b316edd3026e8c88a5d41b96c0c802813d2e65bfb5581e273e6d8a65",
+      "tests": 6,
+      "commit": "5679cd30b4f9628579f1869c5a3cea8bbcc7c9c2"
     }
   ]
 }

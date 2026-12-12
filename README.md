@@ -18,9 +18,11 @@ python tools/verify_repository.py --deep
 
 The deep check verifies each ZIP, reruns all release tests, loads the published weights, and reproduces the held-out scores. See [contributor instructions](CONTRIBUTING.md) for release verification and attribution.
 
-## Industrial, logistics and mobility
+## Creative media
 
 [Catalogue v0.1.6](releases/catalogue/v0.1.6/README.md) adds seven creative-media offerings across six categories and a category-specific citation export. [First-party sources](releases/catalogue/v0.1.6/creative-sources.json)
+
+## Industrial, logistics and mobility
 
 [Catalogue v0.1.5](releases/catalogue/v0.1.5/README.md) adds seven offerings across six categories and adds filters for documented availability. [First-party sources](releases/catalogue/v0.1.5/industrial-sources.json)
 
@@ -103,5 +105,11 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 **Historical wheat classification** · **40/42 held out** versus **38/42** for nearest centroid.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/seeds-discriminant-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/0231b07a0866de8f4ee64df5645353d33b16ff46/releases/seeds-discriminant/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/0231b07a0866de8f4ee64df5645353d33b16ff46/releases/seeds-discriminant/StackWeft-seeds-discriminant-v0.1.0.zip)
+
+### Concrete Mix Ridge · v0.1.0
+
+**Materials regression** · 5.53 MPa MAE versus 8.69 for the linear baseline on 158 held-out measurements grouped by recipe.
+
+[Model card](models/concrete-mix-ridge-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/5679cd30b4f9628579f1869c5a3cea8bbcc7c9c2/releases/concrete-mix-ridge/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/5679cd30b4f9628579f1869c5a3cea8bbcc7c9c2/releases/concrete-mix-ridge/StackWeft-concrete-mix-ridge-v0.1.0.zip)
 
 <!-- stackweft-model-library:end -->

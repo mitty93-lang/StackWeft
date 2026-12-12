@@ -79,6 +79,20 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("concrete-mix-ridge-"):
+        module = import_local("stackweft_validation_concrete",release / "inference.py")
+        report = json.loads((weights.parent / "evaluation.json").read_bytes())
+        observations = weights.parent / "observations.csv"
+        require(sha(observations.read_bytes()) == report["dataset_csv_sha256"], "Concrete dataset changed")
+        rows, _ = module.mixtures(observations)
+        test = module.split(rows)["test"]
+        require(module.split_hash(test) == report["splits"]["test"]["sha256"] ==
+                entry["held_out_split_sha256"], "Concrete holdout changed")
+        actual = module.replay(weights.parent)["test"]
+        require(actual == report["quantized"]["test"] and actual["records"] ==
+                entry["held_out_records"] and actual["mae_mpa"] == entry["held_out_mae_mpa"],
+                "Concrete card disagrees with inference")
+        return
     if case.startswith("seeds-discriminant-"):
         module = import_local("stackweft_validation_seeds",release / "inference.py")
         report = json.loads((weights.parent / "evaluation.json").read_bytes())
