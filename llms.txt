@@ -1,15 +1,13 @@
 # StackWeft
 
-AI industry catalogue and model lab by Synthicsoft Labs LLC.
+StackWeft is an AI industry catalogue and open-weight model project by Synthicsoft Labs LLC.
 
-- [AI industry catalogue](releases/catalogue/v0.1.0/README.md) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.0.zip) · 7 tests passed
-- [Model lab and baseline weights](releases/model-lab/v0.1.0/README.md) · [ZIP](releases/model-lab/StackWeft-model-lab-v0.1.0.zip) · 6 tests passed
-
-- [Real-Data Model Benchmark v0.1.0](releases/real-data-benchmark/v0.1.0/README.md) · [ZIP](releases/real-data-benchmark/StackWeft-real-data-benchmark-v0.1.0.zip) · 6 tests passed.
-
-- [Industry Catalogue v0.1.1](releases/catalogue/v0.1.1/README.md) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.1.zip) · 6 tests passed.
-
-- [Real-Data Nearest Neighbors v0.1.0](releases/real-data-neighbors/v0.1.0/README.md) · [ZIP](releases/real-data-neighbors/StackWeft-real-data-neighbors-v0.1.0.zip) · 6 tests passed.
+- [Latest catalogue](releases/catalogue/v0.1.1/catalogue-v0.1.1.json)
+- [Model registry](models/index.json)
+- [Release index](publication/index.json)
+- [Model release standard](project/model-release-standard.md)
+- [Repository verification](tools/verify_repository.py)
+- [Contributor instructions](CONTRIBUTING.md)
 
 ## Models
 - [AI Industry Text Classifier model card](models/ai-industry-text-nb-v0.1.0/MODEL-CARD.md)

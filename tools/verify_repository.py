@@ -1,0 +1,181 @@
+"""Verify checked-out StackWeft archives, catalogue, cards and model evidence."""
+import argparse
+import hashlib
+import importlib.util
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+from zipfile import BadZipFile, ZipFile
+
+ATTR = "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC"
+REPO = "https://github.com/mitty93-lang/StackWeft/blob/"
+
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def resolve(root, name):
+    if not isinstance(name, str) or not name or "\\" in name or ":" in name or name.startswith("/") or any(p in ("", ".", "..") for p in name.split("/")):
+        raise ValueError(f"invalid relative path: {name!r}")
+    p = root
+    for segment in name.split("/"):
+        p = p / segment
+        if p.is_symlink():
+            raise ValueError(f"symlink is not permitted: {name}")
+    if not p.resolve().is_relative_to(root.resolve()) or not p.is_file():
+        raise ValueError(f"missing or out-of-scope file: {name}")
+    return p
+
+
+def require(condition, detail):
+    if not condition:
+        raise ValueError(detail)
+
+
+def archive(root, entry):
+    source = root / entry["source"]
+    checksum = resolve(root, entry["source"] + "/SHA256SUMS").read_bytes()
+    zpath = resolve(root, entry["zip"])
+    require(sha(zpath.read_bytes()) == entry["sha256"], f"ZIP hash mismatch: {entry['zip']}")
+    expected = {"SHA256SUMS": checksum}
+    for line in checksum.decode("utf-8").splitlines():
+        digest, name = line.split(maxsplit=1)
+        name = name.removeprefix("./")
+        require(re.fullmatch(r"[a-f0-9]{64}", digest) and name not in expected, "malformed or duplicate manifest row")
+        data = resolve(root, entry["source"] + "/" + name).read_bytes()
+        require(sha(data) == digest, f"source checksum mismatch: {name}")
+        expected[name] = data
+    require(source.is_dir(), "release source directory missing")
+    with ZipFile(zpath) as z:
+        require(len(z.namelist()) == len(expected) and set(z.namelist()) == set(expected), f"unexpected ZIP entries: {entry['zip']}")
+        for name, data in expected.items():
+            info = z.getinfo(name)
+            require(info.file_size == len(data) and (info.external_attr >> 16) & 0o170000 != 0o120000,
+                    f"ZIP file size or type mismatch: {name}")
+            require(z.read(info) == data, f"ZIP member differs: {name}")
+    return len(expected)
+
+
+def local_link(root, url, commit):
+    prefix = REPO + commit + "/"
+    require(isinstance(url, str) and url.startswith(prefix), "expected immutable StackWeft artifact link")
+    return resolve(root, url[len(prefix):])
+
+
+def import_local(name, file):
+    spec = importlib.util.spec_from_file_location(name, file)
+    require(spec is not None and spec.loader is not None, f"cannot load {file.name}")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def model_inference(entry, weights):
+    case = entry["id"]
+    release = weights.parent.parent
+    model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("ai-industry-text-nb-"):
+        module = import_local("stackweft_validation_lab", release / "lab.py")
+        held, _, _ = module.read(release / "eval.jsonl")
+        prep = module.prepare(model)
+        count = sum(module.predict(prep, x, model["alpha"]) == y for x, y in held)
+    elif case.startswith(("wine-gaussian-nb-", "wine-nearest-centroid-")):
+        module = import_local("stackweft_validation_benchmark", release / "benchmark.py")
+        rows, _, _ = module.load(release / "wine.data")
+        train, validation, test = module.split(rows, 42)
+        algo = "centroid" if case.startswith("wine-nearest-centroid-") else "gaussian_nb"
+        held = test
+        count = module.score(model, test, algo)["correct"]
+        require(module.split_hash(test) == entry["held_out_split_sha256"], "held-out split changed")
+    elif case.startswith("wine-nearest-neighbors-"):
+        original = sys.modules.get("benchmark")
+        benchmark = import_local("stackweft_validation_knn_benchmark", release / "benchmark.py")
+        sys.modules["benchmark"] = benchmark
+        try:
+            module = import_local("stackweft_validation_neighbors", release / "neighbors.py")
+        finally:
+            if original is None:
+                del sys.modules["benchmark"]
+            else:
+                sys.modules["benchmark"] = original
+        rows, _, _ = benchmark.load(release / "wine.data")
+        _, _, held = benchmark.split(rows, 42)
+        require(benchmark.split_hash(held) == entry["held_out_split_sha256"], "held-out split changed")
+        count = module.metric(model, held, model["k"])["correct"]
+    else:
+        raise ValueError(f"model requires a local inference verifier: {case}")
+    require(count == entry["held_out_correct"] and len(held) == entry["held_out_records"], f"reported score differs: {case}")
+
+
+def markdown_links(root):
+    count = 0
+    for path in [root / "README.md", root / "llms.txt", *sorted((root / "models").glob("*/MODEL-CARD.md"))]:
+        for link in re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf-8")):
+            part = urlsplit(link)
+            if part.scheme or part.netloc or not part.path:
+                continue
+            dest = (path.parent / unquote(part.path)).resolve()
+            require(dest.is_relative_to(root.resolve()) and dest.exists(), f"broken local link in {path.name}: {link}")
+            count += 1
+    return count
+
+
+def verify(root, deep=False):
+    index = json.loads(resolve(root, "publication/index.json").read_text())
+    entries = index["releases"]
+    require(index["schema"] == "stackweft.release-index.v1" and index["attribution"] == ATTR, "invalid release index")
+    require(len({(x["id"], x["version"]) for x in entries}) == len(entries), "duplicate releases")
+    members = sum(archive(root, entry) for entry in entries)
+    cfg = json.loads(resolve(root, "project/config.json").read_text())
+    require(cfg["project_attribution"] == ATTR, "missing project attribution")
+    sources = {resolve(root, e["source"] + "/SHA256SUMS").parent for e in entries}
+    catpath = resolve(root, cfg["catalogue"])
+    require(catpath.parent in sources, "catalogue path is not in a registered release")
+    module = import_local("stackweft_validation_catalogue", catpath.parent / "stackweft.py")
+    catalogue = module.validate(json.loads(catpath.read_text()))
+    registry = json.loads(resolve(root, cfg["model_registry"]).read_text())
+    models = registry["models"]
+    require(registry["attribution"] == ATTR and len({m["id"] for m in models}) == len(models), "invalid model registry")
+    readme = resolve(root, "README.md").read_text()
+    for m in models:
+        card_path = "models/" + m["id"] + "/MODEL-CARD.md"
+        card = resolve(root, card_path).read_text()
+        sidecar = json.loads(resolve(root, "models/" + m["id"] + "/model-info.json").read_text())
+        weights = local_link(root, m["weights"], m["release_commit"])
+        require(sidecar == m and m["attribution"] == ATTR and ATTR in card and card_path in readme,
+                f"missing model attribution, card link or metadata: {m['id']}")
+        require(weights.parent.parent in sources and weights.name == "weights.json", "model weights are not in a registered release")
+        require(sha(weights.read_bytes()) == m["weights_sha256"], f"weights hash mismatch: {m['id']}")
+        local_link(root, m["evaluation"], m["release_commit"])
+        if deep:
+            model_inference(m, weights)
+    result = {"archives":len(entries),"archive_members":members,"models":len(models),"catalogue_domains":len({r['domain'] for r in catalogue['categories']}),
+              "catalogue_categories":len(catalogue["categories"]),"named_offerings":len(catalogue["offerings"]),"local_links":markdown_links(root)}
+    if deep:
+        for e in entries:
+            subprocess.run([sys.executable,"-m","unittest","discover","-q"],cwd=root/e["source"],check=True,timeout=60)
+        result["release_test_suites"] = len(entries)
+        result["model_inference_runs"] = len(models)
+        result["recorded_release_tests"] = sum(e["tests"] for e in entries)
+    return result
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--root",type=Path,default=Path(__file__).resolve().parents[1])
+    p.add_argument("--deep",action="store_true")
+    a=p.parse_args()
+    try:
+        result=verify(a.root.resolve(),a.deep)
+    except (ValueError,KeyError,TypeError,OSError,BadZipFile,subprocess.SubprocessError) as e:
+        print(f"verification failed: {e}",file=sys.stderr)
+        return 2
+    print(json.dumps(result,indent=2,sort_keys=True))
+    return 0
+
+if __name__=="__main__":
+    sys.exit(main())

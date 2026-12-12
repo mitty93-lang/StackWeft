@@ -1,0 +1,51 @@
+{
+  "schema": "stackweft.release-index.v1",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "releases": [
+    {
+      "id": "catalogue",
+      "version": "0.1.0",
+      "source": "releases/catalogue/v0.1.0",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.0.zip",
+      "sha256": "b63dd1c4b20c17fdb651f01867fa2582b7b32879167401a38c5eaa31eba782a1",
+      "tests": 7,
+      "commit": "60a95925bd25c44ed73ec3aa7a98ff6f4f8edebe"
+    },
+    {
+      "id": "model-lab",
+      "version": "0.1.0",
+      "source": "releases/model-lab/v0.1.0",
+      "zip": "releases/model-lab/StackWeft-model-lab-v0.1.0.zip",
+      "sha256": "43be30bd4d67911f5890a7a06437e01d3fe68fff01b93caf3fec5fe829452e69",
+      "tests": 6,
+      "commit": "60a95925bd25c44ed73ec3aa7a98ff6f4f8edebe"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.1",
+      "source": "releases/catalogue/v0.1.1",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.1.zip",
+      "sha256": "0b6be709b46a5ad24ac3e10f88867e7f31dc17500bd24418035ef42e1632b344",
+      "tests": 6,
+      "commit": "17144c7946c484f4927cd701669f7829d62ea95b"
+    },
+    {
+      "id": "real-data-benchmark",
+      "version": "0.1.0",
+      "source": "releases/real-data-benchmark/v0.1.0",
+      "zip": "releases/real-data-benchmark/StackWeft-real-data-benchmark-v0.1.0.zip",
+      "sha256": "5762f108d52a4433c3e828485531feb36d2912a635aece4420d2f0522f504be9",
+      "tests": 6,
+      "commit": "c6af7b339143bc99b029b4e6c5ada8af76e03094"
+    },
+    {
+      "id": "real-data-neighbors",
+      "version": "0.1.0",
+      "source": "releases/real-data-neighbors/v0.1.0",
+      "zip": "releases/real-data-neighbors/StackWeft-real-data-neighbors-v0.1.0.zip",
+      "sha256": "e2ea3970b0dc9ddeece1b2d258c1e8c5ede30ce338a8af274af2fada3591d4f3",
+      "tests": 6,
+      "commit": "1848979155100c9a9507effde49acbd27909b023"
+    }
+  ]
+}
