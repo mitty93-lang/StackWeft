@@ -1,0 +1,8 @@
+Concrete Mix Ridge v0.1.0 · Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC
+R&D: verified I-Cheng Yeh's UCI CC BY 4.0 source, archive/workbook hashes and numeric schema.
+Creation/initial testing: linear ridge with raw age had 8.198466 MPa mean absolute error on validation.
+Verification: 25 duplicate rows removed; 428 exact mix groups isolated across 689/158/158 rows.
+Improvement/retest: log-age quadratic ridge (lambda 0.1) selected on validation, reducing float64 validation MAE to 4.182540 MPa. The held-out split was not used for selection.
+Optimization: int16 coefficients reduced the raw payload from 360 to 90 bytes; maximum validation prediction change 0.006874 MPa.
+Hardening: reject malformed models, duplicate keys, non-finite/invalid input and oversized files.
+Final testing: six tests; repeated training reproduced identical weights, example and evaluation on CPU. Fixed held-out MAE 5.530845 MPa versus 8.686973 MPa for baseline.
