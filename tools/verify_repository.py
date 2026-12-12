@@ -4,6 +4,7 @@ import hashlib
 import importlib.util
 import json
 import re
+import statistics
 import subprocess
 import sys
 from pathlib import Path
@@ -78,6 +79,22 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("auto-mpg-ridge-"):
+        module = import_local("stackweft_validation_auto_mpg", release / "inference.py")
+        report = json.loads((weights.parent / "evaluation.json").read_bytes())
+        data = (weights.parent / "test.json").read_bytes()
+        require(sha(data) == report["splits"]["test"]["sha256"] == entry["held_out_split_sha256"],
+                "Auto MPG holdout hash changed")
+        rows = json.loads(data)
+        portable = module.load(weights)
+        errors = [abs(module.predict(portable, features)-target) for features,target in rows]
+        mae = round(statistics.fmean(errors),6)
+        rmse = round(statistics.fmean(error**2 for error in errors)**0.5,6)
+        actual = {"records":len(rows),"mae_mpg":mae,"rmse_mpg":rmse}
+        require(actual == report["scores"]["test"] and
+                (len(rows),mae,rmse) == (entry["held_out_records"],entry["held_out_mae_mpg"],entry["held_out_rmse_mpg"]),
+                "Auto MPG holdout results changed")
+        return
     if case.startswith("digit-prototypes-u8-"):
         module = import_local("stackweft_validation_digits", release / "inference.py")
         result = module.evaluate(model, release / "verified-run/held-out-data.b64")

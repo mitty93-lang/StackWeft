@@ -100,6 +100,15 @@
       "sha256": "7383893b4908a44f62dab4dc237daccebaa2154c8330d38307b3ebdcf81b4be5",
       "tests": 22,
       "commit": "085b574e5b8eaec56269d24b9dae81090b910a1b"
+    },
+    {
+      "id": "auto-mpg-ridge",
+      "version": "0.1.0",
+      "source": "releases/auto-mpg-ridge/v0.1.0",
+      "zip": "releases/auto-mpg-ridge/StackWeft-auto-mpg-ridge-v0.1.0.zip",
+      "sha256": "609e37528331ffffd65734d6a654df2e38b9b0fbedef2a63ac933dd97ab79b3a",
+      "tests": 6,
+      "commit": "df09ce271938aa17921a9896ad7e9bc48b2352d0"
     }
   ]
 }

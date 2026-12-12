@@ -86,4 +86,10 @@ Compare a neighbor-based classifier against the frozen Gaussian baseline. [Model
 [Model card](models/digit-mlp-q16-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/fbbb2aa8b5cd9e4ffe51d4449c32699cb011b813/releases/digit-mlp-q16/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/fbbb2aa8b5cd9e4ffe51d4449c32699cb011b813/releases/digit-mlp-q16/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/fbbb2aa8b5cd9e4ffe51d4449c32699cb011b813/releases/digit-mlp-q16/StackWeft-digit-mlp-q16-v0.1.0.zip)
 
 [Machine-readable model registry](models/index.json) · [Model release requirements](project/model-release-standard.md)
+### Auto MPG Ridge · v0.1.0
+
+**Historical regression** · **3.63 mpg MAE** vs **4.03 mpg** for the linear baseline on 58 held-out records.
+
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/auto-mpg-ridge-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/df09ce271938aa17921a9896ad7e9bc48b2352d0/releases/auto-mpg-ridge/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/df09ce271938aa17921a9896ad7e9bc48b2352d0/releases/auto-mpg-ridge/StackWeft-auto-mpg-ridge-v0.1.0.zip)
+
 <!-- stackweft-model-library:end -->
