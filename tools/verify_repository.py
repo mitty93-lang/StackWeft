@@ -79,6 +79,21 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("bikeshare-daily-ridge-"):
+        module = import_local("stackweft_validation_bikeshare", release / "inference.py")
+        report = json.loads((weights.parent / "evaluation.json").read_bytes())
+        data = weights.parent / "daily.csv"
+        require(sha(data.read_bytes()) == report["data_sha256"], "Bikeshare dataset changed")
+        test = module.split(module.read(data))["test"]
+        require(module.fingerprint(test) == report["splits"]["test"]["sha256"] ==
+                entry["held_out_split_sha256"], "Bikeshare holdout changed")
+        model = module.replay(weights.parent)["test"]
+        base = module.metrics(test, lambda _, past: past[-1])
+        require(model == report["model"]["test"] and base == report["baseline"]["test"] and
+                model["records"] == entry["held_out_records"] and model["mae"] ==
+                entry["held_out_mae"] and base["mae"] == entry["baseline_mae"] and
+                entry["status"] == "Experimental, not promoted", "Bikeshare card disagrees with replay")
+        return
     if case.startswith("concrete-mix-ridge-"):
         module = import_local("stackweft_validation_concrete",release / "inference.py")
         report = json.loads((weights.parent / "evaluation.json").read_bytes())

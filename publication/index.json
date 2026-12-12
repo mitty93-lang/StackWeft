@@ -154,6 +154,15 @@
       "sha256": "ada95312877836894b485025ed4e788e70800037bad30aa6dbccd7f7e5650787",
       "tests": 37,
       "commit": "7fa061f91644422ae9ecfa62f3c68b3684527e4c"
+    },
+    {
+      "id": "bikeshare-daily-ridge",
+      "version": "0.1.0",
+      "source": "releases/bikeshare-daily-ridge/v0.1.0",
+      "zip": "releases/bikeshare-daily-ridge/StackWeft-bikeshare-daily-ridge-v0.1.0.zip",
+      "sha256": "1ffe08db23c7cb876555abdfe3c09239454affd769269a1a9988f85bf5920828",
+      "tests": 6,
+      "commit": "43950e2f77182587027074c677b93d8471856577"
     }
   ]
 }

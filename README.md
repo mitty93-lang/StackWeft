@@ -116,4 +116,10 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 
 [Model card](models/concrete-mix-ridge-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/5679cd30b4f9628579f1869c5a3cea8bbcc7c9c2/releases/concrete-mix-ridge/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/5679cd30b4f9628579f1869c5a3cea8bbcc7c9c2/releases/concrete-mix-ridge/StackWeft-concrete-mix-ridge-v0.1.0.zip)
 
+### Bikeshare Daily Ridge · v0.1.0
+
+**Experimental, not promoted.** 990.19 rentals mean absolute error versus 916.40 for yesterday's count on 122 chronological holdout days.
+
+[Model card](models/bikeshare-daily-ridge-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/43950e2f77182587027074c677b93d8471856577/releases/bikeshare-daily-ridge/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/43950e2f77182587027074c677b93d8471856577/releases/bikeshare-daily-ridge/StackWeft-bikeshare-daily-ridge-v0.1.0.zip)
+
 <!-- stackweft-model-library:end -->

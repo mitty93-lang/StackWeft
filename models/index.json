@@ -280,6 +280,37 @@
       "output": "Estimated compressive strength in MPa",
       "use": "Historical benchmark reproduction on grouped UCI measurements",
       "limits": "Not a materials certification or a substitute for strength testing."
+    },
+    {
+      "id": "bikeshare-daily-ridge-v0.1.0",
+      "name": "Bikeshare Daily Ridge",
+      "version": "0.1.0",
+      "status": "Experimental, not promoted",
+      "architecture": "Calendar and lag ridge with weekend interactions and int16 coefficients",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "43950e2f77182587027074c677b93d8471856577",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/43950e2f77182587027074c677b93d8471856577/releases/bikeshare-daily-ridge/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "8535758e85015c2389e1dd2cb0599b9b0b30024e3cb51028726ff3c6e9855265",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/43950e2f77182587027074c677b93d8471856577/releases/bikeshare-daily-ridge/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/43950e2f77182587027074c677b93d8471856577/releases/bikeshare-daily-ridge/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/43950e2f77182587027074c677b93d8471856577/releases/bikeshare-daily-ridge/StackWeft-bikeshare-daily-ridge-v0.1.0.zip",
+      "archive_sha256": "1ffe08db23c7cb876555abdfe3c09239454affd769269a1a9988f85bf5920828",
+      "training_records": 479,
+      "validation_records": 123,
+      "held_out_records": 122,
+      "held_out_split_sha256": "a4bef0b6250de699184eb2473813c146e73af0fcce052f107b28940f561b3aad",
+      "held_out_mae": 990.187185,
+      "baseline_mae": 916.401639,
+      "data": "UCI Bike Sharing daily totals",
+      "data_source": "https://doi.org/10.24432/C5W894",
+      "data_license": "CC BY 4.0",
+      "runtime": "Python 3.10+ inference; NumPy 2.3.5 training",
+      "complete_weights": true,
+      "run": "python inference.py verified-run/weights.json verified-run/example.json",
+      "inputs": "Target date and seven actual preceding daily rental counts",
+      "output": "Estimated daily number of rentals",
+      "use": "Historical day-ahead demand benchmark",
+      "limits": "One historical network; rolling observed lags. The recommended method on this benchmark remains yesterday’s count."
     }
   ]
 }

@@ -39,3 +39,4 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [Seeds Discriminant model card](models/seeds-discriminant-v0.1.0/MODEL-CARD.md)
 - [Concrete Mix Ridge model card](models/concrete-mix-ridge-v0.1.0/MODEL-CARD.md)
+- [Bikeshare Daily Ridge model card](models/bikeshare-daily-ridge-v0.1.0/MODEL-CARD.md)
