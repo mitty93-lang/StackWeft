@@ -11,3 +11,5 @@ StackWeft maps AI products, tools, resources and services across the full indust
 The model lab publishes JSON weights, synthetic training and evaluation fixtures and the measured results. Its container profile is included; the training and tests ran locally, not in that container.
 
 [Catalogue data](releases/catalogue/v0.1.0/catalogue-v0.1.0.json) · [Publication evidence](publication/initial-v0.1.0.json) · [License](LICENSE)
+
+- [Real-Data Model Benchmark v0.1.0](releases/real-data-benchmark/v0.1.0/README.md) · [ZIP](releases/real-data-benchmark/StackWeft-real-data-benchmark-v0.1.0.zip) · 6 tests passed.

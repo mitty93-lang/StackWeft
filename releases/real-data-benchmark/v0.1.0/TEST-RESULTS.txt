@@ -1,0 +1,11 @@
+test_both_use_actual_records (test_benchmark.Tests.test_both_use_actual_records) ... ok
+test_disjoint_frozen_splits (test_benchmark.Tests.test_disjoint_frozen_splits) ... ok
+test_full_benchmark_and_reproducible_weights (test_benchmark.Tests.test_full_benchmark_and_reproducible_weights) ... ok
+test_pinned_real_data (test_benchmark.Tests.test_pinned_real_data) ... ok
+test_predict_entrypoint (test_benchmark.Tests.test_predict_entrypoint) ... ok
+test_train_entrypoint (test_benchmark.Tests.test_train_entrypoint) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.184s
+
+OK

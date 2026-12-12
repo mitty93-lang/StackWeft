@@ -1,0 +1,96 @@
+{
+  "data_sha256": "6be6b1203f3d51df0b553a70e57b8a723cd405683958204f96d23d7cd6aea659",
+  "dataset_doi": "https://doi.org/10.24432/C5PC7J",
+  "duplicates_removed": 0,
+  "python": "3.12.16",
+  "seed": 42,
+  "selected_on_validation": "gaussian_nb",
+  "selection": "highest validation correct; ties prefer lexicographically first model",
+  "splits": {
+    "test": {
+      "sha256": "209d83cf0b61629925c0b6877da52a576240b3ea6095bf44f950f74abd87d41f",
+      "size": 34
+    },
+    "train": {
+      "sha256": "7ef917ba6667063940e2b2eeb7cb11091817cc6bd7d673265132122303eb09ce",
+      "size": 110
+    },
+    "validation": {
+      "sha256": "0e9115c6b3d234cb504050ce47a36f474f9ed9caf3b9dc600484bba8ae58a073",
+      "size": 34
+    }
+  },
+  "test_centroid": {
+    "accuracy": 0.9705882352941176,
+    "confusion_actual_first": {
+      "1": {
+        "1": 11
+      },
+      "2": {
+        "2": 13,
+        "3": 1
+      },
+      "3": {
+        "3": 9
+      }
+    },
+    "correct": 33,
+    "total": 34
+  },
+  "test_majority": {
+    "correct": 14,
+    "total": 34
+  },
+  "test_selected": {
+    "accuracy": 0.9705882352941176,
+    "confusion_actual_first": {
+      "1": {
+        "1": 10,
+        "2": 1
+      },
+      "2": {
+        "2": 14
+      },
+      "3": {
+        "3": 9
+      }
+    },
+    "correct": 33,
+    "total": 34
+  },
+  "validation": {
+    "centroid": {
+      "accuracy": 0.9705882352941176,
+      "confusion_actual_first": {
+        "1": {
+          "1": 11
+        },
+        "2": {
+          "1": 1,
+          "2": 13
+        },
+        "3": {
+          "3": 9
+        }
+      },
+      "correct": 33,
+      "total": 34
+    },
+    "gaussian_nb": {
+      "accuracy": 1.0,
+      "confusion_actual_first": {
+        "1": {
+          "1": 11
+        },
+        "2": {
+          "2": 14
+        },
+        "3": {
+          "3": 9
+        }
+      },
+      "correct": 34,
+      "total": 34
+    }
+  }
+}
