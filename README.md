@@ -1,22 +1,26 @@
 # StackWeft
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 28 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 35 named offerings** with official sources.
 
 ## Start here
 
-- [Current industry catalogue](releases/catalogue/v0.1.2/README.md) · [JSON](releases/catalogue/v0.1.2/catalogue-v0.1.2.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.2.zip)
+- [Current industry catalogue](releases/catalogue/v0.1.3/README.md) · [JSON](releases/catalogue/v0.1.3/catalogue-v0.1.3.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.3.zip)
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
 Run from a checkout with Python 3.10 or newer:
 
 ```
-python releases/catalogue/v0.1.2/stackweft.py --offerings --category SW-11-02 --format json
+python releases/catalogue/v0.1.3/stackweft.py --offerings --category SW-28-01 --source-host support.apple.com --format json
 python tools/verify_repository.py --deep
 ```
 
 The deep check verifies each ZIP, reruns all release tests, loads the published weights, and reproduces the held-out scores. See [contributor instructions](CONTRIBUTING.md) for release verification and attribution.
+
+## Accessibility and inclusion
+
+[Catalogue v0.1.3](releases/catalogue/v0.1.3/README.md) adds seven provider offerings across six accessibility categories. [Per-capability sources](releases/catalogue/v0.1.3/accessibility-sources.json)
 
 ## Retrieval and enterprise knowledge
 
