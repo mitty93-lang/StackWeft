@@ -1,24 +1,26 @@
 # StackWeft
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 48 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 55 named offerings** with official sources.
 
 ## Start here
 
-- [Current industry catalogue](releases/catalogue/v0.1.5/README.md) · [JSON](releases/catalogue/v0.1.5/catalogue-v0.1.5.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.5.zip)
+- [Current industry catalogue](releases/catalogue/v0.1.6/README.md) · [JSON](releases/catalogue/v0.1.6/catalogue-v0.1.6.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.6.zip)
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
 Run from a checkout with Python 3.10 or newer:
 
 ```
-python releases/catalogue/v0.1.5/stackweft.py --offerings --category SW-23-01 --availability existing_customers_only --format json
+python releases/catalogue/v0.1.6/stackweft.py --offerings --domain "Creative media" --format evidence
 python tools/verify_repository.py --deep
 ```
 
 The deep check verifies each ZIP, reruns all release tests, loads the published weights, and reproduces the held-out scores. See [contributor instructions](CONTRIBUTING.md) for release verification and attribution.
 
 ## Industrial, logistics and mobility
+
+[Catalogue v0.1.6](releases/catalogue/v0.1.6/README.md) adds seven creative-media offerings across six categories and a category-specific citation export. [First-party sources](releases/catalogue/v0.1.6/creative-sources.json)
 
 [Catalogue v0.1.5](releases/catalogue/v0.1.5/README.md) adds seven offerings across six categories and adds filters for documented availability. [First-party sources](releases/catalogue/v0.1.5/industrial-sources.json)
 
