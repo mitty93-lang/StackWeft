@@ -1,0 +1,9 @@
+StackWeft Digit MLP Q16 v0.1.0
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+R&D: reuse the exact CC BY 4.0 UCI Optical Recognition of Handwritten Digits assets and the published split. Both file SHA-256 values matched.
+Creation and initial test: a deterministic linear softmax model scored 736/761 on validation. The test was not used for selection.
+Verification: no duplicates or cross-split records; split fingerprints matched the published procedure. The linear baseline missed 25 validation examples.
+Improvement and retest: a 48-unit tanh layer scored 740/761 on the same validation data.
+Optimization: signed 16-bit encoding reduced raw trained parameter bytes from 28,880 to 7,220, preserving every validation prediction.
+Hardening: validate tensor shapes, byte lengths, scales, input pixel type/range, bounded reads, and the exact decompressed UCI holdout SHA-256.
+Final: independently replayed all 1,797 holdout samples from full weights without NumPy. The full confusion matrix matched, including 1,726 correct predictions. Repeated training reproduced the published weights. All seven release tests passed from source and packaged ZIP.
