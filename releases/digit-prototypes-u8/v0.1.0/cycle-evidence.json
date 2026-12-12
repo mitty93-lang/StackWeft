@@ -1,0 +1,50 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "sequence": [
+    {
+      "stage": "R&D",
+      "method": "KAIROS",
+      "evidence": "Pinned UCI train and test hashes; assessed CC BY 4.0 terms; selected a CPU-capable supervised benchmark."
+    },
+    {
+      "stage": "Creation",
+      "method": "ATHOS",
+      "evidence": "Trained single-prototype per digit implementation on 3,062 real training rows."
+    },
+    {
+      "stage": "Initial testing",
+      "method": "ATHOS",
+      "evidence": "Baseline validation 692/761."
+    },
+    {
+      "stage": "Verification",
+      "method": "ALETHEIA",
+      "evidence": "Verified baseline confusion cells and disjoint split hashes; held-out data not evaluated during selection."
+    },
+    {
+      "stage": "Improvement",
+      "method": "KAIROS",
+      "evidence": "Learned multiple prototypes per digit to capture handwriting variation."
+    },
+    {
+      "stage": "Retesting",
+      "method": "ALETHEIA",
+      "evidence": "Validation for 1/2/4/8 prototypes: 692/712/728/735 correct. Five-as-nine errors fell from 12 to zero with eight."
+    },
+    {
+      "stage": "Optimization",
+      "method": "ATHOS",
+      "evidence": "Encoded 40,960 bytes of binary64 prototype values as 5,120 uint8 bytes; compact validation stayed at 735/761."
+    },
+    {
+      "stage": "Hardening",
+      "method": "ATHOS",
+      "evidence": "Bounded JSON and held-out decoding, checked schema and label counts, and rejected truncated weights and malformed pixel shapes."
+    },
+    {
+      "stage": "Final retesting",
+      "method": "ALETHEIA",
+      "evidence": "Portable inference scored 1,720/1,797 on the pinned held-out set. Baseline scored 1,609/1,797."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+test_cli_predict (test_inference.Tests.test_cli_predict) ... ok
+test_corrupt_weights_rejected (test_inference.Tests.test_corrupt_weights_rejected) ... ok
+test_exact_held_out_result (test_inference.Tests.test_exact_held_out_result) ... ok
+test_full_public_weights (test_inference.Tests.test_full_public_weights) ... ok
+test_incorrect_feature_count_rejected (test_inference.Tests.test_incorrect_feature_count_rejected) ... ok
+test_real_example (test_inference.Tests.test_real_example) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.515s
+
+OK
