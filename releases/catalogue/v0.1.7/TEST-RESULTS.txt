@@ -1,0 +1,10 @@
+StackWeft Catalogue v0.1.7
+Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC
+
+R&D: v0.1.6 returned zero consumer-device offerings and had no coverage command. Verified seven official product, service and support descriptions across all six categories.
+Creation and initial test: v0.1.6 passed its original 32 tests; the first v0.1.7 run exposed an inconsistent version in the renamed JSON.
+Verification and improvement: updated catalogue regeneration and added a coverage view. Rebuilt the JSON from source records and confirmed exact bytes.
+Retest: the live-data comparison matched a direct per-category reference count for all 181 categories, including cross-listed offerings.
+Optimization: one membership-count pass processes 70 catalogue associations instead of 11,222 category-offering pair checks in the reference loop.
+Hardening: coverage mode rejects incompatible offering flags and output formats. Missing-only changes displayed rows, not totals.
+Final: 37 tests passed from source and clean ZIP extraction. Two independent builds produced identical bytes.
