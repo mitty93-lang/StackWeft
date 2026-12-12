@@ -2,7 +2,7 @@
 
 StackWeft is an AI industry catalogue and open-weight model project by Synthicsoft Labs LLC.
 
-- [Latest catalogue](releases/catalogue/v0.1.6/catalogue-v0.1.6.json)
+- [Latest catalogue](releases/catalogue/v0.1.7/catalogue-v0.1.7.json)
 - [Model registry](models/index.json)
 - [Release index](publication/index.json)
 - [Model release standard](project/model-release-standard.md)
@@ -33,6 +33,7 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [Auto MPG Ridge model card](models/auto-mpg-ridge-v0.1.0/MODEL-CARD.md)
 
+- [Consumer device source records](releases/catalogue/v0.1.7/consumer-sources.json)
 - [Creative media source records](releases/catalogue/v0.1.6/creative-sources.json)
 - [Industrial, logistics and mobility source records](releases/catalogue/v0.1.5/industrial-sources.json)
 

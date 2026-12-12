@@ -1,22 +1,26 @@
 # StackWeft
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 55 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 62 named offerings** with official sources.
 
 ## Start here
 
-- [Current industry catalogue](releases/catalogue/v0.1.6/README.md) · [JSON](releases/catalogue/v0.1.6/catalogue-v0.1.6.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.6.zip)
+- [Current industry catalogue](releases/catalogue/v0.1.7/README.md) · [JSON](releases/catalogue/v0.1.7/catalogue-v0.1.7.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.7.zip)
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
 Run from a checkout with Python 3.10 or newer:
 
 ```
-python releases/catalogue/v0.1.6/stackweft.py --offerings --domain "Creative media" --format evidence
+python releases/catalogue/v0.1.7/stackweft.py --coverage --missing-only --format json
 python tools/verify_repository.py --deep
 ```
 
 The deep check verifies each ZIP, reruns all release tests, loads the published weights, and reproduces the held-out scores. See [contributor instructions](CONTRIBUTING.md) for release verification and attribution.
+
+## Consumer devices and embedded products
+
+[Catalogue v0.1.7](releases/catalogue/v0.1.7/README.md) adds seven offerings across six categories and an offline coverage command. Of the 181 current categories, 57 have named offerings and 124 have none recorded. [First-party sources](releases/catalogue/v0.1.7/consumer-sources.json)
 
 ## Creative media
 
