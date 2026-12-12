@@ -1,0 +1,93 @@
+[
+  {
+    "id": "SWO-0056",
+    "name": "Pixel 10",
+    "provider": "Google",
+    "category_ids": [
+      "SW-30-01"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://store.google.com/us/product/pixel_10?gl=US&hl=en-US",
+    "capability_sources": {
+      "SW-30-01": "https://store.google.com/us/product/pixel_10?gl=US&hl=en-US"
+    }
+  },
+  {
+    "id": "SWO-0057",
+    "name": "Ray-Ban Meta AI Glasses",
+    "provider": "Meta",
+    "category_ids": [
+      "SW-30-02"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://www.meta.com/ai-glasses/ray-ban-meta/",
+    "capability_sources": {
+      "SW-30-02": "https://www.meta.com/ai-glasses/ray-ban-meta/"
+    }
+  },
+  {
+    "id": "SWO-0058",
+    "name": "Alexa+",
+    "provider": "Amazon",
+    "category_ids": [
+      "SW-30-03"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prime-members-us",
+    "capability_sources": {
+      "SW-30-03": "https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prime-members-us"
+    }
+  },
+  {
+    "id": "SWO-0059",
+    "name": "Bespoke AI Refrigerator Family Hub",
+    "provider": "Samsung",
+    "category_ids": [
+      "SW-30-04"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://news.samsung.com/global/samsung-expands-ai-capabilities-of-bespoke-ai-refrigerator-family-hub-with-major-updates",
+    "capability_sources": {
+      "SW-30-04": "https://news.samsung.com/global/samsung-expands-ai-capabilities-of-bespoke-ai-refrigerator-family-hub-with-major-updates"
+    }
+  },
+  {
+    "id": "SWO-0060",
+    "name": "MBUX Virtual Assistant",
+    "provider": "Mercedes-Benz",
+    "category_ids": [
+      "SW-30-05"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://www.mbusa.com/en/owners/manuals/s-class-sedan-2026-12-v223-mbux/mbux-virtual-assistant/overview-of-mbux-virtual-assistant",
+    "capability_sources": {
+      "SW-30-05": "https://www.mbusa.com/en/owners/manuals/s-class-sedan-2026-12-v223-mbux/mbux-virtual-assistant/overview-of-mbux-virtual-assistant"
+    }
+  },
+  {
+    "id": "SWO-0061",
+    "name": "Google Home Premium",
+    "provider": "Google",
+    "category_ids": [
+      "SW-30-06"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://home.google.com/us/get-inspired/welcome-to-google-home-premium-the-new-era-of-nest-aware/?hl=en",
+    "capability_sources": {
+      "SW-30-06": "https://home.google.com/us/get-inspired/welcome-to-google-home-premium-the-new-era-of-nest-aware/?hl=en"
+    }
+  },
+  {
+    "id": "SWO-0062",
+    "name": "Gemini for Home voice assistant",
+    "provider": "Google",
+    "category_ids": [
+      "SW-30-03"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://home.google.com/us/gemini-for-home-voice-assistant?hl=en",
+    "capability_sources": {
+      "SW-30-03": "https://home.google.com/us/gemini-for-home-voice-assistant?hl=en"
+    }
+  }
+]
