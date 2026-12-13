@@ -1,0 +1,3 @@
+Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+Verified original provider and publisher sources, replaced stale product links, and preserved all previous records. The snapshot delta found 30 adds, 18 first listings and no existing edits.
+The new domain view indexes memberships directly and shares version validation without re-comparing every retained field. Checks verify forward and reverse membership counts and real CLI output. The inherited tests distinguish broadened query results from intact historical entries. All 63 tests passed from the candidate ZIP.
