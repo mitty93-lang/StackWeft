@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite PatchQuant when using this package."
+title: "StackWeft PatchQuant"
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+repository-code: https://github.com/mitty93-lang/StackWeft
+references:
+  - type: data
+    title: Image Segmentation
+    authors:
+      - name: Vision Group, University of Massachusetts
+    doi: 10.24432/C5GP4N
+    license: CC-BY-4.0
