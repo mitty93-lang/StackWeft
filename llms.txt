@@ -159,3 +159,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [AirGapCal complete model card](models/airgapcal-v0.1.0/MODEL-CARD.md)
 - [AirGapCal immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/76251947d6ecf5d8c930540ce9f17985c14e7c09/releases/airgapcal/StackWeft-airgapcal-v0.1.0.zip)
 - [AirGapCal receipt](publication/paired-cycle-20261213T1805Z.json)
+
+- [AirGapCal verified v0.1.1 correction](publication/airgapcal-v0.1.1-correction.json)
+- [AirGapCal v0.1.1 model card](models/airgapcal-v0.1.1/MODEL-CARD.md)

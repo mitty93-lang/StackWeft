@@ -449,7 +449,8 @@
         "project": "AirGapCal",
         "receipt": "publication/paired-cycle-20261213T1805Z.json",
         "source": "releases/airgapcal/v0.1.0/README.md",
-        "cycle": "2026-12-13T18:05:00Z"
+        "cycle": "2026-12-13T18:05:00Z",
+        "verified_correction": "publication/airgapcal-v0.1.1-correction.json"
       }
     ],
     "SW-26-01": [
@@ -754,5 +755,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261213T1805Z.json"
+  "last_receipt": "publication/airgapcal-v0.1.1-correction.json"
 }

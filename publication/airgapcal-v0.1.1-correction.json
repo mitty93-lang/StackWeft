@@ -1,0 +1,26 @@
+{
+  "schema": "stackweft.model-release-correction.v1",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "earlier_receipt": "publication/paired-cycle-20261213T1805Z.json",
+  "reason": "The v0.1.0 serialization converted some integral floats across packaging, which preserved numeric inference but broke byte-exact full retraining replay. Canonical integral-number formatting now emits the correct packaged text directly.",
+  "immutable_previous_artifact": "76251947d6ecf5d8c930540ce9f17985c14e7c09",
+  "artifact_commit": "b3aa1c701507f57d76a42c8315dc53e6d1fa9409",
+  "release": {
+    "id": "airgapcal",
+    "version": "0.1.1",
+    "source": "releases/airgapcal/v0.1.1",
+    "zip": "releases/airgapcal/StackWeft-airgapcal-v0.1.1.zip",
+    "sha256": "8f18ba89975d8cafe18776e87aebd682fffc30c16522019983759e30d3389bb4",
+    "tests": 11,
+    "commit": "b3aa1c701507f57d76a42c8315dc53e6d1fa9409"
+  },
+  "archive_bytes": 37135,
+  "weights_sha256": "4c703a174c595d11f16a6107e686328dcd29d36fe8185e7e041fbc6f08c098ac",
+  "tests": 11,
+  "reproduced_public_training_files": [
+    "verified-run/weights.json",
+    "verified-run/evaluation.json"
+  ],
+  "scores_unchanged": true,
+  "coverage_unchanged": true
+}

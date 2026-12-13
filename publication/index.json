@@ -712,6 +712,15 @@
       "sha256": "faf2462801ef6300a95867044c8bdf4e4332e7a7f9e09972c27f69f626d9e491",
       "tests": 10,
       "commit": "76251947d6ecf5d8c930540ce9f17985c14e7c09"
+    },
+    {
+      "id": "airgapcal",
+      "version": "0.1.1",
+      "source": "releases/airgapcal/v0.1.1",
+      "zip": "releases/airgapcal/StackWeft-airgapcal-v0.1.1.zip",
+      "sha256": "8f18ba89975d8cafe18776e87aebd682fffc30c16522019983759e30d3389bb4",
+      "tests": 11,
+      "commit": "b3aa1c701507f57d76a42c8315dc53e6d1fa9409"
     }
   ]
 }
