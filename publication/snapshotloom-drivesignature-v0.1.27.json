@@ -1,0 +1,27 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "base_commit": "cdf5fc4ad1a5ff471e69f5395bdbd75a17ff0db8",
+  "artifact_commit": "20560428c0a87b6b8293a72bf0fab81a1a28a2cf",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.27",
+  "new_named_offerings": 30,
+  "named_offerings": 616,
+  "covered_domains": 30,
+  "category_count": 181,
+  "first_party_objective": "SW-04-04",
+  "archive_sha256": {
+    "releases/catalogue/StackWeft-catalogue-v0.1.27.zip": "f3a920b5a50971f00d751a830b1ac5d739a1d5d16ee9d1b69b7c2902f0a3fb11",
+    "releases/drive-signature/StackWeft-drive-signature-v0.1.0.zip": "b4d376033f34f6fe201eec2a78b03dccfd2f47409dcd05c8be827d04dff9d792"
+  },
+  "clean_archive_tests": {
+    "catalogue": 8,
+    "drive-signature": 5
+  },
+  "holdout": {
+    "correct": 5765,
+    "total": 11000,
+    "single_centroid": 2912,
+    "majority": 1000
+  },
+  "reproduction": "Training reproduced all four archived JSON outputs across independent runs."
+}

@@ -1,9 +1,15 @@
 # StackWeft
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 586 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 616 named offerings** with official sources.
 
-## Current release: PromptLedger and RaisinMorph
+## Current release: SnapshotLoom and DriveSignature
+
+SnapshotLoom compares keyed local CSV dataset versions for SW-04-04, with deterministic semantic hashes and column drift evidence. This release adds 30 sourced offerings, one per domain. DriveSignature uses real precomputed motor-current features and scores 5,765/11,000 on a fixed historical blocked holdout, versus 2,912/11,000 with one centroid per class. It is not a production diagnosis model.
+
+[Catalogue and SnapshotLoom ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/20560428c0a87b6b8293a72bf0fab81a1a28a2cf/releases/catalogue/StackWeft-catalogue-v0.1.27.zip) · [Model card](models/drive-signature-v0.1.0/MODEL-CARD.md) · [Complete model ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/20560428c0a87b6b8293a72bf0fab81a1a28a2cf/releases/drive-signature/StackWeft-drive-signature-v0.1.0.zip).
+
+## Previous release: PromptLedger and RaisinMorph
 
 PromptLedger validates, compares and renders local versioned prompt contracts for SW-10-02 without sending text to a model. This release adds 30 sourced offerings, one per domain. RaisinMorph uses real morphology measurements and scores 160/180 on its fixed historical holdout, versus 147/180 with area alone.
 
@@ -17,7 +23,7 @@ BatchSpindle groups inference jobs by model and token budget. The catalogue incl
 
 New releases start with a plain-language **About** section and a **Quick start**. Read those first to see who the release is for, what you can do with it, and what publishing the source or weights lets you inspect, reproduce, or adapt. Setup and evaluation details follow in the [release documentation standard](project/model-release-standard.md).
 
-- [Current industry catalogue](releases/catalogue/v0.1.26/README.md) · [JSON](releases/catalogue/v0.1.26/catalogue-v0.1.26.json) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b5015a6cef430f48d6901ca94b5dd13e957fd6f0/releases/catalogue/StackWeft-catalogue-v0.1.26.zip) · SHA-256 `ec9957835823252f14a73971df2ba3e9339922db41f3cf53b75f27525d502f93`
+- [Current industry catalogue](releases/catalogue/v0.1.27/README.md) · [JSON](releases/catalogue/v0.1.27/catalogue-v0.1.27.json) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/20560428c0a87b6b8293a72bf0fab81a1a28a2cf/releases/catalogue/StackWeft-catalogue-v0.1.27.zip) · SHA-256 `f3a920b5a50971f00d751a830b1ac5d739a1d5d16ee9d1b69b7c2902f0a3fb11`
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
@@ -275,3 +281,9 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 Portable two-variety logistic classifier from seven already measured optical properties. **160/180** held-out vectors correct, compared with **147/180** for the area-only model and **90/180** for majority. Fixed historical study, not a grading certification.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/raisin-morph-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/b5015a6cef430f48d6901ca94b5dd13e957fd6f0/releases/raisin-morph/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/b5015a6cef430f48d6901ca94b5dd13e957fd6f0/releases/raisin-morph/v0.1.0/verified-run/evaluation.json) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b5015a6cef430f48d6901ca94b5dd13e957fd6f0/releases/raisin-morph/StackWeft-raisin-morph-v0.1.0.zip).
+
+### DriveSignature v0.1.0
+
+Portable multinomial logistic classifier from 48 already extracted motor-current statistics. **5,765/11,000** held-out vectors correct, compared with **2,912/11,000** for the nearest-centroid baseline and **1,000/11,000** for majority. Fixed historical study with no independent machine IDs, not a production diagnosis system.
+
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/drive-signature-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/20560428c0a87b6b8293a72bf0fab81a1a28a2cf/releases/drive-signature/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/20560428c0a87b6b8293a72bf0fab81a1a28a2cf/releases/drive-signature/v0.1.0/verified-run/evaluation.json) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/20560428c0a87b6b8293a72bf0fab81a1a28a2cf/releases/drive-signature/StackWeft-drive-signature-v0.1.0.zip).

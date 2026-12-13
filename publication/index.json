@@ -505,6 +505,24 @@
       "sha256": "6fe520ef31b4a3f07d5b387874724a72a9663a50b2838656ca0492f28c3279ae",
       "tests": 5,
       "commit": "b5015a6cef430f48d6901ca94b5dd13e957fd6f0"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.27",
+      "source": "releases/catalogue/v0.1.27",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.27.zip",
+      "sha256": "f3a920b5a50971f00d751a830b1ac5d739a1d5d16ee9d1b69b7c2902f0a3fb11",
+      "tests": 8,
+      "commit": "20560428c0a87b6b8293a72bf0fab81a1a28a2cf"
+    },
+    {
+      "id": "drive-signature",
+      "version": "0.1.0",
+      "source": "releases/drive-signature/v0.1.0",
+      "zip": "releases/drive-signature/StackWeft-drive-signature-v0.1.0.zip",
+      "sha256": "b4d376033f34f6fe201eec2a78b03dccfd2f47409dcd05c8be827d04dff9d792",
+      "tests": 5,
+      "commit": "20560428c0a87b6b8293a72bf0fab81a1a28a2cf"
     }
   ]
 }
