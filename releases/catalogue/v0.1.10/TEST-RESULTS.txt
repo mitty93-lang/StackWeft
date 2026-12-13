@@ -1,0 +1,3 @@
+Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+Researched one first-party listing per live domain; replaced pages that failed or moved. No upstream content is bundled.
+Snapshot comparison: 30 added offering IDs, no edits or removals, 14 first listings. Independent set intersections agreed with the indexed domain report. Running prior tests first exposed hard-coded counts for the old snapshot; historical slices remain covered and live-query results include the new listings. 51 tests passed from a clean extract.
