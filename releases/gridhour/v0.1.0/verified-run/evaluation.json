@@ -1,0 +1,93 @@
+{
+  "fit_records": 6527,
+  "holdout": {
+    "model": {
+      "mae": 927.439353,
+      "records": 2184,
+      "rmse": 1318.692633
+    },
+    "persistence": {
+      "mae": 4181.235962,
+      "records": 2184,
+      "rmse": 5948.618374
+    },
+    "previous_day": {
+      "mae": 2053.686315,
+      "records": 2184,
+      "rmse": 3121.690138
+    }
+  },
+  "raw_rows": 52416,
+  "selected": {
+    "alpha": 0.5,
+    "kind": "lags",
+    "mae": 1020.161707,
+    "records": 2208,
+    "rmse": 1417.565265
+  },
+  "selection": [
+    {
+      "alpha": 0.5,
+      "kind": "lags",
+      "mae": 1020.161707,
+      "records": 2208,
+      "rmse": 1417.565265
+    },
+    {
+      "alpha": 5,
+      "kind": "lags",
+      "mae": 1038.924468,
+      "records": 2208,
+      "rmse": 1440.424821
+    },
+    {
+      "alpha": 30,
+      "kind": "lags",
+      "mae": 1249.667922,
+      "records": 2208,
+      "rmse": 1701.227138
+    },
+    {
+      "alpha": 0.5,
+      "kind": "calendar_weather",
+      "mae": 1028.835261,
+      "records": 2208,
+      "rmse": 1430.723482
+    },
+    {
+      "alpha": 5,
+      "kind": "calendar_weather",
+      "mae": 1035.728328,
+      "records": 2208,
+      "rmse": 1438.922055
+    },
+    {
+      "alpha": 30,
+      "kind": "calendar_weather",
+      "mae": 1087.747304,
+      "records": 2208,
+      "rmse": 1499.85987
+    }
+  ],
+  "splits": {
+    "development": {
+      "first": "2017-07-01T00:00:00",
+      "last": "2017-09-30T23:00:00",
+      "records": 2208,
+      "targets_sha256": "6be9a2610c1b19020c3c44bc0db37b3329d3848ae830d716093f4a23e37c61ab"
+    },
+    "holdout": {
+      "first": "2017-10-01T00:00:00",
+      "last": "2017-12-30T23:00:00",
+      "records": 2184,
+      "targets_sha256": "813b68a8988b7d654cacb0c9dfffe3e4055a3dd7672a174ac770f042c4a4428a"
+    },
+    "train": {
+      "first": "2017-01-02T01:00:00",
+      "last": "2017-06-30T23:00:00",
+      "records": 4319,
+      "targets_sha256": "07814023894714bf62f52837b1981fe6bae289399198950f40d700b2d8c2873f"
+    }
+  },
+  "total_available_targets": 8711
+}

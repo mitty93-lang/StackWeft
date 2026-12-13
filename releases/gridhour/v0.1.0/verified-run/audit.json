@@ -1,0 +1,19 @@
+{
+  "days": {
+    "2017-11-05": {
+      "observations": 72,
+      "peak_aggregate": 84139.25443,
+      "peak_at": "2017-11-05T18:50:00"
+    },
+    "2017-11-06": {
+      "observations": 73,
+      "peak_aggregate": 64549.55652,
+      "peak_at": "2017-11-06T12:00:00"
+    }
+  },
+  "first": "2017-11-05T12:00:00",
+  "gaps": [],
+  "last": "2017-11-06T12:00:00",
+  "missing_10_minute_slots": 0,
+  "rows": 145
+}

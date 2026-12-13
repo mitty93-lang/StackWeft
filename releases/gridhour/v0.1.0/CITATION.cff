@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this software and the upstream data if you use GridHour."
+title: GridHour
+type: software
+version: 0.1.0
+date-released: 2026-12-13
+license: MIT
+repository-code: https://github.com/mitty93-lang/StackWeft
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+references:
+  - type: data
+    title: Power Consumption of Tetouan City
+    doi: 10.24432/C5B034
+    authors:
+      - family-names: Salam
+        given-names: Abdulwahed
+      - family-names: El Hibaoui
+        given-names: Abdelaaziz
+    year: 2018
