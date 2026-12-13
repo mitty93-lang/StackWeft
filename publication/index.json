@@ -487,6 +487,24 @@
       "sha256": "257d0ae9230dfb47f7113bb2c1a9b76ef665ea60c849354bc08ca8bcec0b3c87",
       "tests": 6,
       "commit": "08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.26",
+      "source": "releases/catalogue/v0.1.26",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.26.zip",
+      "sha256": "ec9957835823252f14a73971df2ba3e9339922db41f3cf53b75f27525d502f93",
+      "tests": 11,
+      "commit": "b5015a6cef430f48d6901ca94b5dd13e957fd6f0"
+    },
+    {
+      "id": "raisin-morph",
+      "version": "0.1.0",
+      "source": "releases/raisin-morph/v0.1.0",
+      "zip": "releases/raisin-morph/StackWeft-raisin-morph-v0.1.0.zip",
+      "sha256": "6fe520ef31b4a3f07d5b387874724a72a9663a50b2838656ca0492f28c3279ae",
+      "tests": 5,
+      "commit": "b5015a6cef430f48d6901ca94b5dd13e957fd6f0"
     }
   ]
 }

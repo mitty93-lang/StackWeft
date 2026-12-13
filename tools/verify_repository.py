@@ -79,6 +79,17 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("raisin-morph-"):
+        module = import_local("stackweft_raisinmorph", release / "inference.py")
+        ex = json.loads((weights.parent / "example.json").read_text(encoding="utf-8"))
+        expected = json.loads((weights.parent / "example-result.json").read_text(encoding="utf-8"))
+        require(module.predict(module.validate(model), ex) == expected, "RaisinMorph example result changed")
+        ev = json.loads((weights.parent / "evaluation.json").read_text(encoding="utf-8"))
+        require(ev["splits"]["test"]["sha256"] == entry["held_out_split_sha256"], "RaisinMorph split digest differs")
+        require(ev["splits"]["test"]["rows"] == entry["held_out_records"], "RaisinMorph holdout count differs")
+        require(ev["test"]["model"]["correct"] == entry["held_out_correct"], "RaisinMorph headline score differs")
+        require(ev["test"]["area_only"]["correct"] == entry["baseline_correct"], "RaisinMorph baseline score differs")
+        return
     if case.startswith("mail-sift-"):
         module = import_local("stackweft_mailsift", release / "inference.py")
         ex = json.loads((weights.parent / "example.json").read_text())

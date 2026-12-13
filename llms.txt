@@ -2,7 +2,7 @@
 
 StackWeft is an AI industry catalogue and open-weight model project by Synthicsoft Labs LLC.
 
-- [Latest catalogue](releases/catalogue/v0.1.25/catalogue-v0.1.25.json)
+- [Latest catalogue](releases/catalogue/v0.1.26/catalogue-v0.1.26.json)
 - [Developer platform and integration source records](releases/catalogue/v0.1.9/developer-sources.json)
 - [Model registry](models/index.json)
 - [Release index](publication/index.json)
@@ -89,3 +89,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [BatchSpindle and catalogue v0.1.25](https://github.com/mitty93-lang/StackWeft/tree/08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5/releases/catalogue/v0.1.25): token-budgeted inference batching; 556 named offerings. [ZIP](https://github.com/mitty93-lang/StackWeft/blob/08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5/releases/catalogue/StackWeft-catalogue-v0.1.25.zip).
 - [MailSift v0.1.0 model card](models/mail-sift-v0.1.0/MODEL-CARD.md): 93.23% accuracy on fixed historical UCI Spambase holdout. [ZIP](https://github.com/mitty93-lang/StackWeft/blob/08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5/releases/mail-sift/StackWeft-mail-sift-v0.1.0.zip).
+
+- [PromptLedger and catalogue v0.1.26](releases/catalogue/v0.1.26/README.md): static contracts and 586 named offerings. [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b5015a6cef430f48d6901ca94b5dd13e957fd6f0/releases/catalogue/StackWeft-catalogue-v0.1.26.zip).
+- [RaisinMorph v0.1.0](models/raisin-morph-v0.1.0/MODEL-CARD.md): complete runnable real-data benchmark. [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b5015a6cef430f48d6901ca94b5dd13e957fd6f0/releases/raisin-morph/StackWeft-raisin-morph-v0.1.0.zip).
