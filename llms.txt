@@ -2,7 +2,7 @@
 
 StackWeft is an AI industry catalogue and open-weight model project by Synthicsoft Labs LLC.
 
-- [Latest catalogue](releases/catalogue/v0.1.11/catalogue-v0.1.11.json)
+- [Latest catalogue](releases/catalogue/v0.1.12/catalogue-v0.1.12.json)
 - [Developer platform and integration source records](releases/catalogue/v0.1.9/developer-sources.json)
 - [Model registry](models/index.json)
 - [Release index](publication/index.json)
@@ -51,3 +51,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [New domain sources](releases/catalogue/v0.1.11/cross-domain-round2.json)
 - [Airfoil Noise Regressor model card](models/airfoil-noise-regressor-v0.1.0/MODEL-CARD.md) · [Complete weights](https://github.com/mitty93-lang/StackWeft/blob/d88af1bbddc56aed8aba973d7410b4965e8ef265/releases/airfoil-noise-regressor/v0.1.0/verified-run/weights.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/d88af1bbddc56aed8aba973d7410b4965e8ef265/releases/airfoil-noise-regressor/StackWeft-airfoil-noise-regressor-v0.1.0.zip)
+
+- [New domain sources](releases/catalogue/v0.1.12/cross-domain-round3.json)
+- [Room Occupancy Tree model card](models/room-occupancy-tree-v0.1.0/MODEL-CARD.md) · [Complete weights](https://github.com/mitty93-lang/StackWeft/blob/ffa74ad7938ec7d17e97a041d739f637cb331f2b/releases/room-occupancy-tree/v0.1.0/verified-run/weights.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/ffa74ad7938ec7d17e97a041d739f637cb331f2b/releases/room-occupancy-tree/StackWeft-room-occupancy-tree-v0.1.0.zip)

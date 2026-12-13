@@ -1,11 +1,11 @@
 # StackWeft
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 136 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 166 named offerings** with official sources.
 
 ## Start here
 
-- [Current industry catalogue](releases/catalogue/v0.1.11/README.md) · [JSON](releases/catalogue/v0.1.11/catalogue-v0.1.11.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.11.zip)
+- [Current industry catalogue](releases/catalogue/v0.1.12/README.md) · [JSON](releases/catalogue/v0.1.12/catalogue-v0.1.12.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.12.zip)
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
@@ -19,6 +19,8 @@ python tools/verify_repository.py --deep
 The deep check verifies each ZIP, reruns all release tests, loads the published weights, and reproduces the held-out scores. See [contributor instructions](CONTRIBUTING.md) for release verification and attribution.
 
 ## Evaluation and assurance
+
+[Catalogue v0.1.12](releases/catalogue/v0.1.12/README.md) adds 30 sourced offerings, with 21 first listings, and compares offering overlap across categories. [Source records](releases/catalogue/v0.1.12/cross-domain-round3.json)
 
 [Catalogue v0.1.11](releases/catalogue/v0.1.11/README.md) adds 30 named offerings and a reverse citation index. [Source records](releases/catalogue/v0.1.11/cross-domain-round2.json)
 
@@ -155,5 +157,11 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 **2.25 dB average absolute error** on 301 historical measurements, versus 3.83 dB for the linear baseline.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/airfoil-noise-regressor-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/d88af1bbddc56aed8aba973d7410b4965e8ef265/releases/airfoil-noise-regressor/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/d88af1bbddc56aed8aba973d7410b4965e8ef265/releases/airfoil-noise-regressor/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/d88af1bbddc56aed8aba973d7410b4965e8ef265/releases/airfoil-noise-regressor/StackWeft-airfoil-noise-regressor-v0.1.0.zip)
+
+### Room Occupancy Tree v0.1.0
+
+**517/698 held-out records correct**, tied with the single-light baseline on two unseen dates in the same room.
+
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/room-occupancy-tree-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/ffa74ad7938ec7d17e97a041d739f637cb331f2b/releases/room-occupancy-tree/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/ffa74ad7938ec7d17e97a041d739f637cb331f2b/releases/room-occupancy-tree/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/ffa74ad7938ec7d17e97a041d739f637cb331f2b/releases/room-occupancy-tree/StackWeft-room-occupancy-tree-v0.1.0.zip)
 
 <!-- stackweft-model-library:end -->

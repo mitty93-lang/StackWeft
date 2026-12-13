@@ -79,6 +79,16 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("room-occupancy-tree-"):
+        module = import_local("stackweft_validation_occupancy", release / "inference.py")
+        report = module.read(weights.parent / "evaluation.json")
+        example = module.read(weights.parent / "example.json")
+        observed = bool(module.classify(module.validate(model), example))
+        require(observed == module.read(weights.parent / "example-result.json")["occupied"], "Occupancy example mismatch")
+        require(report["splits"]["test"]["sha256"] == entry["held_out_split_sha256"] and
+                report["test"]["tree"]["correct"] == entry["held_out_correct"] and
+                report["test"]["single_light"]["correct"] == entry["baseline_correct"], "Occupancy receipt mismatch")
+        return
     if case.startswith("airfoil-noise-regressor-"):
         module = import_local("stackweft_validation_airfoil", release / "inference.py")
         report = module.read(weights.parent / "evaluation.json")

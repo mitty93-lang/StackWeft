@@ -235,6 +235,24 @@
       "sha256": "96a9b9ae11578fc47a0969bd55ba557bf1287ce5a088a9c80b9f1c0912b9f53b",
       "tests": 6,
       "commit": "d88af1bbddc56aed8aba973d7410b4965e8ef265"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.12",
+      "source": "releases/catalogue/v0.1.12",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.12.zip",
+      "sha256": "fb82e595f17bee89cb9f591aa1383b5b0312f305e3c3996ee8f51bc527924599",
+      "tests": 57,
+      "commit": "ffa74ad7938ec7d17e97a041d739f637cb331f2b"
+    },
+    {
+      "id": "room-occupancy-tree",
+      "version": "0.1.0",
+      "source": "releases/room-occupancy-tree/v0.1.0",
+      "zip": "releases/room-occupancy-tree/StackWeft-room-occupancy-tree-v0.1.0.zip",
+      "sha256": "3f0e68937017365cb679667bab798bcbab9531a8b233295881707e8501fdf2cd",
+      "tests": 6,
+      "commit": "ffa74ad7938ec7d17e97a041d739f637cb331f2b"
     }
   ]
 }
