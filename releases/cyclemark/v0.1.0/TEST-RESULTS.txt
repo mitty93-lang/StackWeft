@@ -1,0 +1,1 @@
+6 tests; actual CLI, vendor isolation, attribution and baseline verified. Independent replay reproduced all four JSON records.

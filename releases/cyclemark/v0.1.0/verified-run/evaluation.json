@@ -1,0 +1,97 @@
+{
+  "feature_count": 6,
+  "grouping": "vendor, disjoint hash-ranked assignment fixed before training",
+  "groups": [
+    [
+      "amdahl",
+      "apollo",
+      "basf",
+      "bti",
+      "burroughs",
+      "cambex",
+      "formation",
+      "four-phase",
+      "gould",
+      "harris",
+      "honeywell",
+      "hp",
+      "ipl",
+      "magnuson",
+      "ncr",
+      "prime",
+      "sperry",
+      "wang"
+    ],
+    [
+      "c.r.d",
+      "ibm",
+      "microdata",
+      "nixdorf",
+      "perkin-elmer",
+      "sratus"
+    ],
+    [
+      "adviser",
+      "cdc",
+      "dec",
+      "dg",
+      "nas",
+      "siemens"
+    ]
+  ],
+  "holdout": {
+    "mae": 40.34360758,
+    "rmse": 67.256276288
+  },
+  "rows": [
+    109,
+    46,
+    54
+  ],
+  "selected_alpha": 10.0,
+  "source_member_sha256": "c95f0e52fb8381a14a24aa7e9f4b50f72a08639ecfd8cc619ab779919dbd448b",
+  "source_rows": 209,
+  "source_zip_sha256": "5043f19d06e6dbfd4b9640596c92eb26d6fdecabeefab98437fb07a27d748b70",
+  "train_validation_median_baseline": {
+    "mae": 94.611111111,
+    "prediction": 41,
+    "rmse": 151.4186617
+  },
+  "validation_grid": [
+    {
+      "alpha": 0.01,
+      "validation": {
+        "mae": 27.335307847,
+        "rmse": 55.836132395
+      }
+    },
+    {
+      "alpha": 0.1,
+      "validation": {
+        "mae": 27.329658733,
+        "rmse": 55.854567345
+      }
+    },
+    {
+      "alpha": 1.0,
+      "validation": {
+        "mae": 27.275949506,
+        "rmse": 56.033317612
+      }
+    },
+    {
+      "alpha": 10.0,
+      "validation": {
+        "mae": 27.069352018,
+        "rmse": 57.469901729
+      }
+    },
+    {
+      "alpha": 100.0,
+      "validation": {
+        "mae": 29.218484539,
+        "rmse": 67.154478219
+      }
+    }
+  ]
+}
