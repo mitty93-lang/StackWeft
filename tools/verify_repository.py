@@ -78,6 +78,17 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("stockpulse-"):
+        module = import_local("stackweft_stockpulse", release / "stockpulse.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        rows = module.parse((run / "example.csv").read_text(encoding="utf-8"))
+        require(module.audit(rows, model) == json.loads((run / "audit.json").read_text(encoding="utf-8")), "StockPulse audit replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        q = ev["holdout"]
+        require(ev["holdout_pair_sha256"] == entry["held_out_split_sha256"] and q["model"]["pairs"] == entry["held_out_records"], "StockPulse holdout changed")
+        require((q["model"]["mae"], q["average4"]["mae"], q["croston12"]["mae"], q["latest"]["mae"]) == (entry["held_out_mae"], entry["ma4_baseline_mae"], entry["croston_baseline_mae"], entry["latest_baseline_mae"]), "StockPulse reported results changed")
+        return
     if case.startswith("sonarledger-"):
         module = import_local("stackweft_sonarledger", release / "sonarledger.py")
         run = weights.parent

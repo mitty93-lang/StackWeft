@@ -1689,6 +1689,46 @@
         "SW-24-03",
         "SW-07-02"
       ]
+    },
+    {
+      "id": "stockpulse-v0.1.0",
+      "name": "StockPulse",
+      "version": "0.1.0",
+      "status": "Complete pooled purchase-quantity model and offline weekly inventory history tool",
+      "architecture": "Intermittent-series two-part frequency and positive-size table with pooled small-bucket smoothing",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "ed64668d80cde957bd544ccafa3d283f7cf70b82",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/ed64668d80cde957bd544ccafa3d283f7cf70b82/releases/stockpulse/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "5b98db1f18b8a334e13d370ca25322f4a0a1ec7d9c8821e6c36377252eb41c8b",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/ed64668d80cde957bd544ccafa3d283f7cf70b82/releases/stockpulse/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/ed64668d80cde957bd544ccafa3d283f7cf70b82/releases/stockpulse/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/ed64668d80cde957bd544ccafa3d283f7cf70b82/releases/stockpulse/StackWeft-stockpulse-v0.1.0.zip",
+      "archive_sha256": "1c1305af3fe4a62c38fb1c809abc0bd0e478daf091803faffeae2c326c51deb6",
+      "held_out_records": 8921,
+      "held_out_split_sha256": "1820da58b7e8c8e25ebc87aecbac99de1cda2e5f08a845e8046a2dd1f4d3b0d5",
+      "held_out_mae": 2.23109341,
+      "held_out_rmse": 3.62163679,
+      "held_out_mean_error": -0.30387259,
+      "ma4_baseline_mae": 2.28987782,
+      "croston_baseline_mae": 2.3308921,
+      "latest_baseline_mae": 2.72716063,
+      "training_records": 23519,
+      "holdout_scope": "W41–W51 future purchased-unit observations for 811 already-known anonymized products, one rolling week ahead, model fixed through test",
+      "complete_weights": true,
+      "source_license": "MIT",
+      "weights_license": "MIT with CC BY 4.0 data attribution",
+      "data_license": "CC BY 4.0",
+      "data": "UCI Sales Transactions Weekly, recorded purchased quantities for 811 products",
+      "data_source": "https://archive.ics.uci.edu/static/public/396/sales+transactions+dataset+weekly.zip",
+      "runtime": "Python 3.10+ standard library",
+      "run": "python stockpulse.py audit verified-run/example.csv",
+      "inputs": "Weekly product counts and optional historical issue-week cutoff; blanks distinct from zeros",
+      "output": "Per-product comparison estimate of next week's purchased units, with missing count and zero-run notes",
+      "use": "Review weekly count histories and compare a next-week forecast; no direct procurement",
+      "catalogue_ids": [
+        "SW-23-03",
+        "SW-07-02"
+      ]
     }
   ]
 }

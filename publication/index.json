@@ -748,6 +748,15 @@
       "sha256": "b8422f212d284c4456afd46fa8cc3100eff3a0b2b006d64c735383ba931ea7ab",
       "tests": 10,
       "commit": "77c7f8a1e394b8f36f7c2f496506f5df37fe58de"
+    },
+    {
+      "id": "stockpulse",
+      "version": "0.1.0",
+      "source": "releases/stockpulse/v0.1.0",
+      "zip": "releases/stockpulse/StackWeft-stockpulse-v0.1.0.zip",
+      "sha256": "1c1305af3fe4a62c38fb1c809abc0bd0e478daf091803faffeae2c326c51deb6",
+      "tests": 10,
+      "commit": "ed64668d80cde957bd544ccafa3d283f7cf70b82"
     }
   ]
 }

@@ -177,3 +177,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [SonarLedger model card](models/sonarledger-v0.1.0/MODEL-CARD.md)
 - [SonarLedger immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/77c7f8a1e394b8f36f7c2f496506f5df37fe58de/releases/sonarledger/StackWeft-sonarledger-v0.1.0.zip)
 - [SonarLedger release receipt](publication/paired-cycle-20261213T1935Z.json)
+
+- [StockPulse weekly purchase history audit](releases/stockpulse/v0.1.0/README.md)
+- [StockPulse model card](models/stockpulse-v0.1.0/MODEL-CARD.md)
+- [StockPulse immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/ed64668d80cde957bd544ccafa3d283f7cf70b82/releases/stockpulse/StackWeft-stockpulse-v0.1.0.zip)
+- [StockPulse release receipt](publication/paired-cycle-20261213T2005Z.json)

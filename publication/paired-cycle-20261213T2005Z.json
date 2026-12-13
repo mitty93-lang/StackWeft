@@ -1,0 +1,41 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T20:05:00Z",
+  "base_commit": "5041ca5d7bd62f76fe1cf8ffdec2c698653927cd",
+  "artifact_commit": "ed64668d80cde957bd544ccafa3d283f7cf70b82",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-23-03": "StockPulse offline product-week demand history QA and next-week purchase forecast for supply planning"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "Complete original intermittent volume/occurrence weighting; fixed rolling-week holdout"
+  },
+  "release": {
+    "id": "stockpulse",
+    "version": "0.1.0",
+    "source": "releases/stockpulse/v0.1.0",
+    "zip": "releases/stockpulse/StackWeft-stockpulse-v0.1.0.zip",
+    "sha256": "1c1305af3fe4a62c38fb1c809abc0bd0e478daf091803faffeae2c326c51deb6",
+    "tests": 10,
+    "commit": "ed64668d80cde957bd544ccafa3d283f7cf70b82"
+  },
+  "archive_bytes": 27847,
+  "weights_sha256": "5b98db1f18b8a334e13d370ca25322f4a0a1ec7d9c8821e6c36377252eb41c8b",
+  "data_source": "https://archive.ics.uci.edu/static/public/396/sales+transactions+dataset+weekly.zip",
+  "data_sha256": "dededa20f199af8f2bb96184bb1696befda902849a700bde283fe763afc90ba9",
+  "data_license": "CC BY 4.0",
+  "holdout": {
+    "split_sha256": "1820da58b7e8c8e25ebc87aecbac99de1cda2e5f08a845e8046a2dd1f4d3b0d5",
+    "rows": 8921,
+    "mae": 2.23109341,
+    "average4": 2.28987782,
+    "croston12": 2.3308921,
+    "last_week": 2.72716063,
+    "mean_error": -0.30387259
+  },
+  "coverage_scope": "Historical purchased quantities not unconstrained demand; known products, no orders, purchasing integration, or inventory availability evidence"
+}
