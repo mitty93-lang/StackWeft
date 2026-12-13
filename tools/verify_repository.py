@@ -78,6 +78,20 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("stresslens-"):
+        module = import_local("stackweft_stresslens", release / "stresslens.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        got = module.predict(model, json.loads((run / "example.json").read_text(encoding="utf-8")))
+        require(got == json.loads((run / "example-result.json").read_text(encoding="utf-8")), "StressLens ranking changed")
+        practice = json.loads((run / "practice.json").read_text(encoding="utf-8"))
+        require(module.course(practice) == json.loads((run / "quiz-result.json").read_text(encoding="utf-8")), "StressLens quiz changed")
+        require(module.grade(practice, "banana", 2) == json.loads((run / "check-result.json").read_text(encoding="utf-8")), "StressLens feedback changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        q = ev["heldout"]
+        require(ev["splits"]["test"]["sha256"] == entry["held_out_split_sha256"] and q["records"] == entry["held_out_records"], "StressLens group holdout changed")
+        require((q["correct"], q["baseline_correct"], q["top2"]) == (entry["held_out_correct"], entry["baseline_correct"], entry["held_out_top2"]), "StressLens metrics changed")
+        return
     if case.startswith("roomweave-"):
         module = import_local("stackweft_roomweave", release / "roomweave.py")
         run = weights.parent

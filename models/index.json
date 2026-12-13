@@ -1346,6 +1346,44 @@
         "SW-24-02",
         "SW-07-02"
       ]
+    },
+    {
+      "id": "stresslens-v0.1.0",
+      "name": "StressLens",
+      "version": "0.1.0",
+      "status": "Complete North American English primary-stress classifier and guided dictionary quiz",
+      "architecture": "3,309 contextual and positional smoothed log-odds features; cap 2–5 vowel nuclei",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "da4c9b5df87f904484f208b20f430c1f77d34f20",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/da4c9b5df87f904484f208b20f430c1f77d34f20/releases/stresslens/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "aef215cd48d10265627101d1379de493733dfd3b6ae4725745ee20697785decb",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/da4c9b5df87f904484f208b20f430c1f77d34f20/releases/stresslens/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/da4c9b5df87f904484f208b20f430c1f77d34f20/releases/stresslens/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/da4c9b5df87f904484f208b20f430c1f77d34f20/releases/stresslens/StackWeft-stresslens-v0.1.0.zip",
+      "archive_sha256": "aeaa11fb0572099b8a0149e8cc8731ac3c57f6fa240e909d1dd27969ffc83759",
+      "held_out_records": 11995,
+      "held_out_correct": 9993,
+      "baseline_correct": 8233,
+      "held_out_top2": 11819,
+      "held_out_split_sha256": "deecdc1da80c122fcd51bb5d34e883b37d45f74c6c3399956cb36cd67609e1be",
+      "training_records": 60698,
+      "validation_records": 11989,
+      "holdout_scope": "Shared conservative spelling families and exact phoneme sequences never cross splits; dictionary evaluation only",
+      "complete_weights": true,
+      "weights_license": "CMUdict permissive notice retained in LICENSE-DATA.txt",
+      "source_license": "MIT",
+      "data_license": "CMUdict permissive redistribution",
+      "data": "Carnegie Mellon University CMU Pronouncing Dictionary at pinned revision 74790861…",
+      "data_source": "https://github.com/cmusphinx/cmudict/tree/74790861f652b15e4ac49015a90074ad62a27690",
+      "runtime": "Python 3.11+ standard library",
+      "run": "python stresslens.py rank verified-run/example.json",
+      "inputs": "Uppercase ARPABET phones without stress digits, 2–5 vowel nuclei",
+      "output": "Ranked primary stress position, score shares, and train-only count baseline",
+      "use": "Dictionary-backed pronunciation practice, with one-word stress ranking for already transcribed phones",
+      "catalogue_ids": [
+        "SW-20-01",
+        "SW-07-02"
+      ]
     }
   ]
 }

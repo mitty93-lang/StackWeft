@@ -658,6 +658,15 @@
       "sha256": "894f4634ccf93a47cc402d9d363b2d45feb2e39c4ca2008b4ad1a516c493338b",
       "tests": 9,
       "commit": "0d081697d3f6b0bae5d2a15549d197d832029fc1"
+    },
+    {
+      "id": "stresslens",
+      "version": "0.1.0",
+      "source": "releases/stresslens/v0.1.0",
+      "zip": "releases/stresslens/StackWeft-stresslens-v0.1.0.zip",
+      "sha256": "aeaa11fb0572099b8a0149e8cc8731ac3c57f6fa240e909d1dd27969ffc83759",
+      "tests": 9,
+      "commit": "da4c9b5df87f904484f208b20f430c1f77d34f20"
     }
   ]
 }

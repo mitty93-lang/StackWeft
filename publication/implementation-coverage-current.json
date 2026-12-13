@@ -253,6 +253,12 @@
         "receipt": "publication/paired-cycle-20261213T1505Z.json",
         "source": "releases/roomweave/v0.1.0/README.md",
         "cycle": "2026-12-13T15:05:00Z"
+      },
+      {
+        "project": "StressLens",
+        "receipt": "publication/paired-cycle-20261213T1535Z.json",
+        "source": "releases/stresslens/v0.1.0/README.md",
+        "cycle": "2026-12-13T15:35:00Z"
       }
     ],
     "SW-07-05": [
@@ -352,6 +358,14 @@
         "source": "releases/garmentcue/v0.1.0/README.md",
         "project": "GarmentCue",
         "cycle": "2026-12-13T12:35:00Z"
+      }
+    ],
+    "SW-20-01": [
+      {
+        "project": "StressLens",
+        "receipt": "publication/paired-cycle-20261213T1535Z.json",
+        "source": "releases/stresslens/v0.1.0/README.md",
+        "cycle": "2026-12-13T15:35:00Z"
       }
     ],
     "SW-24-02": [
@@ -504,7 +518,6 @@
     "SW-19-04",
     "SW-19-05",
     "SW-19-06",
-    "SW-20-01",
     "SW-20-02",
     "SW-20-03",
     "SW-20-04",
@@ -572,13 +585,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 14,
+      "product": 15,
       "resource": 1,
       "service": 2,
       "tool": 8
     },
     "without_increment": {
-      "product": 74,
+      "product": 73,
       "resource": 9,
       "service": 46,
       "tool": 27
@@ -630,7 +643,7 @@
       "Data sourcing and rights": 0,
       "Defense and emergency response market": 0,
       "Developer platforms and integration": 1,
-      "Education and labor development": 0,
+      "Education and labor development": 1,
       "Evaluation, verification and assurance": 2,
       "Finance, insurance and legal services": 0,
       "Governance, compliance and legal": 1,
@@ -662,7 +675,7 @@
       "Data sourcing and rights": 6,
       "Defense and emergency response market": 6,
       "Developer platforms and integration": 5,
-      "Education and labor development": 6,
+      "Education and labor development": 5,
       "Evaluation, verification and assurance": 4,
       "Finance, insurance and legal services": 6,
       "Governance, compliance and legal": 5,
@@ -683,5 +696,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261213T1505Z.json"
+  "last_receipt": "publication/paired-cycle-20261213T1535Z.json"
 }

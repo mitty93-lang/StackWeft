@@ -1,0 +1,40 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T15:35:00Z",
+  "base_commit": "15396f19b35aadc483c59fdcae6c69a04eb1ae09",
+  "artifact_commit": "da4c9b5df87f904484f208b20f430c1f77d34f20",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-20-01": "StressLens offline dictionary-backed primary-stress practice with immediate explanation"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "StressLens complete task-specific primary stress ranker"
+  },
+  "release": {
+    "id": "stresslens",
+    "version": "0.1.0",
+    "source": "releases/stresslens/v0.1.0",
+    "zip": "releases/stresslens/StackWeft-stresslens-v0.1.0.zip",
+    "sha256": "aeaa11fb0572099b8a0149e8cc8731ac3c57f6fa240e909d1dd27969ffc83759",
+    "tests": 9,
+    "commit": "da4c9b5df87f904484f208b20f430c1f77d34f20"
+  },
+  "archive_bytes": 107721,
+  "weights_sha256": "aef215cd48d10265627101d1379de493733dfd3b6ae4725745ee20697785decb",
+  "data_source": "https://github.com/cmusphinx/cmudict/tree/74790861f652b15e4ac49015a90074ad62a27690",
+  "data_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+  "holdout": {
+    "split_sha256": "deecdc1da80c122fcd51bb5d34e883b37d45f74c6c3399956cb36cd67609e1be",
+    "groups": 10222,
+    "rows": 11995,
+    "model_correct": 9993,
+    "baseline_correct": 8233,
+    "top2": 11819
+  },
+  "capability_reference": "https://openai.com/index/praktika/",
+  "coverage_scope": "11-word real pronunciation tutor and North American English stress ranker given phonetic input; no speech recognition or instruction across all dialects."
+}
