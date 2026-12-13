@@ -1,11 +1,19 @@
 # StackWeft
 
-[Failure ledger](FAILURE-LEDGER.md): documented errors, corrections and checks.
+[Latest release](#current-release-rateledger-and-cyclemark) · [RateLedger ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cfcc1dec760797d4a624f8b2253f61df72d9a01f/releases/catalogue/StackWeft-catalogue-v0.1.29.zip) · [CycleMark ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip) · [Catalogue](releases/catalogue/v0.1.29/README.md) · [Coverage](releases/catalogue/v0.1.29/implementation-coverage.json) · [Roadmap](project/ROADMAP.md) · [Release history](publication/index.json) · [Failure ledger](FAILURE-LEDGER.md)
+
+
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 646 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 676 named offerings** with official sources.
 
-## Current release: EdgeWeight, CriticalWeft, MetroHour Benchmark and FoldFence
+## Current release: RateLedger and CycleMark
+
+RateLedger accounts for measured resource counters and estimates costs from a versioned tariff, with stable event deduplication, capacity totals and explicit budgets. The catalogue adds one source offering per domain. CycleMark publishes a complete local model estimating historical published CPU performance.
+
+[RateLedger guide](releases/catalogue/v0.1.29/RATELEDGER.md) · [RateLedger and catalogue ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cfcc1dec760797d4a624f8b2253f61df72d9a01f/releases/catalogue/StackWeft-catalogue-v0.1.29.zip) · [CycleMark model card](models/cyclemark-v0.1.0/MODEL-CARD.md) · [Complete CycleMark ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip)
+
+## Previous release: EdgeWeight, CriticalWeft, MetroHour Benchmark and FoldFence
 
 This cycle adds 30 checked primary-source offerings, one in every catalogue domain, and four working open-source releases. The [coverage ledger](releases/catalogue/v0.1.28/implementation-coverage.json) distinguishes market listings and measured first-party increments from full-category completion.
 
@@ -36,7 +44,7 @@ BatchSpindle groups inference jobs by model and token budget. The catalogue incl
 
 New releases start with a plain-language **About** section and a **Quick start**. Read those first to see who the release is for, what you can do with it, and what publishing the source or weights lets you inspect, reproduce, or adapt. Setup and evaluation details follow in the [release documentation standard](project/model-release-standard.md).
 
-- [Current industry catalogue](releases/catalogue/v0.1.28/README.md) · [JSON](releases/catalogue/v0.1.28/catalogue-v0.1.28.json) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/catalogue/StackWeft-catalogue-v0.1.28.zip) · SHA-256 `719c00ba756bbe44ee835b32e020a4b61090ccce968c7f720c27b5d243b386e4`
+- [Current industry catalogue](releases/catalogue/v0.1.29/README.md) · [JSON](releases/catalogue/v0.1.29/catalogue-v0.1.29.json) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cfcc1dec760797d4a624f8b2253f61df72d9a01f/releases/catalogue/StackWeft-catalogue-v0.1.29.zip) · SHA-256 `464e263696c801f4829696f46a3f0a7b7492edfc939448beb137f8f4c2b6a74e`
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
@@ -306,3 +314,9 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 A portable materials-science regressor using 24 trees and 81 descriptors. It scored **9.03 K** mean absolute error on **3,265** observations spanning **673** element-set families excluded from training and validation. Ridge scored 12.12 K and the training median scored 25.47 K. It estimates temperature for measured superconductivity research; it does not establish whether a new material superconducts.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/critical-temperature-v0.1.0/MODEL-CARD.md) · [Complete weights](https://github.com/mitty93-lang/StackWeft/blob/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/critical-temperature/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/critical-temperature/v0.1.0/verified-run/evaluation.json) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/critical-temperature/StackWeft-critical-temperature-v0.1.0.zip).
+
+### CycleMark v0.1.0
+
+Train or use a complete open model built from six UCI hardware descriptors to reproduce a historical benchmark. Held-out error was **40.34 published relative performance points** versus **94.61** for the training median across **54 records from six unseen vendors**. It does not predict modern benchmark performance.
+
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/cyclemark-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/v0.1.0/verified-run/evaluation.json) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip).

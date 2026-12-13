@@ -2,7 +2,7 @@
 
 StackWeft is an AI industry catalogue and open-weight model project by Synthicsoft Labs LLC.
 
-- [Latest catalogue](releases/catalogue/v0.1.28/catalogue-v0.1.28.json)
+- [Latest catalogue](releases/catalogue/v0.1.29/catalogue-v0.1.29.json)
 - [Developer platform and integration source records](releases/catalogue/v0.1.9/developer-sources.json)
 - [Model registry](models/index.json)
 - [Release index](publication/index.json)
@@ -104,3 +104,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [MetroHour Benchmark 0.1.0](releases/metro-hour-benchmark/v0.1.0/README.md): SW-13-02. [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/metro-hour-benchmark/StackWeft-metro-hour-benchmark-v0.1.0.zip).
 - [FoldFence 0.1.0](releases/foldfence/v0.1.0/README.md): SW-04-02. [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/foldfence/StackWeft-foldfence-v0.1.0.zip).
 - [CriticalWeft model and scores](models/critical-temperature-v0.1.0/MODEL-CARD.md) · [Coverage ledger](releases/catalogue/v0.1.28/implementation-coverage.json).
+
+- [RateLedger and catalogue v0.1.29](releases/catalogue/v0.1.29/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cfcc1dec760797d4a624f8b2253f61df72d9a01f/releases/catalogue/StackWeft-catalogue-v0.1.29.zip) · [Coverage](releases/catalogue/v0.1.29/implementation-coverage.json).
+- [CycleMark model card](models/cyclemark-v0.1.0/MODEL-CARD.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip) · [Roadmap](project/ROADMAP.md).

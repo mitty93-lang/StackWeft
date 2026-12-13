@@ -974,6 +974,39 @@
       "catalogue_ids": [
         "SW-26-01"
       ]
+    },
+    {
+      "id": "cyclemark-v0.1.0",
+      "name": "CycleMark",
+      "version": "0.1.0",
+      "status": "Historical vendor-held-out CPU performance benchmark",
+      "architecture": "Six-feature log-ridge model with validated coefficient, scaling and training-limit export",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "34add6777ce325780bcc1a6fed8a45133104a693",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "149e8780d3e61bfa543037d3ac31d003143c04352b1c6a6c0b05d3cdfc71f81e",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip",
+      "archive_sha256": "5a0d0c1d90b632b0e3e509075b56dbe67a9783c9d690d479d9c7a40acb17e2ea",
+      "training_records": 109,
+      "validation_records": 46,
+      "held_out_records": 54,
+      "held_out_groups": 6,
+      "held_out_mae_prp": 40.34360758,
+      "baseline_mae_prp": 94.611111111,
+      "data": "UCI Computer Hardware, 209 historical measured/published machine records",
+      "data_source": "https://doi.org/10.24432/C5830D",
+      "data_license": "CC BY 4.0",
+      "runtime": "Python 3.11+ standard-library inference",
+      "complete_weights": true,
+      "run": "python inference.py verified-run/example.json",
+      "inputs": "Six numerical hardware descriptors in published UCI units",
+      "output": "Published-relative-performance estimate and list of out-of-training-range features",
+      "use": "Reproduce historical hardware regression and vendor-grouped evaluation; not for current hardware purchasing or benchmarks.",
+      "catalogue_ids": [
+        "SW-07-02"
+      ]
     }
   ]
 }

@@ -79,6 +79,18 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("cyclemark-"):
+        module = import_local("stackweft_cyclemark", release / "inference.py")
+        ex = json.loads((weights.parent / "example.json").read_text(encoding="utf-8"))
+        expected = json.loads((weights.parent / "example-result.json").read_text(encoding="utf-8"))
+        require(module.predict(module.validate(model), ex) == expected, "CycleMark example result changed")
+        ev = json.loads((weights.parent / "evaluation.json").read_text(encoding="utf-8"))
+        groups = [set(g) for g in ev["groups"]]
+        require(all(not groups[i] & groups[j] for i in range(3) for j in range(i + 1, 3)), "CycleMark vendor memberships overlap")
+        require(ev["rows"][2] == entry["held_out_records"] and len(groups[2]) == entry["held_out_groups"], "CycleMark holdout count differs")
+        require(ev["holdout"]["mae"] == entry["held_out_mae_prp"], "CycleMark headline score differs")
+        require(ev["train_validation_median_baseline"]["mae"] == entry["baseline_mae_prp"], "CycleMark baseline differs")
+        return
     if case.startswith("critical-temperature-"):
         module = import_local("stackweft_criticalweft", release / "inference.py")
         ex = json.loads((weights.parent / "example.json").read_text(encoding="utf-8"))

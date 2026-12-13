@@ -1,0 +1,43 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T10:35:00Z",
+  "base_commit": "e370b27647b5b7842c1ac55b7ec6d27db1052feb",
+  "artifact_commit": "34add6777ce325780bcc1a6fed8a45133104a693",
+  "catalogue_version": "0.1.29",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_named_offerings": 30,
+  "named_offerings": 676,
+  "market_domains": 30,
+  "market_categories": 181,
+  "new_qualified_objectives": {
+    "SW-12-03": "RateLedger",
+    "SW-07-02": "CycleMark"
+  },
+  "releases": [
+    {
+      "id": "catalogue",
+      "version": "0.1.29",
+      "source": "releases/catalogue/v0.1.29",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.29.zip",
+      "sha256": "464e263696c801f4829696f46a3f0a7b7492edfc939448beb137f8f4c2b6a74e",
+      "tests": 11,
+      "commit": "cfcc1dec760797d4a624f8b2253f61df72d9a01f"
+    },
+    {
+      "id": "cyclemark",
+      "version": "0.1.0",
+      "source": "releases/cyclemark/v0.1.0",
+      "zip": "releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip",
+      "sha256": "5a0d0c1d90b632b0e3e509075b56dbe67a9783c9d690d479d9c7a40acb17e2ea",
+      "tests": 6,
+      "commit": "34add6777ce325780bcc1a6fed8a45133104a693"
+    }
+  ],
+  "holdout": {
+    "count": 54,
+    "vendors": 6,
+    "model_mae_prp": 40.34360758,
+    "median_mae_prp": 94.611111111
+  },
+  "fixture": "Verified LocalEmber historical elapsed timing; charges are a counterfactual published tariff scenario, not an invoice."
+}

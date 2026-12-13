@@ -559,6 +559,24 @@
       "id": "foldfence",
       "commit": "be3e106d639a8a58878bd75cbcc82eeb9d8f4d88",
       "sha256": "4c8be2026a0a1e790c6cb152411d92bab7163fc67455cb793a5e3ff72d9f2914"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.29",
+      "source": "releases/catalogue/v0.1.29",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.29.zip",
+      "sha256": "464e263696c801f4829696f46a3f0a7b7492edfc939448beb137f8f4c2b6a74e",
+      "tests": 11,
+      "commit": "cfcc1dec760797d4a624f8b2253f61df72d9a01f"
+    },
+    {
+      "id": "cyclemark",
+      "version": "0.1.0",
+      "source": "releases/cyclemark/v0.1.0",
+      "zip": "releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip",
+      "sha256": "5a0d0c1d90b632b0e3e509075b56dbe67a9783c9d690d479d9c7a40acb17e2ea",
+      "tests": 6,
+      "commit": "34add6777ce325780bcc1a6fed8a45133104a693"
     }
   ]
 }
