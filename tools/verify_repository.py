@@ -78,6 +78,17 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("inkrelay-"):
+        module = import_local("stackweft_inkrelay", release / "inkrelay.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        req = json.loads((run / "example.json").read_text(encoding="utf-8"))
+        require(module.readout(req, model) == json.loads((run / "readout.json").read_text(encoding="utf-8")), "InkRelay readout replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        q = ev["holdout"]
+        require(ev["holdout_sha256"] == entry["held_out_split_sha256"] and q["model"]["rows"] == entry["held_out_records"], "InkRelay writer holdout changed")
+        require((q["model"]["correct"], q["model"]["top3"], q["occupancy_centroid"]["correct"], q["occupancy_centroid"]["top3"]) == (entry["held_out_correct"], entry["held_out_top3"], entry["baseline_correct"], entry["baseline_top3"]), "InkRelay reported results changed")
+        return
     if case.startswith("stockpulse-"):
         module = import_local("stackweft_stockpulse", release / "stockpulse.py")
         run = weights.parent

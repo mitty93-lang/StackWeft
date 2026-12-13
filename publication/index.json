@@ -757,6 +757,15 @@
       "sha256": "1c1305af3fe4a62c38fb1c809abc0bd0e478daf091803faffeae2c326c51deb6",
       "tests": 10,
       "commit": "ed64668d80cde957bd544ccafa3d283f7cf70b82"
+    },
+    {
+      "id": "inkrelay",
+      "version": "0.1.0",
+      "source": "releases/inkrelay/v0.1.0",
+      "zip": "releases/inkrelay/StackWeft-inkrelay-v0.1.0.zip",
+      "sha256": "bee2e884fdf569a0a5cf1367fcfe25063035f207b461b9cb121271dc63be5227",
+      "tests": 10,
+      "commit": "ea9fd165351efb603ba0b55e86be0bc803d2cc70"
     }
   ]
 }

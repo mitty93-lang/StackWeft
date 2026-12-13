@@ -182,3 +182,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [StockPulse model card](models/stockpulse-v0.1.0/MODEL-CARD.md)
 - [StockPulse immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/ed64668d80cde957bd544ccafa3d283f7cf70b82/releases/stockpulse/StackWeft-stockpulse-v0.1.0.zip)
 - [StockPulse release receipt](publication/paired-cycle-20261213T2005Z.json)
+
+- [InkRelay stylus trace text readout](releases/inkrelay/v0.1.0/README.md)
+- [InkRelay model card](models/inkrelay-v0.1.0/MODEL-CARD.md)
+- [InkRelay immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/ea9fd165351efb603ba0b55e86be0bc803d2cc70/releases/inkrelay/StackWeft-inkrelay-v0.1.0.zip)
+- [InkRelay release receipt](publication/paired-cycle-20261213T2035Z.json)

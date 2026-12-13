@@ -1,0 +1,42 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T20:35:00Z",
+  "base_commit": "c30d576a3ebf4101437428bbfa11befcaf94b973",
+  "artifact_commit": "ea9fd165351efb603ba0b55e86be0bc803d2cc70",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-28-01": "InkRelay text-first readout of pre-segmented isolated lowercase stylus traces, with uncertainty cues and real writer-disjoint evidence"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "Complete original writer-grouped prototype model selected on development data; review score is not a calibrated probability"
+  },
+  "release": {
+    "id": "inkrelay",
+    "version": "0.1.0",
+    "source": "releases/inkrelay/v0.1.0",
+    "zip": "releases/inkrelay/StackWeft-inkrelay-v0.1.0.zip",
+    "sha256": "bee2e884fdf569a0a5cf1367fcfe25063035f207b461b9cb121271dc63be5227",
+    "tests": 10,
+    "commit": "ea9fd165351efb603ba0b55e86be0bc803d2cc70"
+  },
+  "archive_bytes": 132451,
+  "weights_sha256": "402a930a912702730dd570e073a4f0c97f627d5ca429765ef3646eeddf4fbf03",
+  "data_source": "https://archive.ics.uci.edu/static/public/177/uji+pen+characters+version+2.zip",
+  "data_sha256": "0881b522911b99d9922820289441b50fd3d307f71cd7f9cc70e86872424a5f90",
+  "data_license": "CC BY 4.0",
+  "holdout": {
+    "split_sha256": "b046a1e652fc880a610a20399abfcc42cbe4b6475f96ef38d490f27cf554d4b9",
+    "writers": 20,
+    "rows": 1040,
+    "top1": 809,
+    "top3": 950,
+    "baseline_top1": 605,
+    "baseline_top3": 833,
+    "excluded_exact_overlap": 0
+  },
+  "coverage_scope": "Baseline recorded isolated lowercase glyphs and text preview; not full OCR, identity recognition, new device generalization or accessibility certification"
+}

@@ -1729,6 +1729,44 @@
         "SW-23-03",
         "SW-07-02"
       ]
+    },
+    {
+      "id": "inkrelay-v0.1.0",
+      "name": "InkRelay",
+      "version": "0.1.0",
+      "status": "Complete portable isolated lowercase handwritten trajectory model and text readout",
+      "architecture": "Three learned prototypes per letter over normalized ordered stroke path and occupancy grid",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "ea9fd165351efb603ba0b55e86be0bc803d2cc70",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/ea9fd165351efb603ba0b55e86be0bc803d2cc70/releases/inkrelay/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "402a930a912702730dd570e073a4f0c97f627d5ca429765ef3646eeddf4fbf03",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/ea9fd165351efb603ba0b55e86be0bc803d2cc70/releases/inkrelay/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/ea9fd165351efb603ba0b55e86be0bc803d2cc70/releases/inkrelay/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/ea9fd165351efb603ba0b55e86be0bc803d2cc70/releases/inkrelay/StackWeft-inkrelay-v0.1.0.zip",
+      "archive_sha256": "bee2e884fdf569a0a5cf1367fcfe25063035f207b461b9cb121271dc63be5227",
+      "held_out_records": 1040,
+      "held_out_split_sha256": "b046a1e652fc880a610a20399abfcc42cbe4b6475f96ef38d490f27cf554d4b9",
+      "held_out_correct": 809,
+      "held_out_top3": 950,
+      "baseline_correct": 605,
+      "baseline_top3": 833,
+      "training_records": 2080,
+      "holdout_scope": "Original official 20 test writers disjoint from 40 training writers, 1040 isolated ASCII lowercase glyph trajectories; no cross-partition identical normalized feature vectors",
+      "complete_weights": true,
+      "source_license": "MIT",
+      "weights_license": "MIT with CC BY 4.0 data attribution",
+      "data_license": "CC BY 4.0",
+      "data": "UCI Pen Characters (Version 2) genuine tablet recorded paths",
+      "data_source": "https://archive.ics.uci.edu/static/public/177/uji+pen+characters+version+2.zip",
+      "runtime": "Python 3.10+ standard library",
+      "run": "python inkrelay.py read verified-run/example.json",
+      "inputs": "Per-glyph vector pen-down strokes in reading order; no identities or reference class",
+      "output": "Lowercase preview, two candidate alternatives and relative-distance review cue",
+      "use": "Offline review and transcription of isolated lowercase stylus traces, not freeform OCR or writer identification",
+      "catalogue_ids": [
+        "SW-28-01",
+        "SW-07-02"
+      ]
     }
   ]
 }
