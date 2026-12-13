@@ -78,6 +78,19 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("coolerbench-"):
+        module = import_local("stackweft_coolerbench", release / "coolerbench.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        records = module.parse((run / "example.csv").read_text(encoding="utf-8"))
+        require(module.quality(records) == json.loads((run / "example-audit.json").read_text(encoding="utf-8")), "CoolerBench sensor quality changed")
+        got = module.review(model, records)
+        require(got == json.loads((run / "example-result.json").read_text(encoding="utf-8")) and all(x["default_method"] == "mean_ts2_nearest_centroid" for x in got), "CoolerBench model/default replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        q = ev["heldout"]
+        require(ev["splits"]["test"]["sha256"] == entry["held_out_split_sha256"] and q["rows"] == entry["held_out_records"], "CoolerBench grouped holdout changed")
+        require((q["model_correct"], q["baseline_correct"], q["accepted"], q["accepted_correct"]) == (entry["held_out_correct"], entry["baseline_correct"], entry["accepted_records"], entry["accepted_correct"]), "CoolerBench recorded scores changed")
+        return
     if case.startswith("localelens-"):
         module = import_local("stackweft_localelens", release / "localelens.py")
         run = weights.parent

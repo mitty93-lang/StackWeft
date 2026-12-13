@@ -271,6 +271,12 @@
         "receipt": "publication/paired-cycle-20261213T1635Z.json",
         "source": "releases/localelens/v0.1.0/README.md",
         "cycle": "2026-12-13T16:35:00Z"
+      },
+      {
+        "project": "CoolerBench",
+        "receipt": "publication/paired-cycle-20261213T1705Z.json",
+        "source": "releases/coolerbench/v0.1.0/README.md",
+        "cycle": "2026-12-13T17:05:00Z"
       }
     ],
     "SW-07-05": [
@@ -386,6 +392,14 @@
         "receipt": "publication/paired-cycle-20261213T1535Z.json",
         "source": "releases/stresslens/v0.1.0/README.md",
         "cycle": "2026-12-13T15:35:00Z"
+      }
+    ],
+    "SW-23-01": [
+      {
+        "project": "CoolerBench",
+        "receipt": "publication/paired-cycle-20261213T1705Z.json",
+        "source": "releases/coolerbench/v0.1.0/README.md",
+        "cycle": "2026-12-13T17:05:00Z"
       }
     ],
     "SW-24-02": [
@@ -562,7 +576,6 @@
     "SW-22-04",
     "SW-22-05",
     "SW-22-06",
-    "SW-23-01",
     "SW-23-02",
     "SW-23-03",
     "SW-23-04",
@@ -611,13 +624,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 16,
+      "product": 17,
       "resource": 1,
       "service": 2,
       "tool": 9
     },
     "without_increment": {
-      "product": 72,
+      "product": 71,
       "resource": 9,
       "service": 46,
       "tool": 26
@@ -674,7 +687,7 @@
       "Finance, insurance and legal services": 0,
       "Governance, compliance and legal": 1,
       "Health and life sciences": 0,
-      "Industrial, logistics and mobility": 0,
+      "Industrial, logistics and mobility": 1,
       "Inference and performance": 2,
       "Labeling and synthetic data": 0,
       "Marketing, commerce and sales": 2,
@@ -706,7 +719,7 @@
       "Finance, insurance and legal services": 6,
       "Governance, compliance and legal": 5,
       "Health and life sciences": 6,
-      "Industrial, logistics and mobility": 6,
+      "Industrial, logistics and mobility": 5,
       "Inference and performance": 5,
       "Labeling and synthetic data": 6,
       "Marketing, commerce and sales": 4,
@@ -722,5 +735,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261213T1635Z.json"
+  "last_receipt": "publication/paired-cycle-20261213T1705Z.json"
 }

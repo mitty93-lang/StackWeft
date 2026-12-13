@@ -685,6 +685,15 @@
       "sha256": "61a7e767dcfa0426be18b8783530dd652403283ddb2fdae77ea977d1ba5f4f68",
       "tests": 9,
       "commit": "54d609b89324da25db140817cb0240a2dec11e72"
+    },
+    {
+      "id": "coolerbench",
+      "version": "0.1.0",
+      "source": "releases/coolerbench/v0.1.0",
+      "zip": "releases/coolerbench/StackWeft-coolerbench-v0.1.0.zip",
+      "sha256": "f8f2db42fdc61f0c5ab13787cbddb5f8f06a085e935eda576cd060624da91393",
+      "tests": 10,
+      "commit": "4c6645a3d086520ce11efda672b80220110616c0"
     }
   ]
 }
