@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, cite this release and the upstream dataset."
+title: AirGapCal
+type: software
+version: 0.1.1
+date-released: 2026-12-13
+license: MIT
+repository-code: https://github.com/mitty93-lang/StackWeft
+authors:
+  - given-names: Adam Joseph
+    family-names: Rivers
+    affiliation: Synthicsoft Labs LLC
+references:
+  - type: data
+    title: Beijing Multi-Site Air Quality
+    doi: 10.24432/C5RK5G
+    year: 2017
+    authors:
+      - given-names: Song
+        family-names: Chen
