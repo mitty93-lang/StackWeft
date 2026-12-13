@@ -595,6 +595,15 @@
       "sha256": "aab38981228626f4e84ee4a32b9ed8834916b6e1e37f972b8dcbf2ce10d6cf0f",
       "tests": 9,
       "commit": "3592731e7c209a8370ebafcaa0148b31e3bfe91e"
+    },
+    {
+      "id": "digitcaption",
+      "version": "0.1.0",
+      "source": "releases/digitcaption/v0.1.0",
+      "zip": "releases/digitcaption/StackWeft-digitcaption-v0.1.0.zip",
+      "sha256": "98fe6d522fa1a2d2a000561a3ccc684213142150e0ad8d84cf1baaf434358a03",
+      "tests": 8,
+      "commit": "0b9446416b6b237053b454f5abd8c9476907635c"
     }
   ]
 }

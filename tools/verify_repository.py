@@ -79,6 +79,16 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("digitcaption-"):
+        module = import_local("stackweft_digitcaption", release / "digitcaption.py")
+        run = weights.parent
+        example = json.loads((run / "example-result.json").read_text(encoding="utf-8"))
+        require(module.predict(module.parse_weights(model), module.features((run / "example.wav").read_bytes())) == example, "DigitCaption result changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        require(ev["split"]["test"]["sha256"] == entry["held_out_split_sha256"], "DigitCaption split differs")
+        require(ev["test"]["correct"] == entry["held_out_correct"] and ev["test"]["total"] == entry["held_out_records"], "DigitCaption result differs")
+        require(ev["test"]["centroid_correct"] == entry["baseline_correct"], "DigitCaption baseline differs")
+        return
     if case.startswith("lexweft-"):
         module = import_local("stackweft_lexweft", release / "lexweft.py")
         ev = json.loads((weights.parent / "evaluation.json").read_text())

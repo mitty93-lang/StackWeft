@@ -302,6 +302,22 @@
         "project": "LexWeft",
         "cycle": "2026-12-13T11:35:00Z"
       }
+    ],
+    "SW-28-02": [
+      {
+        "receipt": "publication/paired-cycle-20261213T1205Z.json",
+        "source": "releases/digitcaption/v0.1.0/README.md",
+        "project": "DigitCaption",
+        "cycle": "2026-12-13T12:05:00Z"
+      }
+    ],
+    "SW-07-05": [
+      {
+        "receipt": "publication/paired-cycle-20261213T1205Z.json",
+        "source": "releases/digitcaption/v0.1.0/README.md",
+        "project": "DigitCaption",
+        "cycle": "2026-12-13T12:05:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -342,7 +358,6 @@
     "SW-07-01",
     "SW-07-03",
     "SW-07-04",
-    "SW-07-05",
     "SW-07-06",
     "SW-08-02",
     "SW-08-03",
@@ -454,7 +469,6 @@
     "SW-27-05",
     "SW-27-06",
     "SW-28-01",
-    "SW-28-02",
     "SW-28-03",
     "SW-28-04",
     "SW-28-05",
@@ -479,13 +493,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 6,
+      "product": 8,
       "resource": 1,
       "service": 2,
       "tool": 7
     },
     "without_increment": {
-      "product": 82,
+      "product": 80,
       "resource": 9,
       "service": 46,
       "tool": 28
@@ -526,7 +540,7 @@
     },
     "verified_increment": {
       "AI operations and reliability": 1,
-      "Accessibility and inclusion": 0,
+      "Accessibility and inclusion": 1,
       "Agriculture, energy and environment": 2,
       "Cloud and data center infrastructure": 0,
       "Commercial channels and professional services": 1,
@@ -546,7 +560,7 @@
       "Inference and performance": 2,
       "Labeling and synthetic data": 0,
       "Marketing, commerce and sales": 0,
-      "Model products and access": 1,
+      "Model products and access": 2,
       "Personal and workplace productivity": 0,
       "Predictive and decision intelligence": 1,
       "Research and model development": 0,
@@ -558,7 +572,7 @@
     },
     "without_increment": {
       "AI operations and reliability": 5,
-      "Accessibility and inclusion": 6,
+      "Accessibility and inclusion": 5,
       "Agriculture, energy and environment": 4,
       "Cloud and data center infrastructure": 6,
       "Commercial channels and professional services": 5,
@@ -578,7 +592,7 @@
       "Inference and performance": 5,
       "Labeling and synthetic data": 6,
       "Marketing, commerce and sales": 6,
-      "Model products and access": 5,
+      "Model products and access": 4,
       "Personal and workplace productivity": 6,
       "Predictive and decision intelligence": 5,
       "Research and model development": 6,
@@ -590,5 +604,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261213T1135Z.json"
+  "last_receipt": "publication/paired-cycle-20261213T1205Z.json"
 }

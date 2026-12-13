@@ -1,6 +1,6 @@
 # StackWeft
 
-[Latest release](#current-release-lexweft) · [LexWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3592731e7c209a8370ebafcaa0148b31e3bfe91e/releases/lexweft/StackWeft-lexweft-v0.1.0.zip) · [TerrainWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f0fab3427d883a6405b00162f65b1117ed1bf225/releases/terrainweft/StackWeft-terrainweft-v0.1.0.zip) · [RateLedger ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cfcc1dec760797d4a624f8b2253f61df72d9a01f/releases/catalogue/StackWeft-catalogue-v0.1.29.zip) · [CycleMark ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip) · [Catalogue](releases/catalogue/v0.1.29/README.md) · [Coverage](publication/implementation-coverage-current.json) · [Roadmap](project/ROADMAP.md) · [Release history](publication/index.json) · [Failure ledger](FAILURE-LEDGER.md)
+[Latest release](#current-release-digitcaption) · [DigitCaption ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0b9446416b6b237053b454f5abd8c9476907635c/releases/digitcaption/StackWeft-digitcaption-v0.1.0.zip) · [LexWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3592731e7c209a8370ebafcaa0148b31e3bfe91e/releases/lexweft/StackWeft-lexweft-v0.1.0.zip) · [TerrainWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f0fab3427d883a6405b00162f65b1117ed1bf225/releases/terrainweft/StackWeft-terrainweft-v0.1.0.zip) · [RateLedger ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cfcc1dec760797d4a624f8b2253f61df72d9a01f/releases/catalogue/StackWeft-catalogue-v0.1.29.zip) · [CycleMark ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip) · [Catalogue](releases/catalogue/v0.1.29/README.md) · [Coverage](publication/implementation-coverage-current.json) · [Roadmap](project/ROADMAP.md) · [Release history](publication/index.json) · [Failure ledger](FAILURE-LEDGER.md)
 
 
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
@@ -29,7 +29,15 @@ python inference.py verified-run/example.json
 
 The example estimates a score of **114.79** and flags the cache size (`CACH`) as outside the training range. Read the [model card](models/cyclemark-v0.1.0/MODEL-CARD.md) for what the score means and how the model was tested.
 
-## Current release: LexWeft
+## Current release: DigitCaption
+
+**In plain English:** Turn short recordings of individually spoken English digits into a number transcript. Open the ZIP to run the included WAV example or compare a batch of files. It works offline after installing NumPy; it does not transcribe sentences.
+
+DigitCaption recognized **474/500** WAV recordings from a speaker held out of training and tuning, compared with **404/500** using nearest-centroid classification. The ZIP contains all trained weights, the CLI, its test recording, and full evaluation evidence.
+
+[Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0b9446416b6b237053b454f5abd8c9476907635c/releases/digitcaption/StackWeft-digitcaption-v0.1.0.zip) · [Quick start](releases/digitcaption/v0.1.0/README.md) · [Model card](models/digitcaption-v0.1.0/MODEL-CARD.md)
+
+## Previous release: LexWeft
 
 **In plain language.** LexWeft helps anyone searching their own guides or notes find the paragraph that answers a question. Give the tool a question and a local collection of passages; it returns ranked excerpts and their source references. Try asking the included Python FAQ how to sort a list. The included model converts short English technical text into 48 numbers, so developers can compare a question with passages without uploading either.
 
@@ -460,3 +468,9 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 Train or use a complete open model built from six UCI hardware descriptors to reproduce a historical benchmark. Held-out error was **40.34 published relative performance points** versus **94.61** for the training median across **54 records from six unseen vendors**. It does not predict modern benchmark performance.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/cyclemark-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/v0.1.0/verified-run/evaluation.json) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip).
+
+### DigitCaption v0.1.0
+
+**In plain English:** Turn one WAV recording per digit into text or a results spreadsheet. The model handles individually spoken English digits only.
+
+[Model card](models/digitcaption-v0.1.0/MODEL-CARD.md) · [Complete weights](https://github.com/mitty93-lang/StackWeft/blob/0b9446416b6b237053b454f5abd8c9476907635c/releases/digitcaption/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/0b9446416b6b237053b454f5abd8c9476907635c/releases/digitcaption/v0.1.0/verified-run/evaluation.json) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0b9446416b6b237053b454f5abd8c9476907635c/releases/digitcaption/StackWeft-digitcaption-v0.1.0.zip).

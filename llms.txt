@@ -121,3 +121,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/lexweft-v0.1.0/MODEL-CARD.md)
 - [Archive](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3592731e7c209a8370ebafcaa0148b31e3bfe91e/releases/lexweft/StackWeft-lexweft-v0.1.0.zip)
 - [Capability evidence](publication/paired-cycle-20261213T1135Z.json)
+
+- [DigitCaption tool and complete audio-to-text model](releases/digitcaption/v0.1.0/README.md): SW-28-02 and SW-07-05. [Model card](models/digitcaption-v0.1.0/MODEL-CARD.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0b9446416b6b237053b454f5abd8c9476907635c/releases/digitcaption/StackWeft-digitcaption-v0.1.0.zip).

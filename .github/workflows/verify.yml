@@ -15,4 +15,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Verify archives, models, links and released tests
-        run: python3 tools/verify_repository.py --deep
+        run: |
+          python3 -m venv "$RUNNER_TEMP/stackweft-verify"
+          "$RUNNER_TEMP/stackweft-verify/bin/python" -m pip install --only-binary=:all: --no-deps -r releases/digitcaption/v0.1.0/requirements.txt
+          "$RUNNER_TEMP/stackweft-verify/bin/python" tools/verify_repository.py --deep

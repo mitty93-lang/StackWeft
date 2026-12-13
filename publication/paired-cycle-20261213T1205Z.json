@@ -1,0 +1,38 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T12:05:00Z",
+  "base_commit": "12cfb558a9aec19f979eb2381aca040c8546fb40",
+  "artifact_commit": "0b9446416b6b237053b454f5abd8c9476907635c",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "verified_workflows": {
+    "tool": "Raw-WAV batch speech-to-text JSON/CSV reports and manual review flags.",
+    "model": "Complete portable weights, speaker-disjoint holdout, repeated training bytes."
+  },
+  "new_qualified_objectives": {
+    "SW-28-02": "DigitCaption raw-WAV tool",
+    "SW-07-05": "DigitCaption audio-to-text model"
+  },
+  "release": {
+    "id": "digitcaption",
+    "version": "0.1.0",
+    "source": "releases/digitcaption/v0.1.0",
+    "zip": "releases/digitcaption/StackWeft-digitcaption-v0.1.0.zip",
+    "sha256": "98fe6d522fa1a2d2a000561a3ccc684213142150e0ad8d84cf1baaf434358a03",
+    "tests": 8,
+    "commit": "0b9446416b6b237053b454f5abd8c9476907635c"
+  },
+  "weights_sha256": "1c50539a0b58299982d44a364fcc64740a63b76e0735834ae35113fb1a86fd07",
+  "holdout": {
+    "speakers": 1,
+    "correct": 474,
+    "rows": 500,
+    "nearest_centroid_correct": 404,
+    "majority_correct": 50
+  },
+  "frontier_reference": "https://developers.openai.com/api/docs/guides/speech-to-text",
+  "coverage_scope": "Isolated English digits only; no general-transcription or frontier parity claim."
+}
