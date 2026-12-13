@@ -1,11 +1,11 @@
 # StackWeft
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 226 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 256 named offerings** with official sources.
 
 ## Start here
 
-- [Current industry catalogue](releases/catalogue/v0.1.14/README.md) · [JSON](releases/catalogue/v0.1.14/catalogue-v0.1.14.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.14.zip)
+- [Current industry catalogue](releases/catalogue/v0.1.15/README.md) · [JSON](releases/catalogue/v0.1.15/catalogue-v0.1.15.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.15.zip)
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
@@ -16,9 +16,11 @@ python releases/catalogue/v0.1.9/stackweft.py --against releases/catalogue/v0.1.
 python tools/verify_repository.py --deep
 ```
 
-The deep check verifies each ZIP, reruns all release tests, loads the published weights, and reproduces the held-out scores. See [contributor instructions](CONTRIBUTING.md) for release verification and attribution.
+The deep check verifies each ZIP, reruns all release tests, loads the published weights, and checks published inference examples and evaluation records. See [contributor instructions](CONTRIBUTING.md) for release verification and attribution.
 
 ## Evaluation and assurance
+
+[Catalogue v0.1.15](releases/catalogue/v0.1.15/README.md) adds 30 named offerings and an evidence review queue. [Source records](releases/catalogue/v0.1.15/cross-domain-round6.json)
 
 [Catalogue v0.1.14](releases/catalogue/v0.1.14/README.md) adds 30 named offerings and reports the change within each domain. [Source records](releases/catalogue/v0.1.14/cross-domain-round5.json)
 
@@ -179,5 +181,11 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 Held-out macro-F1 was 0.7765 versus 0.7701 for the single tree, with 956 versus 994 correct out of 1,030. Benchmark release.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/page-block-forest-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/4cb03ef7e2c9f748dbe42d544f750ee0149e8d84/releases/page-block-forest/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/4cb03ef7e2c9f748dbe42d544f750ee0149e8d84/releases/page-block-forest/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/4cb03ef7e2c9f748dbe42d544f750ee0149e8d84/releases/page-block-forest/StackWeft-page-block-forest-v0.1.0.zip)
+
+### Appliance Energy Forecast v0.1.0
+
+Average error was **23.05 Wh** versus 25.58 Wh for the latest-reading baseline across 3,853 ten-minute forecasts. One-home historical benchmark.
+
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/appliance-energy-forecast-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/6acf404928cbc0fc5e7d6e0e959fba882e24bda7/releases/appliance-energy-forecast/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/6acf404928cbc0fc5e7d6e0e959fba882e24bda7/releases/appliance-energy-forecast/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/6acf404928cbc0fc5e7d6e0e959fba882e24bda7/releases/appliance-energy-forecast/StackWeft-appliance-energy-forecast-v0.1.0.zip)
 
 <!-- stackweft-model-library:end -->

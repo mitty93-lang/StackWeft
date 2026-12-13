@@ -289,6 +289,24 @@
       "sha256": "92e554368b2aa328acf0049ef663047973c41b0996d87771c58eaf20293ae820",
       "tests": 6,
       "commit": "4cb03ef7e2c9f748dbe42d544f750ee0149e8d84"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.15",
+      "source": "releases/catalogue/v0.1.15",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.15.zip",
+      "sha256": "69c023aeea3e5f3c172027cdd377359359264dccd36d73aa2b8e7e79855468df",
+      "tests": 66,
+      "commit": "6acf404928cbc0fc5e7d6e0e959fba882e24bda7"
+    },
+    {
+      "id": "appliance-energy-forecast",
+      "version": "0.1.0",
+      "source": "releases/appliance-energy-forecast/v0.1.0",
+      "zip": "releases/appliance-energy-forecast/StackWeft-appliance-energy-forecast-v0.1.0.zip",
+      "sha256": "c7dfda5e3496a1f17afbc00b5fd0fb9688e18aad07f3f3f8798c49b2bf754b9f",
+      "tests": 6,
+      "commit": "6acf404928cbc0fc5e7d6e0e959fba882e24bda7"
     }
   ]
 }

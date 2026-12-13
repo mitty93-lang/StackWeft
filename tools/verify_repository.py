@@ -79,6 +79,17 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("appliance-energy-forecast-"):
+        module = import_local("stackweft_validation_energy", release / "inference.py")
+        report = module.read(weights.parent / "evaluation.json")
+        sample = module.read(weights.parent / "example.json")
+        observed = module.estimate(module.validate(model), module.features(sample))
+        test = report["results"]["test"]
+        require(observed == module.read(weights.parent / "example-result.json")["forecast_wh"], "Energy sample mismatch")
+        require(report["partitions"]["test"]["sha256"] == entry["held_out_split_sha256"] and
+                test["compact"]["mae_wh"] == entry["held_out_mae_wh"] and
+                test["persistence"]["mae_wh"] == entry["baseline_mae_wh"], "Energy evaluation mismatch")
+        return
     if case.startswith("page-block-forest-"):
         module = import_local("stackweft_validation_page_blocks", release / "inference.py")
         report = module.read(weights.parent / "evaluation.json")
