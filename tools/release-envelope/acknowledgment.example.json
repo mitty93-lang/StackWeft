@@ -1,0 +1,6 @@
+{
+  "schema": "stackweft.bundle-acknowledgment.v1",
+  "request_id": "public-release-001",
+  "request_sha256": "78d4f85fcf1ea5b5c6a0d945bf4d3452bafae965e6c903a350ac5d1f8f44fc64",
+  "pending_receipt_sha256": "d907f4030575ce697f302207e6a760c1d47fb492ce55b66f194dda0a1d366975"
+}

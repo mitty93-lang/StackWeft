@@ -1,0 +1,6 @@
+{
+  "schema": "stackweft.bundle-request.v1",
+  "operation": "assemble_public_release_bundle",
+  "release_version": "0.1.29",
+  "request_id": "public-release-001"
+}
