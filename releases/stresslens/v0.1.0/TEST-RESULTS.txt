@@ -1,0 +1,2 @@
+Qualification: actual rank, quiz and grade CLIs; rejection, stress-marker leakage guard, model settings, grouped holdout.
+Test split top one: 9,993 / 11,995; train-only position baseline 8,233 / 11,995.
