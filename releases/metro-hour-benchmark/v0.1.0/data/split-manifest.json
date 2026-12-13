@@ -1,0 +1,29 @@
+{
+  "source_sha256": "b99aeabcbd6cc86f642da3a79d90883425798f58abd3b3302da2fa19dda73768",
+  "splits": {
+    "test": {
+      "missing_clock_hours": 0,
+      "repeated_source_rows_collapsed": 91,
+      "rows": 336,
+      "sha256": "6434f4918434bd4a69a88e0195368f7aeb6643f7c4138783b99490155182fd11",
+      "window_exclusive": "2018-06-25T00:00:00",
+      "window_inclusive": "2018-06-11T00:00:00"
+    },
+    "train": {
+      "missing_clock_hours": 1,
+      "repeated_source_rows_collapsed": 264,
+      "rows": 1343,
+      "sha256": "eea5409a232c37c5af1e7585070c640ee95263b980387eccb87f7c1c93de9e63",
+      "window_exclusive": "2018-05-28T00:00:00",
+      "window_inclusive": "2018-04-02T00:00:00"
+    },
+    "validation": {
+      "missing_clock_hours": 1,
+      "repeated_source_rows_collapsed": 90,
+      "rows": 335,
+      "sha256": "8c4f97e4bc0ccd3334e33e7d6ad95a74cac0ba3d481fd670ee8bd95c43754465",
+      "window_exclusive": "2018-06-11T00:00:00",
+      "window_inclusive": "2018-05-28T00:00:00"
+    }
+  }
+}

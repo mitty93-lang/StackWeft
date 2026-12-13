@@ -1,0 +1,30 @@
+SW-01-03|Ethos-U55 microNPU|Arm|https://www.arm.com/products/silicon-ip-cpu/ethos/ethos-u55
+SW-02-05|Apache Mesos resource manager retired project|Apache Software Foundation|https://mesos.apache.org/
+SW-03-02|National Water Information System data|USGS|https://waterdata.usgs.gov/
+SW-04-05|dbt Core data tests|dbt Labs|https://docs.getdbt.com/docs/build/data-tests
+SW-05-02|CVAT datumaro dataset framework|OpenCV CVAT|https://github.com/open-edge-platform/datumaro
+SW-06-03|Guild AI experiment tracking|Guild AI|https://github.com/guildai/guildai
+SW-07-03|IBM Granite 3.2 2B Instruct weights|IBM|https://huggingface.co/ibm-granite/granite-3.2-2b-instruct
+SW-08-05|FLAML lightweight AutoML|Microsoft|https://github.com/microsoft/FLAML
+SW-09-02|GPTQModel quantization library|ModelCloud|https://github.com/ModelCloud/GPTQModel
+SW-10-03|Marimo reactive Python application notebooks|Marimo|https://github.com/marimo-team/marimo
+SW-11-05|Apache AGE knowledge graph extension|Apache Software Foundation|https://age.apache.org/
+SW-12-02|Elastic APM tracing|Elastic|https://www.elastic.co/observability/application-performance-monitoring
+SW-13-03|Runtime Verification smart contract formal verification|Runtime Verification|https://runtimeverification.com/
+SW-14-05|OpenTimestamps scalable time proofs|OpenTimestamps|https://opentimestamps.org/
+SW-15-02|AI Verify governance toolkit|AI Verify Foundation|https://github.com/aiverify-foundation/aiverify
+SW-16-04|Obsidian knowledge base and linked notes|Obsidian|https://obsidian.md/
+SW-17-04|Mintlify developer documentation platform|Mintlify|https://www.mintlify.com/
+SW-18-05|Intercom Fin customer service agent|Intercom|https://fin.ai/
+SW-19-05|Aegisub subtitle editing|Aegisub Project|https://github.com/Aegisub/Aegisub
+SW-20-01|Khan Academy Khanmigo tutoring assistant|Khan Academy|https://www.khanmigo.ai/
+SW-21-02|MONAI Label medical image annotation|Project MONAI|https://github.com/Project-MONAI/MONAILabel
+SW-22-05|Harvey Vault legal search and analysis|Harvey|https://www.harvey.ai/products/vault
+SW-23-02|Cognex VisionPro deep learning inspection|Cognex|https://support.cognex.com/en/products/visionpro-deep-learning
+SW-24-04|MuJoCo physics simulation|Google DeepMind|https://mujoco.org/
+SW-25-03|Google NeuralGCM atmospheric modeling|Google Research|https://github.com/neuralgcm/neuralgcm
+SW-26-06|Open Science Framework research repository|Center for Open Science|https://osf.io/
+SW-27-06|EM-DAT international disaster database|Université catholique de Louvain|https://www.emdat.be/
+SW-28-01|Live Transcribe and Sound Notifications|Google|https://www.android.com/accessibility/live-transcribe/
+SW-29-06|LF Edge open collaboration|Linux Foundation|https://lfedge.org/
+SW-30-02|Fitbit Charge 6 fitness tracker|Google|https://store.google.com/us/product/fitbit_charge_6

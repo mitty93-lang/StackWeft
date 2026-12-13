@@ -1,0 +1,1 @@
+{"id":"metro-hour-benchmark","version":"0.1.0","class":"resource","catalogue_id":"SW-13-02","dataset_doi":"10.24432/C5X60B","software_license":"MIT","derived_data_license":"CC-BY-4.0","attribution":"Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC","split_rows":{"train":1343,"validation":335,"test":336}}

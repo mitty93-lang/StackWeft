@@ -1,0 +1,3 @@
+fixed acidity;volatile acidity;citric acid;residual sugar;chlorides;free sulfur dioxide;total sulfur dioxide;density;pH;sulphates;alcohol;quality;demo_fold
+7.8;0.88;0;2.6;0.098;25;67;0.9968;3.2;0.68;9.8;5;train
+7.4;0.59;0.08;4.4;0.086;6;29;0.9974;3.38;0.5;9;4;train

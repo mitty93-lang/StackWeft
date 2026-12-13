@@ -1,0 +1,8 @@
+EdgeWeight v0.1.0 and StackWeft catalogue v0.1.28
+Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+
+10 EdgeWeight tests cover exact float-to-packed conversion, exact qualification receipt, inference CLI, failing numeric budgets, invalid arguments, checksum tamper, ragged model shape, reference mismatch, nonfinite weights and duplicate JSON fields.
+3 catalogue tests cover all 30 additions, unique sources, exact ledger domain and category conservation, and catalogue query.
+DriveSignature held-out replay: 11,000 measured UCI feature vectors; 10,847 top outputs retained; maximum logit deviation 1.2718699743 and average 0.1024002162. Canonical JSON size ratio 0.1357234315. Same split SHA-256 as original publication. The output file was reproduced independently.
+
+Market source verification: provider pages were checked directly, with Cognex support confirmed against the provider's indexed page. The source list reflects the observed evidence, not endorsements or a claim of universal availability.

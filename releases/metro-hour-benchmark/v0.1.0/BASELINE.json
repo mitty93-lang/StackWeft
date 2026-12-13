@@ -1,0 +1,20 @@
+{
+  "fallback": "train global median",
+  "method": "train-only median by weekday and source clock hour",
+  "metrics": {
+    "test": {
+      "clock_bin_fallbacks": 0,
+      "global_median_mae_vehicles": 1702.032738095238,
+      "hour_of_week_mae_vehicles": 189.01190476190476,
+      "hours": 336
+    },
+    "validation": {
+      "clock_bin_fallbacks": 0,
+      "global_median_mae_vehicles": 1731.6507462686568,
+      "hour_of_week_mae_vehicles": 267.04477611940297,
+      "hours": 335
+    }
+  },
+  "train_clock_bins": 168,
+  "train_global_median": 3481
+}

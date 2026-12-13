@@ -1,0 +1,15 @@
+test_bad_csv_width (test_foldfence.FoldTests.test_bad_csv_width) ... ok
+test_bad_policy (test_foldfence.FoldTests.test_bad_policy) ... ok
+test_clean_cli (test_foldfence.FoldTests.test_clean_cli) ... Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC
+ok
+test_dedup_without_fold_check (test_foldfence.FoldTests.test_dedup_without_fold_check) ... ok
+test_partition_accounting (test_foldfence.FoldTests.test_partition_accounting) ... ok
+test_real_cross_split (test_foldfence.FoldTests.test_real_cross_split) ... ok
+test_real_reduced_key_conflict (test_foldfence.FoldTests.test_real_reduced_key_conflict) ... ok
+test_replayed_real_data_20000_rows (test_foldfence.FoldTests.test_replayed_real_data_20000_rows) ... ok
+test_report_cli (test_foldfence.FoldTests.test_report_cli) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.317s
+
+OK

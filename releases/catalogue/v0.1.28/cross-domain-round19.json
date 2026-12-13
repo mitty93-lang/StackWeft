@@ -1,0 +1,392 @@
+[
+  {
+    "id": "SWO-0617",
+    "name": "Ethos-U55 microNPU",
+    "provider": "Arm",
+    "category_ids": [
+      "SW-01-03"
+    ],
+    "source_url": "https://www.arm.com/products/silicon-ip-cpu/ethos/ethos-u55",
+    "capability_sources": {
+      "SW-01-03": "https://www.arm.com/products/silicon-ip-cpu/ethos/ethos-u55"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0618",
+    "name": "Apache Mesos resource manager retired project",
+    "provider": "Apache Software Foundation",
+    "category_ids": [
+      "SW-02-05"
+    ],
+    "source_url": "https://mesos.apache.org/",
+    "capability_sources": {
+      "SW-02-05": "https://mesos.apache.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0619",
+    "name": "National Water Information System data",
+    "provider": "USGS",
+    "category_ids": [
+      "SW-03-02"
+    ],
+    "source_url": "https://waterdata.usgs.gov/",
+    "capability_sources": {
+      "SW-03-02": "https://waterdata.usgs.gov/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0620",
+    "name": "dbt Core data tests",
+    "provider": "dbt Labs",
+    "category_ids": [
+      "SW-04-05"
+    ],
+    "source_url": "https://docs.getdbt.com/docs/build/data-tests",
+    "capability_sources": {
+      "SW-04-05": "https://docs.getdbt.com/docs/build/data-tests"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0621",
+    "name": "CVAT datumaro dataset framework",
+    "provider": "OpenCV CVAT",
+    "category_ids": [
+      "SW-05-02"
+    ],
+    "source_url": "https://github.com/open-edge-platform/datumaro",
+    "capability_sources": {
+      "SW-05-02": "https://github.com/open-edge-platform/datumaro"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0622",
+    "name": "Guild AI experiment tracking",
+    "provider": "Guild AI",
+    "category_ids": [
+      "SW-06-03"
+    ],
+    "source_url": "https://github.com/guildai/guildai",
+    "capability_sources": {
+      "SW-06-03": "https://github.com/guildai/guildai"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0623",
+    "name": "IBM Granite 3.2 2B Instruct weights",
+    "provider": "IBM",
+    "category_ids": [
+      "SW-07-03"
+    ],
+    "source_url": "https://huggingface.co/ibm-granite/granite-3.2-2b-instruct",
+    "capability_sources": {
+      "SW-07-03": "https://huggingface.co/ibm-granite/granite-3.2-2b-instruct"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0624",
+    "name": "FLAML lightweight AutoML",
+    "provider": "Microsoft",
+    "category_ids": [
+      "SW-08-05"
+    ],
+    "source_url": "https://github.com/microsoft/FLAML",
+    "capability_sources": {
+      "SW-08-05": "https://github.com/microsoft/FLAML"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0625",
+    "name": "GPTQModel quantization library",
+    "provider": "ModelCloud",
+    "category_ids": [
+      "SW-09-02"
+    ],
+    "source_url": "https://github.com/ModelCloud/GPTQModel",
+    "capability_sources": {
+      "SW-09-02": "https://github.com/ModelCloud/GPTQModel"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0626",
+    "name": "Marimo reactive Python application notebooks",
+    "provider": "Marimo",
+    "category_ids": [
+      "SW-10-03"
+    ],
+    "source_url": "https://github.com/marimo-team/marimo",
+    "capability_sources": {
+      "SW-10-03": "https://github.com/marimo-team/marimo"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0627",
+    "name": "Apache AGE knowledge graph extension",
+    "provider": "Apache Software Foundation",
+    "category_ids": [
+      "SW-11-05"
+    ],
+    "source_url": "https://age.apache.org/",
+    "capability_sources": {
+      "SW-11-05": "https://age.apache.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0628",
+    "name": "Elastic APM tracing",
+    "provider": "Elastic",
+    "category_ids": [
+      "SW-12-02"
+    ],
+    "source_url": "https://www.elastic.co/observability/application-performance-monitoring",
+    "capability_sources": {
+      "SW-12-02": "https://www.elastic.co/observability/application-performance-monitoring"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0629",
+    "name": "Runtime Verification smart contract formal verification",
+    "provider": "Runtime Verification",
+    "category_ids": [
+      "SW-13-03"
+    ],
+    "source_url": "https://runtimeverification.com/",
+    "capability_sources": {
+      "SW-13-03": "https://runtimeverification.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0630",
+    "name": "OpenTimestamps scalable time proofs",
+    "provider": "OpenTimestamps",
+    "category_ids": [
+      "SW-14-05"
+    ],
+    "source_url": "https://opentimestamps.org/",
+    "capability_sources": {
+      "SW-14-05": "https://opentimestamps.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0631",
+    "name": "AI Verify governance toolkit",
+    "provider": "AI Verify Foundation",
+    "category_ids": [
+      "SW-15-02"
+    ],
+    "source_url": "https://github.com/aiverify-foundation/aiverify",
+    "capability_sources": {
+      "SW-15-02": "https://github.com/aiverify-foundation/aiverify"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0632",
+    "name": "Obsidian knowledge base and linked notes",
+    "provider": "Obsidian",
+    "category_ids": [
+      "SW-16-04"
+    ],
+    "source_url": "https://obsidian.md/",
+    "capability_sources": {
+      "SW-16-04": "https://obsidian.md/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0633",
+    "name": "Mintlify developer documentation platform",
+    "provider": "Mintlify",
+    "category_ids": [
+      "SW-17-04"
+    ],
+    "source_url": "https://www.mintlify.com/",
+    "capability_sources": {
+      "SW-17-04": "https://www.mintlify.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0634",
+    "name": "Intercom Fin customer service agent",
+    "provider": "Intercom",
+    "category_ids": [
+      "SW-18-05"
+    ],
+    "source_url": "https://fin.ai/",
+    "capability_sources": {
+      "SW-18-05": "https://fin.ai/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0635",
+    "name": "Aegisub subtitle editing",
+    "provider": "Aegisub Project",
+    "category_ids": [
+      "SW-19-05"
+    ],
+    "source_url": "https://github.com/Aegisub/Aegisub",
+    "capability_sources": {
+      "SW-19-05": "https://github.com/Aegisub/Aegisub"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0636",
+    "name": "Khan Academy Khanmigo tutoring assistant",
+    "provider": "Khan Academy",
+    "category_ids": [
+      "SW-20-01"
+    ],
+    "source_url": "https://www.khanmigo.ai/",
+    "capability_sources": {
+      "SW-20-01": "https://www.khanmigo.ai/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0637",
+    "name": "MONAI Label medical image annotation",
+    "provider": "Project MONAI",
+    "category_ids": [
+      "SW-21-02"
+    ],
+    "source_url": "https://github.com/Project-MONAI/MONAILabel",
+    "capability_sources": {
+      "SW-21-02": "https://github.com/Project-MONAI/MONAILabel"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0638",
+    "name": "Harvey Vault legal search and analysis",
+    "provider": "Harvey",
+    "category_ids": [
+      "SW-22-05"
+    ],
+    "source_url": "https://www.harvey.ai/products/vault",
+    "capability_sources": {
+      "SW-22-05": "https://www.harvey.ai/products/vault"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0639",
+    "name": "Cognex VisionPro deep learning inspection",
+    "provider": "Cognex",
+    "category_ids": [
+      "SW-23-02"
+    ],
+    "source_url": "https://support.cognex.com/en/products/visionpro-deep-learning",
+    "capability_sources": {
+      "SW-23-02": "https://support.cognex.com/en/products/visionpro-deep-learning"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0640",
+    "name": "MuJoCo physics simulation",
+    "provider": "Google DeepMind",
+    "category_ids": [
+      "SW-24-04"
+    ],
+    "source_url": "https://mujoco.org/",
+    "capability_sources": {
+      "SW-24-04": "https://mujoco.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0641",
+    "name": "Google NeuralGCM atmospheric modeling",
+    "provider": "Google Research",
+    "category_ids": [
+      "SW-25-03"
+    ],
+    "source_url": "https://github.com/neuralgcm/neuralgcm",
+    "capability_sources": {
+      "SW-25-03": "https://github.com/neuralgcm/neuralgcm"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0642",
+    "name": "Open Science Framework research repository",
+    "provider": "Center for Open Science",
+    "category_ids": [
+      "SW-26-06"
+    ],
+    "source_url": "https://osf.io/",
+    "capability_sources": {
+      "SW-26-06": "https://osf.io/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0643",
+    "name": "EM-DAT international disaster database",
+    "provider": "Université catholique de Louvain",
+    "category_ids": [
+      "SW-27-06"
+    ],
+    "source_url": "https://www.emdat.be/",
+    "capability_sources": {
+      "SW-27-06": "https://www.emdat.be/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0644",
+    "name": "Live Transcribe and Sound Notifications",
+    "provider": "Google",
+    "category_ids": [
+      "SW-28-01"
+    ],
+    "source_url": "https://www.android.com/accessibility/live-transcribe/",
+    "capability_sources": {
+      "SW-28-01": "https://www.android.com/accessibility/live-transcribe/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0645",
+    "name": "LF Edge open collaboration",
+    "provider": "Linux Foundation",
+    "category_ids": [
+      "SW-29-06"
+    ],
+    "source_url": "https://lfedge.org/",
+    "capability_sources": {
+      "SW-29-06": "https://lfedge.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0646",
+    "name": "Fitbit Charge 6 fitness tracker",
+    "provider": "Google",
+    "category_ids": [
+      "SW-30-02"
+    ],
+    "source_url": "https://store.google.com/us/product/fitbit_charge_6",
+    "capability_sources": {
+      "SW-30-02": "https://store.google.com/us/product/fitbit_charge_6"
+    },
+    "observed_on": "2026-12-13"
+  }
+]
