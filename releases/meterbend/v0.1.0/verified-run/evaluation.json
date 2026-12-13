@@ -1,0 +1,125 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "baseline_threshold": 0.85,
+  "data_revision": "ea702d75cc2258d9d7dd35ca8e5e2539d71f3140",
+  "model_threshold": 0.85,
+  "qualification_note": "Initial global cutoff failed on these traces. Revision used causal ranks and alert spacing, with numeric settings selected on validation traces only. Revised results are retrospective and not a pristine first-use test.",
+  "schema": "stackweft.meterbend.evaluation.v1",
+  "selected_C": 0.03,
+  "source_sha256": {
+    "LICENSE.txt": "0a0b4d0b10cb1f7ed9ab2993ef93defc03447e6eba9daca1315dd32dae4877e3",
+    "data/realAWSCloudwatch/ec2_cpu_utilization_24ae8d.csv": "ab446fbd8b9f37507eb2fdb06315826d8daeef02e241133ce06e0ee571ba53d9",
+    "data/realAWSCloudwatch/ec2_cpu_utilization_53ea38.csv": "8942e498de7b40f1b4a6d802755592c09b8fb73ce8f658763a09cb9ea1ea94ac",
+    "data/realAWSCloudwatch/ec2_cpu_utilization_5f5533.csv": "01613e6f632d067f11a5dfd40a188b0789752b388d9bc77a398bd06333878a76",
+    "data/realAWSCloudwatch/ec2_cpu_utilization_77c1ca.csv": "90ceabd570b449241ee24ff8a116a793979b7671ce4490707311bfea0e0aae1f",
+    "data/realAWSCloudwatch/ec2_cpu_utilization_825cc2.csv": "d768419037c9db269343822957314f57ee21a7d9a4d41df2add0d1ba45ba84de",
+    "data/realAWSCloudwatch/ec2_cpu_utilization_ac20cd.csv": "749a15c2e1a4543c21fee9cbf3338cd8a7ed5f5f8a1308b9b099b06c2c66e66b",
+    "data/realAWSCloudwatch/ec2_cpu_utilization_c6585a.csv": "d936cea74682ed43ac96b778352d7de294c0b0c168f4a7e6817162346cdb28c1",
+    "data/realAWSCloudwatch/ec2_cpu_utilization_fe7f93.csv": "f3433f8171f4dcea86c0c7af9996d0f166f812fa0f4567f1d5cd85d2d2cd69b4",
+    "labels/combined_windows.json": "1e1fbc4601321aad8d0f8b3784c8134299379f68f6c1f7777565f8ffd57ab6b1"
+  },
+  "splits": {
+    "test": {
+      "files": [
+        "ec2_cpu_utilization_c6585a.csv",
+        "ec2_cpu_utilization_fe7f93.csv"
+      ],
+      "rows": 7992,
+      "sha256": "d2c75e3cdc85177d65bf9827f640049e1615bd25a01c92e7a4d7952952462a6f"
+    },
+    "train": {
+      "files": [
+        "ec2_cpu_utilization_24ae8d.csv",
+        "ec2_cpu_utilization_53ea38.csv",
+        "ec2_cpu_utilization_5f5533.csv",
+        "ec2_cpu_utilization_77c1ca.csv"
+      ],
+      "rows": 16080
+    },
+    "validation": {
+      "files": [
+        "ec2_cpu_utilization_825cc2.csv",
+        "ec2_cpu_utilization_ac20cd.csv"
+      ],
+      "rows": 8028
+    }
+  },
+  "test": {
+    "baseline": {
+      "f1": 0.06692913,
+      "fn": 371,
+      "fp": 577,
+      "precision": 0.05564648,
+      "recall": 0.08395062,
+      "rows": 7992,
+      "tn": 7010,
+      "tp": 34
+    },
+    "model": {
+      "f1": 0.06294416,
+      "fn": 374,
+      "fp": 549,
+      "precision": 0.05344828,
+      "recall": 0.07654321,
+      "rows": 7992,
+      "tn": 7038,
+      "tp": 31
+    },
+    "per_trace": [
+      {
+        "baseline": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 321,
+          "precision": 0.0,
+          "recall": 0.0,
+          "rows": 3996,
+          "tn": 3675,
+          "tp": 0
+        },
+        "baseline_windows_flagged": 0,
+        "label_windows": 0,
+        "model": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 295,
+          "precision": 0.0,
+          "recall": 0.0,
+          "rows": 3996,
+          "tn": 3701,
+          "tp": 0
+        },
+        "model_windows_flagged": 0,
+        "source": "data/realAWSCloudwatch/ec2_cpu_utilization_c6585a.csv"
+      },
+      {
+        "baseline": {
+          "f1": 0.09784173,
+          "fn": 371,
+          "fp": 256,
+          "precision": 0.11724138,
+          "recall": 0.08395062,
+          "rows": 3996,
+          "tn": 3335,
+          "tp": 34
+        },
+        "baseline_windows_flagged": 3,
+        "label_windows": 3,
+        "model": {
+          "f1": 0.08985507,
+          "fn": 374,
+          "fp": 254,
+          "precision": 0.10877193,
+          "recall": 0.07654321,
+          "rows": 3996,
+          "tn": 3337,
+          "tp": 31
+        },
+        "model_windows_flagged": 3,
+        "source": "data/realAWSCloudwatch/ec2_cpu_utilization_fe7f93.csv"
+      }
+    ]
+  },
+  "validation_baseline_f1": 0.08411893,
+  "validation_model_f1": 0.07227139
+}

@@ -1,0 +1,1 @@
+Two independent revised model trainings reproduced all five records. Nine package checks cover the actual JSON and CSV CLIs, replay, alternate baseline, numeric and timestamp validation, gap reset and causal review spacing. See MODEL-CARD.md for exact retrospective comparison and weak point-level performance.

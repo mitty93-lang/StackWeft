@@ -1,0 +1,5 @@
+{
+  "records": 80,
+  "sha256": "9b0950d9848b7ca30c64036ac9d050d98a109d3a0b5df7b0e76e9df0b9c63047",
+  "source": "data/realAWSCloudwatch/ec2_cpu_utilization_fe7f93.csv"
+}
