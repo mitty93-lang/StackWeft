@@ -1,0 +1,187 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "note": "Held-out speaker is absent from training and tuning; no augmentation or synthetic audio.",
+  "schema": "stackweft.digitcaption.evaluation.v1",
+  "selected_C": 0.03,
+  "source_archive_sha256": "beaca4fb849cad13103b2cffba913b3d7fdb5f15222da4ddd07187b3c38a757a",
+  "source_audio_files": 3000,
+  "source_revision": "26eb9aaf76e81b692f806f9140c2d2777410d7a1",
+  "split": {
+    "test": {
+      "rows": 500,
+      "sha256": "a9a096dd461e2803a3903c90aabcbe646446db279f109f5540e078fa141cbb46",
+      "speakers": [
+        "yweweler"
+      ]
+    },
+    "train": {
+      "rows": 2000,
+      "speakers": [
+        "george",
+        "jackson",
+        "lucas",
+        "nicolas"
+      ]
+    },
+    "validation": {
+      "rows": 500,
+      "speakers": [
+        "theo"
+      ]
+    }
+  },
+  "test": {
+    "centroid_correct": 404,
+    "confusion": [
+      [
+        50,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        49,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        49,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        46,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        50,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        49,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        41,
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        50,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        49,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        41
+      ]
+    ],
+    "correct": 474,
+    "majority_correct": 50,
+    "total": 500
+  },
+  "validation_accuracy_counts": [
+    [
+      0.03,
+      429
+    ],
+    [
+      0.1,
+      427
+    ],
+    [
+      0.3,
+      427
+    ],
+    [
+      1,
+      427
+    ],
+    [
+      3,
+      426
+    ],
+    [
+      10,
+      423
+    ]
+  ]
+}

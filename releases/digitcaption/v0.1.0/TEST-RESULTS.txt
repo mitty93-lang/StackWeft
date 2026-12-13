@@ -1,0 +1,1 @@
+Two independent training runs reproduced all outputs bytes exactly. Actual pinned audio CLI predicts identified digit and exports CSV; release tests check replay, format and input failures, speaker-disjoint benchmark/provenance. DigitCaption 474/500, centroid 404/500.
