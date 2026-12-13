@@ -1,0 +1,38 @@
+{
+  "course_presentations": 2,
+  "forecasts": 2,
+  "records": [
+    {
+      "as_of_week": 3,
+      "complete_weekly_totals": [
+        31428,
+        30645,
+        38980,
+        22054
+      ],
+      "course": "AAA",
+      "missing_days": [],
+      "modeled_clicks": 23208.265377,
+      "presentation": "2014J",
+      "previous_week": 22054,
+      "prior_two_average": 30517,
+      "target_week": 4
+    },
+    {
+      "as_of_week": 3,
+      "complete_weekly_totals": [
+        76274,
+        58521,
+        59173,
+        44837
+      ],
+      "course": "BBB",
+      "missing_days": [],
+      "modeled_clicks": 42853.175809,
+      "presentation": "2014J",
+      "previous_week": 44837,
+      "prior_two_average": 52005,
+      "target_week": 4
+    }
+  ]
+}

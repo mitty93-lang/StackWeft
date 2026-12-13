@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Cite CoursePulse and the source aggregate provenance if you use this release."
+title: CoursePulse
+type: software
+version: 0.1.0
+date-released: 2026-12-13
+license: MIT
+repository-code: https://github.com/mitty93-lang/StackWeft
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+references:
+  - type: data
+    title: Open University Learning Analytics dataset
+    doi: 10.24432/C5KK69
+    year: 2015
+    authors:
+      - family-names: Kuzilek
+        given-names: Jakub
+      - family-names: Hlosta
+        given-names: Martin
+      - family-names: Zdrahal
+        given-names: Zdenek

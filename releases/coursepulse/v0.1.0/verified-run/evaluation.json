@@ -1,0 +1,124 @@
+{
+  "candidates": [
+    {
+      "alpha": 1,
+      "kind": "levels",
+      "mae": 10596.32361,
+      "mean_error": -1358.0913127,
+      "rmse": 18390.2875419,
+      "rows": 168
+    },
+    {
+      "alpha": 8,
+      "kind": "levels",
+      "mae": 10415.6318684,
+      "mean_error": -1609.4538836,
+      "rmse": 17911.2998478,
+      "rows": 168
+    },
+    {
+      "alpha": 24,
+      "kind": "levels",
+      "mae": 10364.4168214,
+      "mean_error": -1889.7352567,
+      "rmse": 17605.9030495,
+      "rows": 168
+    },
+    {
+      "alpha": 1,
+      "kind": "phase",
+      "mae": 10610.6640847,
+      "mean_error": -1315.1204239,
+      "rmse": 18314.4940325,
+      "rows": 168
+    },
+    {
+      "alpha": 8,
+      "kind": "phase",
+      "mae": 10445.4405512,
+      "mean_error": -1566.2767155,
+      "rmse": 17846.8964942,
+      "rows": 168
+    },
+    {
+      "alpha": 24,
+      "kind": "phase",
+      "mae": 10400.9190392,
+      "mean_error": -1831.3578556,
+      "rmse": 17545.8335093,
+      "rows": 168
+    }
+  ],
+  "fit_rows": 420,
+  "holdout": {
+    "model": {
+      "mae": 13808.2420402,
+      "mean_error": -4688.8581326,
+      "rmse": 24068.1762013,
+      "rows": 196
+    },
+    "previous_week": {
+      "mae": 15195.9897959,
+      "mean_error": 1534.4489796,
+      "rmse": 27203.2411437,
+      "rows": 196
+    },
+    "prior_two_average": {
+      "mae": 16401.7142857,
+      "mean_error": 2516.5663265,
+      "rmse": 26888.8456235,
+      "rows": 196
+    }
+  },
+  "selected": {
+    "alpha": 24,
+    "kind": "levels",
+    "mae": 10364.4168214,
+    "mean_error": -1889.7352567,
+    "rmse": 17605.9030495,
+    "rows": 168
+  },
+  "source_course_presentations": 22,
+  "splits": {
+    "development": {
+      "rows": 168,
+      "runs": [
+        "BBB/2014B",
+        "CCC/2014B",
+        "DDD/2014B",
+        "EEE/2014B",
+        "FFF/2014B",
+        "GGG/2014B"
+      ],
+      "targets_sha256": "09723339353aaa6b3a8df83a855d262ddea6170a8ffde164b176243cda5ee3c2"
+    },
+    "holdout": {
+      "rows": 196,
+      "runs": [
+        "AAA/2014J",
+        "BBB/2014J",
+        "CCC/2014J",
+        "DDD/2014J",
+        "EEE/2014J",
+        "FFF/2014J",
+        "GGG/2014J"
+      ],
+      "targets_sha256": "6fd6e84e85b08212618722aac682c4d97ab3c50e600931be1a9fbb5890da5c82"
+    },
+    "train": {
+      "rows": 252,
+      "runs": [
+        "AAA/2013J",
+        "BBB/2013B",
+        "BBB/2013J",
+        "DDD/2013B",
+        "DDD/2013J",
+        "EEE/2013J",
+        "FFF/2013B",
+        "FFF/2013J",
+        "GGG/2013J"
+      ],
+      "targets_sha256": "79062311076115343879b0fc52a4ce22ba269881003317a50819ca815472131a"
+    }
+  }
+}
