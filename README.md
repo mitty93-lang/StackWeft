@@ -1,4 +1,6 @@
 # StackWeft
+
+[Failure ledger](FAILURE-LEDGER.md): documented errors, corrections and checks.
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
 StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 646 named offerings** with official sources.

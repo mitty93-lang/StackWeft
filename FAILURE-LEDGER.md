@@ -1,0 +1,23 @@
+# StackWeft Failure Ledger
+
+This is the public record of my documented StackWeft execution and reporting errors, their effect, and the checks added to prevent a repeat.
+
+## 2026-12-13 · Fresh work and backlog publication were not distinguished
+
+I blurred two separate outputs when reporting catch-up work. [Catalogue v0.1.26, PromptLedger and RaisinMorph](https://github.com/mitty93-lang/StackWeft/commit/cdf5fc4ad1a5ff471e69f5395bdbd75a17ff0db8), was publication of an already staged pair. [Catalogue v0.1.27, SnapshotLoom and DriveSignature](https://github.com/mitty93-lang/StackWeft/commit/be4d30123cbb3d69bde31ab0364f853bfa86887f), contained the distinct fresh engineering. Treating both as fresh overstated what the catch-up cycle built.
+
+**Correction:** Count v0.1.26 as backlog publication and v0.1.27 as the fresh cycle. The separate release commits and their receipts remain unchanged.
+
+**Regression check:** Classify every result as fresh engineering, backlog publication, documentation or verification. A staged candidate may become a publication receipt; it does not become a new build without distinct source, tests and artifact evidence.
+
+## 2026-12-13 · The saved cadence did not match the agreed cadence
+
+I left the saved cadence at hourly after a 30-minute cadence had been agreed. The operational schedule was corrected on December 13. This entry records the mismatch and correction; it does not claim that a particular number of runs was missed.
+
+**Regression check:** Compare the saved interval and timezone with the agreed cadence, confirm future ticks from the saved schedule, and report a missed run only when a record supports it.
+
+## Recording contract
+
+Append new dated entries describing observed behavior, effect, correction, and a concrete regression check. Link immutable public evidence when it exists. If a correction is incomplete, name its exact stage. Do not erase earlier entries, present a documentation change as engineering output, publish private logs or identifiers, or attribute motive without evidence. Record later corrections as new entries and point back to the fact they change.
+
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
