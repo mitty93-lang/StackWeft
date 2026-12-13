@@ -1843,6 +1843,44 @@
         "SW-20-02",
         "SW-07-02"
       ]
+    },
+    {
+      "id": "relieftwin-v0.1.0",
+      "name": "ReliefTwin",
+      "version": "0.1.0",
+      "status": "Complete aggregate elevation surface for offline historic simulation profiles",
+      "architecture": "Inverse-distance spatial interpolation over 7,880 trained cell means with fixed minimum observation count and local support limit",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "3352698e9ece163ee42f75ddd11d8c7d56642364",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/3352698e9ece163ee42f75ddd11d8c7d56642364/releases/relieftwin/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "aef75431d3ec146355a81df7b4bfe2ff795d6e0d073592da316a78582d04df0d",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/3352698e9ece163ee42f75ddd11d8c7d56642364/releases/relieftwin/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/3352698e9ece163ee42f75ddd11d8c7d56642364/releases/relieftwin/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/3352698e9ece163ee42f75ddd11d8c7d56642364/releases/relieftwin/StackWeft-relieftwin-v0.1.0.zip",
+      "archive_sha256": "370d9d5a031d68a619e8f0a88ed29dd5b96a0e978605ffc29408c24065b62214",
+      "held_out_records": 7450,
+      "held_out_sampled": 7990,
+      "held_out_split_sha256": "7a71beac32d57e7ce185c4ed0520da80204da2798084b66a0e669b695dd7d393",
+      "held_out_mae": 6.5997619,
+      "nearest_mae": 7.0523606,
+      "global_mae": 14.3780025,
+      "training_records": 347231,
+      "holdout_scope": "Every eleventh public source row inside 143 spatially held-out 0.05-degree tiles; 7,450 of 7,990 sampled rows meet minimum support",
+      "complete_weights": true,
+      "source_license": "MIT",
+      "weights_license": "MIT with CC BY 4.0 upstream data attribution and OSM notice",
+      "data_license": "CC BY 4.0 (UCI) with preserved OpenStreetMap origin attribution",
+      "data": "UCI 3D Road Network North Jutland Denmark, extracted archived airborne lidar elevations",
+      "data_source": "https://archive.ics.uci.edu/static/public/246/3d+road+network+north+jutland+denmark.zip",
+      "runtime": "Python 3.10+ standard library",
+      "run": "python relieftwin.py profile verified-run/example.json",
+      "inputs": "Ordered longitude/latitude pairs in degrees in the supported historical region",
+      "output": "Estimated sampled elevation, cell count, exploratory grade and abstention indicators",
+      "use": "Offline historical surface simulation and comparison, not routing, surveying or engineered grade assurance",
+      "catalogue_ids": [
+        "SW-24-04",
+        "SW-07-02"
+      ]
     }
   ]
 }

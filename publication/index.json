@@ -784,6 +784,15 @@
       "sha256": "90bf1ae2dba3c8e9bb191bed5c68a686fc449d279a2d256fea560e20b4f5a95c",
       "tests": 10,
       "commit": "03a9d3ea4e366159456cf5b371ae618c213e3db9"
+    },
+    {
+      "id": "relieftwin",
+      "version": "0.1.0",
+      "source": "releases/relieftwin/v0.1.0",
+      "zip": "releases/relieftwin/StackWeft-relieftwin-v0.1.0.zip",
+      "sha256": "370d9d5a031d68a619e8f0a88ed29dd5b96a0e978605ffc29408c24065b62214",
+      "tests": 10,
+      "commit": "3352698e9ece163ee42f75ddd11d8c7d56642364"
     }
   ]
 }

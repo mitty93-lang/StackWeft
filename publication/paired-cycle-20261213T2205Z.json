@@ -1,0 +1,40 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T22:05:00Z",
+  "base_commit": "7618acfdcbb90fd4d0bcf7409ce75719f731c340",
+  "artifact_commit": "3352698e9ece163ee42f75ddd11d8c7d56642364",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-24-04": "ReliefTwin real-data fitted offline historical elevation surface and ordered profile inspection for simulation"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "Original full spatial interpolation model and sampled spatial-tile holdout"
+  },
+  "release": {
+    "id": "relieftwin",
+    "version": "0.1.0",
+    "source": "releases/relieftwin/v0.1.0",
+    "zip": "releases/relieftwin/StackWeft-relieftwin-v0.1.0.zip",
+    "sha256": "370d9d5a031d68a619e8f0a88ed29dd5b96a0e978605ffc29408c24065b62214",
+    "tests": 10,
+    "commit": "3352698e9ece163ee42f75ddd11d8c7d56642364"
+  },
+  "archive_bytes": 409978,
+  "weights_sha256": "aef75431d3ec146355a81df7b4bfe2ff795d6e0d073592da316a78582d04df0d",
+  "data_source": "https://archive.ics.uci.edu/static/public/246/3d+road+network+north+jutland+denmark.zip",
+  "data_sha256": "f68d145d85ea5df3e26bb0c218fe6789ab634786b7a67e16c0fc1a3efe5ac2a6",
+  "data_license": "CC BY 4.0 UCI release; OpenStreetMap origin attributed",
+  "holdout": {
+    "split_sha256": "7a71beac32d57e7ce185c4ed0520da80204da2798084b66a0e669b695dd7d393",
+    "sampled": 7990,
+    "supported": 7450,
+    "model_mae": 6.5997619,
+    "nearest_mae": 7.0523606,
+    "global_mae": 14.3780025
+  },
+  "coverage_scope": "Retrospective regional elevation profile simulation on supplied check points; no road routing, surveyed grade or spatial transfer evidence"
+}

@@ -78,6 +78,17 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("relieftwin-"):
+        module = import_local("stackweft_relieftwin", release / "relieftwin.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        req = json.loads((run / "example.json").read_text(encoding="utf-8"))
+        require(module.profile(req, model) == json.loads((run / "profile.json").read_text(encoding="utf-8")), "ReliefTwin profile replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        q = ev["holdout"]
+        require(ev["holdout_sha256"] == entry["held_out_split_sha256"] and q["model"]["rows"] == entry["held_out_records"] and ev["holdout_sampled"] == entry["held_out_sampled"], "ReliefTwin holdout changed")
+        require((q["model"]["mae_m"], q["nearest_cell"]["mae_m"], q["global_mean"]["mae_m"]) == (entry["held_out_mae"], entry["nearest_mae"], entry["global_mae"]), "ReliefTwin reported results changed")
+        return
     if case.startswith("coursepulse-"):
         module = import_local("stackweft_coursepulse", release / "coursepulse.py")
         run = weights.parent
