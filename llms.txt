@@ -2,7 +2,7 @@
 
 StackWeft is an AI industry catalogue and open-weight model project by Synthicsoft Labs LLC.
 
-- [Latest catalogue](releases/catalogue/v0.1.9/catalogue-v0.1.9.json)
+- [Latest catalogue](releases/catalogue/v0.1.10/catalogue-v0.1.10.json)
 - [Developer platform and integration source records](releases/catalogue/v0.1.9/developer-sources.json)
 - [Model registry](models/index.json)
 - [Release index](publication/index.json)
@@ -45,3 +45,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Review Sentiment Transfer model card](models/review-sentiment-transfer-v0.1.0/MODEL-CARD.md)
 
 - [Pulsar Candidate Ranker v0.1.0 model card](models/pulsar-candidate-ranker-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/1c1ae8506ecd76cb720045cb56fa144a70f253c0/releases/pulsar-candidate-ranker/v0.1.0/verified-run/weights.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/1c1ae8506ecd76cb720045cb56fa144a70f253c0/releases/pulsar-candidate-ranker/StackWeft-pulsar-candidate-ranker-v0.1.0.zip)
+
+- [Thirty new domain sources](releases/catalogue/v0.1.10/cross-domain-sources.json)
+- [Dry Bean Shape Classifier model card](models/dry-bean-shape-qda-v0.1.0/MODEL-CARD.md) · [Complete weights](https://github.com/mitty93-lang/StackWeft/blob/58080e19be8c812e892a4a02c844995cf349b57e/releases/dry-bean-shape-qda/v0.1.0/verified-run/weights.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/58080e19be8c812e892a4a02c844995cf349b57e/releases/dry-bean-shape-qda/StackWeft-dry-bean-shape-qda-v0.1.0.zip)

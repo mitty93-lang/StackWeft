@@ -79,6 +79,16 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("dry-bean-shape-qda-"):
+        module = import_local("stackweft_validation_drybean", release / "inference.py")
+        report = module.read(weights.parent / "evaluation.json")
+        example = module.read(weights.parent / "example.json")
+        observed = module.classify(module.validate(model), example)
+        require(observed == module.read(weights.parent / "example-result.json")["class"], "Dry Bean example mismatch")
+        require(report["splits"]["test"]["sha256"] == entry["held_out_split_sha256"] and
+                report["test"]["float32"]["correct"] == entry["held_out_correct"] and
+                report["test"]["prototype"]["correct"] == entry["baseline_correct"], "Dry Bean model card disagrees")
+        return
     if case.startswith("pulsar-candidate-ranker-"):
         module = import_local("stackweft_validation_pulsar", release / "inference.py")
         report = json.loads((weights.parent / "evaluation.json").read_bytes())

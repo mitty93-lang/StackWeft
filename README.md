@@ -1,11 +1,11 @@
 # StackWeft
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 76 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 106 named offerings** with official sources.
 
 ## Start here
 
-- [Current industry catalogue](releases/catalogue/v0.1.9/README.md) · [JSON](releases/catalogue/v0.1.9/catalogue-v0.1.9.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.9.zip)
+- [Current industry catalogue](releases/catalogue/v0.1.10/README.md) · [JSON](releases/catalogue/v0.1.10/catalogue-v0.1.10.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.10.zip)
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
@@ -19,6 +19,8 @@ python tools/verify_repository.py --deep
 The deep check verifies each ZIP, reruns all release tests, loads the published weights, and reproduces the held-out scores. See [contributor instructions](CONTRIBUTING.md) for release verification and attribution.
 
 ## Evaluation and assurance
+
+[Catalogue v0.1.10](releases/catalogue/v0.1.10/README.md) adds 30 named offerings, one from each domain, and a domain coverage command. [Source records](releases/catalogue/v0.1.10/cross-domain-sources.json)
 
 [Catalogue v0.1.9](releases/catalogue/v0.1.9/README.md) adds seven developer platform offerings and a snapshot comparison. Of 181 categories, 69 have named offerings and 112 have none recorded. [First-party sources](releases/catalogue/v0.1.9/developer-sources.json)
 
@@ -139,5 +141,11 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 Historical HTRU2 benchmark: 302/362 pulsars found with 47 false positives. The single-feature baseline found 291 with 26 false positives and retained higher F1.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/pulsar-candidate-ranker-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/1c1ae8506ecd76cb720045cb56fa144a70f253c0/releases/pulsar-candidate-ranker/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/1c1ae8506ecd76cb720045cb56fa144a70f253c0/releases/pulsar-candidate-ranker/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/1c1ae8506ecd76cb720045cb56fa144a70f253c0/releases/pulsar-candidate-ranker/StackWeft-pulsar-candidate-ranker-v0.1.0.zip)
+
+### Dry Bean Shape Classifier v0.1.0
+
+**2,489/2,703 held-out records correct** versus 2,406 for the prototype baseline.
+
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/dry-bean-shape-qda-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/58080e19be8c812e892a4a02c844995cf349b57e/releases/dry-bean-shape-qda/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/58080e19be8c812e892a4a02c844995cf349b57e/releases/dry-bean-shape-qda/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/58080e19be8c812e892a4a02c844995cf349b57e/releases/dry-bean-shape-qda/StackWeft-dry-bean-shape-qda-v0.1.0.zip)
 
 <!-- stackweft-model-library:end -->

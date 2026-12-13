@@ -199,6 +199,24 @@
       "sha256": "4a7930a7a1723f7104ce5d6fdf5a13953b6169b38581faab09262d4e2c6d8403",
       "tests": 7,
       "commit": "1c1ae8506ecd76cb720045cb56fa144a70f253c0"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.10",
+      "source": "releases/catalogue/v0.1.10",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.10.zip",
+      "sha256": "6d8351776a8a934035ccb131dcf7b828542a357dce5ee7b0f1bd0523cb58440d",
+      "tests": 51,
+      "commit": "58080e19be8c812e892a4a02c844995cf349b57e"
+    },
+    {
+      "id": "dry-bean-shape-qda",
+      "version": "0.1.0",
+      "source": "releases/dry-bean-shape-qda/v0.1.0",
+      "zip": "releases/dry-bean-shape-qda/StackWeft-dry-bean-shape-qda-v0.1.0.zip",
+      "sha256": "bb901c0efe04c19e88f8e9e4d54fda1765687978171a29a3dfc30c06d97bdae9",
+      "tests": 6,
+      "commit": "58080e19be8c812e892a4a02c844995cf349b57e"
     }
   ]
 }
