@@ -78,6 +78,18 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("gridhour-"):
+        module = import_local("stackweft_gridhour", release / "gridhour.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        rows = module.parse((run / "example.csv").read_text(encoding="utf-8"))
+        require(module.forecast(rows, model) == json.loads((run / "forecast.json").read_text(encoding="utf-8")), "GridHour forecast replay changed")
+        require(module.audit(rows) == json.loads((run / "audit.json").read_text(encoding="utf-8")), "GridHour audit replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        q = ev["holdout"]
+        require(ev["splits"]["holdout"]["targets_sha256"] == entry["held_out_split_sha256"] and q["model"]["records"] == entry["held_out_records"], "GridHour holdout changed")
+        require((q["model"]["mae"], q["previous_day"]["mae"], q["persistence"]["mae"]) == (entry["held_out_mae"], entry["previous_day_mae"], entry["persistence_mae"]), "GridHour reported results changed")
+        return
     if case.startswith("airgapcal-"):
         module = import_local("stackweft_airgapcal", release / "airgapcal.py")
         run = weights.parent

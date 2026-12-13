@@ -1576,6 +1576,43 @@
         "SW-25-05",
         "SW-07-02"
       ]
+    },
+    {
+      "id": "gridhour-v0.1.0",
+      "name": "GridHour",
+      "version": "0.1.0",
+      "status": "Complete historic same-network hourly aggregate demand model and archive analyzer",
+      "architecture": "Standardized four-lag ridge regression chosen on independent development dates",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "89c923d5db15775323754c151a2c95720b9d1a6f",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/89c923d5db15775323754c151a2c95720b9d1a6f/releases/gridhour/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "e006b25cca6f8b89bc777789ac82b0f8a653cb293486261ffa2eff87afcb6a75",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/89c923d5db15775323754c151a2c95720b9d1a6f/releases/gridhour/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/89c923d5db15775323754c151a2c95720b9d1a6f/releases/gridhour/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/89c923d5db15775323754c151a2c95720b9d1a6f/releases/gridhour/StackWeft-gridhour-v0.1.0.zip",
+      "archive_sha256": "eaea10d2da557fb6231a7c8001eb3c98d7467dc9e38fd0b2f730cdbca141e78e",
+      "held_out_records": 2184,
+      "held_out_split_sha256": "813b68a8988b7d654cacb0c9dfffe3e4055a3dd7672a174ac770f042c4a4428a",
+      "held_out_mae": 927.439353,
+      "previous_day_mae": 2053.686315,
+      "persistence_mae": 4181.235962,
+      "training_records": 6527,
+      "holdout_scope": "Chronologically isolated October through December 30 2017 measurements; target at next whole hour with only observations available at issue",
+      "complete_weights": true,
+      "weights_license": "MIT with required CC BY 4.0 source attribution",
+      "source_license": "MIT",
+      "data_license": "CC BY 4.0",
+      "data": "UCI Power Consumption of Tetouan City, three archive distribution zones",
+      "data_source": "https://archive.ics.uci.edu/static/public/849/power+consumption+of+tetouan+city.zip",
+      "runtime": "Python 3.10+ standard library",
+      "run": "python gridhour.py forecast verified-run/example.csv",
+      "inputs": "Original Tetouan CSV, with observed three-zone values at issue and 1, 23 and 24 hours earlier",
+      "output": "One-hour-ahead sum forecast plus two baseline outputs, no unit conversion",
+      "use": "Offline historical electric demand benchmark and time-series archive QA, not control or dispatch",
+      "catalogue_ids": [
+        "SW-25-02",
+        "SW-07-02"
+      ]
     }
   ]
 }

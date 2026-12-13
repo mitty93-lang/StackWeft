@@ -1,0 +1,40 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T18:35:00Z",
+  "base_commit": "fbfd9889b90752f3649afcdcd03abaa7c0770695",
+  "artifact_commit": "89c923d5db15775323754c151a2c95720b9d1a6f",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-25-02": "GridHour historical three-zone aggregate load audit and empirically verified one-hour load estimate"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "Complete original train/dev/holdout demand model"
+  },
+  "release": {
+    "id": "gridhour",
+    "version": "0.1.0",
+    "source": "releases/gridhour/v0.1.0",
+    "zip": "releases/gridhour/StackWeft-gridhour-v0.1.0.zip",
+    "sha256": "eaea10d2da557fb6231a7c8001eb3c98d7467dc9e38fd0b2f730cdbca141e78e",
+    "tests": 10,
+    "commit": "89c923d5db15775323754c151a2c95720b9d1a6f"
+  },
+  "archive_bytes": 35792,
+  "weights_sha256": "e006b25cca6f8b89bc777789ac82b0f8a653cb293486261ffa2eff87afcb6a75",
+  "data_source": "https://archive.ics.uci.edu/static/public/849/power+consumption+of+tetouan+city.zip",
+  "data_sha256": "3c4bf684161180937043a9fb65701a83d44b740b0d42f0492b6e7aec57ddbbfe",
+  "data_license": "CC BY 4.0",
+  "holdout": {
+    "split_sha256": "813b68a8988b7d654cacb0c9dfffe3e4055a3dd7672a174ac770f042c4a4428a",
+    "rows": 2184,
+    "model_mae": 927.439353,
+    "previous_day_mae": 2053.686315,
+    "persistence_mae": 4181.235962
+  },
+  "capability_reference": "https://dataviewer.pjm.com/dataviewer/pages/public/load.jsf",
+  "coverage_scope": "Historical existing Tetouan three-zone aggregate and original local dates only, no control/dispatch or unsupported equivalence"
+}

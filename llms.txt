@@ -162,3 +162,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [AirGapCal verified v0.1.1 correction](publication/airgapcal-v0.1.1-correction.json)
 - [AirGapCal v0.1.1 model card](models/airgapcal-v0.1.1/MODEL-CARD.md)
+
+- [GridHour historical demand archive audit](releases/gridhour/v0.1.0/README.md)
+- [GridHour model card](models/gridhour-v0.1.0/MODEL-CARD.md)
+- [GridHour ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/89c923d5db15775323754c151a2c95720b9d1a6f/releases/gridhour/StackWeft-gridhour-v0.1.0.zip)
+- [GridHour receipt](publication/paired-cycle-20261213T1835Z.json)

@@ -721,6 +721,15 @@
       "sha256": "8f18ba89975d8cafe18776e87aebd682fffc30c16522019983759e30d3389bb4",
       "tests": 11,
       "commit": "b3aa1c701507f57d76a42c8315dc53e6d1fa9409"
+    },
+    {
+      "id": "gridhour",
+      "version": "0.1.0",
+      "source": "releases/gridhour/v0.1.0",
+      "zip": "releases/gridhour/StackWeft-gridhour-v0.1.0.zip",
+      "sha256": "eaea10d2da557fb6231a7c8001eb3c98d7467dc9e38fd0b2f730cdbca141e78e",
+      "tests": 10,
+      "commit": "89c923d5db15775323754c151a2c95720b9d1a6f"
     }
   ]
 }
