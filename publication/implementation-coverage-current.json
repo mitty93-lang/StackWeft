@@ -553,6 +553,14 @@
         "receipt": "publication/paired-cycle-20261213T0635Z.json",
         "catalogue_version": "0.1.23"
       }
+    ],
+    "SW-30-02": [
+      {
+        "project": "MotionDeck",
+        "receipt": "publication/paired-cycle-20261213T2305Z.json",
+        "source": "releases/motiondeck/v0.1.0/README.md",
+        "cycle": "2026-12-13T23:05:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -693,7 +701,6 @@
     "SW-29-05",
     "SW-29-06",
     "SW-30-01",
-    "SW-30-02",
     "SW-30-03",
     "SW-30-04",
     "SW-30-05",
@@ -707,13 +714,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 26,
+      "product": 27,
       "resource": 1,
       "service": 2,
       "tool": 10
     },
     "without_increment": {
-      "product": 62,
+      "product": 61,
       "resource": 9,
       "service": 46,
       "tool": 25
@@ -759,7 +766,7 @@
       "Cloud and data center infrastructure": 0,
       "Commercial channels and professional services": 1,
       "Compute and silicon": 0,
-      "Consumer devices and embedded products": 0,
+      "Consumer devices and embedded products": 1,
       "Creative media and entertainment": 2,
       "Data processing and stewardship": 3,
       "Data sourcing and rights": 0,
@@ -791,7 +798,7 @@
       "Cloud and data center infrastructure": 6,
       "Commercial channels and professional services": 5,
       "Compute and silicon": 6,
-      "Consumer devices and embedded products": 6,
+      "Consumer devices and embedded products": 5,
       "Creative media and entertainment": 4,
       "Data processing and stewardship": 3,
       "Data sourcing and rights": 6,
@@ -818,5 +825,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261213T2235Z.json"
+  "last_receipt": "publication/paired-cycle-20261213T2305Z.json"
 }

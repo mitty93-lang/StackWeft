@@ -1921,6 +1921,46 @@
         "SW-28-04",
         "SW-07-02"
       ]
+    },
+    {
+      "id": "motiondeck-v0.1.0",
+      "name": "MotionDeck",
+      "version": "0.1.0",
+      "status": "Complete offline wrist-motion activity model and wearable data review path",
+      "architecture": "Standardized class centroids on physical time-domain and six spectral motion amplitudes; recipe frozen on independent development participants",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "61ade730158d75b6d1be413b0d31f946ddb4f83d",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/61ade730158d75b6d1be413b0d31f946ddb4f83d/releases/motiondeck/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "2bf31c1200f770f0fc4dcc0a697c1ddd1a2ac309a609d6b2a6e07c2ba94bc7c1",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/61ade730158d75b6d1be413b0d31f946ddb4f83d/releases/motiondeck/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/61ade730158d75b6d1be413b0d31f946ddb4f83d/releases/motiondeck/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/61ade730158d75b6d1be413b0d31f946ddb4f83d/releases/motiondeck/StackWeft-motiondeck-v0.1.0.zip",
+      "archive_sha256": "297cac0afc9ac221e2dcc309f972e3515cf80219cd7c475c8cd146d65b83e59e",
+      "held_out_records": 300,
+      "held_out_people": 2,
+      "held_out_split_sha256": "ad13d038228d42209978960dd3874cce901c3e3d8011ade061febc0990671cec",
+      "held_out_correct": 286,
+      "held_out_macro_f1": 0.95318478,
+      "baseline_correct": 246,
+      "baseline_macro_f1": 0.80243489,
+      "majority_correct": 60,
+      "training_records": 1200,
+      "holdout_scope": "Two previously unseen MHEALTH wearers, 300 real nonoverlapping wrist-only windows from five instructed activities; no cross-partition duplicate feature vectors",
+      "complete_weights": true,
+      "source_license": "MIT",
+      "weights_license": "MIT with CC BY 4.0 upstream dataset attribution",
+      "data_license": "CC BY 4.0",
+      "data": "UCI MHEALTH recorded right-arm accelerometer and gyro, exclude ECG and other sensors",
+      "data_source": "https://archive.ics.uci.edu/static/public/319/mhealth+dataset.zip",
+      "runtime": "Python 3.10+ standard library",
+      "run": "python motiondeck.py audit verified-run/example.csv",
+      "inputs": "18 summary features derived exclusively from right-arm acceleration and gyro, optional reference label not used as input",
+      "output": "One observed activity pattern, runner-up and low-gap review cue, no persistent ID",
+      "use": "Offline archived wearer-motion QA and prototype research, not a fitness, tracking or medical decision tool",
+      "catalogue_ids": [
+        "SW-30-02",
+        "SW-07-02"
+      ]
     }
   ]
 }

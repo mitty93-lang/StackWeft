@@ -207,3 +207,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [GestureBench model card](models/gesturebench-v0.1.0/MODEL-CARD.md)
 - [GestureBench immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f6cd9250617e9ba412885f87c5de60abf1efe17e/releases/gesturebench/StackWeft-gesturebench-v0.1.0.zip)
 - [GestureBench release receipt](publication/paired-cycle-20261213T2235Z.json)
+
+- [MotionDeck recorded wearables audit](releases/motiondeck/v0.1.0/README.md)
+- [MotionDeck model card](models/motiondeck-v0.1.0/MODEL-CARD.md)
+- [MotionDeck immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/61ade730158d75b6d1be413b0d31f946ddb4f83d/releases/motiondeck/StackWeft-motiondeck-v0.1.0.zip)
+- [MotionDeck release receipt](publication/paired-cycle-20261213T2305Z.json)

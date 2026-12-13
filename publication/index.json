@@ -802,6 +802,15 @@
       "sha256": "2c9bea30fac57b81da2af54796ec757e0b6b43de28a7c3cbcfe6599fb17fbc54",
       "tests": 10,
       "commit": "f6cd9250617e9ba412885f87c5de60abf1efe17e"
+    },
+    {
+      "id": "motiondeck",
+      "version": "0.1.0",
+      "source": "releases/motiondeck/v0.1.0",
+      "zip": "releases/motiondeck/StackWeft-motiondeck-v0.1.0.zip",
+      "sha256": "297cac0afc9ac221e2dcc309f972e3515cf80219cd7c475c8cd146d65b83e59e",
+      "tests": 10,
+      "commit": "61ade730158d75b6d1be413b0d31f946ddb4f83d"
     }
   ]
 }

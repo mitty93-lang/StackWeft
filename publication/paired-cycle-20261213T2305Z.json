@@ -1,0 +1,42 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T23:05:00Z",
+  "base_commit": "d113d8268d8ed31b351c32752a754d4a2fa05617",
+  "artifact_commit": "61ade730158d75b6d1be413b0d31f946ddb4f83d",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-30-02": "MotionDeck right-wrist archived exercise-pattern review and wearable summarization"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "Original full fitted right-arm physical signal model with exact 6/2/2 participant splits"
+  },
+  "release": {
+    "id": "motiondeck",
+    "version": "0.1.0",
+    "source": "releases/motiondeck/v0.1.0",
+    "zip": "releases/motiondeck/StackWeft-motiondeck-v0.1.0.zip",
+    "sha256": "297cac0afc9ac221e2dcc309f972e3515cf80219cd7c475c8cd146d65b83e59e",
+    "tests": 10,
+    "commit": "61ade730158d75b6d1be413b0d31f946ddb4f83d"
+  },
+  "archive_bytes": 35200,
+  "weights_sha256": "2bf31c1200f770f0fc4dcc0a697c1ddd1a2ac309a609d6b2a6e07c2ba94bc7c1",
+  "data_source": "https://archive.ics.uci.edu/static/public/319/mhealth+dataset.zip",
+  "data_sha256": "16ad0ce709f3f00df18f348610d15bce0884b79e2143f57f446493673f02b8e0",
+  "data_license": "CC BY 4.0",
+  "holdout": {
+    "split_sha256": "ad13d038228d42209978960dd3874cce901c3e3d8011ade061febc0990671cec",
+    "rows": 300,
+    "people": 2,
+    "correct": 286,
+    "macro_f1": 0.95318478,
+    "baseline_correct": 246,
+    "baseline_macro_f1": 0.80243489,
+    "majority_correct": 60
+  },
+  "coverage_scope": "Portable research comparison on five historic instructed activity labels; no device connection, body identity, medical data analysis or general fitness performance qualification"
+}
