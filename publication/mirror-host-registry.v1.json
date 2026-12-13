@@ -1,0 +1,126 @@
+{
+  "schema": "stackweft.independent-mirror-registry.v1",
+  "target_independent_hosts": 150,
+  "requirements": {
+    "free": true,
+    "sign_up": false,
+    "publisher_account": false,
+    "api_key": false,
+    "manual_interaction": false,
+    "retention": "no scheduled expiration",
+    "anonymous_public_zip_readback": true,
+    "independent_operator": true
+  },
+  "status": {
+    "verified_independent_copies": 2,
+    "unattended_ready_hosts": 0,
+    "complete": false
+  },
+  "release": {
+    "repository": "mitty93-lang/StackWeft",
+    "version": "0.1.29",
+    "bytes": 139692,
+    "sha256": "ee01fdb33c3c083976c45c48c14df243620b25d9cddd074c68a94bdb0c3f8f08"
+  },
+  "parallel_fanout_target_ids": [],
+  "verified_copy_ids": [
+    "openai-sites",
+    "waifuvault"
+  ],
+  "providers": [
+    {
+      "id": "openai-sites",
+      "operator": "OpenAI",
+      "classification": "verified_copy",
+      "accepts_new_pipeline_jobs": false,
+      "unattended_qualified": false,
+      "reason": "Publishing requires a configured publisher account and site project.",
+      "provider_docs": "https://chatgpt.com/",
+      "download": "https://synthicsoft-release-mirrors.trustworthyhydrangea3.chatgpt.site/releases/stackweft/v0.1.29/Synthicsoft-StackWeft-v0.1.29-Preservation.zip",
+      "receipt": "mirror-v0.1.29.json"
+    },
+    {
+      "id": "waifuvault",
+      "operator": "WaifuVault",
+      "classification": "verified_copy",
+      "accepts_new_pipeline_jobs": false,
+      "unattended_qualified": false,
+      "reason": "This upload required browser approval. The accountless web uploader advertises no expiration; its standard REST service is temporary. No unattended no-expiration method verified.",
+      "provider_docs": "https://upload.waifuvault.moe/",
+      "download": "https://waifuvault.moe/f/810e5755-9996-4c64-a04d-6ed8e5dbc928/Synthicsoft-StackWeft-v0.1.29-Preservation.zip",
+      "receipt": "mirror-v0.1.29-waifuvault.json"
+    },
+    {
+      "id": "catbox",
+      "operator": "Catbox LLC",
+      "classification": "not_eligible",
+      "unattended_qualified": false,
+      "reason": "Anonymous copies expire after inactivity; commercial use needs provider approval.",
+      "provider_docs": "https://catbox.moe/legal.php"
+    },
+    {
+      "id": "zenodo",
+      "operator": "CERN",
+      "classification": "not_eligible",
+      "unattended_qualified": false,
+      "reason": "Deposition requires a publisher account. Anonymously downloadable from the repository after publication.",
+      "provider_docs": "https://help.zenodo.org/docs/deposit/create-new-upload/"
+    },
+    {
+      "id": "internet-archive",
+      "operator": "Internet Archive",
+      "classification": "not_eligible",
+      "unattended_qualified": false,
+      "reason": "Exact file deposition requires a publisher account.",
+      "provider_docs": "https://help.archive.org/help/uploading-a-basic-guide/"
+    },
+    {
+      "id": "osf",
+      "operator": "Center for Open Science",
+      "classification": "not_eligible",
+      "unattended_qualified": false,
+      "reason": "Repository registration requires authentication and is scoped to research.",
+      "provider_docs": "https://help.osf.io/article/768-osf-projects-transition-registration-questions-and-use-cases"
+    },
+    {
+      "id": "harvard-dataverse",
+      "operator": "Harvard University",
+      "classification": "not_eligible",
+      "unattended_qualified": false,
+      "reason": "Deposit requires an authenticated account. ZIP handling also needs exact-byte verification.",
+      "provider_docs": "https://support.dataverse.harvard.edu/getting-started"
+    },
+    {
+      "id": "figshare",
+      "operator": "Figshare",
+      "classification": "not_eligible",
+      "unattended_qualified": false,
+      "reason": "Deposit requires a publisher account or API token.",
+      "provider_docs": "https://docs.figshare.com/v2/"
+    },
+    {
+      "id": "netlify",
+      "operator": "Netlify",
+      "classification": "not_eligible",
+      "unattended_qualified": false,
+      "reason": "Anonymous deploys are temporary and require claiming to become persistent.",
+      "provider_docs": "https://docs.netlify.com/deploy/create-deploys/"
+    },
+    {
+      "id": "software-heritage",
+      "operator": "Software Heritage",
+      "classification": "not_eligible",
+      "unattended_qualified": false,
+      "reason": "Source archive; preservation of the exact release ZIP was not verified.",
+      "provider_docs": "https://www.softwareheritage.org/"
+    },
+    {
+      "id": "ipfs-unpinned",
+      "operator": null,
+      "classification": "not_eligible",
+      "unattended_qualified": false,
+      "reason": "A gateway or content identifier alone is not an independently retained copy. No independent no-account permanent pin route was verified.",
+      "provider_docs": "https://docs.ipfs.tech/concepts/persistence/"
+    }
+  ]
+}
