@@ -12,7 +12,7 @@
     "independent_operator": true
   },
   "status": {
-    "verified_independent_copies": 2,
+    "verified_independent_copies": 3,
     "unattended_ready_hosts": 0,
     "complete": false
   },
@@ -25,7 +25,8 @@
   "parallel_fanout_target_ids": [],
   "verified_copy_ids": [
     "openai-sites",
-    "waifuvault"
+    "waifuvault",
+    "deed-page"
   ],
   "providers": [
     {
@@ -121,6 +122,23 @@
       "unattended_qualified": false,
       "reason": "A gateway or content identifier alone is not an independently retained copy. No independent no-account permanent pin route was verified.",
       "provider_docs": "https://docs.ipfs.tech/concepts/persistence/"
+    },
+    {
+      "id": "deed-page",
+      "operator": "Deed.page",
+      "classification": "verified_copy",
+      "unattended_qualified": false,
+      "reason": "First publication succeeded without a user action; ongoing updates use a dedicated owner credential. Host may not meet strict no-credential requirement.",
+      "provider_docs": "https://deed.page/docs",
+      "download": "https://v1--stackweft-release-archive-291213.deed.page/v0.1.29/Synthicsoft-StackWeft-v0.1.29-Preservation.zip",
+      "receipt": "decentralized/v0.1.29/receipt.json"
     }
-  ]
+  ],
+  "parallel_distribution": {
+    "ipfs_car": "decentralized/v0.1.29/StackWeft-v0.1.29-Preservation.car",
+    "bittorrent_metainfo": "decentralized/v0.1.29/Synthicsoft-StackWeft-v0.1.29-Preservation.zip.torrent",
+    "network_pins_verified": 0,
+    "peer_seeds_verified": 0,
+    "onionshare_live": false
+  }
 }

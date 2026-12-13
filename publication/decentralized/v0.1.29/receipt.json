@@ -1,0 +1,65 @@
+{
+  "schema": "stackweft.public-distribution-receipt.v1",
+  "release": "v0.1.29",
+  "canonical": "https://github.com/mitty93-lang/StackWeft/tree/535428d77d2f3cb06a15d8b59db5f09053ed4eb8",
+  "verified_at": "2026-12-13T12:55:14+00:00",
+  "prior_receipts": [
+    "../../mirror-v0.1.29.json",
+    "../../mirror-v0.1.29-waifuvault.json"
+  ],
+  "deed": {
+    "provider_docs": "https://deed.page/docs",
+    "public_site": "https://stackweft-release-archive-291213.deed.page/",
+    "verified_downloads": [
+      {
+        "url": "https://stackweft-release-archive-291213.deed.page/v0.1.29/Synthicsoft-StackWeft-v0.1.29-Preservation.zip",
+        "sha256": "ee01fdb33c3c083976c45c48c14df243620b25d9cddd074c68a94bdb0c3f8f08",
+        "bytes": 139692
+      },
+      {
+        "url": "https://stackweft-release-archive-291213.deed.page/v0.1.29/StackWeft-v0.1.29-Preservation.car",
+        "sha256": "57507ba4442c3c40c5680a7f68ae89df6e06ce2142ac31dfbaa3f784c8945bf2",
+        "bytes": 139790
+      },
+      {
+        "url": "https://stackweft-release-archive-291213.deed.page/v0.1.29/Synthicsoft-StackWeft-v0.1.29-Preservation.zip.torrent",
+        "sha256": "453fabc4ef428d4214fa8b2aad141c2f5ffb1273d0828c20a4932a051704363b",
+        "bytes": 487
+      },
+      {
+        "url": "https://v1--stackweft-release-archive-291213.deed.page/v0.1.29/Synthicsoft-StackWeft-v0.1.29-Preservation.zip",
+        "sha256": "ee01fdb33c3c083976c45c48c14df243620b25d9cddd074c68a94bdb0c3f8f08",
+        "bytes": 139692
+      },
+      {
+        "url": "https://v1--stackweft-release-archive-291213.deed.page/v0.1.29/StackWeft-v0.1.29-Preservation.car",
+        "sha256": "57507ba4442c3c40c5680a7f68ae89df6e06ce2142ac31dfbaa3f784c8945bf2",
+        "bytes": 139790
+      },
+      {
+        "url": "https://v1--stackweft-release-archive-291213.deed.page/v0.1.29/Synthicsoft-StackWeft-v0.1.29-Preservation.zip.torrent",
+        "sha256": "453fabc4ef428d4214fa8b2aad141c2f5ffb1273d0828c20a4932a051704363b",
+        "bytes": 487
+      }
+    ]
+  },
+  "ipfs": {
+    "cid": "bafkreihoah63gpb4ba4xnrc4jdau34sdmifslwon3uduy2fjjpnqyp4pba",
+    "status": "imported_and_restored_offline",
+    "kubo": "0.43.1",
+    "restored_bytes": 139692,
+    "restored_sha256": "ee01fdb33c3c083976c45c48c14df243620b25d9cddd074c68a94bdb0c3f8f08",
+    "published_as_car": true,
+    "verified_public_pins": 0
+  },
+  "bittorrent": {
+    "v1_infohash": "3f150dc33efde61893bdb5dba5f05e1b94ca985c",
+    "pieces_verified_from_both_https_mirrors": 5,
+    "range_result": "HTTP 200 full file from both web seeds; resumable client transfer not verified",
+    "confirmed_peer_seeds": 0
+  },
+  "onionshare": {
+    "status": "no live route verified"
+  },
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC"
+}
