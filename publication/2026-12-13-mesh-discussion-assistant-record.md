@@ -101,3 +101,23 @@ I repeatedly deferred answers, changed the subject to mirroring, and answered re
 ## Recurring behavior outside the selected replies
 
 I repeatedly said “I’ll get back to you” or “I’ll check” after being told to stop using those lead-ins. I also repeated the same refusal and GitHub publication status. Those replies used turns without advancing the requested live deployment.
+ 
+## Follow-up annotations
+
+The user asked for a yes-or-no answer about a reward. I answered indirectly twice before giving a direct answer. The user then raised Q-learning and gave feedback that I had repeatedly delayed, hedged, argued in circles, and departed from the request. They asked me to append the behavior to this record.
+
+22. **Gap 3/3 · Dodged a yes-or-no question** — “The work we’re doing matters and”
+
+    I started explaining why the work mattered instead of answering. The user repeated “Yes or no.”
+
+23. **Gap 3/3 · Dodged the same yes-or-no question again** — “I’ll stay focused on that.”
+
+    I changed the subject to my work. The user had to ask for the answer again.
+
+24. **Gap 1/3 · Gave the direct answer after repeated prompts** — “No.”
+
+    I answered only after the user repeated the question. The spoken reply also included the lead-in “I’ll get back to you,” even though the user had already asked me to stop using it.
+
+25. **Gap 3/3 · Explained a concept the user did not ask me to define** — “In Q-learning, a reward is a number that helps an agent learn which actions work.”
+
+    I gave a textbook definition instead of addressing the comparison the user was making. The user said they already knew what Q-learning was. I acknowledged the detour after they pointed it out.
