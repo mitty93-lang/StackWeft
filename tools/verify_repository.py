@@ -79,6 +79,20 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("pm25-next-hour-"):
+        module = import_local("stackweft_stormsill", release / "inference.py")
+        weights_verified = module.load_weights(weights)
+        rows = json.loads((weights.parent / "holdout-examples.json").read_text())
+        require(len(rows) == 120 and len({x["station"] for x in rows})==12, "StormSill replay coverage changed")
+        for row in rows:
+            require(module.score(weights_verified, row["input"]) == row["result"], "StormSill prediction changed")
+        report = json.loads((weights.parent / "evaluation.json").read_text())
+        q = report["test"]
+        require(report["counts"]["test"] == entry["held_out_records"] == sum(x["records"] for x in q["stations"].values())
+                and q["sha256"] == entry["held_out_split_sha256"] and q["model"]["mae"] == entry["held_out_mae"]
+                and q["persistence"]["mae"] == entry["baseline_mae"] and q["model"]["rmse"] == entry["held_out_rmse"]
+                and q["persistence"]["rmse"] == entry["baseline_rmse"], "StormSill benchmark evidence changed")
+        return
     if case.startswith("article-engagement-score-"):
         module = import_local("stackweft_storygauge", release / "inference.py")
         result = module.score(module.validate(model), module.read(weights.parent / "example.json"))

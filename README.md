@@ -1,13 +1,13 @@
 # StackWeft
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 436 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 466 named offerings** with official sources.
 
 ## Start here
 
 New releases start with a plain-language **About** section and a **Quick start**. Read those first to see who the release is for, what you can do with it, and what publishing the source or weights lets you inspect, reproduce, or adapt. Setup and evaluation details follow in the [release documentation standard](project/model-release-standard.md).
 
-- [Current industry catalogue](releases/catalogue/v0.1.21/README.md) · [JSON](releases/catalogue/v0.1.21/catalogue-v0.1.21.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.21.zip)
+- [Current industry catalogue](releases/catalogue/v0.1.22/README.md) · [JSON](releases/catalogue/v0.1.22/catalogue-v0.1.22.json) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/04d52d5d64dfdade20f89889aec205060f4cdcde/releases/catalogue/StackWeft-catalogue-v0.1.22.zip)
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
@@ -21,6 +21,8 @@ python tools/verify_repository.py --deep
 The deep check verifies each ZIP, reruns all release tests, loads the published weights, and checks published inference examples and evaluation records. See [contributor instructions](CONTRIBUTING.md) for release verification and attribution.
 
 ## Evaluation and assurance
+
+[Catalogue v0.1.22](releases/catalogue/v0.1.22/README.md) adds 30 named offerings and EvidenceWeft, which generates independently checkable vendor evidence packets. [Offering sources](releases/catalogue/v0.1.22/cross-domain-round13.json)
 
 [Catalogue v0.1.21](releases/catalogue/v0.1.21/README.md) adds 30 new offerings and MarketRelay, a localhost catalogue API. [Offering sources](releases/catalogue/v0.1.21/cross-domain-round12.json)
 
@@ -233,3 +235,7 @@ Historical article-share ranking from eight numeric features. Temporal holdout a
 Estimates resistance from Delft sailing-yacht measurements. MAE on five held-out hulls was 0.48445 versus 0.53646 for the speed-only baseline. [Model card](models/yacht-resistance-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/c783c33a9d256dfdf2facd7f81ae4b1c07436496/releases/yacht-resistance/v0.1.0/verified-run/weights.json) · [Package](https://raw.githubusercontent.com/mitty93-lang/StackWeft/c783c33a9d256dfdf2facd7f81ae4b1c07436496/releases/yacht-resistance/StackWeft-yacht-resistance-v0.1.0.zip)
 
 <!-- stackweft-model-library:end -->
+
+### StormSill v0.1.0
+
+Forecasts next-hour PM2.5 from open monitoring records. Across 101,824 held-out station-hours, average absolute error was 9.49 µg/m³ versus 10.16 for repeating the latest reading. [Model card](models/pm25-next-hour-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/04d52d5d64dfdade20f89889aec205060f4cdcde/releases/pm25-next-hour/v0.1.0/verified-run/weights.json) · [Package](https://raw.githubusercontent.com/mitty93-lang/StackWeft/04d52d5d64dfdade20f89889aec205060f4cdcde/releases/pm25-next-hour/StackWeft-pm25-next-hour-v0.1.0.zip)

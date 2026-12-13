@@ -751,6 +751,38 @@
       "inputs": "Six dimensionless hull and velocity measurements.",
       "output": "Predicted nondimensional residuary resistance.",
       "use": "Replay a Delft whole-hull holdout comparison."
+    },
+    {
+      "id": "pm25-next-hour-v0.1.0",
+      "name": "StormSill",
+      "version": "0.1.0",
+      "status": "Held-out next-hour ambient PM2.5 benchmark",
+      "architecture": "Histogram gradient-boosted regression trees",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "04d52d5d64dfdade20f89889aec205060f4cdcde",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/04d52d5d64dfdade20f89889aec205060f4cdcde/releases/pm25-next-hour/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "cd63ab292c187fb51e49690bab5e7baea5b4257c57aa23d601436a60a6bb621a",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/04d52d5d64dfdade20f89889aec205060f4cdcde/releases/pm25-next-hour/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/04d52d5d64dfdade20f89889aec205060f4cdcde/releases/pm25-next-hour/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/04d52d5d64dfdade20f89889aec205060f4cdcde/releases/pm25-next-hour/StackWeft-pm25-next-hour-v0.1.0.zip",
+      "archive_sha256": "1b4f4381c26ec606db96712c1c333e5dc70a9b62b88b2bfccad462ec8d1f6b4a",
+      "training_records": 256415,
+      "validation_records": 50917,
+      "held_out_records": 101824,
+      "held_out_split_sha256": "d9b97d60457c301df3b1f51f7a553eac718c4f8542215d4ea3f8a5fbfcae5458",
+      "held_out_mae": 9.48641635,
+      "baseline_mae": 10.16234876,
+      "held_out_rmse": 18.22636057,
+      "baseline_rmse": 19.43721889,
+      "complete_weights": true,
+      "data": "UCI Beijing Multi-Site Air Quality",
+      "data_source": "https://doi.org/10.24432/C5RK5G",
+      "data_license": "CC BY 4.0",
+      "runtime": "Python 3.11+ standard library scoring; pinned training dependencies",
+      "run": "python inference.py verified-run/example.json",
+      "inputs": "Site readings at the current hour and specified earlier hours, current weather and local hour.",
+      "output": "Next-hour PM2.5 in µg/m³ with current-reading baseline",
+      "use": "Reproduce and compare a real chronological environmental forecasting benchmark."
     }
   ]
 }
