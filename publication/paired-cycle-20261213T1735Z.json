@@ -1,0 +1,42 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T17:35:00Z",
+  "base_commit": "6b2e389d07d66a7fc22cc7de86e64bec607ff6c1",
+  "artifact_commit": "7094c3cc13d88f3fe455cb473cf2255975881a65",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-19-04": "OpeningStencil offline games practice and recorded chess opening continuation exploration"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "OpeningStencil complete historical move-count model with validation-selected ranking"
+  },
+  "release": {
+    "id": "openingstencil",
+    "version": "0.1.0",
+    "source": "releases/openingstencil/v0.1.0",
+    "zip": "releases/openingstencil/StackWeft-openingstencil-v0.1.0.zip",
+    "sha256": "13f9de45d56e3a4eb154ddc6d32fe2467dd62fafe1bedb8f62a055a9706dbe0c",
+    "tests": 9,
+    "commit": "7094c3cc13d88f3fe455cb473cf2255975881a65"
+  },
+  "archive_bytes": 132920,
+  "weights_sha256": "8bbc9d8e16684bf08e6b42186c4a75e931faa264d2acaec2eeb5734424058d97",
+  "data_source": "https://database.lichess.org/standard/lichess_db_standard_rated_2013-01.pgn.zst",
+  "data_sha256": "aa40b3671fa3cf1072eb182892cd90b0e1e003a4a5943492f64b77e7f3fd1635",
+  "holdout": {
+    "split_sha256": "af11edbca29b8d92c88634f71961129afccfb23fb7b700f3d1e376a5b9a27b9e",
+    "games": 20520,
+    "targets": 61560,
+    "covered": 40362,
+    "top_one": 19574,
+    "baseline_top_one": 14300,
+    "top_three": 32126,
+    "baseline_top_three": 28141
+  },
+  "capability_reference": "https://github.com/lichess-org/lila-openingexplorer",
+  "coverage_scope": "Real recorded early chess opening choices with offline interactive exercises, no live play, legal moves engine, or tactical performance evidence."
+}

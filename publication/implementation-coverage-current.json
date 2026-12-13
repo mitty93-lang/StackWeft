@@ -277,6 +277,12 @@
         "receipt": "publication/paired-cycle-20261213T1705Z.json",
         "source": "releases/coolerbench/v0.1.0/README.md",
         "cycle": "2026-12-13T17:05:00Z"
+      },
+      {
+        "project": "OpeningStencil",
+        "receipt": "publication/paired-cycle-20261213T1735Z.json",
+        "source": "releases/openingstencil/v0.1.0/README.md",
+        "cycle": "2026-12-13T17:35:00Z"
       }
     ],
     "SW-07-05": [
@@ -376,6 +382,14 @@
         "source": "releases/garmentcue/v0.1.0/README.md",
         "project": "GarmentCue",
         "cycle": "2026-12-13T12:35:00Z"
+      }
+    ],
+    "SW-19-04": [
+      {
+        "project": "OpeningStencil",
+        "receipt": "publication/paired-cycle-20261213T1735Z.json",
+        "source": "releases/openingstencil/v0.1.0/README.md",
+        "cycle": "2026-12-13T17:35:00Z"
       }
     ],
     "SW-19-05": [
@@ -557,7 +571,6 @@
     "SW-19-01",
     "SW-19-02",
     "SW-19-03",
-    "SW-19-04",
     "SW-19-06",
     "SW-20-02",
     "SW-20-03",
@@ -624,13 +637,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 17,
+      "product": 18,
       "resource": 1,
       "service": 2,
       "tool": 9
     },
     "without_increment": {
-      "product": 71,
+      "product": 70,
       "resource": 9,
       "service": 46,
       "tool": 26
@@ -677,7 +690,7 @@
       "Commercial channels and professional services": 1,
       "Compute and silicon": 0,
       "Consumer devices and embedded products": 0,
-      "Creative media and entertainment": 1,
+      "Creative media and entertainment": 2,
       "Data processing and stewardship": 3,
       "Data sourcing and rights": 0,
       "Defense and emergency response market": 0,
@@ -709,7 +722,7 @@
       "Commercial channels and professional services": 5,
       "Compute and silicon": 6,
       "Consumer devices and embedded products": 6,
-      "Creative media and entertainment": 5,
+      "Creative media and entertainment": 4,
       "Data processing and stewardship": 3,
       "Data sourcing and rights": 6,
       "Defense and emergency response market": 6,
@@ -735,5 +748,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261213T1705Z.json"
+  "last_receipt": "publication/paired-cycle-20261213T1735Z.json"
 }

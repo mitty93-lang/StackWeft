@@ -694,6 +694,15 @@
       "sha256": "f8f2db42fdc61f0c5ab13787cbddb5f8f06a085e935eda576cd060624da91393",
       "tests": 10,
       "commit": "4c6645a3d086520ce11efda672b80220110616c0"
+    },
+    {
+      "id": "openingstencil",
+      "version": "0.1.0",
+      "source": "releases/openingstencil/v0.1.0",
+      "zip": "releases/openingstencil/StackWeft-openingstencil-v0.1.0.zip",
+      "sha256": "13f9de45d56e3a4eb154ddc6d32fe2467dd62fafe1bedb8f62a055a9706dbe0c",
+      "tests": 9,
+      "commit": "7094c3cc13d88f3fe455cb473cf2255975881a65"
     }
   ]
 }

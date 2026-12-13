@@ -151,3 +151,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [CoolerBench cycle-quality audit and bench condition review](releases/coolerbench/v0.1.0/README.md)
 - [CoolerBench model card](models/coolerbench-v0.1.0/MODEL-CARD.md)
+
+- [OpeningStencil offline chess opening practice and historical ranking](releases/openingstencil/v0.1.0/README.md)
+- [OpeningStencil model card](models/openingstencil-v0.1.0/MODEL-CARD.md)

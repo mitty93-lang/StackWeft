@@ -78,6 +78,21 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("openingstencil-"):
+        module = import_local("stackweft_openingstencil", release / "openingstencil.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        req = json.loads((run / "example.json").read_text(encoding="utf-8"))
+        require(module.rank(model, req) == json.loads((run / "example-result.json").read_text(encoding="utf-8")), "OpeningStencil ranking changed")
+        practice = json.loads((run / "practice.json").read_text(encoding="utf-8"))
+        first = practice["items"][0]
+        require(module.quiz(practice) == json.loads((run / "quiz-result.json").read_text(encoding="utf-8")), "OpeningStencil quiz changed")
+        require(module.check(practice, first["id"], first["observed"]) == json.loads((run / "check-result.json").read_text(encoding="utf-8")), "OpeningStencil real-game feedback changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        q = ev["heldout"]["total"]
+        require(ev["splits"]["test"]["sha256"] == entry["held_out_split_sha256"] and q["targets"] == entry["held_out_records"], "OpeningStencil game holdout changed")
+        require((q["covered"], q["model_top1"], q["baseline_top1"], q["model_top3"], q["baseline_top3"]) == (entry["covered_records"], entry["held_out_correct"], entry["baseline_correct"], entry["held_out_top3"], entry["baseline_top3"]), "OpeningStencil reported scores changed")
+        return
     if case.startswith("coolerbench-"):
         module = import_local("stackweft_coolerbench", release / "coolerbench.py")
         run = weights.parent

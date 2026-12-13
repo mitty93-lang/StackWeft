@@ -1498,6 +1498,47 @@
         "SW-23-01",
         "SW-07-02"
       ]
+    },
+    {
+      "id": "openingstencil-v0.1.0",
+      "name": "OpeningStencil",
+      "version": "0.1.0",
+      "status": "Complete historical six-ply opening continuation model and offline chess practice",
+      "architecture": "Empirical exact SAN prefix continuation counts, with train-only suffix and marginal context ranks",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "7094c3cc13d88f3fe455cb473cf2255975881a65",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/7094c3cc13d88f3fe455cb473cf2255975881a65/releases/openingstencil/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "8bbc9d8e16684bf08e6b42186c4a75e931faa264d2acaec2eeb5734424058d97",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/7094c3cc13d88f3fe455cb473cf2255975881a65/releases/openingstencil/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/7094c3cc13d88f3fe455cb473cf2255975881a65/releases/openingstencil/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/7094c3cc13d88f3fe455cb473cf2255975881a65/releases/openingstencil/StackWeft-openingstencil-v0.1.0.zip",
+      "archive_sha256": "13f9de45d56e3a4eb154ddc6d32fe2467dd62fafe1bedb8f62a055a9706dbe0c",
+      "held_out_games": 20520,
+      "held_out_records": 61560,
+      "covered_records": 40362,
+      "held_out_correct": 19574,
+      "baseline_correct": 14300,
+      "held_out_top3": 32126,
+      "baseline_top3": 28141,
+      "held_out_split_sha256": "af11edbca29b8d92c88634f71961129afccfb23fb7b700f3d1e376a5b9a27b9e",
+      "training_records": 79871,
+      "validation_records": 19452,
+      "holdout_scope": "January 27–31 UTC 2013 separate chronologically with exact full-game mainline dedupe, move targets on plies four through six; players and opening prefixes may recur",
+      "complete_weights": true,
+      "weights_license": "MIT with CC0 data provenance",
+      "source_license": "MIT",
+      "data_license": "CC0 1.0",
+      "data": "Lichess open database standard rated games January 2013 export",
+      "data_source": "https://database.lichess.org/standard/lichess_db_standard_rated_2013-01.pgn.zst",
+      "runtime": "Python 3.11+ standard library; training only zstandard 0.25.0",
+      "run": "python openingstencil.py rank verified-run/example.json",
+      "inputs": "Zero to five moves in standard algebraic notation",
+      "output": "Other actually observed continuations ranked by historical popularity; no suggestions when an exact prefix is not in the model",
+      "use": "Offline historical opening exploration and real-game quiz, not chess strength or legal move evaluation",
+      "catalogue_ids": [
+        "SW-19-04",
+        "SW-07-02"
+      ]
     }
   ]
 }
