@@ -79,6 +79,17 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("garmentcue-"):
+        module = import_local("stackweft_garmentcue", release / "garmentcue.py")
+        run = weights.parent
+        arr = module.pixels((run / "example.png").read_bytes(), "dark")
+        want = json.loads((run / "example-result.json").read_text(encoding="utf-8"))
+        require(module.prediction(module.weights(model), arr[None, :])[0] == want, "GarmentCue result changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))["evaluation"]
+        require(ev["split_sha256"] == entry["held_out_split_sha256"], "GarmentCue split differs")
+        require(ev["correct"] == entry["held_out_correct"] and ev["held_out_rows"] == entry["held_out_records"], "GarmentCue result differs")
+        require(ev["baseline_correct"] == entry["baseline_correct"], "GarmentCue baseline differs")
+        return
     if case.startswith("digitcaption-"):
         module = import_local("stackweft_digitcaption", release / "digitcaption.py")
         run = weights.parent

@@ -215,6 +215,12 @@
         "project": "CycleMark",
         "source": "releases/cyclemark/v0.1.0/MODEL-CARD.md",
         "cycle": "2026-12-13T10:35:00Z"
+      },
+      {
+        "receipt": "publication/paired-cycle-20261213T1235Z.json",
+        "source": "releases/garmentcue/v0.1.0/MODEL-CARD.md",
+        "project": "GarmentCue",
+        "cycle": "2026-12-13T12:35:00Z"
       }
     ],
     "SW-08-01": [
@@ -318,6 +324,14 @@
         "project": "DigitCaption",
         "cycle": "2026-12-13T12:05:00Z"
       }
+    ],
+    "SW-18-04": [
+      {
+        "receipt": "publication/paired-cycle-20261213T1235Z.json",
+        "source": "releases/garmentcue/v0.1.0/README.md",
+        "project": "GarmentCue",
+        "cycle": "2026-12-13T12:35:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -414,7 +428,6 @@
     "SW-18-01",
     "SW-18-02",
     "SW-18-03",
-    "SW-18-04",
     "SW-18-05",
     "SW-18-06",
     "SW-19-01",
@@ -493,13 +506,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 8,
+      "product": 9,
       "resource": 1,
       "service": 2,
       "tool": 7
     },
     "without_increment": {
-      "product": 80,
+      "product": 79,
       "resource": 9,
       "service": 46,
       "tool": 28
@@ -559,7 +572,7 @@
       "Industrial, logistics and mobility": 0,
       "Inference and performance": 2,
       "Labeling and synthetic data": 0,
-      "Marketing, commerce and sales": 0,
+      "Marketing, commerce and sales": 1,
       "Model products and access": 2,
       "Personal and workplace productivity": 0,
       "Predictive and decision intelligence": 1,
@@ -591,7 +604,7 @@
       "Industrial, logistics and mobility": 6,
       "Inference and performance": 5,
       "Labeling and synthetic data": 6,
-      "Marketing, commerce and sales": 6,
+      "Marketing, commerce and sales": 5,
       "Model products and access": 4,
       "Personal and workplace productivity": 6,
       "Predictive and decision intelligence": 5,
@@ -604,5 +617,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261213T1205Z.json"
+  "last_receipt": "publication/paired-cycle-20261213T1235Z.json"
 }

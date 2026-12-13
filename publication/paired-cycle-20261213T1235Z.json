@@ -1,0 +1,36 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T12:35:00Z",
+  "base_commit": "5afd04518eda8c3ee08f0b6ea8e73790f35e3b35",
+  "artifact_commit": "84793a54172e86a0468c3b0ac27c75edd2c4cacf",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "catalogue_categories": 181,
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "new_qualified_objectives": {
+    "SW-18-04": "GarmentCue product-tagging tool"
+  },
+  "model_catalogue_ids": [
+    "SW-07-02"
+  ],
+  "release": {
+    "id": "garmentcue",
+    "version": "0.1.0",
+    "source": "releases/garmentcue/v0.1.0",
+    "zip": "releases/garmentcue/StackWeft-garmentcue-v0.1.0.zip",
+    "sha256": "838f56b1e1b0f5bd9bec0c87c4bc5e322abaf7ad839c90a535942e12a0fa093d",
+    "tests": 8,
+    "commit": "84793a54172e86a0468c3b0ac27c75edd2c4cacf"
+  },
+  "weights_sha256": "e55e16c0704f339fc7f0c6a823e7c868fe63d3dd87d6a3fcd81790c1704a6fc7",
+  "validation": "Seed-fixed train-only holdout; official test split used after fitting selected regularization; five run files reproduced byte-for-byte.",
+  "holdout": {
+    "rows": 10000,
+    "model_correct": 8450,
+    "nearest_centroid_correct": 6984,
+    "majority_correct": 1000
+  },
+  "capability_reference": "https://help.openai.com/en/articles/8400551-chatgpt-image-inputs-faq",
+  "coverage_scope": "Normalized isolated apparel classification, not general image understanding."
+}

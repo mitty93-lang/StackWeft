@@ -1117,6 +1117,43 @@
         "SW-28-02",
         "SW-07-05"
       ]
+    },
+    {
+      "id": "garmentcue-v0.1.0",
+      "name": "GarmentCue",
+      "version": "0.1.0",
+      "status": "Historical product-image benchmark and offline tagging workflow",
+      "architecture": "294 pooled luminance and gradients with ten-output ridge scores",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "84793a54172e86a0468c3b0ac27c75edd2c4cacf",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/84793a54172e86a0468c3b0ac27c75edd2c4cacf/releases/garmentcue/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "e55e16c0704f339fc7f0c6a823e7c868fe63d3dd87d6a3fcd81790c1704a6fc7",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/84793a54172e86a0468c3b0ac27c75edd2c4cacf/releases/garmentcue/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/84793a54172e86a0468c3b0ac27c75edd2c4cacf/releases/garmentcue/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/84793a54172e86a0468c3b0ac27c75edd2c4cacf/releases/garmentcue/StackWeft-garmentcue-v0.1.0.zip",
+      "archive_sha256": "838f56b1e1b0f5bd9bec0c87c4bc5e322abaf7ad839c90a535942e12a0fa093d",
+      "held_out_records": 10000,
+      "held_out_correct": 8450,
+      "baseline_correct": 6984,
+      "held_out_split_sha256": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+      "training_records": 55000,
+      "validation_records": 5000,
+      "final_training_records": 60000,
+      "complete_weights": true,
+      "weights_license": "MIT",
+      "source_license": "MIT",
+      "data_license": "MIT",
+      "data": "Fashion-MNIST; 70,000 Zalando product images",
+      "data_source": "https://research.zalando.com/project/fashion_mnist/fashion_mnist/",
+      "runtime": "Python 3.11+, NumPy 2.3.5, Pillow 13.0.0",
+      "run": "python garmentcue.py verified-run/example.png",
+      "inputs": "Normalized isolated product PNG, JPEG or PGM on plain background",
+      "output": "Ten-category suggestion, runner-up, score gap and review flag",
+      "use": "First-pass apparel tagging in a normalized image workflow; not broad fashion recognition.",
+      "catalogue_ids": [
+        "SW-18-04",
+        "SW-07-02"
+      ]
     }
   ]
 }

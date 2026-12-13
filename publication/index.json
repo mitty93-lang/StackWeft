@@ -604,6 +604,15 @@
       "sha256": "98fe6d522fa1a2d2a000561a3ccc684213142150e0ad8d84cf1baaf434358a03",
       "tests": 8,
       "commit": "0b9446416b6b237053b454f5abd8c9476907635c"
+    },
+    {
+      "id": "garmentcue",
+      "version": "0.1.0",
+      "source": "releases/garmentcue/v0.1.0",
+      "zip": "releases/garmentcue/StackWeft-garmentcue-v0.1.0.zip",
+      "sha256": "838f56b1e1b0f5bd9bec0c87c4bc5e322abaf7ad839c90a535942e12a0fa093d",
+      "tests": 8,
+      "commit": "84793a54172e86a0468c3b0ac27c75edd2c4cacf"
     }
   ]
 }
