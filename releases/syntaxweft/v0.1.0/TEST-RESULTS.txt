@@ -1,0 +1,2 @@
+Held-out official EWT r2.17: 22560 / 25094, baseline 20591 / 25094.
+Re-run CLI qualification: python -m unittest discover -v.
