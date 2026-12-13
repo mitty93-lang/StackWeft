@@ -1,0 +1,2 @@
+Qualification scope: actual audit, estimate and walk CLIs; no future-observation leakage; gap/range/duplicate handling, malformed CSV, model schema and split counters.
+Chronological holdout: 3,653 dates. Model Brier .2143856185; seasonal persistence .2175064309; monthly climatology .2269898883.
