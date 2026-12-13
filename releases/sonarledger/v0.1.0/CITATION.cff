@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite SonarLedger and the upstream dataset when you use this archive."
+title: SonarLedger
+type: software
+version: 0.1.0
+date-released: 2026-12-13
+license: MIT
+repository-code: https://github.com/mitty93-lang/StackWeft
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+references:
+  - type: data
+    title: Wall-Following Robot Navigation Data
+    doi: 10.24432/C57C8W
+    year: 2009
+    authors:
+      - family-names: Freire
+        given-names: Ananda
+      - family-names: Veloso
+        given-names: Marcus
+      - family-names: Barreto
+        given-names: Guilherme

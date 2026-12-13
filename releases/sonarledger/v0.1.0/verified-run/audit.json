@@ -1,0 +1,44 @@
+{
+  "flagged_rows": 0,
+  "records": [
+    {
+      "outside_channels": [],
+      "pattern": "forward_pattern",
+      "reference": "forward_pattern",
+      "review_reasons": [],
+      "row": 1,
+      "vote_gap": 0.98236092
+    },
+    {
+      "outside_channels": [],
+      "pattern": "sharp_right_pattern",
+      "reference": "sharp_right_pattern",
+      "review_reasons": [],
+      "row": 2,
+      "vote_gap": 1
+    },
+    {
+      "outside_channels": [],
+      "pattern": "small_right_pattern",
+      "reference": "small_right_pattern",
+      "review_reasons": [],
+      "row": 3,
+      "vote_gap": 1
+    },
+    {
+      "outside_channels": [],
+      "pattern": "small_left_pattern",
+      "reference": "small_left_pattern",
+      "review_reasons": [],
+      "row": 4,
+      "vote_gap": 1
+    }
+  ],
+  "rows": 4,
+  "unflagged_pattern_counts": {
+    "forward_pattern": 1,
+    "sharp_right_pattern": 1,
+    "small_left_pattern": 1,
+    "small_right_pattern": 1
+  }
+}
