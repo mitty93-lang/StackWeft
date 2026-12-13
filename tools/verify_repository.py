@@ -78,6 +78,17 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("harvestmorph-"):
+        module = import_local("stackweft_harvestmorph", release / "harvestmorph.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        req = module.parse((run / "example.csv").read_text(encoding="utf-8"))
+        require(module.audit(req, model) == json.loads((run / "audit.json").read_text(encoding="utf-8")), "HarvestMorph audit replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        q = ev["test"]
+        require(ev["split"]["holdout_sha256"] == entry["held_out_split_sha256"] and q["model"]["rows"] == entry["held_out_records"], "HarvestMorph holdout changed")
+        require((q["model"]["correct"], q["model"]["balanced_accuracy"], q["centroid"]["correct"], q["major_axis_only"]["correct"]) == (entry["held_out_correct"], entry["held_out_balanced_accuracy"], entry["centroid_correct"], entry["axis_baseline_correct"]), "HarvestMorph reported results changed")
+        return
     if case.startswith("inkrelay-"):
         module = import_local("stackweft_inkrelay", release / "inkrelay.py")
         run = weights.parent

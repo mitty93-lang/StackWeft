@@ -187,3 +187,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [InkRelay model card](models/inkrelay-v0.1.0/MODEL-CARD.md)
 - [InkRelay immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/ea9fd165351efb603ba0b55e86be0bc803d2cc70/releases/inkrelay/StackWeft-inkrelay-v0.1.0.zip)
 - [InkRelay release receipt](publication/paired-cycle-20261213T2035Z.json)
+
+- [HarvestMorph measured grain screen](releases/harvestmorph/v0.1.0/README.md)
+- [HarvestMorph model card](models/harvestmorph-v0.1.0/MODEL-CARD.md)
+- [HarvestMorph immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/fa259eda7b6b85d52bbdeabc948e6ee8e8c1f7af/releases/harvestmorph/StackWeft-harvestmorph-v0.1.0.zip)
+- [HarvestMorph release receipt](publication/paired-cycle-20261213T2105Z.json)

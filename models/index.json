@@ -1767,6 +1767,44 @@
         "SW-28-01",
         "SW-07-02"
       ]
+    },
+    {
+      "id": "harvestmorph-v0.1.0",
+      "name": "HarvestMorph",
+      "version": "0.1.0",
+      "status": "Complete rice morphology batch audit and fitted variety comparison models",
+      "architecture": "Seven-feature regularized two-class covariance score and fitted one-feature centroid comparator",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "fa259eda7b6b85d52bbdeabc948e6ee8e8c1f7af",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/fa259eda7b6b85d52bbdeabc948e6ee8e8c1f7af/releases/harvestmorph/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "85fa10becf3c1f9269ccc7cf6448116529067f1e49595963b623036a923f5273",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/fa259eda7b6b85d52bbdeabc948e6ee8e8c1f7af/releases/harvestmorph/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/fa259eda7b6b85d52bbdeabc948e6ee8e8c1f7af/releases/harvestmorph/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/fa259eda7b6b85d52bbdeabc948e6ee8e8c1f7af/releases/harvestmorph/StackWeft-harvestmorph-v0.1.0.zip",
+      "archive_sha256": "f1e87ac4e2ecf6d84e836f66cd4bf8393157544a27e35b71d05852ec63e142bf",
+      "held_out_records": 762,
+      "held_out_split_sha256": "28d650ca55518ffa2a80a64ba13003acd2eac6563b27b352e1911d505849ee37",
+      "held_out_correct": 701,
+      "held_out_balanced_accuracy": 0.92191985,
+      "centroid_correct": 694,
+      "axis_baseline_correct": 705,
+      "training_records": 3048,
+      "holdout_scope": "762 hash-grouped distinct feature vectors, stratified by known class; same reported source pipeline, no farm or lot IDs",
+      "complete_weights": true,
+      "source_license": "MIT",
+      "weights_license": "MIT with CC BY 4.0 data attribution",
+      "data_license": "CC BY 4.0",
+      "data": "UCI Rice (Cammeo and Osmancik)",
+      "data_source": "https://archive.ics.uci.edu/static/public/545/rice+cammeo+and+osmancik.zip",
+      "runtime": "Python 3.10+ standard library",
+      "run": "python harvestmorph.py audit verified-run/example.csv",
+      "inputs": "CSV grain identifiers, declared batch and seven image-derived geometric measurements; optional reference class excluded from scoring",
+      "output": "Per-grain advisory variety and geometry findings; per-batch counts and unflagged illustrative shares",
+      "use": "Offline post-harvest measurement and crop phenotype comparison, no operational grading",
+      "catalogue_ids": [
+        "SW-25-01",
+        "SW-07-02"
+      ]
     }
   ]
 }

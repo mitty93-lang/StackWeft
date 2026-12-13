@@ -766,6 +766,15 @@
       "sha256": "bee2e884fdf569a0a5cf1367fcfe25063035f207b461b9cb121271dc63be5227",
       "tests": 10,
       "commit": "ea9fd165351efb603ba0b55e86be0bc803d2cc70"
+    },
+    {
+      "id": "harvestmorph",
+      "version": "0.1.0",
+      "source": "releases/harvestmorph/v0.1.0",
+      "zip": "releases/harvestmorph/StackWeft-harvestmorph-v0.1.0.zip",
+      "sha256": "f1e87ac4e2ecf6d84e836f66cd4bf8393157544a27e35b71d05852ec63e142bf",
+      "tests": 11,
+      "commit": "fa259eda7b6b85d52bbdeabc948e6ee8e8c1f7af"
     }
   ]
 }

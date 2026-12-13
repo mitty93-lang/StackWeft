@@ -1,0 +1,40 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T21:05:00Z",
+  "base_commit": "e19660f524a439fa20d82de8d1a05337c488c886",
+  "artifact_commit": "fa259eda7b6b85d52bbdeabc948e6ee8e8c1f7af",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-25-01": "HarvestMorph precision agriculture, post-harvest measured-grain phenotype QA and sample-batch comparison"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "Complete original regularized covariance estimator and complete alternative one-axis fitted model"
+  },
+  "release": {
+    "id": "harvestmorph",
+    "version": "0.1.0",
+    "source": "releases/harvestmorph/v0.1.0",
+    "zip": "releases/harvestmorph/StackWeft-harvestmorph-v0.1.0.zip",
+    "sha256": "f1e87ac4e2ecf6d84e836f66cd4bf8393157544a27e35b71d05852ec63e142bf",
+    "tests": 11,
+    "commit": "fa259eda7b6b85d52bbdeabc948e6ee8e8c1f7af"
+  },
+  "archive_bytes": 33348,
+  "weights_sha256": "85fa10becf3c1f9269ccc7cf6448116529067f1e49595963b623036a923f5273",
+  "data_source": "https://archive.ics.uci.edu/static/public/545/rice+cammeo+and+osmancik.zip",
+  "data_sha256": "fe94e42046b829de21b92b0ffb6a22774fde021328cae799faa802a14e8dbed9",
+  "data_license": "CC BY 4.0",
+  "holdout": {
+    "split_sha256": "28d650ca55518ffa2a80a64ba13003acd2eac6563b27b352e1911d505849ee37",
+    "rows": 762,
+    "correct": 701,
+    "balanced_accuracy": 0.92191985,
+    "centroid_correct": 694,
+    "axis_baseline_correct": 705
+  },
+  "coverage_scope": "Offline pre-extracted crop morphology and sample comparisons from one authentic source; not varietal certification, grading, image acquisition, or field validation"
+}
