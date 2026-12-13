@@ -89,7 +89,8 @@ def model_inference(entry, weights):
         require(q == module.compile_model(model, 8) and module.run_integer(q, example)["integer_label"] == replay["integer_label"], "PatchQuant compiled model changed")
         ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
         require((ev["test_partition_sha256"],ev["test_rows"],ev["float_correct"],ev["one_centroid_correct"],ev["tested_bit_widths"]["8"]["correct"],ev["tested_bit_widths"]["8"]["agree_with_float"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["float_correct"],entry["baseline_correct"],entry["held_out_correct"],entry["integer_float_agreement"]), "PatchQuant benchmark changed")
-    elif case.startswith("motiondeck-"):
+        return
+    if case.startswith("motiondeck-"):
         module = import_local("stackweft_motiondeck", release / "motiondeck.py")
         run = weights.parent
         model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
