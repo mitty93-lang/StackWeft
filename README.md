@@ -1,13 +1,13 @@
 # StackWeft
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 316 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 346 named offerings** with official sources.
 
 ## Start here
 
 New releases start with a plain-language **About** section and a **Quick start**. Read those first to see who the release is for, what you can do with it, and what publishing the source or weights lets you inspect, reproduce, or adapt. Setup and evaluation details follow in the [release documentation standard](project/model-release-standard.md).
 
-- [Current industry catalogue](releases/catalogue/v0.1.17/README.md) · [JSON](releases/catalogue/v0.1.17/catalogue-v0.1.17.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.17.zip)
+- [Current industry catalogue](releases/catalogue/v0.1.18/README.md) · [JSON](releases/catalogue/v0.1.18/catalogue-v0.1.18.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.18.zip)
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
@@ -21,6 +21,8 @@ python tools/verify_repository.py --deep
 The deep check verifies each ZIP, reruns all release tests, loads the published weights, and checks published inference examples and evaluation records. See [contributor instructions](CONTRIBUTING.md) for release verification and attribution.
 
 ## Evaluation and assurance
+
+[Catalogue v0.1.18](releases/catalogue/v0.1.18/README.md) adds 30 named offerings and RelationPack for linked CSV export. [Source records](releases/catalogue/v0.1.18/cross-domain-round9.json)
 
 [Catalogue v0.1.17](releases/catalogue/v0.1.17/README.md) adds 30 named offerings and an evidence-linked procurement shortlist. [Source records](releases/catalogue/v0.1.17/cross-domain-round8.json)
 
@@ -205,5 +207,11 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 **276 of 365 held-out defect records correct**, compared with 253 for the single-tree baseline. For precomputed steel-defect measurements.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/steel-fault-triage-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/e84fb220d80929fe9efa79ab6c34afb47a4d8e49/releases/steel-fault-triage/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/e84fb220d80929fe9efa79ab6c34afb47a4d8e49/releases/steel-fault-triage/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/e84fb220d80929fe9efa79ab6c34afb47a4d8e49/releases/steel-fault-triage/StackWeft-steel-fault-triage-v0.1.0.zip)
+
+### WeftCart Session Score v0.1.0
+
+Retrospective conversion benchmark on 4,725 holiday sessions. Average precision: 0.2929 versus 0.3330 for log-linear and 0.2066 for the constant baseline.
+
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/session-conversion-score-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/3fe70126560c672e89930e3af3f185c4f8294177/releases/session-conversion-score/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/3fe70126560c672e89930e3af3f185c4f8294177/releases/session-conversion-score/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/3fe70126560c672e89930e3af3f185c4f8294177/releases/session-conversion-score/StackWeft-session-conversion-score-v0.1.0.zip)
 
 <!-- stackweft-model-library:end -->

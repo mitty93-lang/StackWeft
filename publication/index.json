@@ -343,6 +343,24 @@
       "sha256": "0b364a46b02bd95fd0f8b81bff6737006e03e11bdd60ac867a0240ec68e55e07",
       "tests": 6,
       "commit": "e84fb220d80929fe9efa79ab6c34afb47a4d8e49"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.18",
+      "source": "releases/catalogue/v0.1.18",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.18.zip",
+      "sha256": "969ed65badf159668f0d723fa358898f72b710de261b6bbff1d7b2e0bb95c2ce",
+      "tests": 85,
+      "commit": "3fe70126560c672e89930e3af3f185c4f8294177"
+    },
+    {
+      "id": "session-conversion-score",
+      "version": "0.1.0",
+      "source": "releases/session-conversion-score/v0.1.0",
+      "zip": "releases/session-conversion-score/StackWeft-session-conversion-score-v0.1.0.zip",
+      "sha256": "b61b6524789095b7ded9bb5b049ce3e2d677658c08feabebe027961efe758730",
+      "tests": 6,
+      "commit": "3fe70126560c672e89930e3af3f185c4f8294177"
     }
   ]
 }

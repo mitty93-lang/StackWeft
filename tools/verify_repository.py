@@ -79,6 +79,16 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("session-conversion-score-"):
+        module = import_local("stackweft_validation_weftcart", release / "inference.py")
+        report = module.read(weights.parent / "evaluation.json")
+        observed = round(module.probability(module.validate(model), module.read(weights.parent / "example.json")),8)
+        require(observed == module.read(weights.parent / "example-result.json")["conversion_score"], "WeftCart sample mismatch")
+        t = report["results"]["test"]
+        require(report["splits"]["test"]["sha256"] == entry["held_out_split_sha256"] and
+                t["compact"]["average_precision"] == entry["held_out_ap"] and
+                t["log_linear"]["average_precision"] == entry["baseline_ap"], "WeftCart evaluation mismatch")
+        return
     if case.startswith("steel-fault-triage-"):
         module = import_local("stackweft_validation_steel", release / "inference.py")
         report = module.read(weights.parent / "evaluation.json")
