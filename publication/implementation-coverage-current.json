@@ -424,6 +424,14 @@
         "cycle": "2026-12-13T15:05:00Z"
       }
     ],
+    "SW-24-03": [
+      {
+        "project": "SonarLedger",
+        "receipt": "publication/paired-cycle-20261213T1935Z.json",
+        "source": "releases/sonarledger/v0.1.0/README.md",
+        "cycle": "2026-12-13T19:35:00Z"
+      }
+    ],
     "SW-25-02": [
       {
         "project": "GridHour",
@@ -618,7 +626,6 @@
     "SW-23-05",
     "SW-23-06",
     "SW-24-01",
-    "SW-24-03",
     "SW-24-04",
     "SW-24-05",
     "SW-24-06",
@@ -658,13 +665,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 20,
+      "product": 21,
       "resource": 1,
       "service": 2,
       "tool": 9
     },
     "without_increment": {
-      "product": 68,
+      "product": 67,
       "resource": 9,
       "service": 46,
       "tool": 26
@@ -730,7 +737,7 @@
       "Predictive and decision intelligence": 2,
       "Research and model development": 0,
       "Retrieval and enterprise knowledge": 1,
-      "Robotics, edge and physical automation": 1,
+      "Robotics, edge and physical automation": 2,
       "Science, engineering and public services": 3,
       "Security, safety and privacy": 0,
       "Software engineering and IT": 0
@@ -762,12 +769,12 @@
       "Predictive and decision intelligence": 4,
       "Research and model development": 6,
       "Retrieval and enterprise knowledge": 5,
-      "Robotics, edge and physical automation": 5,
+      "Robotics, edge and physical automation": 4,
       "Science, engineering and public services": 3,
       "Security, safety and privacy": 6,
       "Software engineering and IT": 6
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261213T1905Z.json"
+  "last_receipt": "publication/paired-cycle-20261213T1935Z.json"
 }

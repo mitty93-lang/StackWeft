@@ -1,0 +1,43 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T19:35:00Z",
+  "base_commit": "3dcd80a2cf8a8cd6d2134158324f3c3aef6d36df",
+  "artifact_commit": "77c7f8a1e394b8f36f7c2f496506f5df37fe58de",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-24-03": "SonarLedger offline compact local inference and review tool using previously recorded indoor sonar traces"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "Complete original locally scorable depth-seven tree with frozen real holdout"
+  },
+  "release": {
+    "id": "sonarledger",
+    "version": "0.1.0",
+    "source": "releases/sonarledger/v0.1.0",
+    "zip": "releases/sonarledger/StackWeft-sonarledger-v0.1.0.zip",
+    "sha256": "b8422f212d284c4456afd46fa8cc3100eff3a0b2b006d64c735383ba931ea7ab",
+    "tests": 10,
+    "commit": "77c7f8a1e394b8f36f7c2f496506f5df37fe58de"
+  },
+  "archive_bytes": 30038,
+  "weights_sha256": "56554e467e031a698a5138f179cca0681ee219be6db5b2f6a336ab77c532d436",
+  "data_source": "https://archive.ics.uci.edu/static/public/194/wall+following+robot+navigation+data.zip",
+  "data_sha256": "7c1a3838be678585570fa7fa675217ee626b3aa277bb187dde627418b5e95ed2",
+  "data_license": "CC BY 4.0",
+  "holdout": {
+    "split_sha256": "5cb7476a47a43d3a49d87a20cd1ca8649a75f9a66a7446f13259326255c07896",
+    "rows": 1136,
+    "correct": 1094,
+    "macro_f1": 0.95160697,
+    "centroid_correct": 643,
+    "majority_correct": 467,
+    "embargo_rows": 240,
+    "exact_overlap_removed": 0
+  },
+  "capability_reference": "https://github.com/tensorflow/tflite-micro",
+  "coverage_scope": "Offline compact Python inference only on archived sonar labels, no live robot operations or cross-robot verification"
+}

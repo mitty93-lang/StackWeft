@@ -78,6 +78,17 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("sonarledger-"):
+        module = import_local("stackweft_sonarledger", release / "sonarledger.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        rows = module.parse((run / "example.csv").read_text(encoding="utf-8"))
+        require(module.review(rows, model) == json.loads((run / "audit.json").read_text(encoding="utf-8")), "SonarLedger audit replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        q = ev["holdout"]
+        require(ev["splits"]["holdout"]["rowsha"] == entry["held_out_split_sha256"] and q["model"]["records"] == entry["held_out_records"], "SonarLedger holdout changed")
+        require((q["model"]["correct"], q["model"]["macro_f1"], q["centroid"]["correct"], q["majority"]["correct"]) == (entry["held_out_correct"], entry["held_out_macro_f1"], entry["baseline_correct"], entry["majority_correct"]), "SonarLedger reported results changed")
+        return
     if case.startswith("parcelcover-"):
         module = import_local("stackweft_parcelcover", release / "parcelcover.py")
         run = weights.parent

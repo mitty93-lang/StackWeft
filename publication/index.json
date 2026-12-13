@@ -739,6 +739,15 @@
       "sha256": "928f5eab10e825b2b8ed41d038b8007992387a4a531ef4ff9ffcea4fcff34d71",
       "tests": 10,
       "commit": "ca1d538418319b838dd47997315f01c309b2e843"
+    },
+    {
+      "id": "sonarledger",
+      "version": "0.1.0",
+      "source": "releases/sonarledger/v0.1.0",
+      "zip": "releases/sonarledger/StackWeft-sonarledger-v0.1.0.zip",
+      "sha256": "b8422f212d284c4456afd46fa8cc3100eff3a0b2b006d64c735383ba931ea7ab",
+      "tests": 10,
+      "commit": "77c7f8a1e394b8f36f7c2f496506f5df37fe58de"
     }
   ]
 }

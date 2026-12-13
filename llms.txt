@@ -172,3 +172,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [ParcelCover model card](models/parcelcover-v0.1.0/MODEL-CARD.md)
 - [ParcelCover immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/ca1d538418319b838dd47997315f01c309b2e843/releases/parcelcover/StackWeft-parcelcover-v0.1.0.zip)
 - [ParcelCover release receipt](publication/paired-cycle-20261213T1905Z.json)
+
+- [SonarLedger archived trace review](releases/sonarledger/v0.1.0/README.md)
+- [SonarLedger model card](models/sonarledger-v0.1.0/MODEL-CARD.md)
+- [SonarLedger immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/77c7f8a1e394b8f36f7c2f496506f5df37fe58de/releases/sonarledger/StackWeft-sonarledger-v0.1.0.zip)
+- [SonarLedger release receipt](publication/paired-cycle-20261213T1935Z.json)
