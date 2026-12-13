@@ -4,7 +4,7 @@ Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 ## Published work
 
-[Current catalogue and rates tool](../releases/catalogue/v0.1.29/README.md) · [Measured implementation coverage](../releases/catalogue/v0.1.29/implementation-coverage.json) · [Model registry](../models/index.json) · [Release history](../publication/index.json).
+[Current catalogue and rates tool](../releases/catalogue/v0.1.29/README.md) · [Measured implementation coverage](../publication/implementation-coverage-current.json) · [Model registry](../models/index.json) · [Release history](../publication/index.json).
 
 The catalogue is a map of named market offerings. A first-party workflow with tests can qualify an exact increment. An increment does not mark a whole catalogue category complete.
 
