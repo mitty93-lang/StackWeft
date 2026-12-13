@@ -1,0 +1,35 @@
+{
+  "lowercase_preview": "iuf",
+  "samples": [
+    {
+      "alternatives": [
+        "j",
+        "t"
+      ],
+      "id": "glyph-1",
+      "relative_gap": 0.24809514,
+      "review": false,
+      "suggestion": "i"
+    },
+    {
+      "alternatives": [
+        "m",
+        "n"
+      ],
+      "id": "glyph-2",
+      "relative_gap": 0.25142415,
+      "review": false,
+      "suggestion": "u"
+    },
+    {
+      "alternatives": [
+        "h",
+        "b"
+      ],
+      "id": "glyph-3",
+      "relative_gap": 0.14070615,
+      "review": false,
+      "suggestion": "f"
+    }
+  ]
+}

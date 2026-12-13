@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite InkRelay and the source traces if you use this release."
+title: InkRelay
+type: software
+version: 0.1.0
+date-released: 2026-12-13
+license: MIT
+repository-code: https://github.com/mitty93-lang/StackWeft
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+references:
+  - type: data
+    title: UJI Pen Characters (Version 2)
+    doi: 10.24432/C5FG8S
+    year: 2008
+    authors:
+      - family-names: Prat
+        given-names: F.
+      - family-names: Castro
+        given-names: M.
+      - family-names: Llorens
+        given-names: D.
+      - family-names: Marzal
+        given-names: A.
+      - family-names: Vilar
+        given-names: J.
