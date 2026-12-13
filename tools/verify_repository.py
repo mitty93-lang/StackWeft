@@ -79,6 +79,18 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("forest-cover-classifier-"):
+        module = import_local("stackweft_canopytrace", release / "inference.py")
+        result = module.predict(module.validate(model), module.read(weights.parent / "example.json"))
+        require(result == module.read(weights.parent / "example-result.json"), "CanopyTrace sample mismatch")
+        report = module.read(weights.parent / "evaluation.json")
+        r, b = report["held_out"]["tree"], report["held_out"]["gaussian_nb"]
+        require(r["correct"] == entry["held_out_correct"] and r["total"] == entry["held_out_records"] and
+                r["balanced_accuracy"] == entry["balanced_accuracy"] and
+                b["balanced_accuracy"] == entry["baseline_balanced_accuracy"] and
+                b["correct"] == entry["baseline_correct"] and
+                report["splits"]["test"]["sha256"] == entry["held_out_split_sha256"], "CanopyTrace evidence mismatch")
+        return
     if case.startswith("session-conversion-score-"):
         module = import_local("stackweft_validation_weftcart", release / "inference.py")
         report = module.read(weights.parent / "evaluation.json")

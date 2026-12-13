@@ -2,7 +2,7 @@
 
 StackWeft is an AI industry catalogue and open-weight model project by Synthicsoft Labs LLC.
 
-- [Latest catalogue](releases/catalogue/v0.1.18/catalogue-v0.1.18.json)
+- [Latest catalogue](releases/catalogue/v0.1.19/catalogue-v0.1.19.json)
 - [Developer platform and integration source records](releases/catalogue/v0.1.9/developer-sources.json)
 - [Model registry](models/index.json)
 - [Release index](publication/index.json)
@@ -68,3 +68,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Cross-domain round 8 sources](releases/catalogue/v0.1.17/cross-domain-round8.json)
 - [WeftCart Session Score model card](models/session-conversion-score-v0.1.0/MODEL-CARD.md)
 - [Cross-domain round 9 sources](releases/catalogue/v0.1.18/cross-domain-round9.json)
+
+- [SourceSpool catalogue toolkit](releases/catalogue/v0.1.19/README.md)
+- [CanopyTrace model card](models/forest-cover-classifier-v0.1.0/MODEL-CARD.md)

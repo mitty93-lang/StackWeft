@@ -361,6 +361,24 @@
       "sha256": "b61b6524789095b7ded9bb5b049ce3e2d677658c08feabebe027961efe758730",
       "tests": 6,
       "commit": "3fe70126560c672e89930e3af3f185c4f8294177"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.19",
+      "source": "releases/catalogue/v0.1.19",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.19.zip",
+      "sha256": "7b754e15394be6d3fe51eed6c67ab103170670e4b11a92bb570bc8832c2e67ac",
+      "tests": 93,
+      "commit": "6a4d37b212a45a6edfe84cb3225cf9dd6af33ce0"
+    },
+    {
+      "id": "forest-cover-classifier",
+      "version": "0.1.0",
+      "source": "releases/forest-cover-classifier/v0.1.0",
+      "zip": "releases/forest-cover-classifier/StackWeft-forest-cover-classifier-v0.1.0.zip",
+      "sha256": "a4c02a75e015fb97450c0bdead9f183167c7ec507f4c497238bf662f6f1253b0",
+      "tests": 5,
+      "commit": "6a4d37b212a45a6edfe84cb3225cf9dd6af33ce0"
     }
   ]
 }
