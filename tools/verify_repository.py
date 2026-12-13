@@ -78,6 +78,17 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("coursepulse-"):
+        module = import_local("stackweft_coursepulse", release / "coursepulse.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        req = module.parse((run / "example.csv").read_text(encoding="utf-8"))
+        require(module.audit(req, model) == json.loads((run / "audit.json").read_text(encoding="utf-8")), "CoursePulse audit replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        q = ev["holdout"]
+        require(ev["splits"]["holdout"]["targets_sha256"] == entry["held_out_split_sha256"] and q["model"]["rows"] == entry["held_out_records"], "CoursePulse holdout changed")
+        require((q["model"]["mae"], q["previous_week"]["mae"], q["prior_two_average"]["mae"]) == (entry["held_out_mae"], entry["prior_week_mae"], entry["two_week_mae"]), "CoursePulse reported results changed")
+        return
     if case.startswith("harvestmorph-"):
         module = import_local("stackweft_harvestmorph", release / "harvestmorph.py")
         run = weights.parent

@@ -1,0 +1,49 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T21:35:00Z",
+  "base_commit": "e154274c03ddef30dcfb9fa038db205b8779e7ba",
+  "artifact_commit": "03a9d3ea4e366159456cf5b371ae618c213e3db9",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-20-02": "CoursePulse offline course-wide daily VLE count QA and next-week aggregate planning predictions"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "Complete original fitted cross-presentation aggregate-traffic model"
+  },
+  "release": {
+    "id": "coursepulse",
+    "version": "0.1.0",
+    "source": "releases/coursepulse/v0.1.0",
+    "zip": "releases/coursepulse/StackWeft-coursepulse-v0.1.0.zip",
+    "sha256": "90bf1ae2dba3c8e9bb191bed5c68a686fc449d279a2d256fea560e20b4f5a95c",
+    "tests": 10,
+    "commit": "03a9d3ea4e366159456cf5b371ae618c213e3db9"
+  },
+  "archive_bytes": 25898,
+  "weights_sha256": "6003280783663d65cae9c9dabaa8200b6b431bf5e13d102dec03224e99590f36",
+  "data_source": "https://archive.ics.uci.edu/static/public/349/open+university+learning+analytics+dataset.zip",
+  "data_sha256": "f2ed1902616c1fe8d2824d872c0b7d2d72be435bf0124d077044fe4be2c6d3e4",
+  "data_license": "CC BY 4.0",
+  "holdout": {
+    "split_sha256": "6fd6e84e85b08212618722aac682c4d97ab3c50e600931be1a9fbb5890da5c82",
+    "rows": 196,
+    "presentations": [
+      "AAA/2014J",
+      "BBB/2014J",
+      "CCC/2014J",
+      "DDD/2014J",
+      "EEE/2014J",
+      "FFF/2014J",
+      "GGG/2014J"
+    ],
+    "model_mae": 13808.2420402,
+    "prior_week_mae": 15195.9897959,
+    "two_week_mae": 16401.7142857,
+    "signed_mean_error": -4688.8581326
+  },
+  "coverage_scope": "Per-course totals only; no identities, individual forecasts, live LMS integration or tested operational staffing decision"
+}

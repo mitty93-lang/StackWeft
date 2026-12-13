@@ -775,6 +775,15 @@
       "sha256": "f1e87ac4e2ecf6d84e836f66cd4bf8393157544a27e35b71d05852ec63e142bf",
       "tests": 11,
       "commit": "fa259eda7b6b85d52bbdeabc948e6ee8e8c1f7af"
+    },
+    {
+      "id": "coursepulse",
+      "version": "0.1.0",
+      "source": "releases/coursepulse/v0.1.0",
+      "zip": "releases/coursepulse/StackWeft-coursepulse-v0.1.0.zip",
+      "sha256": "90bf1ae2dba3c8e9bb191bed5c68a686fc449d279a2d256fea560e20b4f5a95c",
+      "tests": 10,
+      "commit": "03a9d3ea4e366159456cf5b371ae618c213e3db9"
     }
   ]
 }

@@ -1805,6 +1805,44 @@
         "SW-25-01",
         "SW-07-02"
       ]
+    },
+    {
+      "id": "coursepulse-v0.1.0",
+      "name": "CoursePulse",
+      "version": "0.1.0",
+      "status": "Complete course-presentation-level weekly VLE workload forecast and local aggregate audit",
+      "architecture": "Log-level ridge on two recent whole-week aggregate totals and aggregate overall observed mean",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "03a9d3ea4e366159456cf5b371ae618c213e3db9",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/03a9d3ea4e366159456cf5b371ae618c213e3db9/releases/coursepulse/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "6003280783663d65cae9c9dabaa8200b6b431bf5e13d102dec03224e99590f36",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/03a9d3ea4e366159456cf5b371ae618c213e3db9/releases/coursepulse/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/03a9d3ea4e366159456cf5b371ae618c213e3db9/releases/coursepulse/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/03a9d3ea4e366159456cf5b371ae618c213e3db9/releases/coursepulse/StackWeft-coursepulse-v0.1.0.zip",
+      "archive_sha256": "90bf1ae2dba3c8e9bb191bed5c68a686fc449d279a2d256fea560e20b4f5a95c",
+      "held_out_records": 196,
+      "held_out_split_sha256": "6fd6e84e85b08212618722aac682c4d97ab3c50e600931be1a9fbb5890da5c82",
+      "held_out_mae": 13808.2420402,
+      "prior_week_mae": 15195.9897959,
+      "two_week_mae": 16401.7142857,
+      "held_out_mean_error": -4688.8581326,
+      "training_records": 420,
+      "holdout_scope": "Seven whole 2014J presentations disjoint from earlier 2013B/J and 2014B presentations; course identities can repeat",
+      "complete_weights": true,
+      "source_license": "MIT",
+      "weights_license": "MIT with CC BY 4.0 dataset attribution",
+      "data_license": "CC BY 4.0",
+      "data": "Open University OULAD, real course-presentation-level daily click totals derived from public logs",
+      "data_source": "https://archive.ics.uci.edu/static/public/349/open+university+learning+analytics+dataset.zip",
+      "runtime": "Python 3.10+ standard library",
+      "run": "python coursepulse.py audit verified-run/example.csv",
+      "inputs": "Anonymous course/presentation labels and day-index aggregate click counts only",
+      "output": "Aggregate next-week click prediction, missing day list and recent baselines",
+      "use": "Offline course traffic planning and aggregate data QA, not learner outcomes or individual monitoring",
+      "catalogue_ids": [
+        "SW-20-02",
+        "SW-07-02"
+      ]
     }
   ]
 }
