@@ -1,0 +1,25 @@
+{
+  "scheduled_for": "2026-12-13T04:00:07Z",
+  "trigger": "manual",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "2ee94ae68172d7a29b6014f577afff9ebe1cbfec",
+  "catalogue_version": "0.1.16",
+  "new_named_offerings": 30,
+  "domains_represented": 30,
+  "types_represented": [
+    "product",
+    "resource",
+    "service",
+    "tool"
+  ],
+  "newly_mapped_categories": 14,
+  "mapped_categories": 177,
+  "model": "phone-motion-classifier-v0.1.0",
+  "catalogue_zip_sha256": "f6bfb56e6b0394195cd0bf206f068eb9f40c083864bc53640626e8db65094241",
+  "model_zip_sha256": "8e4f467160da9b6952aa1a22e820e2120fca1529c4a0b9c1cbeb7e377e3cfc41",
+  "tests": {
+    "catalogue": 72,
+    "model": 6
+  },
+  "real_data_training_reproduced": true
+}

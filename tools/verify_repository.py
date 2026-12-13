@@ -79,6 +79,15 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("phone-motion-classifier-"):
+        module = import_local("stackweft_validation_phone_motion", release / "inference.py")
+        report = module.read(weights.parent / "evaluation.json")
+        observed = module.infer(module.validate(model), module.read(weights.parent / "example.json"))
+        require(observed == module.read(weights.parent / "example-result.json")["activity"], "Phone Motion sample mismatch")
+        require(report["splits"]["test"]["sha256"] == entry["held_out_split_sha256"] and
+                report["holdout"]["model"]["correct"] == entry["held_out_correct"] and
+                report["holdout"]["centroid"]["correct"] == entry["baseline_correct"], "Phone Motion evaluation mismatch")
+        return
     if case.startswith("appliance-energy-forecast-"):
         module = import_local("stackweft_validation_energy", release / "inference.py")
         report = module.read(weights.parent / "evaluation.json")

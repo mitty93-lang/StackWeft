@@ -562,6 +562,37 @@
       "output": "Predicted appliance energy in Wh over the next ten-minute interval.",
       "use": "Reproduce a historical chronological one-step forecast benchmark.",
       "limits": "One home and partial year. Peak MAE remains high. No deployment or cross-home validation."
+    },
+    {
+      "id": "phone-motion-classifier-v0.1.0",
+      "name": "Phone Motion Classifier",
+      "version": "0.1.0",
+      "status": "Reproducible historical subject-disjoint benchmark",
+      "architecture": "Multinomial logistic regression with position-indexed compact coefficients",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "2ee94ae68172d7a29b6014f577afff9ebe1cbfec",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/2ee94ae68172d7a29b6014f577afff9ebe1cbfec/releases/phone-motion-classifier/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "d088878903b04b008b474bd0cea4fbab819c54607d30608b76b228360d1ab9bd",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/2ee94ae68172d7a29b6014f577afff9ebe1cbfec/releases/phone-motion-classifier/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/2ee94ae68172d7a29b6014f577afff9ebe1cbfec/releases/phone-motion-classifier/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/2ee94ae68172d7a29b6014f577afff9ebe1cbfec/releases/phone-motion-classifier/StackWeft-phone-motion-classifier-v0.1.0.zip",
+      "archive_sha256": "8e4f467160da9b6952aa1a22e820e2120fca1529c4a0b9c1cbeb7e377e3cfc41",
+      "training_records": 7352,
+      "held_out_records": 2947,
+      "held_out_split_sha256": "9e64836f3e96aac818a3fb53b7165b901082ae80f1e43875ce147467d5847296",
+      "held_out_correct": 2798,
+      "baseline_correct": 2424,
+      "held_out_macro_f1": 0.94954535,
+      "complete_weights": true,
+      "data": "UCI Human Activity Recognition Using Smartphones",
+      "data_source": "https://doi.org/10.24432/C54S4K",
+      "data_license": "CC BY 4.0",
+      "runtime": "Python 3.11+ standard-library inference; pinned NumPy and scikit-learn for training",
+      "run": "python inference.py verified-run/weights.json verified-run/example.json",
+      "inputs": "561 precomputed normalized UCI sensor features in positional order.",
+      "output": "One of six benchmark activity labels.",
+      "use": "Reproduce a subject-disjoint reference classifier for the released feature representation.",
+      "limits": "One benchmark device configuration. Does not ingest raw sensor signals or establish cross-device performance."
     }
   ]
 }

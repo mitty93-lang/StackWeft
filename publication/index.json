@@ -307,6 +307,24 @@
       "sha256": "c7dfda5e3496a1f17afbc00b5fd0fb9688e18aad07f3f3f8798c49b2bf754b9f",
       "tests": 6,
       "commit": "6acf404928cbc0fc5e7d6e0e959fba882e24bda7"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.16",
+      "source": "releases/catalogue/v0.1.16",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.16.zip",
+      "sha256": "f6bfb56e6b0394195cd0bf206f068eb9f40c083864bc53640626e8db65094241",
+      "tests": 72,
+      "commit": "2ee94ae68172d7a29b6014f577afff9ebe1cbfec"
+    },
+    {
+      "id": "phone-motion-classifier",
+      "version": "0.1.0",
+      "source": "releases/phone-motion-classifier/v0.1.0",
+      "zip": "releases/phone-motion-classifier/StackWeft-phone-motion-classifier-v0.1.0.zip",
+      "sha256": "8e4f467160da9b6952aa1a22e820e2120fca1529c4a0b9c1cbeb7e377e3cfc41",
+      "tests": 6,
+      "commit": "2ee94ae68172d7a29b6014f577afff9ebe1cbfec"
     }
   ]
 }

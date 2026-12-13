@@ -1,13 +1,13 @@
 # StackWeft
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 256 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 286 named offerings** with official sources.
 
 ## Start here
 
 New releases start with a plain-language **About** section and a **Quick start**. Read those first to see who the release is for, what you can do with it, and what publishing the source or weights lets you inspect, reproduce, or adapt. Setup and evaluation details follow in the [release documentation standard](project/model-release-standard.md).
 
-- [Current industry catalogue](releases/catalogue/v0.1.15/README.md) · [JSON](releases/catalogue/v0.1.15/catalogue-v0.1.15.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.15.zip)
+- [Current industry catalogue](releases/catalogue/v0.1.16/README.md) · [JSON](releases/catalogue/v0.1.16/catalogue-v0.1.16.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.16.zip)
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
@@ -21,6 +21,8 @@ python tools/verify_repository.py --deep
 The deep check verifies each ZIP, reruns all release tests, loads the published weights, and checks published inference examples and evaluation records. See [contributor instructions](CONTRIBUTING.md) for release verification and attribution.
 
 ## Evaluation and assurance
+
+[Catalogue v0.1.16](releases/catalogue/v0.1.16/README.md) adds 30 named offerings and an offline HTML market browser. [Source records](releases/catalogue/v0.1.16/cross-domain-round7.json)
 
 [Catalogue v0.1.15](releases/catalogue/v0.1.15/README.md) adds 30 named offerings and an evidence review queue. [Source records](releases/catalogue/v0.1.15/cross-domain-round6.json)
 
@@ -189,5 +191,11 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 Average error was **23.05 Wh** versus 25.58 Wh for the latest-reading baseline across 3,853 ten-minute forecasts. One-home historical benchmark.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/appliance-energy-forecast-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/6acf404928cbc0fc5e7d6e0e959fba882e24bda7/releases/appliance-energy-forecast/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/6acf404928cbc0fc5e7d6e0e959fba882e24bda7/releases/appliance-energy-forecast/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/6acf404928cbc0fc5e7d6e0e959fba882e24bda7/releases/appliance-energy-forecast/StackWeft-appliance-energy-forecast-v0.1.0.zip)
+
+### Phone Motion Classifier v0.1.0
+
+**2,798 of 2,947 held-out activity windows correct**, compared with 2,424 for the standardized nearest-centroid baseline. For precomputed smartphone benchmark features.
+
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/phone-motion-classifier-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/2ee94ae68172d7a29b6014f577afff9ebe1cbfec/releases/phone-motion-classifier/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/2ee94ae68172d7a29b6014f577afff9ebe1cbfec/releases/phone-motion-classifier/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/2ee94ae68172d7a29b6014f577afff9ebe1cbfec/releases/phone-motion-classifier/StackWeft-phone-motion-classifier-v0.1.0.zip)
 
 <!-- stackweft-model-library:end -->

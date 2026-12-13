@@ -2,7 +2,7 @@
 
 StackWeft is an AI industry catalogue and open-weight model project by Synthicsoft Labs LLC.
 
-- [Latest catalogue](releases/catalogue/v0.1.15/catalogue-v0.1.15.json)
+- [Latest catalogue](releases/catalogue/v0.1.16/catalogue-v0.1.16.json)
 - [Developer platform and integration source records](releases/catalogue/v0.1.9/developer-sources.json)
 - [Model registry](models/index.json)
 - [Release index](publication/index.json)
@@ -62,3 +62,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Page Block Forest model card](models/page-block-forest-v0.1.0/MODEL-CARD.md) · [Complete weights](https://github.com/mitty93-lang/StackWeft/blob/4cb03ef7e2c9f748dbe42d544f750ee0149e8d84/releases/page-block-forest/v0.1.0/verified-run/weights.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/4cb03ef7e2c9f748dbe42d544f750ee0149e8d84/releases/page-block-forest/StackWeft-page-block-forest-v0.1.0.zip)
 - [Appliance Energy Forecast model card](models/appliance-energy-forecast-v0.1.0/MODEL-CARD.md)
 - [Cross-domain round 6 source records](releases/catalogue/v0.1.15/cross-domain-round6.json)
+- [Phone Motion Classifier model card](models/phone-motion-classifier-v0.1.0/MODEL-CARD.md)
+- [Cross-domain round 7 sources](releases/catalogue/v0.1.16/cross-domain-round7.json)
