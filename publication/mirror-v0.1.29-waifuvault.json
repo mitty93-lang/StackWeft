@@ -1,0 +1,17 @@
+{
+  "schema": "stackweft.preservation-mirror.v1",
+  "project": "StackWeft",
+  "release_version": "0.1.29",
+  "provider": "WaifuVault",
+  "download_url": "https://waifuvault.moe/f/810e5755-9996-4c64-a04d-6ed8e5dbc928/Synthicsoft-StackWeft-v0.1.29-Preservation.zip",
+  "canonical_release_commit": "535428d77d2f3cb06a15d8b59db5f09053ed4eb8",
+  "bytes": 139692,
+  "sha256": "ee01fdb33c3c083976c45c48c14df243620b25d9cddd074c68a94bdb0c3f8f08",
+  "verified_at": "2026-12-13T12:35:21Z",
+  "verification": [
+    "Anonymous HTTPS download matched expected byte count and SHA-256",
+    "ZIP integrity check passed"
+  ],
+  "retention": "Upload page advertises no expiration; actual availability was verified at the timestamp.",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC"
+}
