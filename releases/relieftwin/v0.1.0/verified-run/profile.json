@@ -1,0 +1,41 @@
+{
+  "estimated_count": 4,
+  "points": [
+    {
+      "distance_from_first_km": 0.0,
+      "estimated_elevation_m": 24.1228,
+      "estimated_segment_grade_percent": null,
+      "latitude": 56.7408757,
+      "local_cells": 12,
+      "longitude": 9.3498486,
+      "review": null
+    },
+    {
+      "distance_from_first_km": 0.0301711,
+      "estimated_elevation_m": 24.08823,
+      "estimated_segment_grade_percent": -0.11456,
+      "latitude": 56.7406785,
+      "local_cells": 12,
+      "longitude": 9.3501884,
+      "review": null
+    },
+    {
+      "distance_from_first_km": 0.05671,
+      "estimated_elevation_m": 24.01556,
+      "estimated_segment_grade_percent": -0.273849,
+      "latitude": 56.7405445,
+      "local_cells": 12,
+      "longitude": 9.3505485,
+      "review": null
+    },
+    {
+      "distance_from_first_km": 0.0737612,
+      "estimated_elevation_m": 23.99602,
+      "estimated_segment_grade_percent": -0.11456,
+      "latitude": 56.7404845,
+      "local_cells": 12,
+      "longitude": 9.3508058,
+      "review": null
+    }
+  ]
+}
