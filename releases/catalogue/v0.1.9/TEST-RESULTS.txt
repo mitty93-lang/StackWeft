@@ -1,9 +1,0 @@
-StackWeft catalogue v0.1.9
-Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
-
-KAIROS: Verified first-party documentation for seven named offerings spanning all six SW-10 categories. This package records factual labels and citations, and does not redistribute linked documentation or third-party software.
-ATHOS: Rebuilt the catalogue from its source tables. The initial test run found one regression: the assurance test treated its seven-record range as the end of the catalogue. Bounded the historical slice without editing its records.
-ALETHEIA: Compared the previous snapshot and regenerated snapshot. Seven offering IDs were added; no existing entries changed. Six categories gained their first record. There are 69 categories with and 112 without named offerings.
-KAIROS: Added stable-ID snapshot comparison with separate coverage transitions and source changes. Tests exercise comparison in both directions, reordered memberships, changed citation evidence, invalid versions and conflicting CLI options.
-ATHOS: Indexed 145 offering rows across both snapshots once, avoiding the naive 69 × 76 = 5,244 possible pair comparisons before category reporting. Only retained IDs undergo field comparison. Both snapshots pass the same bounded file, duplicate-key and record validation. No URLs are fetched during a comparison.
-ALETHEIA: 48 tests passed from the candidate. Rebuild the ZIP with tools/package_release.py; verify its SHA-256 and run python -m unittest -q after extraction. Use the preceding catalogue JSON as --against input to repeat the release comparison.

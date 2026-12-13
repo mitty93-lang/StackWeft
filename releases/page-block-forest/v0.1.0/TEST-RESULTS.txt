@@ -1,5 +1,0 @@
-Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
-KAIROS: fixed binary32 feature encoding, excluded conflicting duplicate labels, froze vector-hash splits and selected macro-F1 as the candidate comparison metric before test evaluation.
-ATHOS/ALETHEIA: the single tree gave 0.79364363 validation macro-F1; the balanced nine-tree candidate gave 0.79449174. Selected model topology and objective on validation only.
-ATHOS: compress raw leaf score values from binary64 to uint16 (14,400 to 3,600 bytes, excluding branch thresholds and the JSON container) with all 1,119 validation decisions preserved. Bounded JSON and validated exact tree topology.
-ALETHEIA: test macro-F1 0.77648352 versus 0.77010723 for the single tree, and 956 vs 994 correct. Both model outputs and confusion counts remain visible. Six tests passed and source-archive replay reproduced the complete weights.

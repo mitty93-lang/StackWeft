@@ -1,5 +1,0 @@
-QuoteWeaver optimization matched exhaustive search on the included catalogue scenario under six budgets.
-----------------------------------------------------------------------
-Ran 121 tests in 5.703s
-
-OK

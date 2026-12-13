@@ -1,9 +1,0 @@
-StackWeft catalogue v0.1.2
-Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
-R&D: Verified provider documentation for four retrieval/knowledge offerings.
-Creation and initial testing: v0.1.1 CLI returned no offerings in this domain and rejected an exact category argument.
-Verification: Compared the published v0.1.1 and candidate with the independent coverage audit. Existing categories and offerings matched; four offering IDs were added and six categories gained a named-offering link.
-Improvement and retesting: Added exact category lookup and per-category sources. The hybrid retrieval lookup returned Qdrant and Elasticsearch.
-Optimization: Exact category lookup filters the single requested category before applying text/type filters; the existing domain-only query returns all four. No runtime speed claim.
-Hardening: Bounded file input, rejected duplicate JSON keys and missing/mismatched capability citations, and rejected invalid provider HTTPS URLs.
-Final retest: 11 tests passed from source and extracted ZIP; generated catalogue and repeated packages matched byte-for-byte.

@@ -1,2 +1,0 @@
-Catalogue v0.1.21: 108 tests passed including MarketRelay over a real loopback socket, paging, exact filter and conditional response tests.
-436 named offerings, 30 domains, 181 mapped categories.

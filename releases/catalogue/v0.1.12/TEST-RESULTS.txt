@@ -1,4 +1,0 @@
-Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
-Research: identify first-party evidence for one new entry per domain, prioritizing empty categories and replacing old URLs with current provider references.
-Initial tests surfaced hard-coded counts tied to the prior snapshot. Preserve historical source slices and update current query expectations. The release delta is 30 added IDs, 21 previously unmapped categories, and no edits or removals.
-The overlap command indexes both requested categories in one scan, compared with separate catalogue scans for each side. Tests verify actual cross-listed records, exact citations and invalid input. All 57 tests passed from a clean extract.

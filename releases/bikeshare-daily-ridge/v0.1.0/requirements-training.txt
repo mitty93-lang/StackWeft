@@ -1,2 +1,0 @@
-# Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC
-numpy==2.3.5

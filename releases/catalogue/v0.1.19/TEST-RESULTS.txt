@@ -1,2 +1,0 @@
-Catalogue v0.1.19: 93 tests passed. SourceSpool builds, queries and verifies the real catalogue using SQLite.
-376 offerings, 181 mapped categories, 30 domains and all four record types.

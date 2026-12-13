@@ -1,6 +1,0 @@
-Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
-KAIROS: pinned UCI HTRU2 rights and source bytes; defined feature-only disjoint split, majority comparator and validation-tuned profile excess-kurtosis threshold. Frozen split counts: 10,789 train, 3,494 validation, 3,615 test.
-ATHOS: trained a Laplace-smoothed 16-bin Naive Bayes. ALETHEIA: validation F1 rose from 0.81587302 at zero threshold to 0.85867621 at a validation-selected threshold. The single-feature comparator reached 0.88405797.
-KAIROS: tested a joint fit using regularized logistic regression to address correlated moments. Validation F1 reached 0.86495726. The algorithm selection and cutoff were set without using test outcomes.
-ATHOS: signed integer coefficients preserved all 3,494 validation decisions, reducing raw coefficient storage from 1,032 to 258 bytes. JSON container and feature edges are excluded from this raw comparison. Capped JSON bytes, rejected non-finite feature values and malformed weights, checked exact upstream ZIP and member hashes.
-ALETHEIA: seven tests passed. The holdout ran once after selection, then was reproduced from the pinned source and released weights. The int16 and float confusion counts match; the single-feature threshold retained higher held-out F1, so the full eight-feature model is released as a benchmark.

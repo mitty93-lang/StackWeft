@@ -1,2 +1,0 @@
-Catalogue v0.1.20: 100 tests passed. WeftGate reconstructs the complete official 30-domain intake round and is verified through the CLI.
-406 named offerings, 181 mapped categories and all four record types.

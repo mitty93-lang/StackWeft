@@ -1,6 +1,0 @@
-StormSill v0.1.0
-Independent training run reproduced all prediction receipts and weights.
-----------------------------------------------------------------------
-Ran 6 tests in 0.084s
-
-OK

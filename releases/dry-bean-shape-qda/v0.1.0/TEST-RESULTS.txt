@@ -1,5 +1,0 @@
-Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
-KAIROS: verified UCI source rights and bytes, deduplicated by feature vector, froze disjoint inputs, and specified a shared unit-covariance prototype baseline.
-ATHOS/ALETHEIA: the prototype gave 0.90289396 validation macro-F1. Class-specific regularized covariance gave 0.93268268 at validation-selected shrinkage 0.01. Model selection did not use the holdout.
-ATHOS: binary32 symmetric-triangle coefficients preserved all 2,738 validation choices and reduced raw coefficient size from 8,568 to 4,284 bytes. That count excludes normalization and JSON overhead. Bounded numeric inference values and model structure and checked both source digests.
-ALETHEIA: standard-library inference independently matched vectorized predictions on all 2,703 holdout rows. Six tests passed. A second run reproduced the weights and receipt byte for byte.

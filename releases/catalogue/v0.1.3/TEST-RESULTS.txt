@@ -1,8 +1,0 @@
-StackWeft Catalogue v0.1.3
-Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
-R&D: Verified seven provider offerings and their mappings across the six accessibility and inclusion categories.
-Initial testing and verification: v0.1.2 returned zero offerings for that domain and rejected a source-host query. Compared the real v0.1.2 snapshot with the candidate using independent coverage audit software. Seven offering IDs were added, zero earlier records changed, and six categories gained a named-offering link.
-Improvement and retesting: Added a hostname filter for primary and per-capability citations. Exact category, hostname, and domain constraints work together.
-Optimization: Deduplicating primary and capability URLs before URL parsing cut the parse inputs on the seven new records from 15 to eight, with unchanged matches.
-Hardening: Host input rejects URLs, ports, wildcard syntax and implicit suffix matches. The CLI makes no network requests.
-Final retest: Sixteen tests passed from source and extracted ZIP. The catalogue regenerated exactly, and the ZIP rebuilt byte-for-byte.
