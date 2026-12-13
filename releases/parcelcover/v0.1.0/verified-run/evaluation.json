@@ -1,0 +1,432 @@
+{
+  "cross_split_exact_removed": 1,
+  "holdout": {
+    "centroid": {
+      "confusion": {
+        "asphalt": {
+          "asphalt": 32,
+          "building": 0,
+          "car": 0,
+          "concrete": 0,
+          "grass": 0,
+          "pool": 0,
+          "shadow": 9,
+          "soil": 1,
+          "tree": 3
+        },
+        "building": {
+          "asphalt": 0,
+          "building": 74,
+          "car": 0,
+          "concrete": 5,
+          "grass": 1,
+          "pool": 1,
+          "shadow": 2,
+          "soil": 13,
+          "tree": 1
+        },
+        "car": {
+          "asphalt": 0,
+          "building": 1,
+          "car": 17,
+          "concrete": 1,
+          "grass": 0,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 1,
+          "tree": 1
+        },
+        "concrete": {
+          "asphalt": 0,
+          "building": 11,
+          "car": 2,
+          "concrete": 60,
+          "grass": 0,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 18,
+          "tree": 2
+        },
+        "grass": {
+          "asphalt": 0,
+          "building": 1,
+          "car": 0,
+          "concrete": 4,
+          "grass": 46,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 5,
+          "tree": 27
+        },
+        "pool": {
+          "asphalt": 0,
+          "building": 1,
+          "car": 0,
+          "concrete": 0,
+          "grass": 0,
+          "pool": 12,
+          "shadow": 0,
+          "soil": 0,
+          "tree": 1
+        },
+        "shadow": {
+          "asphalt": 6,
+          "building": 0,
+          "car": 0,
+          "concrete": 0,
+          "grass": 0,
+          "pool": 2,
+          "shadow": 35,
+          "soil": 0,
+          "tree": 2
+        },
+        "soil": {
+          "asphalt": 0,
+          "building": 2,
+          "car": 0,
+          "concrete": 3,
+          "grass": 5,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 10,
+          "tree": 0
+        },
+        "tree": {
+          "asphalt": 0,
+          "building": 0,
+          "car": 0,
+          "concrete": 0,
+          "grass": 1,
+          "pool": 0,
+          "shadow": 2,
+          "soil": 0,
+          "tree": 85
+        }
+      },
+      "correct": 371,
+      "macro_f1": 0.72175624,
+      "rows": 506
+    },
+    "majority": {
+      "confusion": {
+        "asphalt": {
+          "asphalt": 0,
+          "building": 0,
+          "car": 0,
+          "concrete": 0,
+          "grass": 45,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 0,
+          "tree": 0
+        },
+        "building": {
+          "asphalt": 0,
+          "building": 0,
+          "car": 0,
+          "concrete": 0,
+          "grass": 97,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 0,
+          "tree": 0
+        },
+        "car": {
+          "asphalt": 0,
+          "building": 0,
+          "car": 0,
+          "concrete": 0,
+          "grass": 21,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 0,
+          "tree": 0
+        },
+        "concrete": {
+          "asphalt": 0,
+          "building": 0,
+          "car": 0,
+          "concrete": 0,
+          "grass": 93,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 0,
+          "tree": 0
+        },
+        "grass": {
+          "asphalt": 0,
+          "building": 0,
+          "car": 0,
+          "concrete": 0,
+          "grass": 83,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 0,
+          "tree": 0
+        },
+        "pool": {
+          "asphalt": 0,
+          "building": 0,
+          "car": 0,
+          "concrete": 0,
+          "grass": 14,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 0,
+          "tree": 0
+        },
+        "shadow": {
+          "asphalt": 0,
+          "building": 0,
+          "car": 0,
+          "concrete": 0,
+          "grass": 45,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 0,
+          "tree": 0
+        },
+        "soil": {
+          "asphalt": 0,
+          "building": 0,
+          "car": 0,
+          "concrete": 0,
+          "grass": 20,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 0,
+          "tree": 0
+        },
+        "tree": {
+          "asphalt": 0,
+          "building": 0,
+          "car": 0,
+          "concrete": 0,
+          "grass": 88,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 0,
+          "tree": 0
+        }
+      },
+      "correct": 83,
+      "macro_f1": 0.03131485,
+      "rows": 506
+    },
+    "model": {
+      "confusion": {
+        "asphalt": {
+          "asphalt": 32,
+          "building": 0,
+          "car": 0,
+          "concrete": 0,
+          "grass": 0,
+          "pool": 0,
+          "shadow": 9,
+          "soil": 1,
+          "tree": 3
+        },
+        "building": {
+          "asphalt": 0,
+          "building": 74,
+          "car": 0,
+          "concrete": 5,
+          "grass": 1,
+          "pool": 1,
+          "shadow": 2,
+          "soil": 13,
+          "tree": 1
+        },
+        "car": {
+          "asphalt": 0,
+          "building": 1,
+          "car": 17,
+          "concrete": 1,
+          "grass": 0,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 1,
+          "tree": 1
+        },
+        "concrete": {
+          "asphalt": 0,
+          "building": 11,
+          "car": 2,
+          "concrete": 60,
+          "grass": 0,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 18,
+          "tree": 2
+        },
+        "grass": {
+          "asphalt": 0,
+          "building": 1,
+          "car": 0,
+          "concrete": 4,
+          "grass": 46,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 5,
+          "tree": 27
+        },
+        "pool": {
+          "asphalt": 0,
+          "building": 1,
+          "car": 0,
+          "concrete": 0,
+          "grass": 0,
+          "pool": 12,
+          "shadow": 0,
+          "soil": 0,
+          "tree": 1
+        },
+        "shadow": {
+          "asphalt": 6,
+          "building": 0,
+          "car": 0,
+          "concrete": 0,
+          "grass": 0,
+          "pool": 2,
+          "shadow": 35,
+          "soil": 0,
+          "tree": 2
+        },
+        "soil": {
+          "asphalt": 0,
+          "building": 2,
+          "car": 0,
+          "concrete": 3,
+          "grass": 5,
+          "pool": 0,
+          "shadow": 0,
+          "soil": 10,
+          "tree": 0
+        },
+        "tree": {
+          "asphalt": 0,
+          "building": 0,
+          "car": 0,
+          "concrete": 0,
+          "grass": 1,
+          "pool": 0,
+          "shadow": 2,
+          "soil": 0,
+          "tree": 85
+        }
+      },
+      "correct": 371,
+      "macro_f1": 0.72175624,
+      "rows": 506
+    }
+  },
+  "raw_official_holdout_rows": 507,
+  "raw_train_rows": 168,
+  "selected": {
+    "correct": 31,
+    "k": 147,
+    "macro_f1": 0.80564374,
+    "mix": 0
+  },
+  "split": {
+    "fit_after_selection": 168,
+    "fit_before_validation": 130,
+    "holdout_sha256": "ed3e2c3be32d6756e82a5560c4125a60a852592664dc23d9aa5d5f857e0cca5e",
+    "validation": 38,
+    "validation_sha256": "f8e229275718f6c8fd5fe801115c8e98548699305a112c5d891aa07515dda073"
+  },
+  "train_conflicts_quarantined": 0,
+  "train_repeats_removed": 0,
+  "validation_candidates": [
+    {
+      "correct": 24,
+      "k": 12,
+      "macro_f1": 0.64866122,
+      "mix": 0
+    },
+    {
+      "correct": 24,
+      "k": 12,
+      "macro_f1": 0.63953824,
+      "mix": 0.35
+    },
+    {
+      "correct": 24,
+      "k": 12,
+      "macro_f1": 0.6264893,
+      "mix": 0.7
+    },
+    {
+      "correct": 22,
+      "k": 24,
+      "macro_f1": 0.60329485,
+      "mix": 0
+    },
+    {
+      "correct": 25,
+      "k": 24,
+      "macro_f1": 0.64462759,
+      "mix": 0.35
+    },
+    {
+      "correct": 25,
+      "k": 24,
+      "macro_f1": 0.64400353,
+      "mix": 0.7
+    },
+    {
+      "correct": 29,
+      "k": 48,
+      "macro_f1": 0.77595984,
+      "mix": 0
+    },
+    {
+      "correct": 26,
+      "k": 48,
+      "macro_f1": 0.69746303,
+      "mix": 0.35
+    },
+    {
+      "correct": 28,
+      "k": 48,
+      "macro_f1": 0.73280423,
+      "mix": 0.7
+    },
+    {
+      "correct": 28,
+      "k": 96,
+      "macro_f1": 0.74121557,
+      "mix": 0
+    },
+    {
+      "correct": 29,
+      "k": 96,
+      "macro_f1": 0.76014109,
+      "mix": 0.35
+    },
+    {
+      "correct": 30,
+      "k": 96,
+      "macro_f1": 0.78421517,
+      "mix": 0.7
+    },
+    {
+      "correct": 31,
+      "k": 147,
+      "macro_f1": 0.80564374,
+      "mix": 0
+    },
+    {
+      "correct": 29,
+      "k": 147,
+      "macro_f1": 0.76514535,
+      "mix": 0.35
+    },
+    {
+      "correct": 28,
+      "k": 147,
+      "macro_f1": 0.74306558,
+      "mix": 0.7
+    }
+  ]
+}

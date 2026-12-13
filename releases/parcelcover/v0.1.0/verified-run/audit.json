@@ -1,0 +1,96 @@
+{
+  "accepted_class_counts": {
+    "asphalt": 0,
+    "building": 0,
+    "car": 2,
+    "concrete": 0,
+    "grass": 1,
+    "pool": 0,
+    "shadow": 1,
+    "soil": 1,
+    "tree": 1
+  },
+  "accepted_rows": 6,
+  "review_rows": 3,
+  "rows": 9,
+  "segments": [
+    {
+      "csv_line": 2,
+      "out_of_range_features": 0,
+      "reference_class": "concrete",
+      "review_reasons": [],
+      "score_gap": 0.1881727,
+      "suggested_class": "car"
+    },
+    {
+      "csv_line": 3,
+      "out_of_range_features": 0,
+      "reference_class": "shadow",
+      "review_reasons": [],
+      "score_gap": 0.32315688,
+      "suggested_class": "shadow"
+    },
+    {
+      "csv_line": 4,
+      "out_of_range_features": 1,
+      "reference_class": "tree",
+      "review_reasons": [],
+      "score_gap": 0.42891954,
+      "suggested_class": "tree"
+    },
+    {
+      "csv_line": 5,
+      "out_of_range_features": 0,
+      "reference_class": "asphalt",
+      "review_reasons": [
+        "small_score_gap"
+      ],
+      "score_gap": 0.05242064,
+      "suggested_class": "asphalt"
+    },
+    {
+      "csv_line": 6,
+      "out_of_range_features": 2,
+      "reference_class": "building",
+      "review_reasons": [],
+      "score_gap": 0.28649672,
+      "suggested_class": "soil"
+    },
+    {
+      "csv_line": 7,
+      "out_of_range_features": 0,
+      "reference_class": "grass",
+      "review_reasons": [
+        "small_score_gap"
+      ],
+      "score_gap": 0.04724349,
+      "suggested_class": "grass"
+    },
+    {
+      "csv_line": 8,
+      "out_of_range_features": 0,
+      "reference_class": "pool",
+      "review_reasons": [
+        "small_score_gap"
+      ],
+      "score_gap": 0.07015707,
+      "suggested_class": "tree"
+    },
+    {
+      "csv_line": 9,
+      "out_of_range_features": 2,
+      "reference_class": "car",
+      "review_reasons": [],
+      "score_gap": 0.12688945,
+      "suggested_class": "car"
+    },
+    {
+      "csv_line": 10,
+      "out_of_range_features": 0,
+      "reference_class": "soil",
+      "review_reasons": [],
+      "score_gap": 0.11850897,
+      "suggested_class": "grass"
+    }
+  ]
+}

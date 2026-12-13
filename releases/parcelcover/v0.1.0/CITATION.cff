@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite ParcelCover and its upstream measured data if you use this package."
+title: ParcelCover
+type: software
+version: 0.1.0
+date-released: 2026-12-13
+license: MIT
+repository-code: https://github.com/mitty93-lang/StackWeft
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+references:
+  - type: data
+    title: Urban Land Cover
+    doi: 10.24432/C53S48
+    year: 2013
+    authors:
+      - family-names: Johnson
+        given-names: Brian
