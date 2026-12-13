@@ -1,6 +1,6 @@
 # StackWeft
 
-[Latest release](#current-release-rateledger-and-cyclemark) · [RateLedger ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cfcc1dec760797d4a624f8b2253f61df72d9a01f/releases/catalogue/StackWeft-catalogue-v0.1.29.zip) · [CycleMark ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip) · [Catalogue](releases/catalogue/v0.1.29/README.md) · [Coverage](releases/catalogue/v0.1.29/implementation-coverage.json) · [Roadmap](project/ROADMAP.md) · [Release history](publication/index.json) · [Failure ledger](FAILURE-LEDGER.md)
+[Latest release](#current-release-terrainweft) · [TerrainWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f0fab3427d883a6405b00162f65b1117ed1bf225/releases/terrainweft/StackWeft-terrainweft-v0.1.0.zip) · [RateLedger ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cfcc1dec760797d4a624f8b2253f61df72d9a01f/releases/catalogue/StackWeft-catalogue-v0.1.29.zip) · [CycleMark ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip) · [Catalogue](releases/catalogue/v0.1.29/README.md) · [Coverage](publication/implementation-coverage-current.json) · [Roadmap](project/ROADMAP.md) · [Release history](publication/index.json) · [Failure ledger](FAILURE-LEDGER.md)
 
 
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
@@ -28,6 +28,12 @@ python inference.py verified-run/example.json
 ```
 
 The example estimates a score of **114.79** and flags the cache size (`CACH`) as outside the training range. Read the [model card](models/cyclemark-v0.1.0/MODEL-CARD.md) for what the score means and how the model was tested.
+
+## Current release: TerrainWeft
+
+TerrainWeft classifies Landsat-format measurements in batches, exports CSV predictions and highlights narrowly split tree votes for review. The included open-weight model classified **1,807 of 2,000** held-out windows correctly (90.35%), versus 77.50% for the nearest-centroid baseline on the same historic scene. Use it to reproduce the remote-sensing benchmark or inspect compatible batches offline.
+
+[Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f0fab3427d883a6405b00162f65b1117ed1bf225/releases/terrainweft/StackWeft-terrainweft-v0.1.0.zip) · [User guide](releases/terrainweft/v0.1.0/README.md) · [Model card](models/terrainweft-v0.1.0/MODEL-CARD.md) · [Release receipt](publication/paired-cycle-20261213T1105Z.json)
 
 ## Current release: RateLedger and CycleMark
 

@@ -577,6 +577,15 @@
       "sha256": "5a0d0c1d90b632b0e3e509075b56dbe67a9783c9d690d479d9c7a40acb17e2ea",
       "tests": 6,
       "commit": "34add6777ce325780bcc1a6fed8a45133104a693"
+    },
+    {
+      "id": "terrainweft",
+      "version": "0.1.0",
+      "source": "releases/terrainweft/v0.1.0",
+      "zip": "releases/terrainweft/StackWeft-terrainweft-v0.1.0.zip",
+      "sha256": "4b8d0e48bb2e973f645ddaa7420f5237410b42beecd3edb80f70662adb708dbc",
+      "tests": 8,
+      "commit": "f0fab3427d883a6405b00162f65b1117ed1bf225"
     }
   ]
 }

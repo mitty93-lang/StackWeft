@@ -1,0 +1,69 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T11:05:00Z",
+  "base_commit": "c80d8f2ef18f87b4f71253c3a86780aa8864f14b",
+  "artifact_commit": "f0fab3427d883a6405b00162f65b1117ed1bf225",
+  "catalogue_version": "0.1.29",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_qualified_objectives": {
+    "SW-25-04": "TerrainWeft"
+  },
+  "releases": [
+    {
+      "id": "terrainweft",
+      "version": "0.1.0",
+      "source": "releases/terrainweft/v0.1.0",
+      "zip": "releases/terrainweft/StackWeft-terrainweft-v0.1.0.zip",
+      "sha256": "4b8d0e48bb2e973f645ddaa7420f5237410b42beecd3edb80f70662adb708dbc",
+      "tests": 8,
+      "commit": "f0fab3427d883a6405b00162f65b1117ed1bf225"
+    }
+  ],
+  "model_registry_id": "terrainweft-v0.1.0",
+  "model_weights_sha256": "bb9272e35e86b723bf3384f07bed2d7e8ac5d0d42271196697d7c3554c980805",
+  "holdout": {
+    "records": 2000,
+    "correct": 1807,
+    "baseline_correct": 1550,
+    "macro_f1": 0.88833687,
+    "same_scene": true,
+    "review_rows": 57
+  },
+  "training_search": [
+    {
+      "fold_macro_f1": [
+        0.8563775,
+        0.85437491,
+        0.8609067
+      ],
+      "max_depth": 8,
+      "mean_macro_f1": 0.8572197,
+      "trees": 32
+    },
+    {
+      "fold_macro_f1": [
+        0.87087746,
+        0.87714158,
+        0.86232141
+      ],
+      "max_depth": 12,
+      "mean_macro_f1": 0.87011348,
+      "trees": 32
+    },
+    {
+      "fold_macro_f1": [
+        0.86372795,
+        0.88203059,
+        0.87581377
+      ],
+      "max_depth": 16,
+      "mean_macro_f1": 0.87385744,
+      "trees": 48
+    }
+  ],
+  "source_pins": {
+    "sat.trn": "e896dc88a960fa2404160fc4c3cb3dc53fcf4afd80ba920bf2d261bd42d12613",
+    "sat.tst": "4b9167b8a92baafafed7c8809aef86d0683a5e685c19d98d119fa6974f0f2479"
+  },
+  "reproduced_weights_and_evaluation_byte_identical": true
+}

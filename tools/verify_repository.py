@@ -79,6 +79,18 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("terrainweft-"):
+        module = import_local("stackweft_terrainweft", release / "terrain.py")
+        ev = json.loads((weights.parent / "evaluation.json").read_text())
+        for name, digest in ev["dataset_sha256"].items():
+            require(module.dataset_digest(release / "data" / (name + ".gz")) == digest, "TerrainWeft data hash mismatch")
+        records = module.rows(release / "data/sat.tst.gz", True)
+        result = module.report(module.checked_weights(model), records, 3)["metrics"]
+        require(json.loads(json.dumps(result)) == ev["test"], "TerrainWeft holdout replay differs")
+        require(result["records"] == entry["held_out_records"] and result["correct"] == entry["held_out_correct"] and
+                result["macro_f1_all_six_classes"] == entry["held_out_macro_f1"] and
+                ev["centroid_baseline_test"]["correct"] == entry["baseline_correct"], "TerrainWeft registry metrics differ")
+        return
     if case.startswith("cyclemark-"):
         module = import_local("stackweft_cyclemark", release / "inference.py")
         ex = json.loads((weights.parent / "example.json").read_text(encoding="utf-8"))

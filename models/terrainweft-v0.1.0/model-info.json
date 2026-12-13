@@ -1,0 +1,32 @@
+{
+  "release_commit": "f0fab3427d883a6405b00162f65b1117ed1bf225",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/f0fab3427d883a6405b00162f65b1117ed1bf225/releases/terrainweft/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "bb9272e35e86b723bf3384f07bed2d7e8ac5d0d42271196697d7c3554c980805",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/f0fab3427d883a6405b00162f65b1117ed1bf225/releases/terrainweft/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/f0fab3427d883a6405b00162f65b1117ed1bf225/releases/terrainweft/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/f0fab3427d883a6405b00162f65b1117ed1bf225/releases/terrainweft/StackWeft-terrainweft-v0.1.0.zip",
+  "archive_sha256": "4b8d0e48bb2e973f645ddaa7420f5237410b42beecd3edb80f70662adb708dbc",
+  "id": "terrainweft-v0.1.0",
+  "name": "TerrainWeft",
+  "version": "0.1.0",
+  "status": "Historical same-scene benchmark",
+  "architecture": "48 integer-threshold trees with hard voting",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "training_records": 4435,
+  "held_out_records": 2000,
+  "held_out_correct": 1807,
+  "held_out_macro_f1": 0.88833687,
+  "baseline_correct": 1550,
+  "dataset": "Statlog (Landsat Satellite), Ashwin Srinivasan; 6,435 measured multispectral windows",
+  "data_source": "https://doi.org/10.24432/C55887",
+  "data_license": "CC BY 4.0",
+  "runtime": "Python 3.10+, standard library for inference",
+  "complete_weights": true,
+  "inputs": "36 eight-bit band measurements in Statlog order",
+  "output": "One of six central-pixel land-cover labels with tree votes",
+  "run": "python terrain.py data/example.txt",
+  "use": "Reproduce land-cover benchmark and inspect batches with metrics and low-margin review.",
+  "catalogue_ids": [
+    "SW-25-04"
+  ]
+}
