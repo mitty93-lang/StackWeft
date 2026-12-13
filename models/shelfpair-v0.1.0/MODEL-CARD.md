@@ -15,6 +15,6 @@ The input is [UCI Online Retail](https://doi.org/10.24432/C5BW33), authored by D
 
 **Capability reference.** OpenAI [text-embedding-3-large](https://developers.openai.com/api/docs/guides/embeddings) documents recommendations using a relatedness score. ShelfPair implements a narrow product recommendation with observed basket counts, not text embeddings. The only measured comparison above is the local held-out popularity baseline.
 
-**Reproduce.** `python train.py ./replay` retrieves one digest-pinned workbook with training/test data. Verify the reproduced JSON against [evaluation and examples](../../releases/shelfpair/v0.1.0/verified-run/), and see [PROVENANCE.md](PROVENANCE.md). Original code and docs MIT, derived weights and real examples CC BY 4.0.
+**Reproduce.** `python train.py ./replay` retrieves one digest-pinned workbook with training/test data. Verify the reproduced JSON against [evaluation and examples](../../releases/shelfpair/v0.1.0/verified-run/), and see [PROVENANCE.md](../../releases/shelfpair/v0.1.0/PROVENANCE.md). Original code and docs MIT, derived weights and real examples CC BY 4.0.
 
 Created by Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
