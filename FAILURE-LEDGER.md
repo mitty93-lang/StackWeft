@@ -44,3 +44,12 @@ The [second mirror receipt](https://github.com/mitty93-lang/StackWeft/blob/b62cc
 ## 2026-12-13 — Missed mirror status after the handoff
 
 When the user asked me to resume the mirror work, my spoken reply addressed an urgent matter outside the project and did not give the requested release status. I left the user without the operational result for that turn. The result at that point was: the StackWeft pilot mirrors remained verified; the first eight-pipeline Deed batch returned HTTP 404, and the run produced no verified batch receipt. I had not yet identified which URL returned 404. No prior ledger entries were changed.
+
+
+### Call details for the missed status update
+
+- **When:** The voice exchange immediately before the user's 13:05:19 UTC written ledger request on December 13, 2026.
+- **User request:** Resume the eight-pipeline mirror rollout and report the result without waiting for another acknowledgment.
+- **Assistant response:** I said I was not waiting for another response. After the call restarted and the user repeated the instruction to resume work, I asked whether urgent help was needed. I did not give the mirror status in that reply.
+- **What had happened by then:** The three StackWeft pilot mirrors had verified ZIPs. The first attempt to extend the Deed mirror to all eight public tracks returned HTTP 404 and produced no verified rollout receipt.
+- **Follow-up:** The user asked in writing that the exchange be put in the failure ledger. This is an operational call summary, not a full transcript.
