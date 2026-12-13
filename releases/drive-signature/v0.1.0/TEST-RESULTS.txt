@@ -1,0 +1,10 @@
+test_bad_model (test_model.DriveTests.test_bad_model) ... ok
+test_cli_and_invalid_shape (test_model.DriveTests.test_cli_and_invalid_shape) ... ok
+test_evaluation_receipt (test_model.DriveTests.test_evaluation_receipt) ... ok
+test_full_weights_and_fixture (test_model.DriveTests.test_full_weights_and_fixture) ... ok
+test_tie_break_prefers_lower_label (test_model.DriveTests.test_tie_break_prefers_lower_label) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.082s
+
+OK

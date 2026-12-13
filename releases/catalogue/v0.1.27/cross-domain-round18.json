@@ -1,0 +1,392 @@
+[
+  {
+    "id": "SWO-0587",
+    "name": "Arm Compute Library CPU operators",
+    "provider": "Arm",
+    "category_ids": [
+      "SW-01-04"
+    ],
+    "source_url": "https://github.com/ARM-software/ComputeLibrary",
+    "capability_sources": {
+      "SW-01-04": "https://github.com/ARM-software/ComputeLibrary"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0588",
+    "name": "YuniKorn cluster resource scheduler",
+    "provider": "Apache Software Foundation",
+    "category_ids": [
+      "SW-02-05"
+    ],
+    "source_url": "https://yunikorn.apache.org/",
+    "capability_sources": {
+      "SW-02-05": "https://yunikorn.apache.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0589",
+    "name": "NOAA Climate Data Online",
+    "provider": "NOAA",
+    "category_ids": [
+      "SW-03-02"
+    ],
+    "source_url": "https://www.ncei.noaa.gov/cdo-web/",
+    "capability_sources": {
+      "SW-03-02": "https://www.ncei.noaa.gov/cdo-web/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0590",
+    "name": "Dolt version-controlled SQL tables",
+    "provider": "DoltHub",
+    "category_ids": [
+      "SW-04-04"
+    ],
+    "source_url": "https://github.com/dolthub/dolt",
+    "capability_sources": {
+      "SW-04-04": "https://github.com/dolthub/dolt"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0591",
+    "name": "Universal Data Tool labeling",
+    "provider": "Universal Data Tool contributors",
+    "category_ids": [
+      "SW-05-02"
+    ],
+    "source_url": "https://github.com/UniversalDataTool/universal-data-tool",
+    "capability_sources": {
+      "SW-05-02": "https://github.com/UniversalDataTool/universal-data-tool"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0592",
+    "name": "Numenta NuPIC legacy research library",
+    "provider": "Numenta",
+    "category_ids": [
+      "SW-06-02"
+    ],
+    "source_url": "https://github.com/numenta/nupic-legacy",
+    "capability_sources": {
+      "SW-06-02": "https://github.com/numenta/nupic-legacy"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0593",
+    "name": "Allen AI Tulu 3 8B SFT weights",
+    "provider": "Allen Institute for AI",
+    "category_ids": [
+      "SW-07-03"
+    ],
+    "source_url": "https://huggingface.co/allenai/Llama-3.1-Tulu-3-8B-SFT",
+    "capability_sources": {
+      "SW-07-03": "https://huggingface.co/allenai/Llama-3.1-Tulu-3-8B-SFT"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0594",
+    "name": "Darts time-series forecasting",
+    "provider": "Unit8",
+    "category_ids": [
+      "SW-08-01"
+    ],
+    "source_url": "https://github.com/unit8co/darts",
+    "capability_sources": {
+      "SW-08-01": "https://github.com/unit8co/darts"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0595",
+    "name": "MegEngine inference and training engine",
+    "provider": "Megvii",
+    "category_ids": [
+      "SW-09-01"
+    ],
+    "source_url": "https://github.com/MegEngine/MegEngine",
+    "capability_sources": {
+      "SW-09-01": "https://github.com/MegEngine/MegEngine"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0596",
+    "name": "Poe bot SDK",
+    "provider": "Quora",
+    "category_ids": [
+      "SW-10-03"
+    ],
+    "source_url": "https://github.com/poe-platform/fastapi_poe",
+    "capability_sources": {
+      "SW-10-03": "https://github.com/poe-platform/fastapi_poe"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0597",
+    "name": "Deep Lake vector store",
+    "provider": "Activeloop",
+    "category_ids": [
+      "SW-11-01"
+    ],
+    "source_url": "https://github.com/activeloopai/deeplake",
+    "capability_sources": {
+      "SW-11-01": "https://github.com/activeloopai/deeplake"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0598",
+    "name": "MLflow OpenTelemetry integration",
+    "provider": "MLflow",
+    "category_ids": [
+      "SW-12-02"
+    ],
+    "source_url": "https://mlflow.org/docs/latest/genai/tracing/opentelemetry/",
+    "capability_sources": {
+      "SW-12-02": "https://mlflow.org/docs/latest/genai/tracing/opentelemetry/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0599",
+    "name": "AILuminate model safety benchmark harness",
+    "provider": "MLCommons",
+    "category_ids": [
+      "SW-13-01"
+    ],
+    "source_url": "https://github.com/mlcommons/ailuminate",
+    "capability_sources": {
+      "SW-13-01": "https://github.com/mlcommons/ailuminate"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0600",
+    "name": "ARX Data Anonymization Tool",
+    "provider": "ARX project",
+    "category_ids": [
+      "SW-14-04"
+    ],
+    "source_url": "https://arx.deidentifier.org/",
+    "capability_sources": {
+      "SW-14-04": "https://arx.deidentifier.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0601",
+    "name": "Weights and Biases Artifacts documentation and lineage",
+    "provider": "Weights and Biases",
+    "category_ids": [
+      "SW-15-06"
+    ],
+    "source_url": "https://docs.coreweave.com/products/wandb/artifacts",
+    "capability_sources": {
+      "SW-15-06": "https://docs.coreweave.com/products/wandb/artifacts"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0602",
+    "name": "Mozilla Bergamot local machine translation",
+    "provider": "Mozilla",
+    "category_ids": [
+      "SW-16-05"
+    ],
+    "source_url": "https://github.com/browsermt/bergamot-translator",
+    "capability_sources": {
+      "SW-16-05": "https://github.com/browsermt/bergamot-translator"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0603",
+    "name": "pdoc Python API documentation generator",
+    "provider": "pdoc contributors",
+    "category_ids": [
+      "SW-17-04"
+    ],
+    "source_url": "https://github.com/mitmproxy/pdoc",
+    "capability_sources": {
+      "SW-17-04": "https://github.com/mitmproxy/pdoc"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0604",
+    "name": "Cornac comparative recommendation framework",
+    "provider": "Cornac contributors",
+    "category_ids": [
+      "SW-18-03"
+    ],
+    "source_url": "https://github.com/PreferredAI/cornac",
+    "capability_sources": {
+      "SW-18-03": "https://github.com/PreferredAI/cornac"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0605",
+    "name": "PixArt Sigma text-to-image base weights",
+    "provider": "PixArt-alpha project",
+    "category_ids": [
+      "SW-19-01"
+    ],
+    "source_url": "https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
+    "capability_sources": {
+      "SW-19-01": "https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0606",
+    "name": "Full Stack Deep Learning course",
+    "provider": "Full Stack Deep Learning",
+    "category_ids": [
+      "SW-20-06"
+    ],
+    "source_url": "https://fullstackdeeplearning.com/",
+    "capability_sources": {
+      "SW-20-06": "https://fullstackdeeplearning.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0607",
+    "name": "PTB Diagnostic ECG Database",
+    "provider": "PhysioNet",
+    "category_ids": [
+      "SW-21-06"
+    ],
+    "source_url": "https://physionet.org/content/ptbdb/1.0.0/",
+    "capability_sources": {
+      "SW-21-06": "https://physionet.org/content/ptbdb/1.0.0/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0608",
+    "name": "Amazon Textract Analyze Lending",
+    "provider": "AWS",
+    "category_ids": [
+      "SW-22-03"
+    ],
+    "source_url": "https://docs.aws.amazon.com/textract/latest/dg/lending-document-classification-extraction.html",
+    "capability_sources": {
+      "SW-22-03": "https://docs.aws.amazon.com/textract/latest/dg/lending-document-classification-extraction.html"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0609",
+    "name": "MMDetection object-detection toolbox",
+    "provider": "OpenMMLab",
+    "category_ids": [
+      "SW-23-02"
+    ],
+    "source_url": "https://github.com/open-mmlab/mmdetection",
+    "capability_sources": {
+      "SW-23-02": "https://github.com/open-mmlab/mmdetection"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0610",
+    "name": "Genesis Robotics simulation",
+    "provider": "Genesis project",
+    "category_ids": [
+      "SW-24-04"
+    ],
+    "source_url": "https://github.com/Genesis-Embodied-AI/genesis-world",
+    "capability_sources": {
+      "SW-24-04": "https://github.com/Genesis-Embodied-AI/genesis-world"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0611",
+    "name": "TorchGeo Earth observation tooling",
+    "provider": "Microsoft",
+    "category_ids": [
+      "SW-25-04"
+    ],
+    "source_url": "https://github.com/torchgeo/torchgeo",
+    "capability_sources": {
+      "SW-25-04": "https://github.com/torchgeo/torchgeo"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0612",
+    "name": "RO-Crate research object metadata",
+    "provider": "Research Object community",
+    "category_ids": [
+      "SW-26-06"
+    ],
+    "source_url": "https://www.researchobject.org/ro-crate/",
+    "capability_sources": {
+      "SW-26-06": "https://www.researchobject.org/ro-crate/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0613",
+    "name": "NASA Disasters Program geospatial research",
+    "provider": "NASA",
+    "category_ids": [
+      "SW-27-06"
+    ],
+    "source_url": "https://science.data.nasa.gov/disasters",
+    "capability_sources": {
+      "SW-27-06": "https://science.data.nasa.gov/disasters"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0614",
+    "name": "CoVoST 2 multilingual speech translation corpus",
+    "provider": "Meta AI",
+    "category_ids": [
+      "SW-28-06"
+    ],
+    "source_url": "https://github.com/facebookresearch/covost",
+    "capability_sources": {
+      "SW-28-06": "https://github.com/facebookresearch/covost"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0615",
+    "name": "MLSys machine learning systems research community",
+    "provider": "MLSys",
+    "category_ids": [
+      "SW-29-06"
+    ],
+    "source_url": "https://mlsys.org/",
+    "capability_sources": {
+      "SW-29-06": "https://mlsys.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0616",
+    "name": "Mycroft voice assistant research archive",
+    "provider": "Mycroft AI",
+    "category_ids": [
+      "SW-30-03"
+    ],
+    "source_url": "https://github.com/MycroftAI/mycroft-core",
+    "capability_sources": {
+      "SW-30-03": "https://github.com/MycroftAI/mycroft-core"
+    },
+    "observed_on": "2026-12-13"
+  }
+]

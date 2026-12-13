@@ -1,0 +1,30 @@
+SW-01-04|Arm Compute Library CPU operators|Arm|https://github.com/ARM-software/ComputeLibrary
+SW-02-05|YuniKorn cluster resource scheduler|Apache Software Foundation|https://yunikorn.apache.org/
+SW-03-02|NOAA Climate Data Online|NOAA|https://www.ncei.noaa.gov/cdo-web/
+SW-04-04|Dolt version-controlled SQL tables|DoltHub|https://github.com/dolthub/dolt
+SW-05-02|Universal Data Tool labeling|Universal Data Tool contributors|https://github.com/UniversalDataTool/universal-data-tool
+SW-06-02|Numenta NuPIC legacy research library|Numenta|https://github.com/numenta/nupic-legacy
+SW-07-03|Allen AI Tulu 3 8B SFT weights|Allen Institute for AI|https://huggingface.co/allenai/Llama-3.1-Tulu-3-8B-SFT
+SW-08-01|Darts time-series forecasting|Unit8|https://github.com/unit8co/darts
+SW-09-01|MegEngine inference and training engine|Megvii|https://github.com/MegEngine/MegEngine
+SW-10-03|Poe bot SDK|Quora|https://github.com/poe-platform/fastapi_poe
+SW-11-01|Deep Lake vector store|Activeloop|https://github.com/activeloopai/deeplake
+SW-12-02|MLflow OpenTelemetry integration|MLflow|https://mlflow.org/docs/latest/genai/tracing/opentelemetry/
+SW-13-01|AILuminate model safety benchmark harness|MLCommons|https://github.com/mlcommons/ailuminate
+SW-14-04|ARX Data Anonymization Tool|ARX project|https://arx.deidentifier.org/
+SW-15-06|Weights and Biases Artifacts documentation and lineage|Weights and Biases|https://docs.coreweave.com/products/wandb/artifacts
+SW-16-05|Mozilla Bergamot local machine translation|Mozilla|https://github.com/browsermt/bergamot-translator
+SW-17-04|pdoc Python API documentation generator|pdoc contributors|https://github.com/mitmproxy/pdoc
+SW-18-03|Cornac comparative recommendation framework|Cornac contributors|https://github.com/PreferredAI/cornac
+SW-19-01|PixArt Sigma text-to-image base weights|PixArt-alpha project|https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS
+SW-20-06|Full Stack Deep Learning course|Full Stack Deep Learning|https://fullstackdeeplearning.com/
+SW-21-06|PTB Diagnostic ECG Database|PhysioNet|https://physionet.org/content/ptbdb/1.0.0/
+SW-22-03|Amazon Textract Analyze Lending|AWS|https://docs.aws.amazon.com/textract/latest/dg/lending-document-classification-extraction.html
+SW-23-02|MMDetection object-detection toolbox|OpenMMLab|https://github.com/open-mmlab/mmdetection
+SW-24-04|Genesis Robotics simulation|Genesis project|https://github.com/Genesis-Embodied-AI/genesis-world
+SW-25-04|TorchGeo Earth observation tooling|Microsoft|https://github.com/torchgeo/torchgeo
+SW-26-06|RO-Crate research object metadata|Research Object community|https://www.researchobject.org/ro-crate/
+SW-27-06|NASA Disasters Program geospatial research|NASA|https://science.data.nasa.gov/disasters
+SW-28-06|CoVoST 2 multilingual speech translation corpus|Meta AI|https://github.com/facebookresearch/covost
+SW-29-06|MLSys machine learning systems research community|MLSys|https://mlsys.org/
+SW-30-03|Mycroft voice assistant research archive|Mycroft AI|https://github.com/MycroftAI/mycroft-core

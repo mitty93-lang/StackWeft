@@ -1,0 +1,13 @@
+test_catalogue_query_cli (test_round18.RoundTests.test_catalogue_query_cli) ... ok
+test_exact_structure (test_round18.RoundTests.test_exact_structure) ... ok
+test_cli_example_and_exit_3 (test_snapshot_loom.SnapshotTests.test_cli_example_and_exit_3) ... ok
+test_cli_fails_closed_on_hash_mismatch (test_snapshot_loom.SnapshotTests.test_cli_fails_closed_on_hash_mismatch) ... ok
+test_composite_key_and_multiline_values (test_snapshot_loom.SnapshotTests.test_composite_key_and_multiline_values) ... ok
+test_diff_keeps_values_private_by_default (test_snapshot_loom.SnapshotTests.test_diff_keeps_values_private_by_default) ... ok
+test_digest_ignores_representation_not_values (test_snapshot_loom.SnapshotTests.test_digest_ignores_representation_not_values) ... ok
+test_malformed_inputs_fail (test_snapshot_loom.SnapshotTests.test_malformed_inputs_fail) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.197s
+
+OK
