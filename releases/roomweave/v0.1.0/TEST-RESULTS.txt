@@ -1,0 +1,2 @@
+Qualification scope: actual survey-audit and batch-label entry points, baseline, duplicate conflict handling, input and model schema, support abstention, and fixed holdout receipts.
+Held-out: 395/400 vs nearest centroid 376/400; review accepted 386 with 382 correct.
