@@ -1,0 +1,2 @@
+Test scope: actual offline rank and batch CLIs, unavailable-stock filtering, duplicate handling, rejection, weight and evaluation contracts.
+Official 541,909 workbook lines processed; 1,836 in-catalog holdout baskets evaluated, 728 top-five hits vs 179 baseline.

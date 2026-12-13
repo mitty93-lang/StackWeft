@@ -1,0 +1,7 @@
+# Provenance
+
+Daqing Chen (2015), [Online Retail](https://doi.org/10.24432/C5BW33), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Official source and definitions](https://archive.ics.uci.edu/dataset/352/online+retail). Only positive-quantity entries with ordinary numeric invoices, recognizable stock codes, and valid customer numbers contribute. Repeated items become one presence per invoice; cancellation rows, missing customer IDs, non-product codes, and conflicting invoice ownership are excluded. Training does not use quantity magnitude, prices, countries, descriptions or timestamps. Customer IDs are used in memory only for grouping, and never included in outputs.
+
+Original archive SHA-256 `f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b`. Workbook SHA-256 `43465a06f2ccf7c8b5bd2892bc7defb52f97487934fe93b16ae4c3936424676d`. Release does not redistribute the raw workbook. The weights contain aggregate counts; the single transformed real held-out example keeps its item codes only. Output CSV uses an invented neutral basket label, not a synthesized shopping transaction, and a demonstration stock-availability switch independent of the model fit. See exact lineage in [verified-run/evaluation.json](verified-run/evaluation.json).
+
+Original ShelfPair code/guide MIT; model weights and adapted example data CC BY 4.0, credit Daqing Chen and UCI. Created by Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
