@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Cite MotionDeck and the archived MHEALTH data when using this release."
+title: MotionDeck
+type: software
+version: 0.1.0
+date-released: 2026-12-13
+license: MIT
+repository-code: https://github.com/mitty93-lang/StackWeft
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+references:
+  - type: data
+    title: MHEALTH
+    doi: 10.24432/C5TW22
+    year: 2014
+    authors:
+      - family-names: Banos
+        given-names: Oresti
+      - family-names: Garcia
+        given-names: Rafael
+      - family-names: Saez
+        given-names: Alejandro

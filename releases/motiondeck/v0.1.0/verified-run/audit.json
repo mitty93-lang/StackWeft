@@ -1,0 +1,46 @@
+{
+  "review_count": 2,
+  "window_count": 5,
+  "windows": [
+    {
+      "distance_gap": 0.6084655,
+      "pattern": "cycling",
+      "reference": "cycling",
+      "review": false,
+      "runner_up": "walking",
+      "window": "example-1"
+    },
+    {
+      "distance_gap": 0.1315939,
+      "pattern": "jogging",
+      "reference": "jogging",
+      "review": true,
+      "runner_up": "running",
+      "window": "example-2"
+    },
+    {
+      "distance_gap": 0.4749564,
+      "pattern": "running",
+      "reference": "running",
+      "review": false,
+      "runner_up": "jogging",
+      "window": "example-3"
+    },
+    {
+      "distance_gap": 0.0283737,
+      "pattern": "walking",
+      "reference": "stairs",
+      "review": true,
+      "runner_up": "stairs",
+      "window": "example-4"
+    },
+    {
+      "distance_gap": 0.3393533,
+      "pattern": "walking",
+      "reference": "walking",
+      "review": false,
+      "runner_up": "cycling",
+      "window": "example-5"
+    }
+  ]
+}
