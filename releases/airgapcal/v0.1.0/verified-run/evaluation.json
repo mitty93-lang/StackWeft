@@ -1,0 +1,115 @@
+{
+  "all_rows": 35064,
+  "development": [
+    {
+      "alpha": 1,
+      "count": 8236,
+      "form": "single",
+      "mae": 23.578127,
+      "rmse": 37.068697
+    },
+    {
+      "alpha": 20,
+      "count": 8236,
+      "form": "single",
+      "mae": 23.595048,
+      "rmse": 37.079501
+    },
+    {
+      "alpha": 100,
+      "count": 8236,
+      "form": "single",
+      "mae": 23.671014,
+      "rmse": 37.126572
+    },
+    {
+      "alpha": 1,
+      "count": 8236,
+      "form": "all",
+      "mae": 21.003539,
+      "rmse": 31.79669
+    },
+    {
+      "alpha": 20,
+      "count": 8236,
+      "form": "all",
+      "mae": 20.992603,
+      "rmse": 31.766343
+    },
+    {
+      "alpha": 100,
+      "count": 8236,
+      "form": "all",
+      "mae": 20.950006,
+      "rmse": 31.645447
+    },
+    {
+      "alpha": 1,
+      "count": 8236,
+      "form": "extended",
+      "mae": 18.110796,
+      "rmse": 28.123077
+    },
+    {
+      "alpha": 20,
+      "count": 8236,
+      "form": "extended",
+      "mae": 17.95314,
+      "rmse": 27.526883
+    },
+    {
+      "alpha": 100,
+      "count": 8236,
+      "form": "extended",
+      "mae": 17.583662,
+      "rmse": 26.271338
+    }
+  ],
+  "excluded_missing": 3188,
+  "fit_rows": 23609,
+  "holdout": {
+    "inside_training_ranges": 8267,
+    "median": {
+      "count": 8267,
+      "mae": 57.539615,
+      "rmse": 86.992058
+    },
+    "selected": {
+      "count": 8267,
+      "mae": 15.980862,
+      "rmse": 24.772509
+    },
+    "single": {
+      "count": 8267,
+      "mae": 22.802247,
+      "rmse": 35.624989
+    }
+  },
+  "selected": {
+    "alpha": 100,
+    "count": 8236,
+    "form": "extended",
+    "mae": 17.583662,
+    "rmse": 26.271338
+  },
+  "splits": {
+    "development": {
+      "dates_sha256": "2a70be1a81af3769e09791c5d9db14a7ed23b878d0f90f6950236c249ca6e7e4",
+      "first": "2015-03-01T00:00:00",
+      "last": "2016-02-29T23:00:00",
+      "rows": 8236
+    },
+    "holdout": {
+      "dates_sha256": "cb4a565676e8d8231821410d32bab6ada22719a44e64d5837254075d0bf535ff",
+      "first": "2016-03-01T00:00:00",
+      "last": "2017-02-28T23:00:00",
+      "rows": 8267
+    },
+    "train": {
+      "dates_sha256": "38334cefe3729fa780645a87efdd224dd87fcf603e9699516c462df826ddbb85",
+      "first": "2013-03-01T00:00:00",
+      "last": "2015-02-28T23:00:00",
+      "rows": 15373
+    }
+  }
+}
