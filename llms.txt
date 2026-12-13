@@ -114,3 +114,10 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/terrainweft-v0.1.0/MODEL-CARD.md)
 - [Archive](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f0fab3427d883a6405b00162f65b1117ed1bf225/releases/terrainweft/StackWeft-terrainweft-v0.1.0.zip)
 - [Coverage](publication/implementation-coverage-current.json)
+
+## LexWeft v0.1.0
+
+- [User guide](releases/lexweft/v0.1.0/README.md)
+- [Model card](models/lexweft-v0.1.0/MODEL-CARD.md)
+- [Archive](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3592731e7c209a8370ebafcaa0148b31e3bfe91e/releases/lexweft/StackWeft-lexweft-v0.1.0.zip)
+- [Capability evidence](publication/paired-cycle-20261213T1135Z.json)

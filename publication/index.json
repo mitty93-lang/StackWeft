@@ -586,6 +586,15 @@
       "sha256": "4b8d0e48bb2e973f645ddaa7420f5237410b42beecd3edb80f70662adb708dbc",
       "tests": 8,
       "commit": "f0fab3427d883a6405b00162f65b1117ed1bf225"
+    },
+    {
+      "id": "lexweft",
+      "version": "0.1.0",
+      "source": "releases/lexweft/v0.1.0",
+      "zip": "releases/lexweft/StackWeft-lexweft-v0.1.0.zip",
+      "sha256": "aab38981228626f4e84ee4a32b9ed8834916b6e1e37f972b8dcbf2ce10d6cf0f",
+      "tests": 9,
+      "commit": "3592731e7c209a8370ebafcaa0148b31e3bfe91e"
     }
   ]
 }

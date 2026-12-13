@@ -79,6 +79,23 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("lexweft-"):
+        module = import_local("stackweft_lexweft", release / "lexweft.py")
+        ev = json.loads((weights.parent / "evaluation.json").read_text())
+        corpus = release / "data/faq-test.jsonl.gz"
+        query_file = release / "data/queries-test.json"
+        queries = json.loads(query_file.read_text())
+        require(sha(corpus.read_bytes()) == ev["corpus_sha256"] and sha(query_file.read_bytes()) == ev["queries_sha256"], "LexWeft input digest mismatch")
+        idx = module.Index(module.load_model(weights), module.parse_records(corpus))
+        methods = {"hybrid": 0, "lexical": 0, "dense": 0}
+        for mode in methods:
+            for query in queries:
+                ranked, _, _ = idx.ranked(query["query"],ev["selected"]["dense_share"],mode)
+                methods[mode] += query["record"] in {result[1] for result in ranked[:5]}
+            require(methods[mode] == ev["holdout"][mode]["hit5"], "LexWeft benchmark replay differed")
+        require(len(queries) == entry["held_out_records"] and methods["hybrid"] == entry["held_out_top5"] and
+                methods["lexical"] == entry["lexical_baseline_top5"], "LexWeft registry evidence differs")
+        return
     if case.startswith("terrainweft-"):
         module = import_local("stackweft_terrainweft", release / "terrain.py")
         ev = json.loads((weights.parent / "evaluation.json").read_text())

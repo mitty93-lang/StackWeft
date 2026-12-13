@@ -1,0 +1,60 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T11:35:00Z",
+  "base_commit": "f0e3764c53ae52ccd4aeb11d2e00c67277c3fa21",
+  "artifact_commit": "3592731e7c209a8370ebafcaa0148b31e3bfe91e",
+  "catalogue_version": "0.1.29",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_qualified_objectives": {
+    "SW-11-02": "LexWeft"
+  },
+  "releases": [
+    {
+      "id": "lexweft",
+      "version": "0.1.0",
+      "source": "releases/lexweft/v0.1.0",
+      "zip": "releases/lexweft/StackWeft-lexweft-v0.1.0.zip",
+      "sha256": "aab38981228626f4e84ee4a32b9ed8834916b6e1e37f972b8dcbf2ce10d6cf0f",
+      "tests": 9,
+      "commit": "3592731e7c209a8370ebafcaa0148b31e3bfe91e"
+    }
+  ],
+  "model_registry_id": "lexweft-v0.1.0",
+  "weights_sha256": "90774b704d33a497257785b43dc7e0b49d9cf3562421959c77f9a6f7169b72be",
+  "holdout": {
+    "dense": {
+      "count": 89,
+      "hit1": 22,
+      "hit5": 52,
+      "mrr": 0.39991149
+    },
+    "hybrid": {
+      "count": 89,
+      "hit1": 58,
+      "hit5": 76,
+      "mrr": 0.74524754
+    },
+    "lexical": {
+      "count": 89,
+      "hit1": 59,
+      "hit5": 75,
+      "mrr": 0.74704432
+    }
+  },
+  "frontier_reference": {
+    "model": "OpenAI text-embedding-3-small",
+    "documentation": "https://developers.openai.com/api/docs/guides/embeddings",
+    "mapped_behavior": [
+      "text to vector",
+      "cosine-relatedness retrieval"
+    ],
+    "scope": "Capability reference only; no equivalence or hosted API claim."
+  },
+  "reproduced_artifacts": [
+    "weights.json",
+    "evaluation.json",
+    "faq-test.jsonl.gz",
+    "queries-test.json",
+    "complete ZIP"
+  ]
+}

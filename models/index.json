@@ -1039,6 +1039,48 @@
       "catalogue_ids": [
         "SW-25-04"
       ]
+    },
+    {
+      "release_commit": "3592731e7c209a8370ebafcaa0148b31e3bfe91e",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/3592731e7c209a8370ebafcaa0148b31e3bfe91e/releases/lexweft/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "90774b704d33a497257785b43dc7e0b49d9cf3562421959c77f9a6f7169b72be",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/3592731e7c209a8370ebafcaa0148b31e3bfe91e/releases/lexweft/v0.1.0",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/3592731e7c209a8370ebafcaa0148b31e3bfe91e/releases/lexweft/v0.1.0/verified-run/evaluation.json",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/3592731e7c209a8370ebafcaa0148b31e3bfe91e/releases/lexweft/StackWeft-lexweft-v0.1.0.zip",
+      "archive_sha256": "aab38981228626f4e84ee4a32b9ed8834916b6e1e37f972b8dcbf2ce10d6cf0f",
+      "id": "lexweft-v0.1.0",
+      "name": "LexWeft",
+      "version": "0.1.0",
+      "status": "English technical documentation embeddings and hybrid search",
+      "architecture": "1,670-term TF-IDF and 48-dimensional SVD learned projection, INT16 full weights",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "training_records": 290,
+      "held_out_records": 89,
+      "held_out_top1": 58,
+      "held_out_top5": 76,
+      "held_out_mrr": 0.74524754,
+      "lexical_baseline_top5": 75,
+      "dataset": "CPython v3.13.11 Tutorial and FAQ; pinned original document bytes",
+      "data_license": "PSF License Version 2; upstream notices included",
+      "data_source": "https://github.com/python/cpython/tree/627894459a84be3488a1789919679c997056a03c/Doc",
+      "runtime": "Python 3.10+, standard library inference",
+      "complete_weights": true,
+      "inputs": "English technical text",
+      "output": "48 normalized dimensions or local ranked snippets with source references",
+      "run": "python lexweft.py embed \"Sort a list using a key\"",
+      "use": "Offline retrieval or lightweight embeddings for small English technical collections.",
+      "catalogue_ids": [
+        "SW-11-02"
+      ],
+      "frontier_reference": {
+        "model": "OpenAI text-embedding-3-small",
+        "documentation": "https://developers.openai.com/api/docs/guides/embeddings",
+        "mapped_behavior": [
+          "text to vector",
+          "cosine-relatedness retrieval"
+        ],
+        "scope": "Capability reference only; no equivalence or hosted API claim."
+      }
     }
   ]
 }
