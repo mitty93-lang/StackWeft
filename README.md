@@ -5,7 +5,29 @@
 
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 676 named offerings** with official sources.
+## About
+
+StackWeft is an AI market directory and a collection of software and models you can run yourself. Use the [catalogue](releases/catalogue/v0.1.29/README.md) to find products, tools, services and resources by category, with links to their sources. Download a release to run a tool locally or check how an open-weight model was evaluated. The catalogue contains **30 domains, 181 categories, and 676 named offerings**. A listing does not mean StackWeft built that product.
+
+## Choose your first download
+
+Download one ZIP, extract it, and open a terminal in the extracted folder. Both examples use Python 3.10 or newer. They work offline and require no account, API key or extra Python packages.
+
+**Estimate the cost of a measured workload: [RateLedger and catalogue ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cfcc1dec760797d4a624f8b2253f61df72d9a01f/releases/catalogue/StackWeft-catalogue-v0.1.29.zip).** Start here if you need to compare the cost of two runs or check one run against a budget. The example uses measured CPU timings and a published cloud price. It estimates a charge; it does not read a bill or incur any costs.
+
+```sh
+python rateledger.py rates.json usage.json --budget warmed USD 0.0002208
+```
+
+Look for `"passed":true`. The example's warmed workload estimates **USD 0.0002208**, exactly the budget you supplied. The ZIP also contains the searchable catalogue.
+
+**Run a complete open-weight model: [CycleMark ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip).** Start here if you want to see what model weights, a test example and evaluation results look like in a runnable release. CycleMark estimates a performance score for historical computers. It does not benchmark the machine you run it on.
+
+```sh
+python inference.py verified-run/example.json
+```
+
+The example estimates a score of **114.79** and flags the cache size (`CACH`) as outside the training range. Read the [model card](models/cyclemark-v0.1.0/MODEL-CARD.md) for what the score means and how the model was tested.
 
 ## Current release: RateLedger and CycleMark
 
