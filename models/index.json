@@ -687,6 +687,38 @@
       "inputs": "Ten terrain and hillshade measurements.",
       "output": "One of seven forest-cover classes.",
       "use": "Replay and inspect a documented forest-type classification benchmark."
+    },
+    {
+      "id": "article-engagement-score-v0.1.0",
+      "name": "StoryGauge",
+      "version": "0.1.0",
+      "status": "Reproducible temporal holdout",
+      "architecture": "Quantized logistic regression with threshold features",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "9cc2bec119c148f3a21eb73f55267c1c9bd9d316",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/9cc2bec119c148f3a21eb73f55267c1c9bd9d316/releases/article-engagement-score/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "18a6e0f8a9e5f99e409ccb367fdd50dfd7ba6b9c4cd9664db41bac05136e5843",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/9cc2bec119c148f3a21eb73f55267c1c9bd9d316/releases/article-engagement-score/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/9cc2bec119c148f3a21eb73f55267c1c9bd9d316/releases/article-engagement-score/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/9cc2bec119c148f3a21eb73f55267c1c9bd9d316/releases/article-engagement-score/StackWeft-article-engagement-score-v0.1.0.zip",
+      "archive_sha256": "1b46e0884150b151f1a53fadc7de00a73660296e805929636bf12b9f3fe14ccc",
+      "training_records": 23452,
+      "validation_records": 6964,
+      "held_out_records": 8507,
+      "held_out_split_sha256": "947c5de973fc4bc9bc96fa7013230ffd7cd5ad7130a6ea817eab92b47d2dba01",
+      "held_out_ap": 0.56711544,
+      "baseline_ap": 0.56343164,
+      "held_out_auc": 0.59055512,
+      "baseline_auc": 0.59215863,
+      "complete_weights": true,
+      "data": "UCI Online News Popularity",
+      "data_source": "https://doi.org/10.24432/C5NS3V",
+      "data_license": "CC BY 4.0",
+      "runtime": "Python 3.11+ standard-library inference; pinned trainer dependencies",
+      "run": "python inference.py verified-run/example.json",
+      "inputs": "Eight article metadata counts or measurements.",
+      "output": "Historical probability-like share score.",
+      "use": "Replay historical same-publisher ranking methods."
     }
   ]
 }

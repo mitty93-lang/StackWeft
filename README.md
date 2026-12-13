@@ -1,13 +1,13 @@
 # StackWeft
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 376 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 406 named offerings** with official sources.
 
 ## Start here
 
 New releases start with a plain-language **About** section and a **Quick start**. Read those first to see who the release is for, what you can do with it, and what publishing the source or weights lets you inspect, reproduce, or adapt. Setup and evaluation details follow in the [release documentation standard](project/model-release-standard.md).
 
-- [Current industry catalogue](releases/catalogue/v0.1.19/README.md) · [JSON](releases/catalogue/v0.1.19/catalogue-v0.1.19.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.19.zip)
+- [Current industry catalogue](releases/catalogue/v0.1.20/README.md) · [JSON](releases/catalogue/v0.1.20/catalogue-v0.1.20.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.20.zip)
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
@@ -21,6 +21,8 @@ python tools/verify_repository.py --deep
 The deep check verifies each ZIP, reruns all release tests, loads the published weights, and checks published inference examples and evaluation records. See [contributor instructions](CONTRIBUTING.md) for release verification and attribution.
 
 ## Evaluation and assurance
+
+[Catalogue v0.1.20](releases/catalogue/v0.1.20/README.md) adds 30 new offerings and WeftGate for append-only catalogue validation. [Offering sources](releases/catalogue/v0.1.20/cross-domain-round11.json)
 
 [Catalogue v0.1.19](releases/catalogue/v0.1.19/README.md) adds 30 primary-source offerings and SourceSpool for offline SQLite queries and source verification. [Source records](releases/catalogue/v0.1.19/cross-domain-round10.json)
 
@@ -219,5 +221,9 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 ### CanopyTrace · v0.1.0
 
 Classifies seven forest-cover types from terrain. On 116,203 held-out records, balanced accuracy was 77.70% versus 46.34% for Gaussian naïve Bayes. The latter had higher raw accuracy. [Model card](models/forest-cover-classifier-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/6a4d37b212a45a6edfe84cb3225cf9dd6af33ce0/releases/forest-cover-classifier/v0.1.0/verified-run/weights.json) · [Package](https://raw.githubusercontent.com/mitty93-lang/StackWeft/6a4d37b212a45a6edfe84cb3225cf9dd6af33ce0/releases/forest-cover-classifier/StackWeft-forest-cover-classifier-v0.1.0.zip)
+
+### StoryGauge · v0.1.0
+
+Historical article-share ranking from eight numeric features. Temporal holdout average precision: 0.56712 versus 0.56343 for log-linear. [Model card](models/article-engagement-score-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/9cc2bec119c148f3a21eb73f55267c1c9bd9d316/releases/article-engagement-score/v0.1.0/verified-run/weights.json) · [Package](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9cc2bec119c148f3a21eb73f55267c1c9bd9d316/releases/article-engagement-score/StackWeft-article-engagement-score-v0.1.0.zip)
 
 <!-- stackweft-model-library:end -->

@@ -79,6 +79,17 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("article-engagement-score-"):
+        module = import_local("stackweft_storygauge", release / "inference.py")
+        result = module.score(module.validate(model), module.read(weights.parent / "example.json"))
+        require(result == module.read(weights.parent / "example-result.json"), "StoryGauge sample mismatch")
+        q = module.read(weights.parent / "evaluation.json")["metrics"]["test"]
+        require(q["rows"] == entry["held_out_records"] and
+                q["sha256"] == entry["held_out_split_sha256"] and
+                q["model"]["ap"] == entry["held_out_ap"] and q["linear_baseline"]["ap"] == entry["baseline_ap"] and
+                q["model"]["auc"] == entry["held_out_auc"] and q["linear_baseline"]["auc"] == entry["baseline_auc"],
+                "StoryGauge holdout evidence mismatch")
+        return
     if case.startswith("forest-cover-classifier-"):
         module = import_local("stackweft_canopytrace", release / "inference.py")
         result = module.predict(module.validate(model), module.read(weights.parent / "example.json"))

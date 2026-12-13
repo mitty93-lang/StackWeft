@@ -379,6 +379,24 @@
       "sha256": "a4c02a75e015fb97450c0bdead9f183167c7ec507f4c497238bf662f6f1253b0",
       "tests": 5,
       "commit": "6a4d37b212a45a6edfe84cb3225cf9dd6af33ce0"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.20",
+      "source": "releases/catalogue/v0.1.20",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.20.zip",
+      "sha256": "fcba0f229b65675c3cecaf4e99cdd0df8f2ae62f9c4b59eae5d777203a3f909a",
+      "tests": 100,
+      "commit": "9cc2bec119c148f3a21eb73f55267c1c9bd9d316"
+    },
+    {
+      "id": "article-engagement-score",
+      "version": "0.1.0",
+      "source": "releases/article-engagement-score/v0.1.0",
+      "zip": "releases/article-engagement-score/StackWeft-article-engagement-score-v0.1.0.zip",
+      "sha256": "1b46e0884150b151f1a53fadc7de00a73660296e805929636bf12b9f3fe14ccc",
+      "tests": 5,
+      "commit": "9cc2bec119c148f3a21eb73f55267c1c9bd9d316"
     }
   ]
 }
