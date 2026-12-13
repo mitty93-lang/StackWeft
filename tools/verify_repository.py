@@ -78,6 +78,17 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("parcelcover-"):
+        module = import_local("stackweft_parcelcover", release / "parcelcover.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        _, rows = module.parse((run / "example.csv").read_text(encoding="utf-8"), model["features"], list(model["model"]["classes"]))
+        require(module.inventory(rows, model, .08) == json.loads((run / "audit.json").read_text(encoding="utf-8")), "ParcelCover inventory replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        q = ev["holdout"]
+        require(ev["split"]["holdout_sha256"] == entry["held_out_split_sha256"] and q["model"]["rows"] == entry["held_out_records"], "ParcelCover holdout changed")
+        require((q["model"]["correct"], q["model"]["macro_f1"], q["centroid"]["correct"], q["majority"]["correct"]) == (entry["held_out_correct"], entry["held_out_macro_f1"], entry["baseline_correct"], entry["majority_correct"]), "ParcelCover reported results changed")
+        return
     if case.startswith("gridhour-"):
         module = import_local("stackweft_gridhour", release / "gridhour.py")
         run = weights.parent

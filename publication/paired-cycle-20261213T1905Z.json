@@ -1,0 +1,43 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T19:05:00Z",
+  "base_commit": "a9eec4f739b580dcf27dae76a8ab68a0cd5a3a5e",
+  "artifact_commit": "ca1d538418319b838dd47997315f01c309b2e843",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-26-03": "ParcelCover same-scene GIS feature table audit and advisory land-cover composition by segment counts"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "Complete original multiclass training/validation/frozen-holdout model and reproduction"
+  },
+  "release": {
+    "id": "parcelcover",
+    "version": "0.1.0",
+    "source": "releases/parcelcover/v0.1.0",
+    "zip": "releases/parcelcover/StackWeft-parcelcover-v0.1.0.zip",
+    "sha256": "928f5eab10e825b2b8ed41d038b8007992387a4a531ef4ff9ffcea4fcff34d71",
+    "tests": 10,
+    "commit": "ca1d538418319b838dd47997315f01c309b2e843"
+  },
+  "archive_bytes": 128690,
+  "weights_sha256": "d652b1a0d7bcdea4f4a5c67fa245d5a10131b3bf93df2260dbf9da71682330dc",
+  "data_source": "https://archive.ics.uci.edu/static/public/295/urban+land+cover.zip",
+  "data_sha256": "277a27000a4a4b593f655595b92904ccb30ece48b8bb2a35cf5d3854d7204f79",
+  "data_license": "CC BY 4.0",
+  "holdout": {
+    "split_sha256": "ed3e2c3be32d6756e82a5560c4125a60a852592664dc23d9aa5d5f857e0cca5e",
+    "official_rows": 507,
+    "excluded_exact_overlap": 1,
+    "rows": 506,
+    "correct": 371,
+    "macro_f1": 0.72175624,
+    "centroid_correct": 371,
+    "majority_correct": 83
+  },
+  "capability_reference": "https://pro.arcgis.com/en/pro-app/3.3/help/analysis/image-analyst/the-image-classification-wizard.htm",
+  "coverage_scope": "Same-scene urban aerial segment table and counts, not mapping, area estimation, survey judgement, segmentation or generalized results"
+}

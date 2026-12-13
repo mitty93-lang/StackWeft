@@ -730,6 +730,15 @@
       "sha256": "eaea10d2da557fb6231a7c8001eb3c98d7467dc9e38fd0b2f730cdbca141e78e",
       "tests": 10,
       "commit": "89c923d5db15775323754c151a2c95720b9d1a6f"
+    },
+    {
+      "id": "parcelcover",
+      "version": "0.1.0",
+      "source": "releases/parcelcover/v0.1.0",
+      "zip": "releases/parcelcover/StackWeft-parcelcover-v0.1.0.zip",
+      "sha256": "928f5eab10e825b2b8ed41d038b8007992387a4a531ef4ff9ffcea4fcff34d71",
+      "tests": 10,
+      "commit": "ca1d538418319b838dd47997315f01c309b2e843"
     }
   ]
 }

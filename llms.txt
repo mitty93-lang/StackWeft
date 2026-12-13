@@ -167,3 +167,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [GridHour model card](models/gridhour-v0.1.0/MODEL-CARD.md)
 - [GridHour ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/89c923d5db15775323754c151a2c95720b9d1a6f/releases/gridhour/StackWeft-gridhour-v0.1.0.zip)
 - [GridHour receipt](publication/paired-cycle-20261213T1835Z.json)
+
+- [ParcelCover aerial segment audit](releases/parcelcover/v0.1.0/README.md)
+- [ParcelCover model card](models/parcelcover-v0.1.0/MODEL-CARD.md)
+- [ParcelCover immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/ca1d538418319b838dd47997315f01c309b2e843/releases/parcelcover/StackWeft-parcelcover-v0.1.0.zip)
+- [ParcelCover release receipt](publication/paired-cycle-20261213T1905Z.json)
