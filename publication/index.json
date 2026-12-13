@@ -325,6 +325,24 @@
       "sha256": "8e4f467160da9b6952aa1a22e820e2120fca1529c4a0b9c1cbeb7e377e3cfc41",
       "tests": 6,
       "commit": "2ee94ae68172d7a29b6014f577afff9ebe1cbfec"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.17",
+      "source": "releases/catalogue/v0.1.17",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.17.zip",
+      "sha256": "7cd0c4ce1f9b1a404e710e8c34fd580b3c5e66f68c58ef8302eb273bdb067e63",
+      "tests": 78,
+      "commit": "e84fb220d80929fe9efa79ab6c34afb47a4d8e49"
+    },
+    {
+      "id": "steel-fault-triage",
+      "version": "0.1.0",
+      "source": "releases/steel-fault-triage/v0.1.0",
+      "zip": "releases/steel-fault-triage/StackWeft-steel-fault-triage-v0.1.0.zip",
+      "sha256": "0b364a46b02bd95fd0f8b81bff6737006e03e11bdd60ac867a0240ec68e55e07",
+      "tests": 6,
+      "commit": "e84fb220d80929fe9efa79ab6c34afb47a4d8e49"
     }
   ]
 }

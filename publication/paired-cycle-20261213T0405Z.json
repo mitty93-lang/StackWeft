@@ -1,0 +1,25 @@
+{
+  "scheduled_for": "2026-12-13T04:05:00Z",
+  "trigger": "scheduled",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "e84fb220d80929fe9efa79ab6c34afb47a4d8e49",
+  "catalogue_version": "0.1.17",
+  "new_named_offerings": 30,
+  "domains_represented": 30,
+  "types_represented": [
+    "product",
+    "resource",
+    "service",
+    "tool"
+  ],
+  "newly_mapped_categories": 2,
+  "mapped_categories": 179,
+  "model": "steel-fault-triage-v0.1.0",
+  "catalogue_zip_sha256": "7cd0c4ce1f9b1a404e710e8c34fd580b3c5e66f68c58ef8302eb273bdb067e63",
+  "model_zip_sha256": "0b364a46b02bd95fd0f8b81bff6737006e03e11bdd60ac867a0240ec68e55e07",
+  "tests": {
+    "catalogue": 78,
+    "model": 6
+  },
+  "real_data_training_reproduced": true
+}

@@ -79,6 +79,16 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("steel-fault-triage-"):
+        module = import_local("stackweft_validation_steel", release / "inference.py")
+        report = module.read(weights.parent / "evaluation.json")
+        observed = module.predict(module.validate(model), module.read(weights.parent / "example.json"), .10)
+        require(observed == module.read(weights.parent / "example-result.json"), "Steel Triage sample mismatch")
+        test = report["results"]["test"]
+        require(report["splits"]["test"]["sha256"] == entry["held_out_split_sha256"] and
+                test["compact"]["correct"] == entry["held_out_correct"] and
+                test["baseline"]["correct"] == entry["baseline_correct"], "Steel Triage evaluation mismatch")
+        return
     if case.startswith("phone-motion-classifier-"):
         module = import_local("stackweft_validation_phone_motion", release / "inference.py")
         report = module.read(weights.parent / "evaluation.json")

@@ -1,13 +1,13 @@
 # StackWeft
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 286 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 316 named offerings** with official sources.
 
 ## Start here
 
 New releases start with a plain-language **About** section and a **Quick start**. Read those first to see who the release is for, what you can do with it, and what publishing the source or weights lets you inspect, reproduce, or adapt. Setup and evaluation details follow in the [release documentation standard](project/model-release-standard.md).
 
-- [Current industry catalogue](releases/catalogue/v0.1.16/README.md) · [JSON](releases/catalogue/v0.1.16/catalogue-v0.1.16.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.16.zip)
+- [Current industry catalogue](releases/catalogue/v0.1.17/README.md) · [JSON](releases/catalogue/v0.1.17/catalogue-v0.1.17.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.17.zip)
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
@@ -21,6 +21,8 @@ python tools/verify_repository.py --deep
 The deep check verifies each ZIP, reruns all release tests, loads the published weights, and checks published inference examples and evaluation records. See [contributor instructions](CONTRIBUTING.md) for release verification and attribution.
 
 ## Evaluation and assurance
+
+[Catalogue v0.1.17](releases/catalogue/v0.1.17/README.md) adds 30 named offerings and an evidence-linked procurement shortlist. [Source records](releases/catalogue/v0.1.17/cross-domain-round8.json)
 
 [Catalogue v0.1.16](releases/catalogue/v0.1.16/README.md) adds 30 named offerings and an offline HTML market browser. [Source records](releases/catalogue/v0.1.16/cross-domain-round7.json)
 
@@ -197,5 +199,11 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 **2,798 of 2,947 held-out activity windows correct**, compared with 2,424 for the standardized nearest-centroid baseline. For precomputed smartphone benchmark features.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/phone-motion-classifier-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/2ee94ae68172d7a29b6014f577afff9ebe1cbfec/releases/phone-motion-classifier/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/2ee94ae68172d7a29b6014f577afff9ebe1cbfec/releases/phone-motion-classifier/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/2ee94ae68172d7a29b6014f577afff9ebe1cbfec/releases/phone-motion-classifier/StackWeft-phone-motion-classifier-v0.1.0.zip)
+
+### Steel Fault Triage v0.1.0
+
+**276 of 365 held-out defect records correct**, compared with 253 for the single-tree baseline. For precomputed steel-defect measurements.
+
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/steel-fault-triage-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/e84fb220d80929fe9efa79ab6c34afb47a4d8e49/releases/steel-fault-triage/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/e84fb220d80929fe9efa79ab6c34afb47a4d8e49/releases/steel-fault-triage/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/e84fb220d80929fe9efa79ab6c34afb47a4d8e49/releases/steel-fault-triage/StackWeft-steel-fault-triage-v0.1.0.zip)
 
 <!-- stackweft-model-library:end -->
