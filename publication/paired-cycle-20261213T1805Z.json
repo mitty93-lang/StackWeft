@@ -1,0 +1,37 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T18:05:00Z",
+  "base_commit": "d228c264ecd78e66289ab75e591fff29e17f4685",
+  "artifact_commit": "76251947d6ecf5d8c930540ce9f17985c14e7c09",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {},
+  "additional_qualified_objectives": {
+    "SW-25-05": "AirGapCal same-hour reference-gap estimation and audit; earlier StormSill uses the same upstream dataset but instead predicts the next hour",
+    "SW-07-02": "Complete trained AirGapCal predictive model"
+  },
+  "release": {
+    "id": "airgapcal",
+    "version": "0.1.0",
+    "source": "releases/airgapcal/v0.1.0",
+    "zip": "releases/airgapcal/StackWeft-airgapcal-v0.1.0.zip",
+    "sha256": "faf2462801ef6300a95867044c8bdf4e4332e7a7f9e09972c27f69f626d9e491",
+    "tests": 10,
+    "commit": "76251947d6ecf5d8c930540ce9f17985c14e7c09"
+  },
+  "archive_bytes": 36519,
+  "weights_sha256": "4c703a174c595d11f16a6107e686328dcd29d36fe8185e7e041fbc6f08c098ac",
+  "data_source": "https://archive.ics.uci.edu/static/public/501/beijing+multi+site+air+quality+data.zip",
+  "data_sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4",
+  "holdout": {
+    "split_sha256": "cb4a565676e8d8231821410d32bab6ada22719a44e64d5837254075d0bf535ff",
+    "rows": 8267,
+    "selected_mae": 15.980862,
+    "pm10_only_mae": 22.802247,
+    "median_mae": 57.539615
+  },
+  "coverage_scope": "One historic station and same-hour workflow; no expanded category count, site transfer, monitoring or alarm qualification"
+}

@@ -154,3 +154,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [OpeningStencil offline chess opening practice and historical ranking](releases/openingstencil/v0.1.0/README.md)
 - [OpeningStencil model card](models/openingstencil-v0.1.0/MODEL-CARD.md)
+
+- [AirGapCal archive QA](releases/airgapcal/v0.1.0/README.md)
+- [AirGapCal complete model card](models/airgapcal-v0.1.0/MODEL-CARD.md)
+- [AirGapCal immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/76251947d6ecf5d8c930540ce9f17985c14e7c09/releases/airgapcal/StackWeft-airgapcal-v0.1.0.zip)
+- [AirGapCal receipt](publication/paired-cycle-20261213T1805Z.json)

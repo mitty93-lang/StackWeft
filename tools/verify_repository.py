@@ -78,6 +78,21 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("airgapcal-"):
+        module = import_local("stackweft_airgapcal", release / "airgapcal.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        req = json.loads((run / "example.json").read_text(encoding="utf-8"))
+        require(req["station"] == module.SITE, "AirGapCal dataset station changed")
+        result = module.prediction(model["model"], [req[x] for x in module.N])
+        require(result == json.loads((run / "example-result.json").read_text(encoding="utf-8")), "AirGapCal prediction replay changed")
+        rows = module.parse((run / "example.csv").read_text(encoding="utf-8"))
+        require(module.audit(rows, model)["counts"] == json.loads((run / "example-audit.json").read_text(encoding="utf-8")), "AirGapCal audit replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        q = ev["holdout"]
+        require(ev["splits"]["holdout"]["dates_sha256"] == entry["held_out_split_sha256"] and q["selected"]["count"] == entry["held_out_records"], "AirGapCal holdout changed")
+        require((q["selected"]["mae"], q["single"]["mae"], q["median"]["mae"]) == (entry["held_out_mae"], entry["single_channel_mae"], entry["median_mae"]), "AirGapCal reported metrics changed")
+        return
     if case.startswith("openingstencil-"):
         module = import_local("stackweft_openingstencil", release / "openingstencil.py")
         run = weights.parent

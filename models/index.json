@@ -1539,6 +1539,43 @@
         "SW-19-04",
         "SW-07-02"
       ]
+    },
+    {
+      "id": "airgapcal-v0.1.0",
+      "name": "AirGapCal",
+      "version": "0.1.0",
+      "status": "Complete offline particulate archive gap estimation model",
+      "architecture": "Eight-channel quadratic and PM10-interaction ridge plus PM10-only and median baselines",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "76251947d6ecf5d8c930540ce9f17985c14e7c09",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/76251947d6ecf5d8c930540ce9f17985c14e7c09/releases/airgapcal/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "4c703a174c595d11f16a6107e686328dcd29d36fe8185e7e041fbc6f08c098ac",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/76251947d6ecf5d8c930540ce9f17985c14e7c09/releases/airgapcal/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/76251947d6ecf5d8c930540ce9f17985c14e7c09/releases/airgapcal/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/76251947d6ecf5d8c930540ce9f17985c14e7c09/releases/airgapcal/StackWeft-airgapcal-v0.1.0.zip",
+      "archive_sha256": "faf2462801ef6300a95867044c8bdf4e4332e7a7f9e09972c27f69f626d9e491",
+      "held_out_records": 8267,
+      "held_out_split_sha256": "cb4a565676e8d8231821410d32bab6ada22719a44e64d5837254075d0bf535ff",
+      "held_out_mae": 15.980862,
+      "single_channel_mae": 22.802247,
+      "median_mae": 57.539615,
+      "training_records": 23609,
+      "holdout_scope": "March 2016–February 2017 same station, held-out dates, complete cases",
+      "complete_weights": true,
+      "weights_license": "MIT with CC BY 4.0 data attribution",
+      "source_license": "MIT",
+      "data_license": "CC BY 4.0",
+      "data": "UCI Beijing Multi-Site Air Quality; Aotizhongxin station",
+      "data_source": "https://archive.ics.uci.edu/static/public/501/beijing+multi+site+air+quality+data.zip",
+      "runtime": "Python 3.10+ standard library",
+      "run": "python airgapcal.py predict verified-run/example.json",
+      "inputs": "Aotizhongxin station identity and PM10, SO2, NO2, CO, O3, TEMP, PRES and WSPM for the same hour",
+      "output": "Historical PM2.5 estimated µg/m³ and sensor raw-domain flag",
+      "use": "Historical archive QA and retrospective gap review",
+      "catalogue_ids": [
+        "SW-25-05",
+        "SW-07-02"
+      ]
     }
   ]
 }
