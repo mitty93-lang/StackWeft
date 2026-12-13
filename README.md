@@ -63,7 +63,7 @@ RateLedger accounts for measured resource counters and estimates costs from a ve
 
 [RateLedger guide](releases/catalogue/v0.1.29/RATELEDGER.md) · [RateLedger and catalogue ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cfcc1dec760797d4a624f8b2253f61df72d9a01f/releases/catalogue/StackWeft-catalogue-v0.1.29.zip) · [CycleMark model card](models/cyclemark-v0.1.0/MODEL-CARD.md) · [Complete CycleMark ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip)
 
-[Preservation mirror ZIP](https://synthicsoft-release-mirrors.trustworthyhydrangea3.chatgpt.site/releases/stackweft/v0.1.29/Synthicsoft-StackWeft-v0.1.29-Preservation.zip) · [Mirror verification receipt](publication/mirror-v0.1.29.json). This bundle is an alternate download; the individual release ZIPs above remain available.
+[Preservation mirror ZIP](https://synthicsoft-release-mirrors.trustworthyhydrangea3.chatgpt.site/releases/stackweft/v0.1.29/Synthicsoft-StackWeft-v0.1.29-Preservation.zip) · [Mirror verification receipt](publication/mirror-v0.1.29.json). [WaifuVault mirror ZIP](https://waifuvault.moe/f/810e5755-9996-4c64-a04d-6ed8e5dbc928/Synthicsoft-StackWeft-v0.1.29-Preservation.zip) · [WaifuVault verification receipt](publication/mirror-v0.1.29-waifuvault.json). This bundle is an alternate download; the individual release ZIPs above remain available.
 
 ## Previous release: EdgeWeight, CriticalWeft, MetroHour Benchmark and FoldFence
 
