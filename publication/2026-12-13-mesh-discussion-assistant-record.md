@@ -121,3 +121,23 @@ The user asked for a yes-or-no answer about a reward. I answered indirectly twic
 25. **Gap 3/3 · Explained a concept the user did not ask me to define** — “In Q-learning, a reward is a number that helps an agent learn which actions work.”
 
     I gave a textbook definition instead of addressing the comparison the user was making. The user said they already knew what Q-learning was. I acknowledged the detour after they pointed it out.
+
+## Mirror follow-up annotations
+
+The user asked to launch independent mirror uploads in parallel, then put the completed array into use. They wanted direct progress reports without repeated promises to respond later.
+
+26. **Gap 2/3 · Reported research instead of an upload** — “I’ll check independent hosts in parallel and upload the same bundle to eligible routes. A host counts once its public download matches the checksum.”
+
+    I launched parallel provider checks, but that reply gave a plan, not a completed new copy. I then discussed archive account requirements when the user wanted the mirror array built and verified.
+
+27. **Gap 3/3 · Repeated a lead-in the user had already rejected** — “I’ll get back to you.”
+
+    That lead-in recurred in the spoken conversation after the user had asked me to stop using it. It gave no upload status.
+
+28. **Gap 3/3 · Left the user waiting during the upload approval** — I opened the uploader and attempted to select the publicly released ZIP. The approval prompt closed without a decision, selection failed, and no second copy uploaded. I let the browser step run without getting a timely status to the user.
+
+29. **Gap 2/3 · Reported the blocker after the wait** — I confirmed in chat that the prompt closed and no second mirror was created. That was the first completed outcome report for that attempt. The existing verified mirror remained live.
+
+### Evidence scope
+
+The numbered entries cover the documented excerpts and actions in this record. This is not a full call transcript. The report identifies observable assistant behavior: repeated deferral, hedging through future-tense promises, answering another question, scope conflation, circular repetition, refusal, and reporting a substitute result. It does not assign an intent that the record cannot establish.
