@@ -845,6 +845,37 @@
       "limits": "No chronological or external plant test; no operational dispatch or control.",
       "complete_weights": true,
       "run": "python inference.py verified-run/example.json"
+    },
+    {
+      "id": "mail-sift-v0.1.0",
+      "name": "MailSift",
+      "version": "0.1.0",
+      "status": "Historical email spam review benchmark",
+      "release_commit": "08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5",
+      "architecture": "L2-regularized logistic regression, log1p and standard scaling",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5/releases/mail-sift/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5/releases/mail-sift/StackWeft-mail-sift-v0.1.0.zip",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5/releases/mail-sift/v0.1.0/verified-run/weights.json",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5/releases/mail-sift/v0.1.0/verified-run/evaluation.json",
+      "weights_sha256": "a4f83cfcd1908111a5049dde0923bfc9b70248a863228add1aa15547f909f07f",
+      "held_out_split_sha256": "edca6daef8f0ebedfe2bbb6c2b48cfda2a3a948bd120ec122149bc34aabb9431",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "training_records": 2732,
+      "validation_records": 630,
+      "held_out_records": 842,
+      "held_out_correct": 785,
+      "baseline_correct": 506,
+      "held_out_f1": 0.9124423963133641,
+      "data": "UCI Spambase precomputed features",
+      "data_license": "CC BY 4.0",
+      "data_source": "https://doi.org/10.24432/C53G6X",
+      "runtime": "Python 3.10+ standard-library inference",
+      "inputs": "57 precomputed Spambase features in documented order",
+      "output": "Score and spam-review label",
+      "use": "Reproduce the historical email-feature benchmark",
+      "limits": "No current inbox, sender, campaign or raw-text qualification",
+      "complete_weights": true,
+      "run": "python inference.py verified-run/example.json"
     }
   ]
 }

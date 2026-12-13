@@ -1,13 +1,17 @@
 # StackWeft
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 526 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 556 named offerings** with official sources.
+
+## Current release: BatchSpindle and MailSift
+
+BatchSpindle groups inference jobs by model and token budget. The catalogue includes **556 offerings across 30 domains and 181 categories**. [Release instructions](https://github.com/mitty93-lang/StackWeft/tree/08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5/releases/catalogue/v0.1.25) · [Catalogue ZIP](https://github.com/mitty93-lang/StackWeft/blob/08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5/releases/catalogue/StackWeft-catalogue-v0.1.25.zip).
 
 ## Start here
 
 New releases start with a plain-language **About** section and a **Quick start**. Read those first to see who the release is for, what you can do with it, and what publishing the source or weights lets you inspect, reproduce, or adapt. Setup and evaluation details follow in the [release documentation standard](project/model-release-standard.md).
 
-- [Current industry catalogue](releases/catalogue/v0.1.24/README.md) · [JSON](releases/catalogue/v0.1.24/catalogue-v0.1.24.json) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/88524c2f9621bdac0cda407095ac058f1d28e9c4/releases/catalogue/StackWeft-catalogue-v0.1.24.zip) · SHA-256 `26eb6680046b5a128133aa0c8ed6c41c1a8574597ebc30a4840c2a13d0630fcf`
+- [Current industry catalogue](releases/catalogue/v0.1.25/README.md) · [JSON](releases/catalogue/v0.1.25/catalogue-v0.1.25.json) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5/releases/catalogue/StackWeft-catalogue-v0.1.25.zip) · SHA-256 `93b0754f354702c68307a1a9fb77ca6aa43e1ee75ad0b81246055b11f34eae30`
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
@@ -253,3 +257,9 @@ CanaryWeft checks paired model predictions on the same measured cases and blocks
 ## CoilGauge v0.1.0
 
 Estimates full-load electrical output from four measured inputs. Held-out MAE was **3.153 MW** versus **3.678 MW** for the linear baseline on 1,968 observations from the same plant. [Model card](models/plant-output-v0.1.0/MODEL-CARD.md) · [Complete weights](https://github.com/mitty93-lang/StackWeft/blob/88524c2f9621bdac0cda407095ac058f1d28e9c4/releases/plant-output/v0.1.0/verified-run/weights.json) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/88524c2f9621bdac0cda407095ac058f1d28e9c4/releases/plant-output/StackWeft-plant-output-v0.1.0.zip).
+
+### MailSift v0.1.0
+
+Spam-review baseline for UCI Spambase features. **785/842** correct, compared with **506/842** for the majority baseline. Spam F1 **0.9124**.
+
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/mail-sift-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5/releases/mail-sift/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5/releases/mail-sift/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5/releases/mail-sift/StackWeft-mail-sift-v0.1.0.zip).

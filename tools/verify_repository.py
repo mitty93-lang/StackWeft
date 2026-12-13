@@ -79,6 +79,18 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("mail-sift-"):
+        module = import_local("stackweft_mailsift", release / "inference.py")
+        ex = json.loads((weights.parent / "example.json").read_text())
+        expected = json.loads((weights.parent / "example-result.json").read_text())
+        inferred = module.classify(ex, module.load(weights))
+        require(inferred == expected, "MailSift example result changed")
+        ev = json.loads((weights.parent / "evaluation.json").read_text())
+        require(ev["splits"][-1]["sha256"] == entry["held_out_split_sha256"], "MailSift split digest differs")
+        require(ev["tn"]+ev["fp"]+ev["fn"]+ev["tp"] == entry["held_out_records"], "MailSift holdout count differs")
+        require(ev["tn"]+ev["tp"] == entry["held_out_correct"], "MailSift headline score differs")
+        require(abs(2*ev["tp"]/(2*ev["tp"]+ev["fp"]+ev["fn"])-entry["held_out_f1"]) < 1e-12, "MailSift F1 differs")
+        return
     if case.startswith("plant-output-"):
         import csv
         module = import_local("stackweft_coilgauge", release / "inference.py")

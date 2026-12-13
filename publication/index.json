@@ -469,6 +469,24 @@
       "sha256": "c55dec8d6eb445bc826cc76ece274d434eb555009026a0d9d06f5a7c95e9606c",
       "tests": 6,
       "commit": "88524c2f9621bdac0cda407095ac058f1d28e9c4"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.25",
+      "source": "releases/catalogue/v0.1.25",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.25.zip",
+      "sha256": "93b0754f354702c68307a1a9fb77ca6aa43e1ee75ad0b81246055b11f34eae30",
+      "tests": 140,
+      "commit": "08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5"
+    },
+    {
+      "id": "mail-sift",
+      "version": "0.1.0",
+      "source": "releases/mail-sift/v0.1.0",
+      "zip": "releases/mail-sift/StackWeft-mail-sift-v0.1.0.zip",
+      "sha256": "257d0ae9230dfb47f7113bb2c1a9b76ef665ea60c849354bc08ca8bcec0b3c87",
+      "tests": 6,
+      "commit": "08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5"
     }
   ]
 }
