@@ -1,0 +1,1 @@
+CanopyTrace v0.1.0: 5 packaged tests, deterministic two-run training, portable inference parity on 116,203 holdout rows.

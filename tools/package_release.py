@@ -6,7 +6,7 @@ import re
 import sys
 import tempfile
 from pathlib import Path
-from zipfile import ZipFile, ZipInfo
+from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile, ZipInfo
 
 
 def source_file(root, name):
@@ -43,12 +43,16 @@ def build(source, output):
         raise ValueError("checksum manifest is empty")
     with tempfile.TemporaryDirectory(prefix=".stackweft-", dir=output.parent) as tmp:
         candidate = Path(tmp, "release.zip")
+        marker = entries.get("PACKAGE-COMPRESSION", b"")
+        if marker not in (b"", b"deflate\n"):
+            raise ValueError("unknown package compression marker")
         with ZipFile(candidate, "x") as z:
             for name, content in sorted(entries.items()):
                 info = ZipInfo(name, (2026, 12, 12, 0, 0, 0))
                 info.create_system = 3
                 info.external_attr = 0o100644 << 16
-                z.writestr(info, content)
+                z.writestr(info, content, compress_type=ZIP_DEFLATED if marker else ZIP_STORED,
+                           compresslevel=9 if marker else None)
         digest = hashlib.sha256(candidate.read_bytes()).hexdigest()
         os.link(candidate, output)
     return digest

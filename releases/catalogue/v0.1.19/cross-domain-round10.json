@@ -1,0 +1,392 @@
+[
+  {
+    "id": "SWO-0347",
+    "name": "OpenBLAS",
+    "provider": "OpenBLAS contributors",
+    "category_ids": [
+      "SW-01-04"
+    ],
+    "source_url": "https://www.openmathlib.org/OpenBLAS/",
+    "capability_sources": {
+      "SW-01-04": "https://www.openmathlib.org/OpenBLAS/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0348",
+    "name": "TensorDock GPU Cloud",
+    "provider": "TensorDock",
+    "category_ids": [
+      "SW-02-01"
+    ],
+    "source_url": "https://www.tensordock.com/lightning",
+    "capability_sources": {
+      "SW-02-01": "https://www.tensordock.com/lightning"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0349",
+    "name": "PANGAEA Data Publisher",
+    "provider": "PANGAEA",
+    "category_ids": [
+      "SW-03-02"
+    ],
+    "source_url": "https://www.pangaea.de/",
+    "capability_sources": {
+      "SW-03-02": "https://www.pangaea.de/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0350",
+    "name": "Dolt SQL Database",
+    "provider": "DoltHub",
+    "category_ids": [
+      "SW-04-04"
+    ],
+    "source_url": "https://www.dolthub.com/docs/introduction/what-is-dolt/",
+    "capability_sources": {
+      "SW-04-04": "https://www.dolthub.com/docs/introduction/what-is-dolt/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0351",
+    "name": "VGG Image Annotator",
+    "provider": "University of Oxford",
+    "category_ids": [
+      "SW-05-02"
+    ],
+    "source_url": "https://www.robots.ox.ac.uk/~vgg/software/via/",
+    "capability_sources": {
+      "SW-05-02": "https://www.robots.ox.ac.uk/~vgg/software/via/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0352",
+    "name": "MLPerf Training",
+    "provider": "MLCommons",
+    "category_ids": [
+      "SW-06-01"
+    ],
+    "source_url": "https://github.com/mlcommons/training",
+    "capability_sources": {
+      "SW-06-01": "https://github.com/mlcommons/training"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0353",
+    "name": "IBM Granite 3.3 8B Instruct",
+    "provider": "IBM",
+    "category_ids": [
+      "SW-07-03"
+    ],
+    "source_url": "https://huggingface.co/ibm-granite/granite-3.3-8b-instruct",
+    "capability_sources": {
+      "SW-07-03": "https://huggingface.co/ibm-granite/granite-3.3-8b-instruct"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0354",
+    "name": "StatsForecast",
+    "provider": "Nixtla",
+    "category_ids": [
+      "SW-08-01"
+    ],
+    "source_url": "https://nixtlaverse.nixtla.io/statsforecast/index.html",
+    "capability_sources": {
+      "SW-08-01": "https://nixtlaverse.nixtla.io/statsforecast/index.html"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0355",
+    "name": "ncnn",
+    "provider": "Tencent",
+    "category_ids": [
+      "SW-09-01"
+    ],
+    "source_url": "https://github.com/Tencent/ncnn",
+    "capability_sources": {
+      "SW-09-01": "https://github.com/Tencent/ncnn"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0356",
+    "name": "Mastra",
+    "provider": "Mastra",
+    "category_ids": [
+      "SW-10-03"
+    ],
+    "source_url": "https://mastra.ai/docs",
+    "capability_sources": {
+      "SW-10-03": "https://mastra.ai/docs"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0357",
+    "name": "Ontotext GraphDB",
+    "provider": "Ontotext",
+    "category_ids": [
+      "SW-11-05"
+    ],
+    "source_url": "https://graphdb.ontotext.com/documentation/",
+    "capability_sources": {
+      "SW-11-05": "https://graphdb.ontotext.com/documentation/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0358",
+    "name": "OpenTelemetry GenAI Semantic Conventions",
+    "provider": "OpenTelemetry",
+    "category_ids": [
+      "SW-12-02"
+    ],
+    "source_url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
+    "capability_sources": {
+      "SW-12-02": "https://opentelemetry.io/docs/specs/semconv/gen-ai/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0359",
+    "name": "EvalScope",
+    "provider": "ModelScope",
+    "category_ids": [
+      "SW-13-01"
+    ],
+    "source_url": "https://evalscope.readthedocs.io/en/latest/",
+    "capability_sources": {
+      "SW-13-01": "https://evalscope.readthedocs.io/en/latest/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0360",
+    "name": "Philter",
+    "provider": "Philterd",
+    "category_ids": [
+      "SW-14-04"
+    ],
+    "source_url": "https://github.com/Philterd/philter",
+    "capability_sources": {
+      "SW-14-04": "https://github.com/Philterd/philter"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0361",
+    "name": "Model Card Toolkit",
+    "provider": "TensorFlow contributors",
+    "category_ids": [
+      "SW-15-06"
+    ],
+    "source_url": "https://github.com/tensorflow/model-card-toolkit",
+    "capability_sources": {
+      "SW-15-06": "https://github.com/tensorflow/model-card-toolkit"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0362",
+    "name": "ModernMT",
+    "provider": "Translated",
+    "category_ids": [
+      "SW-16-05"
+    ],
+    "source_url": "https://www.modernmt.com/",
+    "capability_sources": {
+      "SW-16-05": "https://www.modernmt.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0363",
+    "name": "mabl AI Test Automation",
+    "provider": "mabl",
+    "category_ids": [
+      "SW-17-02"
+    ],
+    "source_url": "https://www.mabl.com/",
+    "capability_sources": {
+      "SW-17-02": "https://www.mabl.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0364",
+    "name": "Gorgias AI Agent",
+    "provider": "Gorgias",
+    "category_ids": [
+      "SW-18-05"
+    ],
+    "source_url": "https://www.gorgias.com/ai-agent",
+    "capability_sources": {
+      "SW-18-05": "https://www.gorgias.com/ai-agent"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0365",
+    "name": "Krita AI Diffusion",
+    "provider": "Acly and contributors",
+    "category_ids": [
+      "SW-19-01"
+    ],
+    "source_url": "https://github.com/Acly/krita-ai-diffusion",
+    "capability_sources": {
+      "SW-19-01": "https://github.com/Acly/krita-ai-diffusion"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0366",
+    "name": "Full Stack Deep Learning 2022",
+    "provider": "Full Stack Deep Learning",
+    "category_ids": [
+      "SW-20-06"
+    ],
+    "source_url": "https://fullstackdeeplearning.com/course/2022/",
+    "capability_sources": {
+      "SW-20-06": "https://fullstackdeeplearning.com/course/2022/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0367",
+    "name": "TCIA Imaging Archive",
+    "provider": "The Cancer Imaging Archive",
+    "category_ids": [
+      "SW-21-06"
+    ],
+    "source_url": "https://www.cancerimagingarchive.net/",
+    "capability_sources": {
+      "SW-21-06": "https://www.cancerimagingarchive.net/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0368",
+    "name": "Paxton Legal Research",
+    "provider": "Paxton",
+    "category_ids": [
+      "SW-22-05"
+    ],
+    "source_url": "https://www.paxton.ai/",
+    "capability_sources": {
+      "SW-22-05": "https://www.paxton.ai/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0369",
+    "name": "Motive AI Dashcam",
+    "provider": "Motive",
+    "category_ids": [
+      "SW-23-04"
+    ],
+    "source_url": "https://gomotive.com/products/ai-dashcam/",
+    "capability_sources": {
+      "SW-23-04": "https://gomotive.com/products/ai-dashcam/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0370",
+    "name": "Webots",
+    "provider": "Cyberbotics",
+    "category_ids": [
+      "SW-24-04"
+    ],
+    "source_url": "https://cyberbotics.com/",
+    "capability_sources": {
+      "SW-24-04": "https://cyberbotics.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0371",
+    "name": "Sentinel Hub",
+    "provider": "Sinergise",
+    "category_ids": [
+      "SW-25-04"
+    ],
+    "source_url": "https://www.sentinel-hub.com/",
+    "capability_sources": {
+      "SW-25-04": "https://www.sentinel-hub.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0372",
+    "name": "OpenAlex",
+    "provider": "OurResearch",
+    "category_ids": [
+      "SW-26-06"
+    ],
+    "source_url": "https://openalex.org/",
+    "capability_sources": {
+      "SW-26-06": "https://openalex.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0373",
+    "name": "CDAO Assessment and Assurance",
+    "provider": "Chief Digital and Artificial Intelligence Office",
+    "category_ids": [
+      "SW-27-01"
+    ],
+    "source_url": "https://www.ai.mil/Latest/Blog/Article-Display/Article/3940283/cdao-test-and-evaluation-strategy-frameworks/",
+    "capability_sources": {
+      "SW-27-01": "https://www.ai.mil/Latest/Blog/Article-Display/Article/3940283/cdao-test-and-evaluation-strategy-frameworks/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0374",
+    "name": "FLORES-200",
+    "provider": "Meta AI",
+    "category_ids": [
+      "SW-28-06"
+    ],
+    "source_url": "https://github.com/facebookresearch/flores/tree/main/flores200",
+    "capability_sources": {
+      "SW-28-06": "https://github.com/facebookresearch/flores/tree/main/flores200"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0375",
+    "name": "Open Source AI Definition",
+    "provider": "Open Source Initiative",
+    "category_ids": [
+      "SW-29-06"
+    ],
+    "source_url": "https://opensource.org/ai/open-source-ai-definition",
+    "capability_sources": {
+      "SW-29-06": "https://opensource.org/ai/open-source-ai-definition"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0376",
+    "name": "Oura Advisor",
+    "provider": "Oura",
+    "category_ids": [
+      "SW-30-02"
+    ],
+    "source_url": "https://support.ouraring.com/hc/en-us/articles/39512345699219-Oura-Advisor",
+    "capability_sources": {
+      "SW-30-02": "https://support.ouraring.com/hc/en-us/articles/39512345699219-Oura-Advisor"
+    },
+    "observed_on": "2026-12-13"
+  }
+]

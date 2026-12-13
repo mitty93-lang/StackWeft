@@ -1,0 +1,392 @@
+[
+  {
+    "id": "SWO-0107",
+    "name": "Intel Gaudi 3",
+    "provider": "Intel",
+    "category_ids": [
+      "SW-01-01"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://www.intel.com/content/www/us/en/products/details/processors/ai-accelerators/gaudi.html",
+    "capability_sources": {
+      "SW-01-01": "https://www.intel.com/content/www/us/en/products/details/processors/ai-accelerators/gaudi.html"
+    }
+  },
+  {
+    "id": "SWO-0108",
+    "name": "Google Compute Engine A3 High",
+    "provider": "Google Cloud",
+    "category_ids": [
+      "SW-02-01"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://docs.cloud.google.com/compute/docs/gpus/create-gpu-vm-accelerator-optimized",
+    "capability_sources": {
+      "SW-02-01": "https://docs.cloud.google.com/compute/docs/gpus/create-gpu-vm-accelerator-optimized"
+    }
+  },
+  {
+    "id": "SWO-0109",
+    "name": "OpenML datasets",
+    "provider": "OpenML",
+    "category_ids": [
+      "SW-03-02"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://www.openml.org/search?type=data",
+    "capability_sources": {
+      "SW-03-02": "https://www.openml.org/search?type=data"
+    }
+  },
+  {
+    "id": "SWO-0110",
+    "name": "dlt",
+    "provider": "dltHub",
+    "category_ids": [
+      "SW-04-01"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://github.com/dlt-hub/dlt",
+    "capability_sources": {
+      "SW-04-01": "https://github.com/dlt-hub/dlt"
+    }
+  },
+  {
+    "id": "SWO-0111",
+    "name": "Labelbox",
+    "provider": "Labelbox",
+    "category_ids": [
+      "SW-05-02"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://docs.labelbox.com/docs",
+    "capability_sources": {
+      "SW-05-02": "https://docs.labelbox.com/docs"
+    }
+  },
+  {
+    "id": "SWO-0112",
+    "name": "TorchTitan",
+    "provider": "PyTorch",
+    "category_ids": [
+      "SW-06-04"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://github.com/pytorch/torchtitan",
+    "capability_sources": {
+      "SW-06-04": "https://github.com/pytorch/torchtitan"
+    }
+  },
+  {
+    "id": "SWO-0113",
+    "name": "Qwen2.5-7B-Instruct",
+    "provider": "Qwen team",
+    "category_ids": [
+      "SW-07-03"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
+    "capability_sources": {
+      "SW-07-03": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct"
+    }
+  },
+  {
+    "id": "SWO-0114",
+    "name": "H2O AutoML",
+    "provider": "H2O.ai",
+    "category_ids": [
+      "SW-08-05"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://docs.h2o.ai/h2o/latest-stable/h2o-docs/automl.html",
+    "capability_sources": {
+      "SW-08-05": "https://docs.h2o.ai/h2o/latest-stable/h2o-docs/automl.html"
+    }
+  },
+  {
+    "id": "SWO-0115",
+    "name": "MLC LLM",
+    "provider": "MLC AI",
+    "category_ids": [
+      "SW-09-01"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://github.com/mlc-ai/mlc-llm",
+    "capability_sources": {
+      "SW-09-01": "https://github.com/mlc-ai/mlc-llm"
+    }
+  },
+  {
+    "id": "SWO-0116",
+    "name": "Cohere Python SDK",
+    "provider": "Cohere",
+    "category_ids": [
+      "SW-10-01"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://github.com/cohere-ai/cohere-python",
+    "capability_sources": {
+      "SW-10-01": "https://github.com/cohere-ai/cohere-python"
+    }
+  },
+  {
+    "id": "SWO-0117",
+    "name": "Milvus",
+    "provider": "Zilliz and LF AI & Data",
+    "category_ids": [
+      "SW-11-01"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://github.com/milvus-io/milvus",
+    "capability_sources": {
+      "SW-11-01": "https://github.com/milvus-io/milvus"
+    }
+  },
+  {
+    "id": "SWO-0118",
+    "name": "Phoenix",
+    "provider": "Arize AI",
+    "category_ids": [
+      "SW-12-02"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://github.com/Arize-ai/phoenix",
+    "capability_sources": {
+      "SW-12-02": "https://github.com/Arize-ai/phoenix"
+    }
+  },
+  {
+    "id": "SWO-0119",
+    "name": "HELM",
+    "provider": "Stanford CRFM",
+    "category_ids": [
+      "SW-13-01"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://github.com/stanford-crfm/helm",
+    "capability_sources": {
+      "SW-13-01": "https://github.com/stanford-crfm/helm"
+    }
+  },
+  {
+    "id": "SWO-0120",
+    "name": "C2PA Rust SDK",
+    "provider": "Content Authenticity Initiative",
+    "category_ids": [
+      "SW-14-05"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://github.com/contentauth/c2pa-rs",
+    "capability_sources": {
+      "SW-14-05": "https://github.com/contentauth/c2pa-rs"
+    }
+  },
+  {
+    "id": "SWO-0121",
+    "name": "IBM watsonx.governance model governance",
+    "provider": "IBM",
+    "category_ids": [
+      "SW-15-06"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://www.ibm.com/products/watsonx-governance/model-governance",
+    "capability_sources": {
+      "SW-15-06": "https://www.ibm.com/products/watsonx-governance/model-governance"
+    }
+  },
+  {
+    "id": "SWO-0122",
+    "name": "Otter AI Meeting Agent",
+    "provider": "Otter.ai",
+    "category_ids": [
+      "SW-16-02"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://otter.ai/",
+    "capability_sources": {
+      "SW-16-02": "https://otter.ai/"
+    }
+  },
+  {
+    "id": "SWO-0123",
+    "name": "JetBrains AI Assistant",
+    "provider": "JetBrains",
+    "category_ids": [
+      "SW-17-01"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://www.jetbrains.com/help/ai-assistant/about-ai-assistant.html",
+    "capability_sources": {
+      "SW-17-01": "https://www.jetbrains.com/help/ai-assistant/about-ai-assistant.html"
+    }
+  },
+  {
+    "id": "SWO-0124",
+    "name": "Einstein Service Replies",
+    "provider": "Salesforce",
+    "category_ids": [
+      "SW-18-05"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://help.salesforce.com/s/articleView?id=sf.reply_recs_generative_ai_service_replies.htm&language=en_US",
+    "capability_sources": {
+      "SW-18-05": "https://help.salesforce.com/s/articleView?id=sf.reply_recs_generative_ai_service_replies.htm&language=en_US"
+    }
+  },
+  {
+    "id": "SWO-0125",
+    "name": "Veo 3.1",
+    "provider": "Google DeepMind",
+    "category_ids": [
+      "SW-19-03"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://deepmind.google/models/veo/",
+    "capability_sources": {
+      "SW-19-03": "https://deepmind.google/models/veo/"
+    }
+  },
+  {
+    "id": "SWO-0126",
+    "name": "CK-12 Flexi",
+    "provider": "CK-12 Foundation",
+    "category_ids": [
+      "SW-20-01"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://help.ck12.org/hc/en-us/articles/47867156140059-What-is-Flexi-and-How-Does-Flexi-Work",
+    "capability_sources": {
+      "SW-20-01": "https://help.ck12.org/hc/en-us/articles/47867156140059-What-is-Flexi-and-How-Does-Flexi-Work"
+    }
+  },
+  {
+    "id": "SWO-0127",
+    "name": "eICU Collaborative Research Database",
+    "provider": "MIT Laboratory for Computational Physiology and Philips",
+    "category_ids": [
+      "SW-21-06"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://physionet.org/content/eicu-crd/2.0/",
+    "capability_sources": {
+      "SW-21-06": "https://physionet.org/content/eicu-crd/2.0/"
+    }
+  },
+  {
+    "id": "SWO-0128",
+    "name": "Westlaw Advantage",
+    "provider": "Thomson Reuters",
+    "category_ids": [
+      "SW-22-05"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://legal.thomsonreuters.com/en/products/westlaw-precision",
+    "capability_sources": {
+      "SW-22-05": "https://legal.thomsonreuters.com/en/products/westlaw-precision"
+    }
+  },
+  {
+    "id": "SWO-0129",
+    "name": "IBM Maximo Predict",
+    "provider": "IBM",
+    "category_ids": [
+      "SW-23-01"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://www.ibm.com/docs/en/masv-and-l/cd?topic=applications-maximo-predict",
+    "capability_sources": {
+      "SW-23-01": "https://www.ibm.com/docs/en/masv-and-l/cd?topic=applications-maximo-predict"
+    }
+  },
+  {
+    "id": "SWO-0130",
+    "name": "LeRobot",
+    "provider": "Hugging Face",
+    "category_ids": [
+      "SW-24-01"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://github.com/huggingface/lerobot",
+    "capability_sources": {
+      "SW-24-01": "https://github.com/huggingface/lerobot"
+    }
+  },
+  {
+    "id": "SWO-0131",
+    "name": "Pangu-Weather",
+    "provider": "Huawei Cloud",
+    "category_ids": [
+      "SW-25-03"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://github.com/198808xc/Pangu-Weather",
+    "capability_sources": {
+      "SW-25-03": "https://github.com/198808xc/Pangu-Weather"
+    }
+  },
+  {
+    "id": "SWO-0132",
+    "name": "Open Catalyst 2020 Dataset",
+    "provider": "Open Catalyst Project",
+    "category_ids": [
+      "SW-26-06"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://github.com/facebookresearch/fairchem/blob/main/docs/catalysts/datasets/oc20.md",
+    "capability_sources": {
+      "SW-26-06": "https://github.com/facebookresearch/fairchem/blob/main/docs/catalysts/datasets/oc20.md"
+    }
+  },
+  {
+    "id": "SWO-0133",
+    "name": "Super Intelligence Enabled Smart Firefighting",
+    "provider": "NIST",
+    "category_ids": [
+      "SW-27-06"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://www.nist.gov/programs-projects/super-intelligence-enabled-smart-firefighting",
+    "capability_sources": {
+      "SW-27-06": "https://www.nist.gov/programs-projects/super-intelligence-enabled-smart-firefighting"
+    }
+  },
+  {
+    "id": "SWO-0134",
+    "name": "Be My AI",
+    "provider": "Be My Eyes",
+    "category_ids": [
+      "SW-28-03"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://www.bemyeyes.com/bme-ai/",
+    "capability_sources": {
+      "SW-28-03": "https://www.bemyeyes.com/bme-ai/"
+    }
+  },
+  {
+    "id": "SWO-0135",
+    "name": "OpenRouter Models",
+    "provider": "OpenRouter",
+    "category_ids": [
+      "SW-29-01"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://openrouter.ai/models",
+    "capability_sources": {
+      "SW-29-01": "https://openrouter.ai/models"
+    }
+  },
+  {
+    "id": "SWO-0136",
+    "name": "Apple Intelligence on iPhone and Mac",
+    "provider": "Apple",
+    "category_ids": [
+      "SW-30-01"
+    ],
+    "observed_on": "2026-12-13",
+    "source_url": "https://www.apple.com/apple-intelligence/",
+    "capability_sources": {
+      "SW-30-01": "https://www.apple.com/apple-intelligence/"
+    }
+  }
+]
