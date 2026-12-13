@@ -1,0 +1,11 @@
+test_bad_vectors (test_model.MotionTests.test_bad_vectors) ... ok
+test_cli_error_has_no_partial_prediction (test_model.MotionTests.test_cli_error_has_no_partial_prediction) ... ok
+test_compact_selection (test_model.MotionTests.test_compact_selection) ... ok
+test_example_and_cli (test_model.MotionTests.test_example_and_cli) ... ok
+test_invalid_model (test_model.MotionTests.test_invalid_model) ... ok
+test_measurement_and_split_receipts (test_model.MotionTests.test_measurement_and_split_receipts) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.068s
+
+OK

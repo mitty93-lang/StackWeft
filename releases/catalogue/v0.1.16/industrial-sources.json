@@ -1,0 +1,98 @@
+[
+  {
+    "id": "SWO-0042",
+    "name": "Senseye Predictive Maintenance",
+    "provider": "Siemens",
+    "category_ids": [
+      "SW-23-01"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://www.siemens.com/en-us/products/industrial-digitalization-services/senseye-predictive-maintenance/",
+    "capability_sources": {
+      "SW-23-01": "https://www.siemens.com/en-us/products/industrial-digitalization-services/senseye-predictive-maintenance/"
+    }
+  },
+  {
+    "id": "SWO-0043",
+    "name": "In-Sight D900",
+    "provider": "Cognex",
+    "category_ids": [
+      "SW-23-02"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://support.cognex.com/en/products/in-sight-d900",
+    "capability_sources": {
+      "SW-23-02": "https://support.cognex.com/en/products/in-sight-d900"
+    }
+  },
+  {
+    "id": "SWO-0044",
+    "name": "Maestro Demand Planning",
+    "provider": "Kinaxis",
+    "category_ids": [
+      "SW-23-03"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://www.kinaxis.com/en/solutions/demand-planning",
+    "capability_sources": {
+      "SW-23-03": "https://www.kinaxis.com/en/solutions/demand-planning"
+    }
+  },
+  {
+    "id": "SWO-0045",
+    "name": "AI Fleet Management",
+    "provider": "Samsara",
+    "category_ids": [
+      "SW-23-04"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://www.samsara.com/products/platform/ai-fleet-management",
+    "capability_sources": {
+      "SW-23-04": "https://www.samsara.com/products/platform/ai-fleet-management"
+    }
+  },
+  {
+    "id": "SWO-0046",
+    "name": "Waymo Driver",
+    "provider": "Waymo",
+    "category_ids": [
+      "SW-23-05"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://waymo.com/waymo-driver/",
+    "capability_sources": {
+      "SW-23-05": "https://waymo.com/waymo-driver/"
+    }
+  },
+  {
+    "id": "SWO-0047",
+    "name": "Industrial AI",
+    "provider": "Accenture",
+    "category_ids": [
+      "SW-23-06"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://www.accenture.com/en/services/ai-data/industrial-ai",
+    "capability_sources": {
+      "SW-23-06": "https://www.accenture.com/en/services/ai-data/industrial-ai"
+    }
+  },
+  {
+    "id": "SWO-0048",
+    "name": "Amazon Monitron",
+    "provider": "Amazon Web Services",
+    "category_ids": [
+      "SW-23-01"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://docs.aws.amazon.com/Monitron/latest/user-guide/what-is-monitron.html",
+    "capability_sources": {
+      "SW-23-01": "https://docs.aws.amazon.com/Monitron/latest/user-guide/what-is-monitron.html"
+    },
+    "availability": {
+      "state": "existing_customers_only",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/maintain-access-and-consider-alternatives-for-amazon-monitron/",
+      "effective_on": "2024-10-31"
+    }
+  }
+]
