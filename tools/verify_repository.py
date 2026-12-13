@@ -79,6 +79,17 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("abalone-ring-interval-"):
+        module = import_local("stackweft_validation_abalone", release / "inference.py")
+        report = module.read(weights.parent / "evaluation.json")
+        example = module.read(weights.parent / "example.json")
+        observed = module.estimate(module.validate(model), example)
+        expected = module.read(weights.parent / "example-result.json")
+        require(all(abs(observed[k]-expected[k]) <= 1e-9 for k in ("estimated_rings","lower_rings","upper_rings")), "Abalone inference mismatch")
+        require(report["partitions"]["test"]["sha256"] == entry["held_out_split_sha256"] and
+                report["test"]["mae"] == entry["held_out_mae_rings"] and
+                report["test"]["covered"] == entry["held_out_interval_covered"], "Abalone benchmark receipt mismatch")
+        return
     if case.startswith("room-occupancy-tree-"):
         module = import_local("stackweft_validation_occupancy", release / "inference.py")
         report = module.read(weights.parent / "evaluation.json")

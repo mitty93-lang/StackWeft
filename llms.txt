@@ -2,7 +2,7 @@
 
 StackWeft is an AI industry catalogue and open-weight model project by Synthicsoft Labs LLC.
 
-- [Latest catalogue](releases/catalogue/v0.1.12/catalogue-v0.1.12.json)
+- [Latest catalogue](releases/catalogue/v0.1.13/catalogue-v0.1.13.json)
 - [Developer platform and integration source records](releases/catalogue/v0.1.9/developer-sources.json)
 - [Model registry](models/index.json)
 - [Release index](publication/index.json)
@@ -54,3 +54,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [New domain sources](releases/catalogue/v0.1.12/cross-domain-round3.json)
 - [Room Occupancy Tree model card](models/room-occupancy-tree-v0.1.0/MODEL-CARD.md) · [Complete weights](https://github.com/mitty93-lang/StackWeft/blob/ffa74ad7938ec7d17e97a041d739f637cb331f2b/releases/room-occupancy-tree/v0.1.0/verified-run/weights.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/ffa74ad7938ec7d17e97a041d739f637cb331f2b/releases/room-occupancy-tree/StackWeft-room-occupancy-tree-v0.1.0.zip)
+
+- [New domain sources](releases/catalogue/v0.1.13/cross-domain-round4.json)
+- [Abalone Ring Interval model card](models/abalone-ring-interval-v0.1.0/MODEL-CARD.md) · [Complete weights](https://github.com/mitty93-lang/StackWeft/blob/bdb55a6876914c20232985f4af11b6ca51263690/releases/abalone-ring-interval/v0.1.0/verified-run/weights.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/bdb55a6876914c20232985f4af11b6ca51263690/releases/abalone-ring-interval/StackWeft-abalone-ring-interval-v0.1.0.zip)

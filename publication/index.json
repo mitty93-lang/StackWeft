@@ -253,6 +253,24 @@
       "sha256": "3f0e68937017365cb679667bab798bcbab9531a8b233295881707e8501fdf2cd",
       "tests": 6,
       "commit": "ffa74ad7938ec7d17e97a041d739f637cb331f2b"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.13",
+      "source": "releases/catalogue/v0.1.13",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.13.zip",
+      "sha256": "65433a8a10285dd34d324d38b1fd9f6fcac50fac6dc017c559f6d68944d73b0e",
+      "tests": 60,
+      "commit": "bdb55a6876914c20232985f4af11b6ca51263690"
+    },
+    {
+      "id": "abalone-ring-interval",
+      "version": "0.1.0",
+      "source": "releases/abalone-ring-interval/v0.1.0",
+      "zip": "releases/abalone-ring-interval/StackWeft-abalone-ring-interval-v0.1.0.zip",
+      "sha256": "29a72b0c364000dd378abaa5a3a60da32d1445bc04d27180b40818adce86705e",
+      "tests": 6,
+      "commit": "bdb55a6876914c20232985f4af11b6ca51263690"
     }
   ]
 }
