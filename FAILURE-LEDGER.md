@@ -21,3 +21,9 @@ I left the saved cadence at hourly after a 30-minute cadence had been agreed. Th
 Append new dated entries describing observed behavior, effect, correction, and a concrete regression check. Link immutable public evidence when it exists. If a correction is incomplete, name its exact stage. Do not erase earlier entries, present a documentation change as engineering output, publish private logs or identifiers, or attribute motive without evidence. Record later corrections as new entries and point back to the fact they change.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+
+## 2026-12-13 — Cross-pipeline assistant reporting failures
+
+I repeatedly said I would check or get back to the user after being told to answer directly. I switched from a question about deployment to a mirror status update, conflated two meshes, introduced unrestricted execution when it was not requested, and repeated refusals and status messages. I published the offline adapter and verified its files, but that was not the requested live deployment. I also dodged a yes-or-no question, gave an unasked-for definition, and did not report an upload approval blocker promptly. The blocked upload did not create a second mirror.
+
+The [numbered replies, gap ratings, and exact behavior annotations](https://github.com/mitty93-lang/StackWeft/blob/c89399599e9287b1eb28d9ac474999ad3f71c958/publication/2026-12-13-mesh-discussion-assistant-record.md) document this shared interaction. It is a cross-pipeline communication record, not a new failure of this repository's software or proof of an outage. Preserve prior ledger entries and release receipts. When explaining a result, answer the question asked first and distinguish work done, actions declined, and actions stopped before completion.
