@@ -1,0 +1,11 @@
+test_candidate_selection_and_compaction (test_model.EnergyTests.test_candidate_selection_and_compaction) ... ok
+test_chronology_and_baselines (test_model.EnergyTests.test_chronology_and_baselines) ... ok
+test_cli (test_model.EnergyTests.test_cli) ... ok
+test_example (test_model.EnergyTests.test_example) ... ok
+test_malformed_inputs (test_model.EnergyTests.test_malformed_inputs) ... ok
+test_unreachable_and_backward_branch (test_model.EnergyTests.test_unreachable_and_backward_branch) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.033s
+
+OK
