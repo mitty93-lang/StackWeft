@@ -1,0 +1,54 @@
+{
+  "review_count": 1,
+  "window_count": 6,
+  "windows": [
+    {
+      "needs_review": false,
+      "observational_pattern": "rest",
+      "reference": "rest",
+      "runner_up": "radial",
+      "score_gap": 1.95076046,
+      "window": "recorded-window-1"
+    },
+    {
+      "needs_review": false,
+      "observational_pattern": "fist",
+      "reference": "fist",
+      "runner_up": "extension",
+      "score_gap": 0.85875939,
+      "window": "recorded-window-2"
+    },
+    {
+      "needs_review": false,
+      "observational_pattern": "flexion",
+      "reference": "flexion",
+      "runner_up": "ulnar",
+      "score_gap": 1.13336734,
+      "window": "recorded-window-3"
+    },
+    {
+      "needs_review": false,
+      "observational_pattern": "extension",
+      "reference": "extension",
+      "runner_up": "radial",
+      "score_gap": 0.40235285,
+      "window": "recorded-window-4"
+    },
+    {
+      "needs_review": true,
+      "observational_pattern": "extension",
+      "reference": "radial",
+      "runner_up": "radial",
+      "score_gap": 0.15318165,
+      "window": "recorded-window-5"
+    },
+    {
+      "needs_review": false,
+      "observational_pattern": "ulnar",
+      "reference": "ulnar",
+      "runner_up": "flexion",
+      "score_gap": 0.92226353,
+      "window": "recorded-window-6"
+    }
+  ]
+}

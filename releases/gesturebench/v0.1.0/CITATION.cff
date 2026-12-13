@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Cite GestureBench and the original recorded data when reusing this release."
+title: GestureBench
+type: software
+version: 0.1.0
+date-released: 2026-12-13
+license: MIT
+repository-code: https://github.com/mitty93-lang/StackWeft
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+references:
+  - type: data
+    title: EMG Data for Gestures
+    doi: 10.24432/C5ZP5C
+    year: 2018
+    authors:
+      - family-names: Krilova
+        given-names: N.
+      - family-names: Kastalskiy
+        given-names: I.
+      - family-names: Kazantsev
+        given-names: V.
+      - family-names: Makarov
+        given-names: V.
+      - family-names: Lobov
+        given-names: S.
