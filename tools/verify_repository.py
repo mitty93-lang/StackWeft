@@ -78,6 +78,18 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("roomweave-"):
+        module = import_local("stackweft_roomweave", release / "roomweave.py")
+        run = weights.parent
+        model = module.checked(json.loads(weights.read_text(encoding="utf-8")))
+        rows = module.parse((run / "example.csv").read_text(encoding="utf-8"))
+        require(list(module.batch(model, rows)) == json.loads((run / "example-result.json").read_text(encoding="utf-8")), "RoomWeave model output changed")
+        require(module.audit(rows) == json.loads((run / "example-audit.json").read_text(encoding="utf-8")), "RoomWeave survey audit changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        p, b = ev["test"]["qda"], ev["test"]["centroid"]
+        require(ev["partitions"]["test"]["sha256"] == entry["held_out_split_sha256"] and p["rows"] == entry["held_out_records"], "RoomWeave measurement holdout changed")
+        require((p["correct"], b["correct"], p["accepted"], p["accepted_correct"]) == (entry["held_out_correct"], entry["baseline_correct"], entry["accepted_records"], entry["accepted_correct"]), "RoomWeave reported metrics changed")
+        return
     if case.startswith("rainwindow-"):
         module = import_local("stackweft_rainwindow", release / "rainwindow.py")
         run = weights.parent

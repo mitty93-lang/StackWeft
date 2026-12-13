@@ -1,0 +1,43 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T15:05:00Z",
+  "base_commit": "5d2bdf38108b0d119e44cdb34187161fa5233100",
+  "artifact_commit": "0d081697d3f6b0bae5d2a15549d197d832029fc1",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-24-02": "Offline indoor sensing survey audit and guarded labels for previously known room classes"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "RoomWeave complete task-specific seven-channel room classifier"
+  },
+  "release": {
+    "id": "roomweave",
+    "version": "0.1.0",
+    "source": "releases/roomweave/v0.1.0",
+    "zip": "releases/roomweave/StackWeft-roomweave-v0.1.0.zip",
+    "sha256": "894f4634ccf93a47cc402d9d363b2d45feb2e39c4ca2008b4ad1a516c493338b",
+    "tests": 9,
+    "commit": "0d081697d3f6b0bae5d2a15549d197d832029fc1"
+  },
+  "archive_bytes": 14876,
+  "weights_sha256": "748b8ba701591ab693fa76e0fc83097dde9e64a69300da09ccb2a4dd430794ea",
+  "data_source": "https://doi.org/10.24432/C51880",
+  "data_sha256": {
+    "archive": "afb3e4f3674409642e6606e14faf4cb66edc3a8c74034839f1cee4e017c59a4e",
+    "measurements": "2ae62faa28071e47b875d6bb64175238574a8d1366d1b64ab355bc1c87220294"
+  },
+  "holdout": {
+    "split_sha256": "fbc3614b2533507de78302ce0fe81df41dca5ff38c6746c2b981b811fcacd6a1",
+    "rows": 400,
+    "model_correct": 395,
+    "baseline_correct": 376,
+    "accepted": 386,
+    "accepted_correct": 382
+  },
+  "capability_reference": "https://developers.google.com/maps/documentation/geolocation/overview",
+  "coverage_scope": "Offline archived anonymous signal audit and fixed known-room classification; does not scan devices, produce coordinates, or infer people."
+}

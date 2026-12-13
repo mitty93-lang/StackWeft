@@ -136,3 +136,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [RainWindow station audit, walk-forward and precipitation model](releases/rainwindow/v0.1.0/README.md)
 - [RainWindow model card](models/rainwindow-v0.1.0/MODEL-CARD.md)
+
+- [RoomWeave sensor survey audit and fixed-room classifier](releases/roomweave/v0.1.0/README.md)
+- [RoomWeave model card](models/roomweave-v0.1.0/MODEL-CARD.md)

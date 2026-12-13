@@ -1307,6 +1307,45 @@
         "SW-25-03",
         "SW-07-02"
       ]
+    },
+    {
+      "id": "roomweave-v0.1.0",
+      "name": "RoomWeave",
+      "version": "0.1.0",
+      "status": "Complete indoor laboratory room classifier for archived anonymous signal-strength rows",
+      "architecture": "Quadratic discriminant with standardized seven signal features and covariance shrinkage, fixed support review rule",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "0d081697d3f6b0bae5d2a15549d197d832029fc1",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/0d081697d3f6b0bae5d2a15549d197d832029fc1/releases/roomweave/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "748b8ba701591ab693fa76e0fc83097dde9e64a69300da09ccb2a4dd430794ea",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/0d081697d3f6b0bae5d2a15549d197d832029fc1/releases/roomweave/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/0d081697d3f6b0bae5d2a15549d197d832029fc1/releases/roomweave/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/0d081697d3f6b0bae5d2a15549d197d832029fc1/releases/roomweave/StackWeft-roomweave-v0.1.0.zip",
+      "archive_sha256": "894f4634ccf93a47cc402d9d363b2d45feb2e39c4ca2008b4ad1a516c493338b",
+      "held_out_records": 400,
+      "held_out_correct": 395,
+      "baseline_correct": 376,
+      "accepted_records": 386,
+      "accepted_correct": 382,
+      "held_out_split_sha256": "fbc3614b2533507de78302ce0fe81df41dca5ff38c6746c2b981b811fcacd6a1",
+      "training_records": 1200,
+      "validation_records": 400,
+      "holdout_scope": "Original-order per-room blocks, no duplicate vectors crossing any folds; same four rooms and source environment",
+      "complete_weights": true,
+      "weights_license": "CC BY 4.0",
+      "source_license": "MIT",
+      "data_license": "CC BY 4.0",
+      "data": "Rajen Bhatt, UCI Wireless Indoor Localization, 2,000 real anonymous seven-channel measurements",
+      "data_source": "https://doi.org/10.24432/C51880",
+      "runtime": "Python 3.11+ standard library",
+      "run": "python roomweave.py label verified-run/example.csv",
+      "inputs": "Seven already collected measurement columns, optional reference room code",
+      "output": "Room suggestion, accepting review rule, optional support reasons",
+      "use": "Offline indoor sensor measurement quality and benchmark study, no live localization",
+      "catalogue_ids": [
+        "SW-24-02",
+        "SW-07-02"
+      ]
     }
   ]
 }
