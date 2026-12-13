@@ -39,3 +39,8 @@ I checked whether earlier ledger entries had been removed and answered that ques
 The user required every public release to be sent in parallel to 150 independently operated, free, no-account hosts with no key, no manual interaction and no scheduled expiration. I published a [registry of verified copies and provider findings](https://github.com/mitty93-lang/StackWeft/blob/73c0cc654711acc06a94dafeb852705f4db69036/publication/mirror-host-registry.v1.json) before delivering that array. The registry is not the requested rollout.
 
 The [second mirror receipt](https://github.com/mitty93-lang/StackWeft/blob/b62ccc38449ec14e8dcac160a63ac65e447e2e73/publication/mirror-v0.1.29-waifuvault.json) verifies WaifuVault's public copy by SHA-256. The upload succeeded after browser approval, so it does not prove unattended publishing. When I verified the registry, two independent copies had been checked and zero hosts had passed the complete unattended criteria. I did not activate a 150-host fan-out.
+
+
+## 2026-12-13 — Missed mirror status after the handoff
+
+When the user asked me to resume the mirror work, my spoken reply addressed an urgent matter outside the project and did not give the requested release status. I left the user without the operational result for that turn. The result at that point was: the StackWeft pilot mirrors remained verified; the first eight-pipeline Deed batch returned HTTP 404, and the run produced no verified batch receipt. I had not yet identified which URL returned 404. No prior ledger entries were changed.
