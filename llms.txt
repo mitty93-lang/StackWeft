@@ -142,3 +142,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [StressLens English dictionary-backed practice and stress ranker](releases/stresslens/v0.1.0/README.md)
 - [StressLens model card](models/stresslens-v0.1.0/MODEL-CARD.md)
+
+- [SlumpTrace historical flow test audit and comparison tool](releases/slumptrace/v0.1.0/README.md)
+- [SlumpTrace model card](models/slumptrace-v0.1.0/MODEL-CARD.md)

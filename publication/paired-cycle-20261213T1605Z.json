@@ -1,0 +1,58 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T16:05:00Z",
+  "base_commit": "3542d93e32098c927591efc0de285f393a267792",
+  "artifact_commit": "ee1eb4c0a064ffa8314571f39202195a3eba5b48",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-26-02": "Historical concrete lab records audit, workability comparator and range-aware review"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "SlumpTrace complete water-only and seven-ingredient flow models"
+  },
+  "release": {
+    "id": "slumptrace",
+    "version": "0.1.0",
+    "source": "releases/slumptrace/v0.1.0",
+    "zip": "releases/slumptrace/StackWeft-slumptrace-v0.1.0.zip",
+    "sha256": "59b7fba423d19f933be0cd59a54a74adf7d1db6b432296e775c83969ee9ef9ef",
+    "tests": 10,
+    "commit": "ee1eb4c0a064ffa8314571f39202195a3eba5b48"
+  },
+  "archive_bytes": 19605,
+  "weights_sha256": "30ab8f3ca9e27ce00119857f63d61849911bd3b6b957f5811bd367e439d89476",
+  "data_source": "https://doi.org/10.24432/C5FG7D",
+  "data_sha256": {
+    "archive": "68d6a6813261bf8ecf79d8d7cc82b665bd5e9e6800c7705a16e671688c78e491",
+    "measurements": "78cea9fbb28ad8fc17f389e216e724dc04642c6c363143e67f6bcb97e74525ee"
+  },
+  "holdout": {
+    "split_sha256": "f6d000c9a1b5b823b9128e609be522d92dffc3cf62edf089b0b819316cfb2469",
+    "rows": 25,
+    "experimental_accepted_by_range": 13,
+    "metrics": {
+      "median": {
+        "mae_cm": 19.2,
+        "rmse_cm": 22.39553527,
+        "rows": 25
+      },
+      "model_all": {
+        "mae_cm": 14.6036809,
+        "rmse_cm": 15.82575402,
+        "rows": 25
+      },
+      "water_only": {
+        "mae_cm": 12.62765267,
+        "rmse_cm": 14.08034249,
+        "rows": 25
+      }
+    },
+    "reporting_default": "water_only; stronger than experimental model on reserved holdout, no refit after evaluation"
+  },
+  "capability_reference": "https://cloud.google.com/vertex-ai/docs/tabular-data/classification-regression/overview",
+  "coverage_scope": "Offline lab-flow research; no strength prediction, authorization, concrete production prescriptions or structural use."
+}

@@ -259,6 +259,12 @@
         "receipt": "publication/paired-cycle-20261213T1535Z.json",
         "source": "releases/stresslens/v0.1.0/README.md",
         "cycle": "2026-12-13T15:35:00Z"
+      },
+      {
+        "project": "SlumpTrace",
+        "receipt": "publication/paired-cycle-20261213T1605Z.json",
+        "source": "releases/slumptrace/v0.1.0/README.md",
+        "cycle": "2026-12-13T16:05:00Z"
       }
     ],
     "SW-07-05": [
@@ -405,6 +411,14 @@
         "cycle": "2026-12-13T10:05:00Z"
       }
     ],
+    "SW-26-02": [
+      {
+        "project": "SlumpTrace",
+        "receipt": "publication/paired-cycle-20261213T1605Z.json",
+        "source": "releases/slumptrace/v0.1.0/README.md",
+        "cycle": "2026-12-13T16:05:00Z"
+      }
+    ],
     "SW-28-02": [
       {
         "receipt": "publication/paired-cycle-20261213T1205Z.json",
@@ -549,7 +563,6 @@
     "SW-25-01",
     "SW-25-02",
     "SW-25-06",
-    "SW-26-02",
     "SW-26-03",
     "SW-26-04",
     "SW-26-05",
@@ -585,13 +598,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 15,
+      "product": 16,
       "resource": 1,
       "service": 2,
       "tool": 8
     },
     "without_increment": {
-      "product": 73,
+      "product": 72,
       "resource": 9,
       "service": 46,
       "tool": 27
@@ -658,7 +671,7 @@
       "Research and model development": 0,
       "Retrieval and enterprise knowledge": 1,
       "Robotics, edge and physical automation": 1,
-      "Science, engineering and public services": 1,
+      "Science, engineering and public services": 2,
       "Security, safety and privacy": 0,
       "Software engineering and IT": 0
     },
@@ -690,11 +703,11 @@
       "Research and model development": 6,
       "Retrieval and enterprise knowledge": 5,
       "Robotics, edge and physical automation": 5,
-      "Science, engineering and public services": 5,
+      "Science, engineering and public services": 4,
       "Security, safety and privacy": 6,
       "Software engineering and IT": 6
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261213T1535Z.json"
+  "last_receipt": "publication/paired-cycle-20261213T1605Z.json"
 }

@@ -1384,6 +1384,44 @@
         "SW-20-01",
         "SW-07-02"
       ]
+    },
+    {
+      "id": "slumptrace-v0.1.0",
+      "name": "SlumpTrace",
+      "version": "0.1.0",
+      "status": "Water-only default recorded as stronger on 25 reserved laboratory records; seven-ingredient kernel model explicitly experimental",
+      "architecture": "Complete water-only linear comparator and kernel ridge model with 78 standardized real anchor mixes",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "ee1eb4c0a064ffa8314571f39202195a3eba5b48",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/ee1eb4c0a064ffa8314571f39202195a3eba5b48/releases/slumptrace/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "30ab8f3ca9e27ce00119857f63d61849911bd3b6b957f5811bd367e439d89476",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/ee1eb4c0a064ffa8314571f39202195a3eba5b48/releases/slumptrace/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/ee1eb4c0a064ffa8314571f39202195a3eba5b48/releases/slumptrace/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/ee1eb4c0a064ffa8314571f39202195a3eba5b48/releases/slumptrace/StackWeft-slumptrace-v0.1.0.zip",
+      "archive_sha256": "59b7fba423d19f933be0cd59a54a74adf7d1db6b432296e775c83969ee9ef9ef",
+      "held_out_records": 25,
+      "experimental_mae_cm": 14.6036809,
+      "default_water_mae_cm": 12.62765267,
+      "median_mae_cm": 19.2,
+      "held_out_split_sha256": "f6d000c9a1b5b823b9128e609be522d92dffc3cf62edf089b0b819316cfb2469",
+      "training_records": 78,
+      "validation_records": 78,
+      "holdout_scope": "Reserved highest measured batch IDs 79–103; no exact shared ingredient vectors; five-fold mixture-group validation within first 78 rows",
+      "complete_weights": true,
+      "weights_license": "CC BY 4.0",
+      "source_license": "MIT",
+      "data_license": "CC BY 4.0",
+      "data": "I-Cheng Yeh, UCI Concrete Slump Test, 103 recorded laboratory tests",
+      "data_source": "https://doi.org/10.24432/C5FG7D",
+      "runtime": "Python 3.11+ standard library",
+      "run": "python slumptrace.py review verified-run/example.csv",
+      "inputs": "Historical kg/m3 ingredient CSV, optional measured slump and flow in cm",
+      "output": "Historical audit and retrospective flow estimation with experimental out-of-range suppression and clearly labelled default",
+      "use": "Teaching and comparing historical workability tests, not structural design, recipes or batch certification",
+      "catalogue_ids": [
+        "SW-26-02",
+        "SW-07-02"
+      ]
     }
   ]
 }

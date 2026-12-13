@@ -78,6 +78,19 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("slumptrace-"):
+        module = import_local("stackweft_slumptrace", release / "slumptrace.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        rows = module.parse((run / "example.csv").read_text(encoding="utf-8"))
+        require(module.audit(rows) == json.loads((run / "example-audit.json").read_text(encoding="utf-8")), "SlumpTrace materials audit changed")
+        actual = list(module.review(model, rows))
+        require(actual == json.loads((run / "example-result.json").read_text(encoding="utf-8")) and all(x["default_method"] == "water_only" for x in actual), "SlumpTrace replay or default changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        q = ev["test"]
+        require(ev["splits"]["test"]["sha256"] == entry["held_out_split_sha256"] and q["model_all"]["rows"] == entry["held_out_records"], "SlumpTrace held-out mixtures changed")
+        require((q["model_all"]["mae_cm"], q["water_only"]["mae_cm"], q["median"]["mae_cm"]) == (entry["experimental_mae_cm"], entry["default_water_mae_cm"], entry["median_mae_cm"]), "SlumpTrace model evidence changed")
+        return
     if case.startswith("stresslens-"):
         module = import_local("stackweft_stresslens", release / "stresslens.py")
         run = weights.parent

@@ -667,6 +667,15 @@
       "sha256": "aeaa11fb0572099b8a0149e8cc8731ac3c57f6fa240e909d1dd27969ffc83759",
       "tests": 9,
       "commit": "da4c9b5df87f904484f208b20f430c1f77d34f20"
+    },
+    {
+      "id": "slumptrace",
+      "version": "0.1.0",
+      "source": "releases/slumptrace/v0.1.0",
+      "zip": "releases/slumptrace/StackWeft-slumptrace-v0.1.0.zip",
+      "sha256": "59b7fba423d19f933be0cd59a54a74adf7d1db6b432296e775c83969ee9ef9ef",
+      "tests": 10,
+      "commit": "ee1eb4c0a064ffa8314571f39202195a3eba5b48"
     }
   ]
 }
