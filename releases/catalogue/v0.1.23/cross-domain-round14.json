@@ -1,0 +1,392 @@
+[
+  {
+    "id": "SWO-0467",
+    "name": "Eigen numerical runtime",
+    "provider": "Eigen project",
+    "category_ids": [
+      "SW-01-04"
+    ],
+    "source_url": "https://eigen.tuxfamily.org/",
+    "capability_sources": {
+      "SW-01-04": "https://eigen.tuxfamily.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0468",
+    "name": "NVIDIA KAI Scheduler",
+    "provider": "NVIDIA",
+    "category_ids": [
+      "SW-02-05"
+    ],
+    "source_url": "https://github.com/NVIDIA/KAI-Scheduler",
+    "capability_sources": {
+      "SW-02-05": "https://github.com/NVIDIA/KAI-Scheduler"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0469",
+    "name": "NASA Earthdata Search",
+    "provider": "NASA",
+    "category_ids": [
+      "SW-03-02"
+    ],
+    "source_url": "https://search.earthdata.nasa.gov/",
+    "capability_sources": {
+      "SW-03-02": "https://search.earthdata.nasa.gov/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0470",
+    "name": "Meltano data integration",
+    "provider": "Meltano project",
+    "category_ids": [
+      "SW-04-01"
+    ],
+    "source_url": "https://docs.meltano.com/",
+    "capability_sources": {
+      "SW-04-01": "https://docs.meltano.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0471",
+    "name": "LabelImg bounding-box annotation",
+    "provider": "LabelImg project",
+    "category_ids": [
+      "SW-05-02"
+    ],
+    "source_url": "https://github.com/HumanSignal/labelImg",
+    "capability_sources": {
+      "SW-05-02": "https://github.com/HumanSignal/labelImg"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0472",
+    "name": "Sacred experiment tracking library",
+    "provider": "IDSIA Sacred contributors",
+    "category_ids": [
+      "SW-06-03"
+    ],
+    "source_url": "https://github.com/IDSIA/sacred",
+    "capability_sources": {
+      "SW-06-03": "https://github.com/IDSIA/sacred"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0473",
+    "name": "SmolLM3-3B open weights",
+    "provider": "Hugging Face",
+    "category_ids": [
+      "SW-07-03"
+    ],
+    "source_url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B",
+    "capability_sources": {
+      "SW-07-03": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0474",
+    "name": "StatsForecast forecasting library",
+    "provider": "Nixtla",
+    "category_ids": [
+      "SW-08-01"
+    ],
+    "source_url": "https://nixtlaverse.nixtla.io/statsforecast/",
+    "capability_sources": {
+      "SW-08-01": "https://nixtlaverse.nixtla.io/statsforecast/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0475",
+    "name": "ExecuTorch AI inference runtime",
+    "provider": "Meta and PyTorch",
+    "category_ids": [
+      "SW-09-01"
+    ],
+    "source_url": "https://pytorch.org/executorch/",
+    "capability_sources": {
+      "SW-09-01": "https://pytorch.org/executorch/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0476",
+    "name": "ControlFlow agent workflow framework",
+    "provider": "Prefect",
+    "category_ids": [
+      "SW-10-04"
+    ],
+    "source_url": "https://github.com/prefect-archive/ControlFlow",
+    "capability_sources": {
+      "SW-10-04": "https://github.com/prefect-archive/ControlFlow"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0477",
+    "name": "USearch vector similarity engine",
+    "provider": "Unum",
+    "category_ids": [
+      "SW-11-01"
+    ],
+    "source_url": "https://github.com/unum-cloud/usearch",
+    "capability_sources": {
+      "SW-11-01": "https://github.com/unum-cloud/usearch"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0478",
+    "name": "AgentOps agent tracing",
+    "provider": "AgentOps",
+    "category_ids": [
+      "SW-12-02"
+    ],
+    "source_url": "https://docs.agentops.ai/",
+    "capability_sources": {
+      "SW-12-02": "https://docs.agentops.ai/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0479",
+    "name": "OpenCompass evaluation platform",
+    "provider": "OpenCompass project",
+    "category_ids": [
+      "SW-13-01"
+    ],
+    "source_url": "https://github.com/open-compass/opencompass",
+    "capability_sources": {
+      "SW-13-01": "https://github.com/open-compass/opencompass"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0480",
+    "name": "in-toto supply-chain layouts",
+    "provider": "in-toto project",
+    "category_ids": [
+      "SW-14-05"
+    ],
+    "source_url": "https://in-toto.io/",
+    "capability_sources": {
+      "SW-14-05": "https://in-toto.io/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0481",
+    "name": "Responsible AI dashboard error analysis",
+    "provider": "Microsoft",
+    "category_ids": [
+      "SW-15-03"
+    ],
+    "source_url": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai-dashboard",
+    "capability_sources": {
+      "SW-15-03": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai-dashboard"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0482",
+    "name": "Argos Translate offline translation",
+    "provider": "Argos Open Technologies",
+    "category_ids": [
+      "SW-16-05"
+    ],
+    "source_url": "https://github.com/argosopentech/argos-translate",
+    "capability_sources": {
+      "SW-16-05": "https://github.com/argosopentech/argos-translate"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0483",
+    "name": "Docusaurus documentation generator",
+    "provider": "Meta Open Source",
+    "category_ids": [
+      "SW-17-04"
+    ],
+    "source_url": "https://docusaurus.io/",
+    "capability_sources": {
+      "SW-17-04": "https://docusaurus.io/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0484",
+    "name": "Chatwoot Captain AI support",
+    "provider": "Chatwoot",
+    "category_ids": [
+      "SW-18-05"
+    ],
+    "source_url": "https://www.chatwoot.com/captain/",
+    "capability_sources": {
+      "SW-18-05": "https://www.chatwoot.com/captain/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0485",
+    "name": "CogVideoX video generation models",
+    "provider": "THUDM",
+    "category_ids": [
+      "SW-19-03"
+    ],
+    "source_url": "https://github.com/THUDM/CogVideo",
+    "capability_sources": {
+      "SW-19-03": "https://github.com/THUDM/CogVideo"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0486",
+    "name": "Open edX Aspects learning analytics",
+    "provider": "Open edX",
+    "category_ids": [
+      "SW-20-02"
+    ],
+    "source_url": "https://docs.openedx.org/projects/openedx-aspects/en/latest/",
+    "capability_sources": {
+      "SW-20-02": "https://docs.openedx.org/projects/openedx-aspects/en/latest/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0487",
+    "name": "PhysioNet MIMIC-CXR image collection",
+    "provider": "MIT Laboratory for Computational Physiology",
+    "category_ids": [
+      "SW-21-06"
+    ],
+    "source_url": "https://physionet.org/content/mimic-cxr/",
+    "capability_sources": {
+      "SW-21-06": "https://physionet.org/content/mimic-cxr/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0488",
+    "name": "vLex Fastcase Library",
+    "provider": "vLex",
+    "category_ids": [
+      "SW-22-05"
+    ],
+    "source_url": "https://ca.vlex.com/fastcase-library",
+    "capability_sources": {
+      "SW-22-05": "https://ca.vlex.com/fastcase-library"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0489",
+    "name": "Lokad probabilistic supply-chain forecasting",
+    "provider": "Lokad",
+    "category_ids": [
+      "SW-23-03"
+    ],
+    "source_url": "https://www.lokad.com/technology/",
+    "capability_sources": {
+      "SW-23-03": "https://www.lokad.com/technology/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0490",
+    "name": "CoppeliaSim robotics simulation",
+    "provider": "Coppelia Robotics",
+    "category_ids": [
+      "SW-24-04"
+    ],
+    "source_url": "https://www.coppeliarobotics.com/",
+    "capability_sources": {
+      "SW-24-04": "https://www.coppeliarobotics.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0491",
+    "name": "PurpleAir air quality map",
+    "provider": "PurpleAir",
+    "category_ids": [
+      "SW-25-05"
+    ],
+    "source_url": "https://map.purpleair.com/",
+    "capability_sources": {
+      "SW-25-05": "https://map.purpleair.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0492",
+    "name": "Dryad data repository",
+    "provider": "Dryad",
+    "category_ids": [
+      "SW-26-06"
+    ],
+    "source_url": "https://datadryad.org/",
+    "capability_sources": {
+      "SW-26-06": "https://datadryad.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0493",
+    "name": "NIST AI RMF Playbook",
+    "provider": "NIST",
+    "category_ids": [
+      "SW-27-05"
+    ],
+    "source_url": "https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook",
+    "capability_sources": {
+      "SW-27-05": "https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0494",
+    "name": "Pa11y accessibility testing",
+    "provider": "Pa11y project",
+    "category_ids": [
+      "SW-28-05"
+    ],
+    "source_url": "https://pa11y.org/",
+    "capability_sources": {
+      "SW-28-05": "https://pa11y.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0495",
+    "name": "Model Openness Tool and framework",
+    "provider": "LF AI and Data Foundation",
+    "category_ids": [
+      "SW-29-06"
+    ],
+    "source_url": "https://github.com/lfai/model_openness_tool",
+    "capability_sources": {
+      "SW-29-06": "https://github.com/lfai/model_openness_tool"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0496",
+    "name": "Home Assistant Assist",
+    "provider": "Open Home Foundation",
+    "category_ids": [
+      "SW-30-03"
+    ],
+    "source_url": "https://www.home-assistant.io/voice_control/",
+    "capability_sources": {
+      "SW-30-03": "https://www.home-assistant.io/voice_control/"
+    },
+    "observed_on": "2026-12-13"
+  }
+]

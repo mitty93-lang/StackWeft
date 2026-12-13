@@ -1,0 +1,5 @@
+LetterForm: pinned ISOLET measured speech features; independent training reproduced all five JSON artifacts. Official held-out 1,493/1,559 vs centroid 1,359/1,559.
+----------------------------------------------------------------------
+Ran 5 tests in 0.074s
+
+OK

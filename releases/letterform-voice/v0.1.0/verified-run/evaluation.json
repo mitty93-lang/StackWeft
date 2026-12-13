@@ -1,0 +1,54 @@
+{
+  "centroid_baseline": {
+    "accuracy": 0.87171264,
+    "correct": 1359,
+    "macro_f1": 0.87101471
+  },
+  "guard_band": 156,
+  "held_out": 1559,
+  "held_out_split_sha256": "d3409bb424f2bf9a68d0d07d4824b1d776b430d2e49c1207f00502a9e2f2a899",
+  "model": {
+    "accuracy": 0.95766517,
+    "correct": 1493,
+    "macro_f1": 0.95762952
+  },
+  "selected_C": 0.4,
+  "source_sha256": "fe2e0d45f1057d112e051d309070992fc178e7f6922cc7b4e8b2bd310303a053",
+  "train": 6238,
+  "train_selection_records": 4576,
+  "validation": 1506,
+  "validation_trials": [
+    [
+      0.025,
+      {
+        "accuracy": 0.96015936,
+        "correct": 1446,
+        "macro_f1": 0.96030048
+      }
+    ],
+    [
+      0.1,
+      {
+        "accuracy": 0.96082337,
+        "correct": 1447,
+        "macro_f1": 0.96096606
+      }
+    ],
+    [
+      0.4,
+      {
+        "accuracy": 0.96281541,
+        "correct": 1450,
+        "macro_f1": 0.96300228
+      }
+    ],
+    [
+      1.6,
+      {
+        "accuracy": 0.96281541,
+        "correct": 1450,
+        "macro_f1": 0.96294787
+      }
+    ]
+  ]
+}
