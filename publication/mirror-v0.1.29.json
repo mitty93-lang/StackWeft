@@ -1,0 +1,13 @@
+{
+  "schema": "stackweft.preservation-mirror.v1",
+  "project": "StackWeft",
+  "release_version": "0.1.29",
+  "canonical_release_receipt": "publication/paired-cycle-20261213T1035Z.json",
+  "canonical_release_commit": "535428d77d2f3cb06a15d8b59db5f09053ed4eb8",
+  "url": "https://synthicsoft-release-mirrors.trustworthyhydrangea3.chatgpt.site/releases/stackweft/v0.1.29/Synthicsoft-StackWeft-v0.1.29-Preservation.zip",
+  "bytes": 139692,
+  "sha256": "ee01fdb33c3c083976c45c48c14df243620b25d9cddd074c68a94bdb0c3f8f08",
+  "verified_at_utc": "2026-12-13T11:03:57Z",
+  "verification": "Anonymous download; exact bundle length and SHA-256 checked. The mirror supplements the canonical individual release ZIPs.",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC"
+}
