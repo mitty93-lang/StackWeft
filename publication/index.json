@@ -433,6 +433,24 @@
       "sha256": "1b4f4381c26ec606db96712c1c333e5dc70a9b62b88b2bfccad462ec8d1f6b4a",
       "tests": 6,
       "commit": "04d52d5d64dfdade20f89889aec205060f4cdcde"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.23",
+      "source": "releases/catalogue/v0.1.23",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.23.zip",
+      "sha256": "eeeca942f43d63caca3391a424dc96417eceee7bea95bd1e5a94a3eb1d870b31",
+      "tests": 121,
+      "commit": "463b976ca19f94da48eb3bc2e56e1d0af97aabd7"
+    },
+    {
+      "id": "letterform-voice",
+      "version": "0.1.0",
+      "source": "releases/letterform-voice/v0.1.0",
+      "zip": "releases/letterform-voice/StackWeft-letterform-voice-v0.1.0.zip",
+      "sha256": "05aac71c14d5e772a7bbbf7791aee4e984c98c159984be8c820bddce9f69417b",
+      "tests": 5,
+      "commit": "463b976ca19f94da48eb3bc2e56e1d0af97aabd7"
     }
   ]
 }

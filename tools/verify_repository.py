@@ -79,6 +79,19 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("letterform-voice-"):
+        module = import_local("stackweft_letterform", release / "inference.py")
+        model = module.weights(model)
+        rows = json.loads((weights.parent / "holdout-examples.json").read_text())
+        require(len(rows) == 26, "LetterForm sample count changed")
+        for row in rows:
+            require(module.predict(model, row["input"]) == row["prediction"], "LetterForm sample changed")
+        q = json.loads((weights.parent / "evaluation.json").read_text())
+        require(q["held_out"] == entry["held_out_records"] and q["held_out_split_sha256"] == entry["held_out_split_sha256"]
+                and q["model"]["correct"] == entry["held_out_correct"] and q["centroid_baseline"]["correct"] == entry["baseline_correct"]
+                and q["model"]["macro_f1"] == entry["held_out_macro_f1"] and q["centroid_baseline"]["macro_f1"] == entry["baseline_macro_f1"],
+                "LetterForm benchmark evidence changed")
+        return
     if case.startswith("pm25-next-hour-"):
         module = import_local("stackweft_stormsill", release / "inference.py")
         weights_verified = module.load_weights(weights)
