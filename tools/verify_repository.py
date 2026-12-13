@@ -78,6 +78,19 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("rainwindow-"):
+        module = import_local("stackweft_rainwindow", release / "rainwindow.py")
+        run = weights.parent
+        model = module.validated(json.loads(weights.read_text(encoding="utf-8")))
+        got = module.predict(model, module.parse((run / "example.csv").read_text(encoding="utf-8")))
+        require(got == json.loads((run / "example-result.json").read_text(encoding="utf-8")), "RainWindow example changed")
+        walk = list(module.backtest(model, module.parse((run / "walk-example.csv").read_text(encoding="utf-8"))))
+        require(walk == json.loads((run / "example-walk.json").read_text(encoding="utf-8")), "RainWindow walk-forward output changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        pred, persistence, climate = (ev["heldout"][key] for key in ("model", "seasonal_persistence", "climatology"))
+        require(ev["partitions"]["test"]["labels_sha256"] == entry["held_out_split_sha256"] and pred["rows"] == entry["held_out_records"], "RainWindow chronological holdout changed")
+        require((pred["brier"], persistence["brier"], climate["brier"]) == (entry["held_out_brier"], entry["persistence_brier"], entry["climatology_brier"]), "RainWindow Brier metrics changed")
+        return
     if case.startswith("shelfpair-"):
         module = import_local("stackweft_shelfpair", release / "shelfpair.py")
         run = weights.parent

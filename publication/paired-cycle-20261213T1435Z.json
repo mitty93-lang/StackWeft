@@ -1,0 +1,57 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T14:35:00Z",
+  "base_commit": "cca7d1f7e0d8acd5eef622732b62900f0d6de695",
+  "artifact_commit": "9bb7e9c8ef1735326f81ea0741678f8f4499bf29",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-25-03": "RainWindow three-day station audit, historical walk-forward and next-day measurable precipitation model for Chicago O'Hare"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "RainWindow complete task-specific probability model"
+  },
+  "release": {
+    "id": "rainwindow",
+    "version": "0.1.0",
+    "source": "releases/rainwindow/v0.1.0",
+    "zip": "releases/rainwindow/StackWeft-rainwindow-v0.1.0.zip",
+    "sha256": "6f84cc10251869b3a5220bfd83493922a430572f154117bcae4152a860167792",
+    "tests": 9,
+    "commit": "9bb7e9c8ef1735326f81ea0741678f8f4499bf29"
+  },
+  "archive_bytes": 14793,
+  "weights_sha256": "4faddaab2dc17f37fbd3d06be4c6055b50029eae3368562ab5573b55c6fe1c8c",
+  "data_source": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094846.dly",
+  "data_sha256": {
+    "initial_station_snapshot": "bb9064860d91cd32ad40281cb0241f8c103f5771c8f23a8fa9cdcc4ca272bf21",
+    "filtered_historical_projection": "d33ae3bd5bfeaca4a68742b0069f30d92c8af22df4ac2171db84dc2a1b974a51"
+  },
+  "holdout": {
+    "days": 3653,
+    "from": "2016-01-01",
+    "through": "2025-12-31",
+    "scored": {
+      "climatology": {
+        "brier": 0.2269898883,
+        "log_loss": 0.6464068676,
+        "rows": 3653
+      },
+      "model": {
+        "brier": 0.2143856185,
+        "log_loss": 0.6188271539,
+        "rows": 3653
+      },
+      "seasonal_persistence": {
+        "brier": 0.2175064309,
+        "log_loss": 0.625638051,
+        "rows": 3653
+      }
+    }
+  },
+  "capability_reference": "https://developers.google.com/weathernext/guides/models-wn2",
+  "coverage_scope": "One-station historical next-day precipitation estimation and station-input auditing; no operational forecasts, alerts, global ensembles or frontier parity."
+}

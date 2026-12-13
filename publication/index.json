@@ -640,6 +640,15 @@
       "sha256": "93e8c243dfbb51d977c57e83187e7bc7dbf17257f568e0f1769ea54d20382811",
       "tests": 10,
       "commit": "0cd0464871198dd38714e1fdadb3256d610fa1b5"
+    },
+    {
+      "id": "rainwindow",
+      "version": "0.1.0",
+      "source": "releases/rainwindow/v0.1.0",
+      "zip": "releases/rainwindow/StackWeft-rainwindow-v0.1.0.zip",
+      "sha256": "6f84cc10251869b3a5220bfd83493922a430572f154117bcae4152a860167792",
+      "tests": 9,
+      "commit": "9bb7e9c8ef1735326f81ea0741678f8f4499bf29"
     }
   ]
 }

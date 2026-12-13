@@ -1,6 +1,6 @@
 # StackWeft
 
-[Latest release](#current-release-shelfpair) · [ShelfPair ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0cd0464871198dd38714e1fdadb3256d610fa1b5/releases/shelfpair/StackWeft-shelfpair-v0.1.0.zip) · [SyntaxWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7b3c64bdfc930d756177c29daf3eb61414f31026/releases/syntaxweft/StackWeft-syntaxweft-v0.1.0.zip) · [MeterBend ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/da98f8cfecc906c2032e2588766e009fd46bf6f9/releases/meterbend/StackWeft-meterbend-v0.1.0.zip) · [GarmentCue ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/84793a54172e86a0468c3b0ac27c75edd2c4cacf/releases/garmentcue/StackWeft-garmentcue-v0.1.0.zip) · [DigitCaption ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0b9446416b6b237053b454f5abd8c9476907635c/releases/digitcaption/StackWeft-digitcaption-v0.1.0.zip) · [LexWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3592731e7c209a8370ebafcaa0148b31e3bfe91e/releases/lexweft/StackWeft-lexweft-v0.1.0.zip) · [TerrainWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f0fab3427d883a6405b00162f65b1117ed1bf225/releases/terrainweft/StackWeft-terrainweft-v0.1.0.zip) · [RateLedger ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cfcc1dec760797d4a624f8b2253f61df72d9a01f/releases/catalogue/StackWeft-catalogue-v0.1.29.zip) · [CycleMark ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip) · [Catalogue](releases/catalogue/v0.1.29/README.md) · [Coverage](publication/implementation-coverage-current.json) · [Roadmap](project/ROADMAP.md) · [Release history](publication/index.json) · [Failure ledger](FAILURE-LEDGER.md)
+[Latest release](#current-release-rainwindow) · [RainWindow ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9bb7e9c8ef1735326f81ea0741678f8f4499bf29/releases/rainwindow/StackWeft-rainwindow-v0.1.0.zip) · [ShelfPair ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0cd0464871198dd38714e1fdadb3256d610fa1b5/releases/shelfpair/StackWeft-shelfpair-v0.1.0.zip) · [SyntaxWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7b3c64bdfc930d756177c29daf3eb61414f31026/releases/syntaxweft/StackWeft-syntaxweft-v0.1.0.zip) · [MeterBend ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/da98f8cfecc906c2032e2588766e009fd46bf6f9/releases/meterbend/StackWeft-meterbend-v0.1.0.zip) · [GarmentCue ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/84793a54172e86a0468c3b0ac27c75edd2c4cacf/releases/garmentcue/StackWeft-garmentcue-v0.1.0.zip) · [DigitCaption ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0b9446416b6b237053b454f5abd8c9476907635c/releases/digitcaption/StackWeft-digitcaption-v0.1.0.zip) · [LexWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3592731e7c209a8370ebafcaa0148b31e3bfe91e/releases/lexweft/StackWeft-lexweft-v0.1.0.zip) · [TerrainWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f0fab3427d883a6405b00162f65b1117ed1bf225/releases/terrainweft/StackWeft-terrainweft-v0.1.0.zip) · [RateLedger ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cfcc1dec760797d4a624f8b2253f61df72d9a01f/releases/catalogue/StackWeft-catalogue-v0.1.29.zip) · [CycleMark ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip) · [Catalogue](releases/catalogue/v0.1.29/README.md) · [Coverage](publication/implementation-coverage-current.json) · [Roadmap](project/ROADMAP.md) · [Release history](publication/index.json) · [Failure ledger](FAILURE-LEDGER.md)
 
 
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
@@ -29,7 +29,21 @@ python inference.py verified-run/example.json
 
 The example estimates a score of **114.79** and flags the cache size (`CACH`) as outside the training range. Read the [model card](models/cyclemark-v0.1.0/MODEL-CARD.md) for what the score means and how the model was tested.
 
-## Current release: ShelfPair
+## Current release: RainWindow
+
+**In plain English:** Find missing days in saved weather-station measurements and use three consecutive days to estimate the chance of measurable precipitation on the next day. RainWindow shows how a historical Chicago O'Hare weather estimate compares with two simple baselines. It does not collect live weather or issue alerts.
+
+Across **3,653** held-out days from 2016–2025, its Brier error was **.21439**, versus **.21751** for the yesterday-and-month baseline and **.22699** for the monthly baseline. Lower is better. The ZIP includes the runnable audit and walk-forward tools, entire model, authentic examples and the training code.
+
+[Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9bb7e9c8ef1735326f81ea0741678f8f4499bf29/releases/rainwindow/StackWeft-rainwindow-v0.1.0.zip) · [Quick start](releases/rainwindow/v0.1.0/README.md) · [Model card](models/rainwindow-v0.1.0/MODEL-CARD.md)
+
+```sh
+python rainwindow.py audit verified-run/example.csv
+python rainwindow.py estimate verified-run/example.csv
+python rainwindow.py walk verified-run/walk-example.csv
+```
+
+## Previous release: ShelfPair
 
 **In plain English:** Give ShelfPair the product codes already in a basket and it suggests products past customers often bought with them. Use it to check add-on ideas or test a recommender locally. The batch tool can exclude anything marked unavailable in your inventory file.
 

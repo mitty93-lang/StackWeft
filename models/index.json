@@ -1269,6 +1269,44 @@
         "SW-18-03",
         "SW-07-02"
       ]
+    },
+    {
+      "id": "rainwindow-v0.1.0",
+      "name": "RainWindow",
+      "version": "0.1.0",
+      "status": "Complete historical Chicago O’Hare next-day measurable-precipitation model",
+      "architecture": "Ten causal station and calendar features with ridge logistic regression; chronological tuning",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "9bb7e9c8ef1735326f81ea0741678f8f4499bf29",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/9bb7e9c8ef1735326f81ea0741678f8f4499bf29/releases/rainwindow/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "4faddaab2dc17f37fbd3d06be4c6055b50029eae3368562ab5573b55c6fe1c8c",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/9bb7e9c8ef1735326f81ea0741678f8f4499bf29/releases/rainwindow/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/9bb7e9c8ef1735326f81ea0741678f8f4499bf29/releases/rainwindow/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/9bb7e9c8ef1735326f81ea0741678f8f4499bf29/releases/rainwindow/StackWeft-rainwindow-v0.1.0.zip",
+      "archive_sha256": "6f84cc10251869b3a5220bfd83493922a430572f154117bcae4152a860167792",
+      "held_out_records": 3653,
+      "held_out_brier": 0.2143856185,
+      "persistence_brier": 0.2175064309,
+      "climatology_brier": 0.2269898883,
+      "held_out_split_sha256": "ec2ae031b7110470d410410ecc1b95f1f8e6e666cddd18e70e4152066471f1e7",
+      "training_records": 10585,
+      "validation_records": 2922,
+      "holdout_scope": "Jan 2016–Dec 2025 chronological block, no target-day observations in inputs",
+      "complete_weights": true,
+      "weights_license": "MIT",
+      "source_license": "MIT",
+      "data_license": "United States government data; NOAA attribution",
+      "data": "NOAA NCEI GHCN-Daily station USW00094846 (Chicago O'Hare); fixed 1979–2025 projection",
+      "data_source": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094846.dly",
+      "runtime": "Python 3.11+ standard library",
+      "run": "python rainwindow.py estimate verified-run/example.csv",
+      "inputs": "Three completed consecutive days of dated TMIN/TMAX/PRCP station data",
+      "output": "Next-day event probability for at least 0.1 mm measurable precipitation, with two baselines",
+      "use": "Historical single-station weather model education and reproducible evaluation; not live or official forecast",
+      "catalogue_ids": [
+        "SW-25-03",
+        "SW-07-02"
+      ]
     }
   ]
 }
