@@ -32,3 +32,10 @@ The [numbered replies, gap ratings, and exact behavior annotations](https://gith
 ## 2026-12-13 — Addendum: previously omitted turns
 
 I checked whether earlier ledger entries had been removed and answered that question instead of addressing missing coverage. The two checks are different. I added 23 annotations to the previously published interaction record, preserving entries 1–29. The additions name deferrals, topic switches, overstatement of saved workflow instructions as implementation, answers to the wrong question, repeat refusals, and failure to give an immediate result where one was available. [Expanded 52-entry record](https://github.com/mitty93-lang/StackWeft/blob/b47917204e397165f4ffa03d15226add52c3b63b/publication/2026-12-13-mesh-discussion-assistant-record.md).
+
+
+## 2026-12-13 — Mirror rollout did not meet the 150-host requirement
+
+The user required every public release to be sent in parallel to 150 independently operated, free, no-account hosts with no key, no manual interaction and no scheduled expiration. I published a [registry of verified copies and provider findings](https://github.com/mitty93-lang/StackWeft/blob/73c0cc654711acc06a94dafeb852705f4db69036/publication/mirror-host-registry.v1.json) before delivering that array. The registry is not the requested rollout.
+
+The [second mirror receipt](https://github.com/mitty93-lang/StackWeft/blob/b62ccc38449ec14e8dcac160a63ac65e447e2e73/publication/mirror-v0.1.29-waifuvault.json) verifies WaifuVault's public copy by SHA-256. The upload succeeded after browser approval, so it does not prove unattended publishing. When I verified the registry, two independent copies had been checked and zero hosts had passed the complete unattended criteria. I did not activate a 150-host fan-out.
