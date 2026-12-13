@@ -1,0 +1,2 @@
+Archived qualification: actual audit/review entry points, incomplete-cycle suppression, default selection, malformed CSV and model rejection, support limits and held-out evidence checks.
+Test: 360/360 raw labels for both models, 359/359 accepted experimental labels.
