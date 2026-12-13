@@ -31,11 +31,15 @@ The example estimates a score of **114.79** and flags the cache size (`CACH`) as
 
 ## Current release: TerrainWeft
 
+**In plain English:** Use TerrainWeft to sort batches of satellite-derived measurements into land-cover types and flag close calls for review.
+
 TerrainWeft classifies Landsat-format measurements in batches, exports CSV predictions and highlights narrowly split tree votes for review. The included open-weight model classified **1,807 of 2,000** held-out windows correctly (90.35%), versus 77.50% for the nearest-centroid baseline on the same historic scene. Use it to reproduce the remote-sensing benchmark or inspect compatible batches offline.
 
 [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f0fab3427d883a6405b00162f65b1117ed1bf225/releases/terrainweft/StackWeft-terrainweft-v0.1.0.zip) · [User guide](releases/terrainweft/v0.1.0/README.md) · [Model card](models/terrainweft-v0.1.0/MODEL-CARD.md) · [Release receipt](publication/paired-cycle-20261213T1105Z.json)
 
 ## Current release: RateLedger and CycleMark
+
+**In plain English:** Use RateLedger to estimate a measured workload’s cost against a budget, or CycleMark to run a complete historical computer-performance model.
 
 RateLedger accounts for measured resource counters and estimates costs from a versioned tariff, with stable event deduplication, capacity totals and explicit budgets. The catalogue adds one source offering per domain. CycleMark publishes a complete local model estimating historical published CPU performance.
 
@@ -44,6 +48,8 @@ RateLedger accounts for measured resource counters and estimates costs from a ve
 [Preservation mirror ZIP](https://synthicsoft-release-mirrors.trustworthyhydrangea3.chatgpt.site/releases/stackweft/v0.1.29/Synthicsoft-StackWeft-v0.1.29-Preservation.zip) · [Mirror verification receipt](publication/mirror-v0.1.29.json). This bundle is an alternate download; the individual release ZIPs above remain available.
 
 ## Previous release: EdgeWeight, CriticalWeft, MetroHour Benchmark and FoldFence
+
+**In plain English:** Choose EdgeWeight to shrink model weights, CriticalWeft to estimate a material’s superconducting temperature, MetroHour to compare traffic forecasts, or FoldFence to catch duplicate records shared by training and test sets.
 
 This cycle adds 30 checked primary-source offerings, one in every catalogue domain, and four working open-source releases. The [coverage ledger](releases/catalogue/v0.1.28/implementation-coverage.json) distinguishes market listings and measured first-party increments from full-category completion.
 
@@ -56,17 +62,23 @@ This cycle adds 30 checked primary-source offerings, one in every catalogue doma
 
 ## Previous release: SnapshotLoom and DriveSignature
 
+**In plain English:** See which rows and columns changed between two datasets, or replay a historical motor-condition test from recorded electrical measurements.
+
 SnapshotLoom compares keyed local CSV dataset versions for SW-04-04, with deterministic semantic hashes and column drift evidence. This release adds 30 sourced offerings, one per domain. DriveSignature uses real precomputed motor-current features and scores 5,765/11,000 on a fixed historical blocked holdout, versus 2,912/11,000 with one centroid per class. It is not a production diagnosis model.
 
 [Catalogue and SnapshotLoom ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/20560428c0a87b6b8293a72bf0fab81a1a28a2cf/releases/catalogue/StackWeft-catalogue-v0.1.27.zip) · [Model card](models/drive-signature-v0.1.0/MODEL-CARD.md) · [Complete model ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/20560428c0a87b6b8293a72bf0fab81a1a28a2cf/releases/drive-signature/StackWeft-drive-signature-v0.1.0.zip).
 
 ## Previous release: PromptLedger and RaisinMorph
 
+**In plain English:** Check whether an edited prompt still accepts the same inputs, or classify two raisin varieties from measured shape and size.
+
 PromptLedger validates, compares and renders local versioned prompt contracts for SW-10-02 without sending text to a model. This release adds 30 sourced offerings, one per domain. RaisinMorph uses real morphology measurements and scores 160/180 on its fixed historical holdout, versus 147/180 with area alone.
 
 [Catalogue and PromptLedger ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b5015a6cef430f48d6901ca94b5dd13e957fd6f0/releases/catalogue/StackWeft-catalogue-v0.1.26.zip) · [Model card](models/raisin-morph-v0.1.0/MODEL-CARD.md) · [Complete model ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b5015a6cef430f48d6901ca94b5dd13e957fd6f0/releases/raisin-morph/StackWeft-raisin-morph-v0.1.0.zip).
 
 ## Previous release: BatchSpindle and MailSift
+
+**In plain English:** Group model requests that fit the same token budget, or test spam classification on a historical email dataset.
 
 BatchSpindle groups inference jobs by model and token budget. The catalogue includes **556 offerings across 30 domains and 181 categories**. [Release instructions](https://github.com/mitty93-lang/StackWeft/tree/08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5/releases/catalogue/v0.1.25) · [Catalogue ZIP](https://github.com/mitty93-lang/StackWeft/blob/08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5/releases/catalogue/StackWeft-catalogue-v0.1.25.zip).
 
@@ -88,6 +100,8 @@ python tools/verify_repository.py --deep
 The deep check verifies each ZIP, reruns all release tests, loads the published weights, and checks published inference examples and evaluation records. See [contributor instructions](CONTRIBUTING.md) for release verification and attribution.
 
 ## Evaluation and assurance
+
+**In plain English:** Compare sourced tools for evaluating models and planning purchases.
 
 [Catalogue v0.1.23](releases/catalogue/v0.1.23/README.md) adds 30 named offerings and QuoteWeaver, an evidence-linked least-cost procurement planner. [Offering sources](releases/catalogue/v0.1.23/cross-domain-round14.json)
 
@@ -123,42 +137,62 @@ The deep check verifies each ZIP, reruns all release tests, loads the published 
 
 ## Consumer devices and embedded products
 
+**In plain English:** Find examples of AI features built into consumer devices and check which categories still lack a named product.
+
 [Catalogue v0.1.7](releases/catalogue/v0.1.7/README.md) adds seven offerings across six categories and an offline coverage command. Of the 181 current categories, 57 have named offerings and 124 have none recorded. [First-party sources](releases/catalogue/v0.1.7/consumer-sources.json)
 
 ## Creative media
+
+**In plain English:** Find AI tools for making and editing media, and export their source links.
 
 [Catalogue v0.1.6](releases/catalogue/v0.1.6/README.md) adds seven creative-media offerings across six categories and a category-specific citation export. [First-party sources](releases/catalogue/v0.1.6/creative-sources.json)
 
 ## Industrial, logistics and mobility
 
+**In plain English:** Browse AI offerings for factories, fleets and supply chains, with filters for documented availability.
+
 [Catalogue v0.1.5](releases/catalogue/v0.1.5/README.md) adds seven offerings across six categories and adds filters for documented availability. [First-party sources](releases/catalogue/v0.1.5/industrial-sources.json)
 
 ## Education and training
+
+**In plain English:** Find AI learning and training products and follow the sources for individual features.
 
 [Catalogue v0.1.4](releases/catalogue/v0.1.4/README.md) adds six named offerings across all six education categories. The CLI matches source hosts to the selected category citations. [Per-capability sources](releases/catalogue/v0.1.4/education-sources.json)
 
 ## Accessibility and inclusion
 
+**In plain English:** Browse tools that support reading, speech and other access needs, with sources for listed features.
+
 [Catalogue v0.1.3](releases/catalogue/v0.1.3/README.md) adds seven provider offerings across six accessibility categories. [Per-capability sources](releases/catalogue/v0.1.3/accessibility-sources.json)
 
 ## Retrieval and enterprise knowledge
+
+**In plain English:** Find products that search or organize an organization’s information and inspect the sources for their features.
 
 [Catalogue v0.1.2](releases/catalogue/v0.1.2/README.md) adds four named offerings across all six retrieval categories. [Per-capability sources](releases/catalogue/v0.1.2/retrieval-sources.json)
 
 ## Catalogue coverage audit
 
+**In plain English:** Compare two catalogue versions to see which categories gained a named offering and which still have none recorded.
+
 [Coverage Audit v0.1.0](releases/coverage-audit/v0.1.0/README.md) compares catalogue snapshots and lists categories without a named offering. In v0.1.1, 21 of 181 categories link to a named offering. [JSON report](releases/coverage-audit/v0.1.0/coverage-receipt.json) · [ZIP](releases/coverage-audit/StackWeft-coverage-audit-v0.1.0.zip)
 
 ## Real-data benchmark
+
+**In plain English:** Compare simple models on real wine chemistry measurements using the same test examples.
 
 [Gaussian naive Bayes and nearest centroid](releases/real-data-benchmark/v0.1.0/README.md) each scored **33/34** on the held-out UCI Wine split. Gaussian naive Bayes scored **34/34** on validation versus **33/34** for nearest centroid and remains the selected baseline. The [nearest-neighbor iteration](releases/real-data-neighbors/v0.1.0/README.md) scored **30/34** on the same test split. See the individual cards for weights and data provenance.
 
 ## Release history
 
+**In plain English:** Start here to reproduce earlier releases, including the clearly labeled historical synthetic baseline.
+
 The [first catalogue](releases/catalogue/v0.1.0/README.md) and [historical synthetic model lab](releases/model-lab/v0.1.0/README.md) are preserved. New model work uses real, openly licensed data. The original model lab includes a container profile; its training and tests ran locally, not in that container.
 
 <!-- stackweft-model-library:start -->
 ## Model library
+
+**In plain English:** Pick a model by the task it performs. Each entry links to the evidence and files needed to inspect or run it.
 
 ![StackWeft model library](assets/model-library.svg)
 
@@ -166,11 +200,15 @@ The [first catalogue](releases/catalogue/v0.1.0/README.md) and [historical synth
 
 ### AI Industry Text Classifier · v0.1.0
 
+**In plain English:** See how a simple text classifier sorted made-up examples of AI offerings in the original prototype.
+
 **Historical synthetic baseline** · Multinomial naive Bayes · **9/9** held out (synthetic fixture)
 
 Reproduce the first local training exercise. [Model card](models/ai-industry-text-nb-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/60a95925bd25c44ed73ec3aa7a98ff6f4f8edebe/releases/model-lab/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/60a95925bd25c44ed73ec3aa7a98ff6f4f8edebe/releases/model-lab/StackWeft-model-lab-v0.1.0.zip)
 
 ### Wine Gaussian Naive Bayes · v0.1.0
+
+**In plain English:** Use laboratory chemistry measurements to distinguish wine groups in a historical benchmark.
 
 **Selected real-data baseline** · Gaussian naive Bayes · **33/34** held out
 
@@ -178,11 +216,15 @@ Classify measurements using the benchmark’s three cultivar labels. [Model card
 
 ### Wine Nearest Centroid · v0.1.0
 
+**In plain English:** Classify a wine by comparing its chemistry with the average profile of each group.
+
 **Real-data comparison variant** · Standardized nearest centroid · **33/34** held out
 
 Compare class-centroid distances against the selected benchmark model. [Model card](models/wine-nearest-centroid-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/c6af7b339143bc99b029b4e6c5ada8af76e03094/releases/real-data-benchmark/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/c6af7b339143bc99b029b4e6c5ada8af76e03094/releases/real-data-benchmark/StackWeft-real-data-benchmark-v0.1.0.zip)
 
 ### Wine Nearest Neighbors · v0.1.0
+
+**In plain English:** Compare each wine with the most similar training sample to see how this simple rule performs.
 
 **Experiment · not promoted** · Standardized Euclidean nearest neighbors, k=1 · **30/34** held out
 
@@ -190,11 +232,15 @@ Compare a neighbor-based classifier against the frozen Gaussian baseline. [Model
 
 ### Digit Prototypes 8-bit · v0.1.0
 
+**In plain English:** Recognize handwritten digits with compact stored examples.
+
 **Measured UCI digit classifier** · 80 complete uint8 prototypes · **1,720/1,797** held-out digits correct.
 
 [Model card](models/digit-prototypes-u8-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/41a74fb2a9037a136c45a64ca571a70414c9ebc5/releases/digit-prototypes-u8/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/41a74fb2a9037a136c45a64ca571a70414c9ebc5/releases/digit-prototypes-u8/StackWeft-digit-prototypes-u8-v0.1.0.zip) · [Cycle evidence](https://github.com/mitty93-lang/StackWeft/blob/41a74fb2a9037a136c45a64ca571a70414c9ebc5/releases/digit-prototypes-u8/v0.1.0/cycle-evidence.json)
 
 ### Digit MLP Q16 · v0.1.0
+
+**In plain English:** Recognize handwritten digits with a small neural model and compare it with the prototype model.
 
 **1,726/1,797 held-out digits correct (96.05%)** · 48-unit neural classifier · 7,220 raw weight bytes. The smaller prototype model remains available.
 
@@ -203,11 +249,15 @@ Compare a neighbor-based classifier against the frozen Gaussian baseline. [Model
 [Machine-readable model registry](models/index.json) · [Model release requirements](project/model-release-standard.md)
 ### Auto MPG Ridge · v0.1.0
 
+**In plain English:** Estimate miles per gallon from historical car specifications.
+
 **Historical regression** · **3.63 mpg MAE** vs **4.03 mpg** for the linear baseline on 58 held-out records.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/auto-mpg-ridge-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/df09ce271938aa17921a9896ad7e9bc48b2352d0/releases/auto-mpg-ridge/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/df09ce271938aa17921a9896ad7e9bc48b2352d0/releases/auto-mpg-ridge/StackWeft-auto-mpg-ridge-v0.1.0.zip)
 
 ### Seeds Discriminant · v0.1.0
+
+**In plain English:** Distinguish wheat varieties from measurements of their kernels.
 
 **Historical wheat classification** · **40/42 held out** versus **38/42** for nearest centroid.
 
@@ -215,11 +265,15 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 
 ### Concrete Mix Ridge · v0.1.0
 
+**In plain English:** Estimate concrete strength from mix details and age using historical test results.
+
 **Materials regression** · 5.53 MPa MAE versus 8.69 for the linear baseline on 158 held-out measurements grouped by recipe.
 
 [Model card](models/concrete-mix-ridge-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/5679cd30b4f9628579f1869c5a3cea8bbcc7c9c2/releases/concrete-mix-ridge/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/5679cd30b4f9628579f1869c5a3cea8bbcc7c9c2/releases/concrete-mix-ridge/StackWeft-concrete-mix-ridge-v0.1.0.zip)
 
 ### Bikeshare Daily Ridge · v0.1.0
+
+**In plain English:** Compare one approach to forecasting daily bike rentals with simply repeating yesterday’s count.
 
 **Experimental, not promoted.** 990.19 rentals mean absolute error versus 916.40 for yesterday's count on 122 chronological holdout days.
 
@@ -227,11 +281,15 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 
 ### Review Sentiment Transfer · v0.1.0
 
+**In plain English:** Check whether a text model identifies positive and negative reviews in a different review collection.
+
 **Cross-domain text sentiment** · 733/994 held-out Yelp reviews correct versus 676/994 for the smaller text baseline.
 
 [Model card](models/review-sentiment-transfer-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/66ae3872c02e934d19e19bff62bb112e76e0ede5/releases/review-sentiment-transfer/v0.1.0/verified-run/weights.json) · [Package](https://github.com/mitty93-lang/StackWeft/blob/66ae3872c02e934d19e19bff62bb112e76e0ede5/releases/review-sentiment-transfer/StackWeft-review-sentiment-transfer-v0.1.0.zip)
 
 ### Pulsar Candidate Ranker v0.1.0
+
+**In plain English:** Rank historical radio observations for possible pulsars and compare the extra detections with the extra false alarms.
 
 Historical HTRU2 benchmark: 302/362 pulsars found with 47 false positives. The single-feature baseline found 291 with 26 false positives and retained higher F1.
 
@@ -239,11 +297,15 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 
 ### Dry Bean Shape Classifier v0.1.0
 
+**In plain English:** Distinguish dry bean varieties from measured shape features.
+
 **2,489/2,703 held-out records correct** versus 2,406 for the prototype baseline.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/dry-bean-shape-qda-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/58080e19be8c812e892a4a02c844995cf349b57e/releases/dry-bean-shape-qda/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/58080e19be8c812e892a4a02c844995cf349b57e/releases/dry-bean-shape-qda/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/58080e19be8c812e892a4a02c844995cf349b57e/releases/dry-bean-shape-qda/StackWeft-dry-bean-shape-qda-v0.1.0.zip)
 
 ### Airfoil Noise Regressor v0.1.0
+
+**In plain English:** Estimate airfoil noise from recorded wind-tunnel inputs.
 
 **2.25 dB average absolute error** on 301 historical measurements, versus 3.83 dB for the linear baseline.
 
@@ -251,11 +313,15 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 
 ### Room Occupancy Tree v0.1.0
 
+**In plain English:** Use room sensor readings to estimate whether a room is occupied.
+
 **517/698 held-out records correct**, tied with the single-light baseline on two unseen dates in the same room.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/room-occupancy-tree-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/ffa74ad7938ec7d17e97a041d739f637cb331f2b/releases/room-occupancy-tree/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/ffa74ad7938ec7d17e97a041d739f637cb331f2b/releases/room-occupancy-tree/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/ffa74ad7938ec7d17e97a041d739f637cb331f2b/releases/room-occupancy-tree/StackWeft-room-occupancy-tree-v0.1.0.zip)
 
 ### Abalone Ring Interval v0.1.0
+
+**In plain English:** Estimate an abalone’s ring count from physical measurements and see the range the model assigns.
 
 **1.517 rings of average held-out error** versus 1.595 for linear ridge. Calibrated interval covered 526 of 585 records.
 
@@ -263,11 +329,15 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 
 ### Page Block Forest v0.1.0
 
+**In plain English:** Classify regions of a scanned page by layout type from measured block features.
+
 Held-out macro-F1 was 0.7765 versus 0.7701 for the single tree, with 956 versus 994 correct out of 1,030. Benchmark release.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/page-block-forest-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/4cb03ef7e2c9f748dbe42d544f750ee0149e8d84/releases/page-block-forest/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/4cb03ef7e2c9f748dbe42d544f750ee0149e8d84/releases/page-block-forest/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/4cb03ef7e2c9f748dbe42d544f750ee0149e8d84/releases/page-block-forest/StackWeft-page-block-forest-v0.1.0.zip)
 
 ### Appliance Energy Forecast v0.1.0
+
+**In plain English:** Estimate appliance energy use in a home over the next ten minutes.
 
 Average error was **23.05 Wh** versus 25.58 Wh for the latest-reading baseline across 3,853 ten-minute forecasts. One-home historical benchmark.
 
@@ -275,11 +345,15 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 
 ### Phone Motion Classifier v0.1.0
 
+**In plain English:** Identify activities from already calculated smartphone motion measurements.
+
 **2,798 of 2,947 held-out activity windows correct**, compared with 2,424 for the standardized nearest-centroid baseline. For precomputed smartphone benchmark features.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/phone-motion-classifier-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/2ee94ae68172d7a29b6014f577afff9ebe1cbfec/releases/phone-motion-classifier/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/2ee94ae68172d7a29b6014f577afff9ebe1cbfec/releases/phone-motion-classifier/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/2ee94ae68172d7a29b6014f577afff9ebe1cbfec/releases/phone-motion-classifier/StackWeft-phone-motion-classifier-v0.1.0.zip)
 
 ### Steel Fault Triage v0.1.0
+
+**In plain English:** Classify recorded steel surface defects from their measured features.
 
 **276 of 365 held-out defect records correct**, compared with 253 for the single-tree baseline. For precomputed steel-defect measurements.
 
@@ -287,19 +361,27 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 
 ### WeftCart Session Score v0.1.0
 
+**In plain English:** Compare ways to rank historical shopping sessions by likelihood of a purchase.
+
 Retrospective conversion benchmark on 4,725 holiday sessions. Average precision: 0.2929 versus 0.3330 for log-linear and 0.2066 for the constant baseline.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/session-conversion-score-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/3fe70126560c672e89930e3af3f185c4f8294177/releases/session-conversion-score/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/3fe70126560c672e89930e3af3f185c4f8294177/releases/session-conversion-score/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/3fe70126560c672e89930e3af3f185c4f8294177/releases/session-conversion-score/StackWeft-session-conversion-score-v0.1.0.zip)
 
 ### CanopyTrace · v0.1.0
 
+**In plain English:** Identify likely forest-cover types from terrain measurements and compare performance across cover types.
+
 Classifies seven forest-cover types from terrain. On 116,203 held-out records, balanced accuracy was 77.70% versus 46.34% for Gaussian naïve Bayes. The latter had higher raw accuracy. [Model card](models/forest-cover-classifier-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/6a4d37b212a45a6edfe84cb3225cf9dd6af33ce0/releases/forest-cover-classifier/v0.1.0/verified-run/weights.json) · [Package](https://raw.githubusercontent.com/mitty93-lang/StackWeft/6a4d37b212a45a6edfe84cb3225cf9dd6af33ce0/releases/forest-cover-classifier/StackWeft-forest-cover-classifier-v0.1.0.zip)
 
 ### StoryGauge · v0.1.0
 
+**In plain English:** Rank historical articles by how likely they were to be shared, using eight recorded features.
+
 Historical article-share ranking from eight numeric features. Temporal holdout average precision: 0.56712 versus 0.56343 for log-linear. [Model card](models/article-engagement-score-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/9cc2bec119c148f3a21eb73f55267c1c9bd9d316/releases/article-engagement-score/v0.1.0/verified-run/weights.json) · [Package](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9cc2bec119c148f3a21eb73f55267c1c9bd9d316/releases/article-engagement-score/StackWeft-article-engagement-score-v0.1.0.zip)
 
 ### HullWake · v0.1.0
+
+**In plain English:** Estimate the resistance a sailing yacht encounters as it moves through water.
 
 Estimates resistance from Delft sailing-yacht measurements. MAE on five held-out hulls was 0.48445 versus 0.53646 for the speed-only baseline. [Model card](models/yacht-resistance-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/c783c33a9d256dfdf2facd7f81ae4b1c07436496/releases/yacht-resistance/v0.1.0/verified-run/weights.json) · [Package](https://raw.githubusercontent.com/mitty93-lang/StackWeft/c783c33a9d256dfdf2facd7f81ae4b1c07436496/releases/yacht-resistance/StackWeft-yacht-resistance-v0.1.0.zip)
 
@@ -307,21 +389,31 @@ Estimates resistance from Delft sailing-yacht measurements. MAE on five held-out
 
 ### StormSill v0.1.0
 
+**In plain English:** Forecast fine-particle air pollution one hour ahead from public monitoring readings.
+
 Forecasts next-hour PM2.5 from open monitoring records. Across 101,824 held-out station-hours, average absolute error was 9.49 µg/m³ versus 10.16 for repeating the latest reading. [Model card](models/pm25-next-hour-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/04d52d5d64dfdade20f89889aec205060f4cdcde/releases/pm25-next-hour/v0.1.0/verified-run/weights.json) · [Package](https://raw.githubusercontent.com/mitty93-lang/StackWeft/04d52d5d64dfdade20f89889aec205060f4cdcde/releases/pm25-next-hour/StackWeft-pm25-next-hour-v0.1.0.zip)
 
 ### LetterForm v0.1.0
+
+**In plain English:** Recognize separately spoken English letters from already measured speech features.
 
 Classifies isolated English letters from the published ISOLET speech features. Held-out speaker accuracy was 95.77% versus 87.17% for the baseline. [Model card](models/letterform-voice-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/463b976ca19f94da48eb3bc2e56e1d0af97aabd7/releases/letterform-voice/v0.1.0/verified-run/weights.json) · [Package](https://raw.githubusercontent.com/mitty93-lang/StackWeft/463b976ca19f94da48eb3bc2e56e1d0af97aabd7/releases/letterform-voice/StackWeft-letterform-voice-v0.1.0.zip)
 
 ## CanaryWeft | Catalogue v0.1.24
 
+**In plain English:** Check whether a model update makes results worse for any measured group, even when overall results improve.
+
 CanaryWeft checks paired model predictions on the same measured cases and blocks a failing segment even when the aggregate improves. This catalogue round adds 30 offerings: one per domain, spanning products, resources, services and tools. [Quick start](releases/catalogue/v0.1.24/README.md) · [Sources](releases/catalogue/v0.1.24/cross-domain-round15.json) · [Download](https://raw.githubusercontent.com/mitty93-lang/StackWeft/88524c2f9621bdac0cda407095ac058f1d28e9c4/releases/catalogue/StackWeft-catalogue-v0.1.24.zip).
 
 ## CoilGauge v0.1.0
 
+**In plain English:** Estimate how much electricity one power plant produces at full load from four operating measurements.
+
 Estimates full-load electrical output from four measured inputs. Held-out MAE was **3.153 MW** versus **3.678 MW** for the linear baseline on 1,968 observations from the same plant. [Model card](models/plant-output-v0.1.0/MODEL-CARD.md) · [Complete weights](https://github.com/mitty93-lang/StackWeft/blob/88524c2f9621bdac0cda407095ac058f1d28e9c4/releases/plant-output/v0.1.0/verified-run/weights.json) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/88524c2f9621bdac0cda407095ac058f1d28e9c4/releases/plant-output/StackWeft-plant-output-v0.1.0.zip).
 
 ### MailSift v0.1.0
+
+**In plain English:** Distinguish spam from other messages using features already measured in a historical email collection.
 
 Spam-review baseline for UCI Spambase features. **785/842** correct, compared with **506/842** for the majority baseline. Spam F1 **0.9124**.
 
@@ -329,11 +421,15 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 
 ### RaisinMorph v0.1.0
 
+**In plain English:** Distinguish two raisin varieties from already measured size and shape features.
+
 Portable two-variety logistic classifier from seven already measured optical properties. **160/180** held-out vectors correct, compared with **147/180** for the area-only model and **90/180** for majority. Fixed historical study, not a grading certification.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/raisin-morph-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/b5015a6cef430f48d6901ca94b5dd13e957fd6f0/releases/raisin-morph/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/b5015a6cef430f48d6901ca94b5dd13e957fd6f0/releases/raisin-morph/v0.1.0/verified-run/evaluation.json) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b5015a6cef430f48d6901ca94b5dd13e957fd6f0/releases/raisin-morph/StackWeft-raisin-morph-v0.1.0.zip).
 
 ### DriveSignature v0.1.0
+
+**In plain English:** Compare historical motor conditions from features already calculated from electrical-current readings.
 
 Portable multinomial logistic classifier from 48 already extracted motor-current statistics. **5,765/11,000** held-out vectors correct, compared with **2,912/11,000** for the nearest-centroid baseline and **1,000/11,000** for majority. Fixed historical study with no independent machine IDs, not a production diagnosis system.
 
@@ -341,11 +437,15 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 
 ### CriticalWeft v0.1.0
 
+**In plain English:** Estimate the temperature where a known superconducting material begins to superconduct, using recorded descriptions of its composition.
+
 A portable materials-science regressor using 24 trees and 81 descriptors. It scored **9.03 K** mean absolute error on **3,265** observations spanning **673** element-set families excluded from training and validation. Ridge scored 12.12 K and the training median scored 25.47 K. It estimates temperature for measured superconductivity research; it does not establish whether a new material superconducts.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/critical-temperature-v0.1.0/MODEL-CARD.md) · [Complete weights](https://github.com/mitty93-lang/StackWeft/blob/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/critical-temperature/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/critical-temperature/v0.1.0/verified-run/evaluation.json) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/critical-temperature/StackWeft-critical-temperature-v0.1.0.zip).
 
 ### CycleMark v0.1.0
+
+**In plain English:** Estimate a historical computer’s published performance score from six hardware measurements. It does not benchmark your current computer.
 
 Train or use a complete open model built from six UCI hardware descriptors to reproduce a historical benchmark. Held-out error was **40.34 published relative performance points** versus **94.61** for the training median across **54 records from six unseen vendors**. It does not predict modern benchmark performance.
 
