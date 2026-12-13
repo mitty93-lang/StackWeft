@@ -1,0 +1,48 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T13:05:00Z",
+  "base_commit": "0fd3c72ac40819f6672007a62c782836987c12fd",
+  "artifact_commit": "da98f8cfecc906c2032e2588766e009fd46bf6f9",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-12-01": "MeterBend offline metric review",
+    "SW-08-03": "MeterBend causal anomaly scoring"
+  },
+  "release": {
+    "id": "meterbend",
+    "version": "0.1.0",
+    "source": "releases/meterbend/v0.1.0",
+    "zip": "releases/meterbend/StackWeft-meterbend-v0.1.0.zip",
+    "sha256": "233674c3c4c709a76c29a291abcd85d963ac3c9d321848889d869c4ad5be3f3d",
+    "tests": 9,
+    "commit": "da98f8cfecc906c2032e2588766e009fd46bf6f9"
+  },
+  "weights_sha256": "0105c224961be2b3c739266059c4d23610a6ebfcdedde8993c508369cbd6a073",
+  "data_sha256": {
+    "LICENSE.txt": "0a0b4d0b10cb1f7ed9ab2993ef93defc03447e6eba9daca1315dd32dae4877e3",
+    "data/realAWSCloudwatch/ec2_cpu_utilization_24ae8d.csv": "ab446fbd8b9f37507eb2fdb06315826d8daeef02e241133ce06e0ee571ba53d9",
+    "data/realAWSCloudwatch/ec2_cpu_utilization_53ea38.csv": "8942e498de7b40f1b4a6d802755592c09b8fb73ce8f658763a09cb9ea1ea94ac",
+    "data/realAWSCloudwatch/ec2_cpu_utilization_5f5533.csv": "01613e6f632d067f11a5dfd40a188b0789752b388d9bc77a398bd06333878a76",
+    "data/realAWSCloudwatch/ec2_cpu_utilization_77c1ca.csv": "90ceabd570b449241ee24ff8a116a793979b7671ce4490707311bfea0e0aae1f",
+    "data/realAWSCloudwatch/ec2_cpu_utilization_825cc2.csv": "d768419037c9db269343822957314f57ee21a7d9a4d41df2add0d1ba45ba84de",
+    "data/realAWSCloudwatch/ec2_cpu_utilization_ac20cd.csv": "749a15c2e1a4543c21fee9cbf3338cd8a7ed5f5f8a1308b9b099b06c2c66e66b",
+    "data/realAWSCloudwatch/ec2_cpu_utilization_c6585a.csv": "d936cea74682ed43ac96b778352d7de294c0b0c168f4a7e6817162346cdb28c1",
+    "data/realAWSCloudwatch/ec2_cpu_utilization_fe7f93.csv": "f3433f8171f4dcea86c0c7af9996d0f166f812fa0f4567f1d5cd85d2d2cd69b4",
+    "labels/combined_windows.json": "1e1fbc4601321aad8d0f8b3784c8134299379f68f6c1f7777565f8ffd57ab6b1"
+  },
+  "holdout": {
+    "rows": 7992,
+    "model_f1": 0.06294416,
+    "baseline_f1": 0.06692913,
+    "model_flags": 580,
+    "baseline_flags": 611,
+    "retrospective": true
+  },
+  "capability_reference": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-detect-anomalies",
+  "reproducible_training": true,
+  "coverage_scope": "Offline archived metric review; experimental learned model trails selectable baseline at point F1."
+}

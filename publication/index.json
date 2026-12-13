@@ -613,6 +613,15 @@
       "sha256": "838f56b1e1b0f5bd9bec0c87c4bc5e322abaf7ad839c90a535942e12a0fa093d",
       "tests": 8,
       "commit": "84793a54172e86a0468c3b0ac27c75edd2c4cacf"
+    },
+    {
+      "id": "meterbend",
+      "version": "0.1.0",
+      "source": "releases/meterbend/v0.1.0",
+      "zip": "releases/meterbend/StackWeft-meterbend-v0.1.0.zip",
+      "sha256": "233674c3c4c709a76c29a291abcd85d963ac3c9d321848889d869c4ad5be3f3d",
+      "tests": 9,
+      "commit": "da98f8cfecc906c2032e2588766e009fd46bf6f9"
     }
   ]
 }

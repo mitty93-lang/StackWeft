@@ -125,3 +125,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [DigitCaption tool and complete audio-to-text model](releases/digitcaption/v0.1.0/README.md): SW-28-02 and SW-07-05. [Model card](models/digitcaption-v0.1.0/MODEL-CARD.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0b9446416b6b237053b454f5abd8c9476907635c/releases/digitcaption/StackWeft-digitcaption-v0.1.0.zip).
 
 - [GarmentCue tool and complete image tagging model](releases/garmentcue/v0.1.0/README.md): SW-18-04 and SW-07-02. [Model card](models/garmentcue-v0.1.0/MODEL-CARD.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/84793a54172e86a0468c3b0ac27c75edd2c4cacf/releases/garmentcue/StackWeft-garmentcue-v0.1.0.zip).
+
+- [MeterBend offline metric review](releases/meterbend/v0.1.0/README.md): SW-12-01 and SW-08-03. [Model card](models/meterbend-v0.1.0/MODEL-CARD.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/da98f8cfecc906c2032e2588766e009fd46bf6f9/releases/meterbend/StackWeft-meterbend-v0.1.0.zip).

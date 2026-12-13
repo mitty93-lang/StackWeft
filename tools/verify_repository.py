@@ -79,6 +79,17 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("meterbend-"):
+        module = import_local("stackweft_meterbend", release / "meterbend.py")
+        run = weights.parent
+        got = module.predict(module.load_weights(model), module.parse((run / "example.csv").read_text(encoding="utf-8")))
+        want = json.loads((run / "example-result.json").read_text(encoding="utf-8"))
+        require(got == want, "MeterBend exact expected rows changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        require(ev["splits"]["test"]["sha256"] == entry["held_out_split_sha256"], "MeterBend split differs")
+        require(ev["test"]["model"]["rows"] == entry["held_out_records"], "MeterBend row count differs")
+        require(ev["test"]["model"]["f1"] == entry["held_out_f1"] and ev["test"]["baseline"]["f1"] == entry["baseline_f1"], "MeterBend exact metrics differ")
+        return
     if case.startswith("garmentcue-"):
         module = import_local("stackweft_garmentcue", release / "garmentcue.py")
         run = weights.parent
