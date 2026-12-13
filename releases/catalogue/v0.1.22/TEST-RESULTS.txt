@@ -1,0 +1,5 @@
+StackWeft v0.1.22 catalogue and EvidenceWeft
+----------------------------------------------------------------------
+Ran 114 tests in 5.439s
+
+OK

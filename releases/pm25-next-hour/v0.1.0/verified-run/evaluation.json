@@ -1,0 +1,176 @@
+{
+  "counts": {
+    "test": 101824,
+    "train": 256415,
+    "validation": 50917
+  },
+  "source_url": "https://archive.ics.uci.edu/static/public/501/beijing+multi+site+air+quality+data.zip",
+  "source_zip_sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4",
+  "stations": 12,
+  "test": {
+    "model": {
+      "mae": 9.48641635,
+      "rmse": 18.22636057
+    },
+    "persistence": {
+      "mae": 10.16234876,
+      "rmse": 19.43721889
+    },
+    "sha256": "d9b97d60457c301df3b1f51f7a553eac718c4f8542215d4ea3f8a5fbfcae5458",
+    "stations": {
+      "Aotizhongxin": {
+        "model": {
+          "mae": 9.59552468,
+          "rmse": 17.83492144
+        },
+        "persistence": {
+          "mae": 10.38409118,
+          "rmse": 19.19879429
+        },
+        "records": 8511
+      },
+      "Changping": {
+        "model": {
+          "mae": 9.00361642,
+          "rmse": 16.56290386
+        },
+        "persistence": {
+          "mae": 9.52159197,
+          "rmse": 17.81621407
+        },
+        "records": 8568
+      },
+      "Dingling": {
+        "model": {
+          "mae": 8.22999532,
+          "rmse": 16.74190508
+        },
+        "persistence": {
+          "mae": 8.61398285,
+          "rmse": 17.59815257
+        },
+        "records": 8396
+      },
+      "Dongsi": {
+        "model": {
+          "mae": 10.39080397,
+          "rmse": 20.315938
+        },
+        "persistence": {
+          "mae": 11.14037627,
+          "rmse": 21.44845963
+        },
+        "records": 8292
+      },
+      "Guanyuan": {
+        "model": {
+          "mae": 9.92690737,
+          "rmse": 17.70700089
+        },
+        "persistence": {
+          "mae": 10.67317188,
+          "rmse": 19.12017264
+        },
+        "records": 8506
+      },
+      "Gucheng": {
+        "model": {
+          "mae": 9.76917296,
+          "rmse": 19.25317594
+        },
+        "persistence": {
+          "mae": 10.4139993,
+          "rmse": 20.43594811
+        },
+        "records": 8529
+      },
+      "Huairou": {
+        "model": {
+          "mae": 7.89080317,
+          "rmse": 16.75005798
+        },
+        "persistence": {
+          "mae": 8.44343151,
+          "rmse": 17.88011999
+        },
+        "records": 8556
+      },
+      "Nongzhanguan": {
+        "model": {
+          "mae": 9.76947068,
+          "rmse": 18.34859181
+        },
+        "persistence": {
+          "mae": 10.58901382,
+          "rmse": 19.71569715
+        },
+        "records": 8538
+      },
+      "Shunyi": {
+        "model": {
+          "mae": 9.76076857,
+          "rmse": 18.80202867
+        },
+        "persistence": {
+          "mae": 10.6689506,
+          "rmse": 20.27420812
+        },
+        "records": 8319
+      },
+      "Tiantan": {
+        "model": {
+          "mae": 9.76979318,
+          "rmse": 17.21365585
+        },
+        "persistence": {
+          "mae": 10.47896705,
+          "rmse": 18.51650161
+        },
+        "records": 8558
+      },
+      "Wanliu": {
+        "model": {
+          "mae": 9.13838446,
+          "rmse": 17.12789192
+        },
+        "persistence": {
+          "mae": 9.74868927,
+          "rmse": 18.33104325
+        },
+        "records": 8583
+      },
+      "Wanshouxigong": {
+        "model": {
+          "mae": 10.62178725,
+          "rmse": 21.44501286
+        },
+        "persistence": {
+          "mae": 11.30692017,
+          "rmse": 22.36225616
+        },
+        "records": 8468
+      }
+    }
+  },
+  "time_zone": "Asia/Shanghai",
+  "validation": [
+    {
+      "iterations": 80,
+      "leaves": 15,
+      "mae": 10.77131567,
+      "rmse": 24.86459971
+    },
+    {
+      "iterations": 120,
+      "leaves": 23,
+      "mae": 10.49458814,
+      "rmse": 23.65312434
+    },
+    {
+      "iterations": 150,
+      "leaves": 31,
+      "mae": 10.43529815,
+      "rmse": 23.39669743
+    }
+  ]
+}
