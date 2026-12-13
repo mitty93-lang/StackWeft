@@ -1,0 +1,1 @@
+Replay reproduced all five run files. 8 exact release tests cover raw image input, actual CLI JSON and CSV, review flags, rejected malformed/unsupported images, invalid model weights, background polarity and source/evaluation fingerprints. 8,450/10,000 vs 6,984/10,000 nearest centroid.
