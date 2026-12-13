@@ -1,0 +1,1 @@
+5 tests plus end-to-end training; 180 portable holdout scores compared exactly to 1e-12; 160 correct versus 147 area-only and 90 majority.

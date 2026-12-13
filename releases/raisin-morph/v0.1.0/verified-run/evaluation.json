@@ -1,0 +1,342 @@
+{
+  "archive_sha256": "5d516c040923fd154ecf85e31b6e1b5a096724fa0e68d588c33fb5a2f0c3e5db",
+  "arff_sha256": "8a33803b5961650225150740fa09fa31ee8875266277c7ac3291e2a3ee351814",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_url": "https://archive.ics.uci.edu/static/public/850/raisin.zip",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scikit_learn": "1.8.0"
+  },
+  "preprocessing": {
+    "conflicting_vectors": 0,
+    "method": "Exact-feature deduplication; conflicting labels excluded; stratified SHA-256 ordering",
+    "retained": 900,
+    "seed": "raisinmorph-split-v1",
+    "unique_vectors": 900
+  },
+  "splits": {
+    "test": {
+      "rows": 180,
+      "sha256": "b6ecd1d00417d6587d7f73477989f55b1744a5c5d4ddce5b90c0443bca403af2"
+    },
+    "train": {
+      "rows": 576,
+      "sha256": "482004255f6f670e7a775ed985ce4d1f908b1939d7d5753b81d21ae26bc5aaef"
+    },
+    "validation": {
+      "rows": 144,
+      "sha256": "9cd48be24d5cd9d8095cc8d26b05bb92d8288fe644a58ee5ea0890a7a2732621"
+    }
+  },
+  "test": {
+    "area_only": {
+      "accuracy": 0.81666667,
+      "balanced_accuracy": 0.81666667,
+      "confusion": [
+        [
+          84,
+          6
+        ],
+        [
+          27,
+          63
+        ]
+      ],
+      "correct": 147,
+      "total": 180
+    },
+    "majority": {
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "confusion": [
+        [
+          90,
+          0
+        ],
+        [
+          90,
+          0
+        ]
+      ],
+      "correct": 90,
+      "total": 180
+    },
+    "model": {
+      "accuracy": 0.88888889,
+      "balanced_accuracy": 0.88888889,
+      "confusion": [
+        [
+          84,
+          6
+        ],
+        [
+          14,
+          76
+        ]
+      ],
+      "correct": 160,
+      "total": 180
+    },
+    "portable_max_score_delta": 2.220446049250313e-16
+  },
+  "training": {
+    "accuracy": 0.85416667,
+    "balanced_accuracy": 0.85416667,
+    "confusion": [
+      [
+        253,
+        35
+      ],
+      [
+        49,
+        239
+      ]
+    ],
+    "correct": 492,
+    "total": 576
+  },
+  "validation": {
+    "area_only_candidates": [
+      {
+        "C": 0.03,
+        "accuracy": 0.92361111,
+        "balanced_accuracy": 0.92361111,
+        "confusion": [
+          [
+            70,
+            2
+          ],
+          [
+            9,
+            63
+          ]
+        ],
+        "correct": 133,
+        "total": 144
+      },
+      {
+        "C": 0.1,
+        "accuracy": 0.92361111,
+        "balanced_accuracy": 0.92361111,
+        "confusion": [
+          [
+            69,
+            3
+          ],
+          [
+            8,
+            64
+          ]
+        ],
+        "correct": 133,
+        "total": 144
+      },
+      {
+        "C": 0.3,
+        "accuracy": 0.91666667,
+        "balanced_accuracy": 0.91666667,
+        "confusion": [
+          [
+            67,
+            5
+          ],
+          [
+            7,
+            65
+          ]
+        ],
+        "correct": 132,
+        "total": 144
+      },
+      {
+        "C": 1.0,
+        "accuracy": 0.91666667,
+        "balanced_accuracy": 0.91666667,
+        "confusion": [
+          [
+            67,
+            5
+          ],
+          [
+            7,
+            65
+          ]
+        ],
+        "correct": 132,
+        "total": 144
+      },
+      {
+        "C": 3.0,
+        "accuracy": 0.91666667,
+        "balanced_accuracy": 0.91666667,
+        "confusion": [
+          [
+            67,
+            5
+          ],
+          [
+            7,
+            65
+          ]
+        ],
+        "correct": 132,
+        "total": 144
+      },
+      {
+        "C": 10.0,
+        "accuracy": 0.90972222,
+        "balanced_accuracy": 0.90972222,
+        "confusion": [
+          [
+            66,
+            6
+          ],
+          [
+            7,
+            65
+          ]
+        ],
+        "correct": 131,
+        "total": 144
+      }
+    ],
+    "model_candidates": [
+      {
+        "C": 0.03,
+        "accuracy": 0.89583333,
+        "balanced_accuracy": 0.89583333,
+        "confusion": [
+          [
+            67,
+            5
+          ],
+          [
+            10,
+            62
+          ]
+        ],
+        "correct": 129,
+        "total": 144
+      },
+      {
+        "C": 0.1,
+        "accuracy": 0.88888889,
+        "balanced_accuracy": 0.88888889,
+        "confusion": [
+          [
+            66,
+            6
+          ],
+          [
+            10,
+            62
+          ]
+        ],
+        "correct": 128,
+        "total": 144
+      },
+      {
+        "C": 0.3,
+        "accuracy": 0.88888889,
+        "balanced_accuracy": 0.88888889,
+        "confusion": [
+          [
+            66,
+            6
+          ],
+          [
+            10,
+            62
+          ]
+        ],
+        "correct": 128,
+        "total": 144
+      },
+      {
+        "C": 1.0,
+        "accuracy": 0.88194444,
+        "balanced_accuracy": 0.88194444,
+        "confusion": [
+          [
+            64,
+            8
+          ],
+          [
+            9,
+            63
+          ]
+        ],
+        "correct": 127,
+        "total": 144
+      },
+      {
+        "C": 3.0,
+        "accuracy": 0.88888889,
+        "balanced_accuracy": 0.88888889,
+        "confusion": [
+          [
+            64,
+            8
+          ],
+          [
+            8,
+            64
+          ]
+        ],
+        "correct": 128,
+        "total": 144
+      },
+      {
+        "C": 10.0,
+        "accuracy": 0.88194444,
+        "balanced_accuracy": 0.88194444,
+        "confusion": [
+          [
+            64,
+            8
+          ],
+          [
+            9,
+            63
+          ]
+        ],
+        "correct": 127,
+        "total": 144
+      }
+    ],
+    "selected_area_only": {
+      "C": 0.03,
+      "accuracy": 0.92361111,
+      "balanced_accuracy": 0.92361111,
+      "confusion": [
+        [
+          70,
+          2
+        ],
+        [
+          9,
+          63
+        ]
+      ],
+      "correct": 133,
+      "total": 144
+    },
+    "selected_model": {
+      "C": 0.03,
+      "accuracy": 0.89583333,
+      "balanced_accuracy": 0.89583333,
+      "confusion": [
+        [
+          67,
+          5
+        ],
+        [
+          10,
+          62
+        ]
+      ],
+      "correct": 129,
+      "total": 144
+    }
+  }
+}

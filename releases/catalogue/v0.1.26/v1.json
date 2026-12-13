@@ -1,0 +1,1 @@
+{"schema":1,"id":"reading-note","version":"1.0.0","body":"Title: {{title}}\nStyle: {{style}}","variables":{"title":{"required":true},"style":{"required":false,"default":"plain"}}}

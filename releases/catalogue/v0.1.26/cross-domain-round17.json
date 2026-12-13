@@ -1,0 +1,392 @@
+[
+  {
+    "id": "SWO-0557",
+    "name": "KleidiAI CPU microkernels",
+    "provider": "Arm",
+    "category_ids": [
+      "SW-01-04"
+    ],
+    "source_url": "https://github.com/ARM-software/kleidiai",
+    "capability_sources": {
+      "SW-01-04": "https://github.com/ARM-software/kleidiai"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0558",
+    "name": "Koordinator workload scheduling",
+    "provider": "Koordinator community",
+    "category_ids": [
+      "SW-02-05"
+    ],
+    "source_url": "https://github.com/koordinator-sh/koordinator",
+    "capability_sources": {
+      "SW-02-05": "https://github.com/koordinator-sh/koordinator"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0559",
+    "name": "Bureau of Transportation Statistics open data",
+    "provider": "US Department of Transportation",
+    "category_ids": [
+      "SW-03-02"
+    ],
+    "source_url": "https://data.bts.gov/",
+    "capability_sources": {
+      "SW-03-02": "https://data.bts.gov/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0560",
+    "name": "Apache NiFi stream processing",
+    "provider": "Apache Software Foundation",
+    "category_ids": [
+      "SW-04-01"
+    ],
+    "source_url": "https://nifi.apache.org/",
+    "capability_sources": {
+      "SW-04-01": "https://nifi.apache.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0561",
+    "name": "COCO Annotator",
+    "provider": "COCO Annotator contributors",
+    "category_ids": [
+      "SW-05-02"
+    ],
+    "source_url": "https://github.com/jsbroks/coco-annotator",
+    "capability_sources": {
+      "SW-05-02": "https://github.com/jsbroks/coco-annotator"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0562",
+    "name": "Catalyst deep learning framework",
+    "provider": "Catalyst Team",
+    "category_ids": [
+      "SW-06-02"
+    ],
+    "source_url": "https://github.com/catalyst-team/catalyst",
+    "capability_sources": {
+      "SW-06-02": "https://github.com/catalyst-team/catalyst"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0563",
+    "name": "AI2 OLMo 2 7B Instruct weights",
+    "provider": "Allen Institute for AI",
+    "category_ids": [
+      "SW-07-03"
+    ],
+    "source_url": "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct",
+    "capability_sources": {
+      "SW-07-03": "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0564",
+    "name": "Merlion time-series anomaly detection",
+    "provider": "Salesforce",
+    "category_ids": [
+      "SW-08-03"
+    ],
+    "source_url": "https://github.com/salesforce/Merlion",
+    "capability_sources": {
+      "SW-08-03": "https://github.com/salesforce/Merlion"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0565",
+    "name": "MNN on-device inference engine",
+    "provider": "Alibaba",
+    "category_ids": [
+      "SW-09-01"
+    ],
+    "source_url": "https://github.com/alibaba/MNN",
+    "capability_sources": {
+      "SW-09-01": "https://github.com/alibaba/MNN"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0566",
+    "name": "Prompt Flow variants and versioned flows",
+    "provider": "Microsoft",
+    "category_ids": [
+      "SW-10-02"
+    ],
+    "source_url": "https://microsoft.github.io/promptflow/how-to-guides/tune-prompts-with-variants.html",
+    "capability_sources": {
+      "SW-10-02": "https://microsoft.github.io/promptflow/how-to-guides/tune-prompts-with-variants.html"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0567",
+    "name": "SurrealDB graph data platform",
+    "provider": "SurrealDB",
+    "category_ids": [
+      "SW-11-05"
+    ],
+    "source_url": "https://github.com/surrealdb/surrealdb",
+    "capability_sources": {
+      "SW-11-05": "https://github.com/surrealdb/surrealdb"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0568",
+    "name": "Laminar AI observability",
+    "provider": "Laminar",
+    "category_ids": [
+      "SW-12-02"
+    ],
+    "source_url": "https://github.com/lmnr-ai/lmnr",
+    "capability_sources": {
+      "SW-12-02": "https://github.com/lmnr-ai/lmnr"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0569",
+    "name": "Ragas evaluation toolkit",
+    "provider": "Vibrant Labs",
+    "category_ids": [
+      "SW-13-01"
+    ],
+    "source_url": "https://github.com/vibrantlabsai/ragas",
+    "capability_sources": {
+      "SW-13-01": "https://github.com/vibrantlabsai/ragas"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0570",
+    "name": "PipelineDP privacy transformations",
+    "provider": "OpenMined",
+    "category_ids": [
+      "SW-14-04"
+    ],
+    "source_url": "https://github.com/OpenMined/PipelineDP",
+    "capability_sources": {
+      "SW-14-04": "https://github.com/OpenMined/PipelineDP"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0571",
+    "name": "MLCommons Croissant dataset metadata",
+    "provider": "MLCommons",
+    "category_ids": [
+      "SW-15-06"
+    ],
+    "source_url": "https://github.com/mlcommons/croissant",
+    "capability_sources": {
+      "SW-15-06": "https://github.com/mlcommons/croissant"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0572",
+    "name": "Firefox on-device page translation",
+    "provider": "Mozilla",
+    "category_ids": [
+      "SW-16-05"
+    ],
+    "source_url": "https://support.mozilla.org/en-US/kb/website-translation",
+    "capability_sources": {
+      "SW-16-05": "https://support.mozilla.org/en-US/kb/website-translation"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0573",
+    "name": "Jupyter Book executable documentation",
+    "provider": "Executable Books",
+    "category_ids": [
+      "SW-17-04"
+    ],
+    "source_url": "https://jupyterbook.org/",
+    "capability_sources": {
+      "SW-17-04": "https://jupyterbook.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0574",
+    "name": "Microsoft Recommenders toolkit",
+    "provider": "Microsoft",
+    "category_ids": [
+      "SW-18-03"
+    ],
+    "source_url": "https://github.com/recommenders-team/recommenders",
+    "capability_sources": {
+      "SW-18-03": "https://github.com/recommenders-team/recommenders"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0575",
+    "name": "SDXL Base 1.0 image generation",
+    "provider": "Stability AI",
+    "category_ids": [
+      "SW-19-01"
+    ],
+    "source_url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+    "capability_sources": {
+      "SW-19-01": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0576",
+    "name": "Machine Learning for Beginners curriculum",
+    "provider": "Microsoft",
+    "category_ids": [
+      "SW-20-06"
+    ],
+    "source_url": "https://github.com/microsoft/ML-For-Beginners",
+    "capability_sources": {
+      "SW-20-06": "https://github.com/microsoft/ML-For-Beginners"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0577",
+    "name": "MIT-BIH Arrhythmia Database",
+    "provider": "PhysioNet",
+    "category_ids": [
+      "SW-21-06"
+    ],
+    "source_url": "https://physionet.org/content/mitdb/1.0.0/",
+    "capability_sources": {
+      "SW-21-06": "https://physionet.org/content/mitdb/1.0.0/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0578",
+    "name": "FinRL financial risk research framework",
+    "provider": "AI4Finance Foundation",
+    "category_ids": [
+      "SW-22-02"
+    ],
+    "source_url": "https://github.com/AI4Finance-Foundation/FinRL",
+    "capability_sources": {
+      "SW-22-02": "https://github.com/AI4Finance-Foundation/FinRL"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0579",
+    "name": "Anomalib industrial anomaly detection",
+    "provider": "Open Edge Platform",
+    "category_ids": [
+      "SW-23-02"
+    ],
+    "source_url": "https://github.com/open-edge-platform/anomalib",
+    "capability_sources": {
+      "SW-23-02": "https://github.com/open-edge-platform/anomalib"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0580",
+    "name": "NVIDIA Isaac Lab robot simulation",
+    "provider": "NVIDIA",
+    "category_ids": [
+      "SW-24-04"
+    ],
+    "source_url": "https://github.com/isaac-sim/IsaacLab",
+    "capability_sources": {
+      "SW-24-04": "https://github.com/isaac-sim/IsaacLab"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0581",
+    "name": "Open Data Cube Earth observation",
+    "provider": "Open Data Cube",
+    "category_ids": [
+      "SW-25-04"
+    ],
+    "source_url": "https://www.opendatacube.org/",
+    "capability_sources": {
+      "SW-25-04": "https://www.opendatacube.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0582",
+    "name": "Figshare research data repository",
+    "provider": "Figshare",
+    "category_ids": [
+      "SW-26-06"
+    ],
+    "source_url": "https://info.figshare.com/user-guide/how-to-share-cite-or-embed-your-items/",
+    "capability_sources": {
+      "SW-26-06": "https://info.figshare.com/user-guide/how-to-share-cite-or-embed-your-items/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0583",
+    "name": "Wildland Fire Data in NIFC Open Data",
+    "provider": "National Interagency Fire Center",
+    "category_ids": [
+      "SW-27-06"
+    ],
+    "source_url": "https://data-nifc.opendata.arcgis.com/",
+    "capability_sources": {
+      "SW-27-06": "https://data-nifc.opendata.arcgis.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0584",
+    "name": "NVDA Screen Reader",
+    "provider": "NV Access",
+    "category_ids": [
+      "SW-28-01"
+    ],
+    "source_url": "https://www.nvaccess.org/about-nvda/",
+    "capability_sources": {
+      "SW-28-01": "https://www.nvaccess.org/about-nvda/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0585",
+    "name": "CNCF technical communities including AI and ML",
+    "provider": "Cloud Native Computing Foundation",
+    "category_ids": [
+      "SW-29-06"
+    ],
+    "source_url": "https://contribute.cncf.io/community/tcgs/",
+    "capability_sources": {
+      "SW-29-06": "https://contribute.cncf.io/community/tcgs/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0586",
+    "name": "Google Home Speaker with Gemini",
+    "provider": "Google",
+    "category_ids": [
+      "SW-30-03"
+    ],
+    "source_url": "https://blog.google/products-and-platforms/devices/google-nest/google-home-speaker-gemini-features/",
+    "capability_sources": {
+      "SW-30-03": "https://blog.google/products-and-platforms/devices/google-nest/google-home-speaker-gemini-features/"
+    },
+    "observed_on": "2026-12-13"
+  }
+]

@@ -1,0 +1,30 @@
+SW-01-04|KleidiAI CPU microkernels|Arm|https://github.com/ARM-software/kleidiai
+SW-02-05|Koordinator workload scheduling|Koordinator community|https://github.com/koordinator-sh/koordinator
+SW-03-02|Bureau of Transportation Statistics open data|US Department of Transportation|https://data.bts.gov/
+SW-04-01|Apache NiFi stream processing|Apache Software Foundation|https://nifi.apache.org/
+SW-05-02|COCO Annotator|COCO Annotator contributors|https://github.com/jsbroks/coco-annotator
+SW-06-02|Catalyst deep learning framework|Catalyst Team|https://github.com/catalyst-team/catalyst
+SW-07-03|AI2 OLMo 2 7B Instruct weights|Allen Institute for AI|https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct
+SW-08-03|Merlion time-series anomaly detection|Salesforce|https://github.com/salesforce/Merlion
+SW-09-01|MNN on-device inference engine|Alibaba|https://github.com/alibaba/MNN
+SW-10-02|Prompt Flow variants and versioned flows|Microsoft|https://microsoft.github.io/promptflow/how-to-guides/tune-prompts-with-variants.html
+SW-11-05|SurrealDB graph data platform|SurrealDB|https://github.com/surrealdb/surrealdb
+SW-12-02|Laminar AI observability|Laminar|https://github.com/lmnr-ai/lmnr
+SW-13-01|Ragas evaluation toolkit|Vibrant Labs|https://github.com/vibrantlabsai/ragas
+SW-14-04|PipelineDP privacy transformations|OpenMined|https://github.com/OpenMined/PipelineDP
+SW-15-06|MLCommons Croissant dataset metadata|MLCommons|https://github.com/mlcommons/croissant
+SW-16-05|Firefox on-device page translation|Mozilla|https://support.mozilla.org/en-US/kb/website-translation
+SW-17-04|Jupyter Book executable documentation|Executable Books|https://jupyterbook.org/
+SW-18-03|Microsoft Recommenders toolkit|Microsoft|https://github.com/recommenders-team/recommenders
+SW-19-01|SDXL Base 1.0 image generation|Stability AI|https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0
+SW-20-06|Machine Learning for Beginners curriculum|Microsoft|https://github.com/microsoft/ML-For-Beginners
+SW-21-06|MIT-BIH Arrhythmia Database|PhysioNet|https://physionet.org/content/mitdb/1.0.0/
+SW-22-02|FinRL financial risk research framework|AI4Finance Foundation|https://github.com/AI4Finance-Foundation/FinRL
+SW-23-02|Anomalib industrial anomaly detection|Open Edge Platform|https://github.com/open-edge-platform/anomalib
+SW-24-04|NVIDIA Isaac Lab robot simulation|NVIDIA|https://github.com/isaac-sim/IsaacLab
+SW-25-04|Open Data Cube Earth observation|Open Data Cube|https://www.opendatacube.org/
+SW-26-06|Figshare research data repository|Figshare|https://info.figshare.com/user-guide/how-to-share-cite-or-embed-your-items/
+SW-27-06|Wildland Fire Data in NIFC Open Data|National Interagency Fire Center|https://data-nifc.opendata.arcgis.com/
+SW-28-01|NVDA Screen Reader|NV Access|https://www.nvaccess.org/about-nvda/
+SW-29-06|CNCF technical communities including AI and ML|Cloud Native Computing Foundation|https://contribute.cncf.io/community/tcgs/
+SW-30-03|Google Home Speaker with Gemini|Google|https://blog.google/products-and-platforms/devices/google-nest/google-home-speaker-gemini-features/
