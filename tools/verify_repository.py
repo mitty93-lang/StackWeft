@@ -79,6 +79,16 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("page-block-forest-"):
+        module = import_local("stackweft_validation_page_blocks", release / "inference.py")
+        report = module.read(weights.parent / "evaluation.json")
+        example = module.read(weights.parent / "example.json")
+        observed = module.CLASSES[module.classify(module.validate(model), example)]
+        require(observed == module.read(weights.parent / "example-result.json")["class"], "Page Block sample mismatch")
+        require(report["splits"]["test"]["sha256"] == entry["held_out_split_sha256"] and
+                report["test"]["compact"]["correct"] == entry["held_out_correct"] and
+                report["test"]["baseline"]["correct"] == entry["baseline_correct"], "Page Block receipt mismatch")
+        return
     if case.startswith("abalone-ring-interval-"):
         module = import_local("stackweft_validation_abalone", release / "inference.py")
         report = module.read(weights.parent / "evaluation.json")

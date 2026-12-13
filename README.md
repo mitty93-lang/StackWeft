@@ -1,11 +1,11 @@
 # StackWeft
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 196 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 226 named offerings** with official sources.
 
 ## Start here
 
-- [Current industry catalogue](releases/catalogue/v0.1.13/README.md) · [JSON](releases/catalogue/v0.1.13/catalogue-v0.1.13.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.13.zip)
+- [Current industry catalogue](releases/catalogue/v0.1.14/README.md) · [JSON](releases/catalogue/v0.1.14/catalogue-v0.1.14.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.14.zip)
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
@@ -19,6 +19,8 @@ python tools/verify_repository.py --deep
 The deep check verifies each ZIP, reruns all release tests, loads the published weights, and reproduces the held-out scores. See [contributor instructions](CONTRIBUTING.md) for release verification and attribution.
 
 ## Evaluation and assurance
+
+[Catalogue v0.1.14](releases/catalogue/v0.1.14/README.md) adds 30 named offerings and reports the change within each domain. [Source records](releases/catalogue/v0.1.14/cross-domain-round5.json)
 
 [Catalogue v0.1.13](releases/catalogue/v0.1.13/README.md) adds 30 named offerings and shows coverage by record type and domain. [Source records](releases/catalogue/v0.1.13/cross-domain-round4.json)
 
@@ -171,5 +173,11 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 **1.517 rings of average held-out error** versus 1.595 for linear ridge. Calibrated interval covered 526 of 585 records.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/abalone-ring-interval-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/bdb55a6876914c20232985f4af11b6ca51263690/releases/abalone-ring-interval/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/bdb55a6876914c20232985f4af11b6ca51263690/releases/abalone-ring-interval/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/bdb55a6876914c20232985f4af11b6ca51263690/releases/abalone-ring-interval/StackWeft-abalone-ring-interval-v0.1.0.zip)
+
+### Page Block Forest v0.1.0
+
+Held-out macro-F1 was 0.7765 versus 0.7701 for the single tree, with 956 versus 994 correct out of 1,030. Benchmark release.
+
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/page-block-forest-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/4cb03ef7e2c9f748dbe42d544f750ee0149e8d84/releases/page-block-forest/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/4cb03ef7e2c9f748dbe42d544f750ee0149e8d84/releases/page-block-forest/v0.1.0/verified-run/evaluation.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/4cb03ef7e2c9f748dbe42d544f750ee0149e8d84/releases/page-block-forest/StackWeft-page-block-forest-v0.1.0.zip)
 
 <!-- stackweft-model-library:end -->
