@@ -145,3 +145,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [SlumpTrace historical flow test audit and comparison tool](releases/slumptrace/v0.1.0/README.md)
 - [SlumpTrace model card](models/slumptrace-v0.1.0/MODEL-CARD.md)
+
+- [LocaleLens offline localization consistency checker](releases/localelens/v0.1.0/README.md)
+- [LocaleLens model card](models/localelens-v0.1.0/MODEL-CARD.md)

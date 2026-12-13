@@ -676,6 +676,15 @@
       "sha256": "59b7fba423d19f933be0cd59a54a74adf7d1db6b432296e775c83969ee9ef9ef",
       "tests": 10,
       "commit": "ee1eb4c0a064ffa8314571f39202195a3eba5b48"
+    },
+    {
+      "id": "localelens",
+      "version": "0.1.0",
+      "source": "releases/localelens/v0.1.0",
+      "zip": "releases/localelens/StackWeft-localelens-v0.1.0.zip",
+      "sha256": "61a7e767dcfa0426be18b8783530dd652403283ddb2fdae77ea977d1ba5f4f68",
+      "tests": 9,
+      "commit": "54d609b89324da25db140817cb0240a2dec11e72"
     }
   ]
 }

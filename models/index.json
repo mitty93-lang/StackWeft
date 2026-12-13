@@ -1422,6 +1422,43 @@
         "SW-26-02",
         "SW-07-02"
       ]
+    },
+    {
+      "id": "localelens-v0.1.0",
+      "name": "LocaleLens",
+      "version": "0.1.0",
+      "status": "Complete offline French/Spanish/Portuguese closed-set model and localized CSV review",
+      "architecture": "Hashed 2, 3 and 4 character n-gram document-frequency score with 2,100 learned features",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "54d609b89324da25db140817cb0240a2dec11e72",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/54d609b89324da25db140817cb0240a2dec11e72/releases/localelens/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "08275d5f786618805056bb69abc5f1728ea8846232c5725f0d263682288a7c4a",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/54d609b89324da25db140817cb0240a2dec11e72/releases/localelens/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/54d609b89324da25db140817cb0240a2dec11e72/releases/localelens/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/54d609b89324da25db140817cb0240a2dec11e72/releases/localelens/StackWeft-localelens-v0.1.0.zip",
+      "archive_sha256": "61a7e767dcfa0426be18b8783530dd652403283ddb2fdae77ea977d1ba5f4f68",
+      "held_out_records": 2019,
+      "held_out_correct": 1998,
+      "baseline_correct": 1846,
+      "held_out_split_sha256": "5ab9b783965bb5534b6a18d31220c597a55b4bd4d864610b9dc33ebac7319bd2",
+      "training_records": 37592,
+      "validation_records": 4038,
+      "holdout_scope": "Official r2.17 splits with cross-language ambiguous text exclusion, exact normalized duplicate quarantine, minimum 16 letters; same treebank setting",
+      "complete_weights": true,
+      "weights_license": "CC BY-SA 4.0",
+      "source_license": "MIT",
+      "data_license": "CC BY-SA 4.0",
+      "data": "Universal Dependencies GSD treebanks r2.17: French, Spanish and Portuguese",
+      "data_source": "https://universaldependencies.org/treebanks/",
+      "runtime": "Python 3.11+ standard library",
+      "run": "python localelens.py audit verified-run/example.csv",
+      "inputs": "CSV id,locale,text or a single JSON text; only three base-language choices",
+      "output": "Likely base language and policy-based reasons to review each local record",
+      "use": "Closed-set localization export consistency; not translation, language validation for unseen languages, or dialect inference",
+      "catalogue_ids": [
+        "SW-19-05",
+        "SW-07-02"
+      ]
     }
   ]
 }

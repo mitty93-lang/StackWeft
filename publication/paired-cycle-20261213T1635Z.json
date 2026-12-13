@@ -1,0 +1,54 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T16:35:00Z",
+  "base_commit": "1f2cade2f1b589d2756b46582caf9d5abba9b46f",
+  "artifact_commit": "54d609b89324da25db140817cb0240a2dec11e72",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-19-05": "LocaleLens offline content consistency checks and manual-review reasons for three-language localization CSVs"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "LocaleLens complete three-base-language text identification model"
+  },
+  "release": {
+    "id": "localelens",
+    "version": "0.1.0",
+    "source": "releases/localelens/v0.1.0",
+    "zip": "releases/localelens/StackWeft-localelens-v0.1.0.zip",
+    "sha256": "61a7e767dcfa0426be18b8783530dd652403283ddb2fdae77ea977d1ba5f4f68",
+    "tests": 9,
+    "commit": "54d609b89324da25db140817cb0240a2dec11e72"
+  },
+  "archive_bytes": 135803,
+  "weights_sha256": "08275d5f786618805056bb69abc5f1728ea8846232c5725f0d263682288a7c4a",
+  "data_source": "https://universaldependencies.org/treebanks/",
+  "data_sha256": {
+    "es:dev": "ed6649252cdd6367efe864b242bae4d42a39912275158f94c7603816ce4cdcad",
+    "es:test": "01c1339f831d17fc761455963c1a65d0b228437d34becbc9c1c295db00bef4fb",
+    "es:train": "d297ab73c5dc9e6a98d27e6a4e9efe68339a748ecf83b935d620afcea9ee5fc0",
+    "fr:dev": "e3e351618331fe2848be11dcd72c7c3bb5ab64957026ece704af5ff712234732",
+    "fr:test": "a75470b1faa49e39c38a85e68bdb444fcd82a08b1600e58975b7ee52091ff8df",
+    "fr:train": "1f34be40a4c21a7576c30010398a1b52c88e6b15654ba900bd334b406eaa7ba4",
+    "pt:dev": "0d3b6c8518ad727a26476eb682f58d5dc2bbda0307270d2a7691eb6463a074e6",
+    "pt:test": "0572d50de07593d662f7a1ff49490c7c3722612acac1d5c50916deb3d7b02a31",
+    "pt:train": "c28bdc7ff8ddf03cba586062be0b041308da36bd82c321b437564d2b6c8664bb"
+  },
+  "holdout": {
+    "split_sha256": "5ab9b783965bb5534b6a18d31220c597a55b4bd4d864610b9dc33ebac7319bd2",
+    "rows": 2019,
+    "model_correct": 1998,
+    "baseline_correct": 1846,
+    "review": {
+      "accepted": 2019,
+      "accepted_accuracy": 0.98959881,
+      "accepted_correct": 1998,
+      "threshold": 0.48
+    }
+  },
+  "capability_reference": "https://developers.deepl.com/api-reference/translate/request-translation",
+  "coverage_scope": "Offline localization QA in three explicitly supported languages, not translation or open-set language identification."
+}

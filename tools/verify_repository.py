@@ -78,6 +78,18 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("localelens-"):
+        module = import_local("stackweft_localelens", release / "localelens.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        req = json.loads((run / "example.json").read_text(encoding="utf-8"))
+        require(module.predict(model, req["text"]) == json.loads((run / "example-result.json").read_text(encoding="utf-8")), "LocaleLens prediction changed")
+        require(module.audit(model, (run / "example.csv").read_text(encoding="utf-8")) == json.loads((run / "example-audit.json").read_text(encoding="utf-8")), "LocaleLens audit changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        q = ev["raw"]
+        require(ev["splits"]["test"]["normalized_text_id_sha256"] == entry["held_out_split_sha256"] and q["test"] == entry["held_out_records"], "LocaleLens official holdout changed")
+        require((q["model_correct"], q["baseline_correct"]) == (entry["held_out_correct"], entry["baseline_correct"]), "LocaleLens recorded scores changed")
+        return
     if case.startswith("slumptrace-"):
         module = import_local("stackweft_slumptrace", release / "slumptrace.py")
         run = weights.parent
