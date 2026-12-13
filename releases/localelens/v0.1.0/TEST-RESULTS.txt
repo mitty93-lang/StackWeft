@@ -1,0 +1,2 @@
+Executable fixtures: real label and localization-audit CLIs, mismatched locale handling, short/unsupported locales, input and weight rejects, and held-out evidence.
+Held-out raw accuracy: 1,998 / 2,019; function-word baseline 1,846 / 2,019.
