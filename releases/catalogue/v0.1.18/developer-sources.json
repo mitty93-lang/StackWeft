@@ -1,0 +1,93 @@
+[
+  {
+    "id": "SWO-0070",
+    "name": "Google Gen AI Python SDK",
+    "provider": "Google",
+    "category_ids": [
+      "SW-10-01"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://github.com/googleapis/python-genai",
+    "capability_sources": {
+      "SW-10-01": "https://github.com/googleapis/python-genai"
+    }
+  },
+  {
+    "id": "SWO-0071",
+    "name": "LangSmith Prompt Management",
+    "provider": "LangChain",
+    "category_ids": [
+      "SW-10-02"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://docs.langchain.com/langsmith/manage-prompts",
+    "capability_sources": {
+      "SW-10-02": "https://docs.langchain.com/langsmith/manage-prompts"
+    }
+  },
+  {
+    "id": "SWO-0072",
+    "name": "Streamlit",
+    "provider": "Snowflake",
+    "category_ids": [
+      "SW-10-03"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://docs.streamlit.io/",
+    "capability_sources": {
+      "SW-10-03": "https://docs.streamlit.io/"
+    }
+  },
+  {
+    "id": "SWO-0073",
+    "name": "LangGraph",
+    "provider": "LangChain",
+    "category_ids": [
+      "SW-10-04"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://docs.langchain.com/oss/python/langgraph/overview",
+    "capability_sources": {
+      "SW-10-04": "https://docs.langchain.com/oss/python/langgraph/overview"
+    }
+  },
+  {
+    "id": "SWO-0074",
+    "name": "MCP Registry",
+    "provider": "Model Context Protocol",
+    "category_ids": [
+      "SW-10-05"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://github.com/modelcontextprotocol/registry",
+    "capability_sources": {
+      "SW-10-05": "https://github.com/modelcontextprotocol/registry"
+    }
+  },
+  {
+    "id": "SWO-0075",
+    "name": "AWS Forward Deployed Engineering",
+    "provider": "AWS",
+    "category_ids": [
+      "SW-10-06"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://aws.amazon.com/professional-services/forward-deployed-engineering/",
+    "capability_sources": {
+      "SW-10-06": "https://aws.amazon.com/professional-services/forward-deployed-engineering/"
+    }
+  },
+  {
+    "id": "SWO-0076",
+    "name": "Microsoft Agent Framework",
+    "provider": "Microsoft",
+    "category_ids": [
+      "SW-10-04"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://learn.microsoft.com/agent-framework/overview",
+    "capability_sources": {
+      "SW-10-04": "https://learn.microsoft.com/agent-framework/overview"
+    }
+  }
+]

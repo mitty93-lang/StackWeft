@@ -1,0 +1,392 @@
+[
+  {
+    "id": "SWO-0167",
+    "name": "oneDNN",
+    "provider": "UXL Foundation",
+    "category_ids": [
+      "SW-01-04"
+    ],
+    "source_url": "https://github.com/uxlfoundation/oneDNN",
+    "capability_sources": {
+      "SW-01-04": "https://github.com/uxlfoundation/oneDNN"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0168",
+    "name": "NVIDIA DGX Spark",
+    "provider": "NVIDIA",
+    "category_ids": [
+      "SW-02-03"
+    ],
+    "source_url": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+    "capability_sources": {
+      "SW-02-03": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0169",
+    "name": "Appen Data Collection",
+    "provider": "Appen",
+    "category_ids": [
+      "SW-03-06"
+    ],
+    "source_url": "https://www.appen.com/solutions/data-collection",
+    "capability_sources": {
+      "SW-03-06": "https://www.appen.com/solutions/data-collection"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0170",
+    "name": "DataTrove",
+    "provider": "Hugging Face",
+    "category_ids": [
+      "SW-04-02"
+    ],
+    "source_url": "https://github.com/huggingface/datatrove",
+    "capability_sources": {
+      "SW-04-02": "https://github.com/huggingface/datatrove"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0171",
+    "name": "Scale Generative AI Data Engine",
+    "provider": "Scale AI",
+    "category_ids": [
+      "SW-05-03"
+    ],
+    "source_url": "https://scale.com/generative-ai-data-engine",
+    "capability_sources": {
+      "SW-05-03": "https://scale.com/generative-ai-data-engine"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0172",
+    "name": "Snorkel Custom",
+    "provider": "Snorkel AI",
+    "category_ids": [
+      "SW-06-06"
+    ],
+    "source_url": "https://snorkel.ai/press/introducing-snorkel-custom-a-new-offering-to-accelerate-enterprise-ai-development/",
+    "capability_sources": {
+      "SW-06-06": "https://snorkel.ai/press/introducing-snorkel-custom-a-new-offering-to-accelerate-enterprise-ai-development/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0173",
+    "name": "Phi-4-mini-instruct",
+    "provider": "Microsoft",
+    "category_ids": [
+      "SW-07-06"
+    ],
+    "source_url": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+    "capability_sources": {
+      "SW-07-06": "https://huggingface.co/microsoft/Phi-4-mini-instruct"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0174",
+    "name": "Amazon Personalize",
+    "provider": "AWS",
+    "category_ids": [
+      "SW-08-02"
+    ],
+    "source_url": "https://docs.aws.amazon.com/personalize/latest/dg/what-is-personalize.html",
+    "capability_sources": {
+      "SW-08-02": "https://docs.aws.amazon.com/personalize/latest/dg/what-is-personalize.html"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0175",
+    "name": "Gemini Enterprise Agent Platform online inference",
+    "provider": "Google Cloud",
+    "category_ids": [
+      "SW-09-05"
+    ],
+    "source_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/predictions/get-online-predictions",
+    "capability_sources": {
+      "SW-09-05": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/predictions/get-online-predictions"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0176",
+    "name": "Google Agent Development Kit",
+    "provider": "Google",
+    "category_ids": [
+      "SW-10-04"
+    ],
+    "source_url": "https://github.com/google/adk-python",
+    "capability_sources": {
+      "SW-10-04": "https://github.com/google/adk-python"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0177",
+    "name": "pgvector",
+    "provider": "pgvector contributors",
+    "category_ids": [
+      "SW-11-01"
+    ],
+    "source_url": "https://github.com/pgvector/pgvector",
+    "capability_sources": {
+      "SW-11-01": "https://github.com/pgvector/pgvector"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0178",
+    "name": "Helicone spend tracking",
+    "provider": "Helicone",
+    "category_ids": [
+      "SW-12-03"
+    ],
+    "source_url": "https://docs.helicone.ai/getting-started/quick-start",
+    "capability_sources": {
+      "SW-12-03": "https://docs.helicone.ai/getting-started/quick-start"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0179",
+    "name": "HumanEval",
+    "provider": "OpenAI",
+    "category_ids": [
+      "SW-13-02"
+    ],
+    "source_url": "https://github.com/openai/human-eval",
+    "capability_sources": {
+      "SW-13-02": "https://github.com/openai/human-eval"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0180",
+    "name": "Azure AI Content Safety",
+    "provider": "Microsoft",
+    "category_ids": [
+      "SW-14-02"
+    ],
+    "source_url": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview",
+    "capability_sources": {
+      "SW-14-02": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0181",
+    "name": "Microsoft Security Dashboard for AI",
+    "provider": "Microsoft",
+    "category_ids": [
+      "SW-15-01"
+    ],
+    "source_url": "https://learn.microsoft.com/en-us/security/security-for-ai/security-dashboard-for-ai",
+    "capability_sources": {
+      "SW-15-01": "https://learn.microsoft.com/en-us/security/security-for-ai/security-dashboard-for-ai"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0182",
+    "name": "Notion AI writing tools",
+    "provider": "Notion",
+    "category_ids": [
+      "SW-16-03"
+    ],
+    "source_url": "https://www.notion.com/help/guides/notion-ai-for-docs",
+    "capability_sources": {
+      "SW-16-03": "https://www.notion.com/help/guides/notion-ai-for-docs"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0183",
+    "name": "Diffblue Cover",
+    "provider": "Diffblue",
+    "category_ids": [
+      "SW-17-02"
+    ],
+    "source_url": "https://www.diffblue.com/products/",
+    "capability_sources": {
+      "SW-17-02": "https://www.diffblue.com/products/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0184",
+    "name": "Algolia Recommend",
+    "provider": "Algolia",
+    "category_ids": [
+      "SW-18-03"
+    ],
+    "source_url": "https://www.algolia.com/doc/guides/algolia-recommend/overview/",
+    "capability_sources": {
+      "SW-18-03": "https://www.algolia.com/doc/guides/algolia-recommend/overview/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0185",
+    "name": "Eleven Music",
+    "provider": "ElevenLabs",
+    "category_ids": [
+      "SW-19-02"
+    ],
+    "source_url": "https://elevenlabs.io/music",
+    "capability_sources": {
+      "SW-19-02": "https://elevenlabs.io/music"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0186",
+    "name": "AWS Skill Builder AI training",
+    "provider": "AWS",
+    "category_ids": [
+      "SW-20-06"
+    ],
+    "source_url": "https://aws.amazon.com/training/learn-about/ai/",
+    "capability_sources": {
+      "SW-20-06": "https://aws.amazon.com/training/learn-about/ai/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0187",
+    "name": "Qventus Inpatient Solution",
+    "provider": "Qventus",
+    "category_ids": [
+      "SW-21-03"
+    ],
+    "source_url": "https://www.qventus.com/inpatient",
+    "capability_sources": {
+      "SW-21-03": "https://www.qventus.com/inpatient"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0188",
+    "name": "Workiva AI Financial Reporting",
+    "provider": "Workiva",
+    "category_ids": [
+      "SW-22-04"
+    ],
+    "source_url": "https://www.workiva.com/platform/workiva-ai",
+    "capability_sources": {
+      "SW-22-04": "https://www.workiva.com/platform/workiva-ai"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0189",
+    "name": "Roboflow Industrial Vision",
+    "provider": "Roboflow",
+    "category_ids": [
+      "SW-23-02"
+    ],
+    "source_url": "https://roboflow.com/industries/manufacturing",
+    "capability_sources": {
+      "SW-23-02": "https://roboflow.com/industries/manufacturing"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0190",
+    "name": "NVIDIA Jetson Orin",
+    "provider": "NVIDIA",
+    "category_ids": [
+      "SW-24-03"
+    ],
+    "source_url": "https://developer.nvidia.com/embedded/jetson-orin",
+    "capability_sources": {
+      "SW-24-03": "https://developer.nvidia.com/embedded/jetson-orin"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0191",
+    "name": "Prithvi-EO-2.0-300M",
+    "provider": "IBM and NASA",
+    "category_ids": [
+      "SW-25-04"
+    ],
+    "source_url": "https://huggingface.co/ibm-nasa-geospatial/Prithvi-EO-2.0-300M",
+    "capability_sources": {
+      "SW-25-04": "https://huggingface.co/ibm-nasa-geospatial/Prithvi-EO-2.0-300M"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0192",
+    "name": "Earth Engine and Vertex AI",
+    "provider": "Google Cloud",
+    "category_ids": [
+      "SW-26-03"
+    ],
+    "source_url": "https://developers.google.com/earth-engine/guides/ee-vertex-overview",
+    "capability_sources": {
+      "SW-26-03": "https://developers.google.com/earth-engine/guides/ee-vertex-overview"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0193",
+    "name": "FEMA AI Use Case Inventory",
+    "provider": "US Department of Homeland Security",
+    "category_ids": [
+      "SW-27-06"
+    ],
+    "source_url": "https://www.dhs.gov/ai/use-case-inventory/fema",
+    "capability_sources": {
+      "SW-27-06": "https://www.dhs.gov/ai/use-case-inventory/fema"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0194",
+    "name": "Azure AI Immersive Reader",
+    "provider": "Microsoft",
+    "category_ids": [
+      "SW-28-01"
+    ],
+    "source_url": "https://learn.microsoft.com/en-us/azure/ai-services/immersive-reader/overview",
+    "capability_sources": {
+      "SW-28-01": "https://learn.microsoft.com/en-us/azure/ai-services/immersive-reader/overview"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0195",
+    "name": "IBM AI Services and Consulting",
+    "provider": "IBM",
+    "category_ids": [
+      "SW-29-02"
+    ],
+    "source_url": "https://www.ibm.com/consulting/artificial-intelligence",
+    "capability_sources": {
+      "SW-29-02": "https://www.ibm.com/consulting/artificial-intelligence"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0196",
+    "name": "Snapdragon AI Laptops",
+    "provider": "Qualcomm",
+    "category_ids": [
+      "SW-30-01"
+    ],
+    "source_url": "https://www.qualcomm.com/snapdragon/laptops-and-tablets/consumer/ai",
+    "capability_sources": {
+      "SW-30-01": "https://www.qualcomm.com/snapdragon/laptops-and-tablets/consumer/ai"
+    },
+    "observed_on": "2026-12-13"
+  }
+]

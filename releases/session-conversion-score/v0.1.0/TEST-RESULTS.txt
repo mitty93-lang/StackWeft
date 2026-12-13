@@ -1,0 +1,11 @@
+test_cli_rejects_duplicate_keys (test_model.ConversionTests.test_cli_rejects_duplicate_keys) ... ok
+test_example_and_credits (test_model.ConversionTests.test_example_and_credits) ... ok
+test_invalid_values (test_model.ConversionTests.test_invalid_values) ... ok
+test_no_target_feature (test_model.ConversionTests.test_no_target_feature) ... ok
+test_split_and_baseline_evidence (test_model.ConversionTests.test_split_and_baseline_evidence) ... ok
+test_structure_and_no_nan_scores (test_model.ConversionTests.test_structure_and_no_nan_scores) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.053s
+
+OK
