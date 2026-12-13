@@ -5,6 +5,8 @@ StackWeft maps AI products, tools, resources and services across the full indust
 
 ## Start here
 
+New releases start with a plain-language **About** section and a **Quick start**. Read those first to see who the release is for, what you can do with it, and what publishing the source or weights lets you inspect, reproduce, or adapt. Setup and evaluation details follow in the [release documentation standard](project/model-release-standard.md).
+
 - [Current industry catalogue](releases/catalogue/v0.1.15/README.md) · [JSON](releases/catalogue/v0.1.15/catalogue-v0.1.15.json) · [ZIP](releases/catalogue/StackWeft-catalogue-v0.1.15.zip)
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
