@@ -1,0 +1,7 @@
+StackWeft TerrainWeft v0.1.0 qualification
+Exact source split digests; zero exact cross-split duplicate windows.
+Train-only CV improved macro F1 from .85721970 to .87385744.
+1,807 / 2,000 official test predictions correct; 96,000 tree-export parity checks.
+Eight tests cover labeled and unlabeled CLI, input and weight validation,
+same-scene holdout replay, provenance, vote-margin bounds and atomic CSV output.
+Byte-identical model and evaluation reproduction from pinned training data.
