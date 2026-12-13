@@ -1,0 +1,2 @@
+Qualification covers real ranking, quiz and check entry points, incomplete-prefix handling, fixed chronology counters, SAN-format rejection and comparison baseline route.
+Held out: 19,574 / 40,362 covered guesses versus 14,300 / 40,362 suffix guesses; 61,560 total targets.
