@@ -811,6 +811,15 @@
       "sha256": "297cac0afc9ac221e2dcc309f972e3515cf80219cd7c475c8cd146d65b83e59e",
       "tests": 10,
       "commit": "61ade730158d75b6d1be413b0d31f946ddb4f83d"
+    },
+    {
+      "id": "patchquant",
+      "version": "0.1.0",
+      "source": "releases/patchquant/v0.1.0",
+      "zip": "releases/patchquant/StackWeft-patchquant-v0.1.0.zip",
+      "sha256": "ed820c023120f7069b7d17d46d172f118d937b40b2cd69694bb027d6ae59d83a",
+      "tests": 10,
+      "commit": "37b6397151ed9f8cc84a4298f859f8c2b5e833cf"
     }
   ]
 }

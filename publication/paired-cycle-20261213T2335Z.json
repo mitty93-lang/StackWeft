@@ -1,0 +1,42 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T23:35:00Z",
+  "base_commit": "54c41e337632b831f97ad4bc3aec7ad0c88cb0b3",
+  "artifact_commit": "37b6397151ed9f8cc84a4298f859f8c2b5e833cf",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-09-02": "Offline signed integer compilation, standalone compiled inference, and per-row float/integer parity audit"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "Complete original trained feature-patch classifier, float plus integer export"
+  },
+  "release": {
+    "id": "patchquant",
+    "version": "0.1.0",
+    "source": "releases/patchquant/v0.1.0",
+    "zip": "releases/patchquant/StackWeft-patchquant-v0.1.0.zip",
+    "sha256": "ed820c023120f7069b7d17d46d172f118d937b40b2cd69694bb027d6ae59d83a",
+    "tests": 10,
+    "commit": "37b6397151ed9f8cc84a4298f859f8c2b5e833cf"
+  },
+  "archive_bytes": 42633,
+  "weights_sha256": "7542d13298f46a9a9100c8133a52c886470a25ba3fb3594170c27fdb8b6fa51f",
+  "data_source": "https://archive.ics.uci.edu/static/public/50/image+segmentation.zip",
+  "data_sha256": "db4297f9a7d6acfe63495452118bdeff9c0d0eab14c75bd0ee7678f79f488914",
+  "data_license": "CC BY 4.0",
+  "holdout": {
+    "split_sha256": "e3474b19598acf8fe698a23800f53e2e23837514a068611d1a840fe3ae1fe108",
+    "rows": 1851,
+    "int8_correct": 1337,
+    "int8_float_agreement": 1843,
+    "float_correct": 1334,
+    "one_centroid_correct": 1309,
+    "majority_correct": 270,
+    "training_overlap_rows_removed": 249
+  },
+  "coverage_scope": "Historical texture benchmark; same source images may occur across train and test; no raw-image, packed memory or hardware speed claims"
+}

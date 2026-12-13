@@ -212,3 +212,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [MotionDeck model card](models/motiondeck-v0.1.0/MODEL-CARD.md)
 - [MotionDeck immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/61ade730158d75b6d1be413b0d31f946ddb4f83d/releases/motiondeck/StackWeft-motiondeck-v0.1.0.zip)
 - [MotionDeck release receipt](publication/paired-cycle-20261213T2305Z.json)
+
+- [PatchQuant offline integer model compiler and parity audit](releases/patchquant/v0.1.0/README.md)
+- [PatchQuant model card](models/patchquant-v0.1.0/MODEL-CARD.md)
+- [PatchQuant immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/37b6397151ed9f8cc84a4298f859f8c2b5e833cf/releases/patchquant/StackWeft-patchquant-v0.1.0.zip)
+- [PatchQuant release receipt](publication/paired-cycle-20261213T2335Z.json)
