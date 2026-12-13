@@ -79,6 +79,24 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("plant-output-"):
+        import csv
+        module = import_local("stackweft_coilgauge", release / "inference.py")
+        folder = weights.parent
+        ex = json.loads((folder / "example-result.json").read_text())
+        require(module.predict(model, ex["input"]) == ex["prediction"], "CoilGauge example prediction changed")
+        packet = folder / "paired-holdout.csv"
+        require(sha(packet.read_bytes()) == entry["held_out_split_sha256"], "CoilGauge holdout hash changed")
+        with packet.open(newline="") as f:
+            rows = list(csv.DictReader(f))
+        ev = json.loads((folder / "evaluation.json").read_text())
+        require(len({r["case_id"] for r in rows}) == len(rows) == ev["test_rows"] == entry["held_out_records"],
+                "CoilGauge holdout case count changed")
+        for col, report, key in (("candidate", "test", "held_out_mae_MW"), ("baseline", "linear_test", "baseline_mae_MW")):
+            errors = [abs(float(r[col])-float(r["observed"])) for r in rows]
+            require(abs(statistics.fmean(errors)-ev[report]["mae_MW"]) < 1e-7 and
+                    ev[report]["mae_MW"] == entry[key], "CoilGauge holdout MAE changed")
+        return
     if case.startswith("letterform-voice-"):
         module = import_local("stackweft_letterform", release / "inference.py")
         model = module.weights(model)

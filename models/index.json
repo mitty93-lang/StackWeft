@@ -815,6 +815,36 @@
       "inputs": "617 ISOLET-normalized acoustic features in published order",
       "output": "English letter A–Z and a winning logit",
       "use": "Benchmark isolated English letter recognition on speaker-disjoint measured features."
+    },
+    {
+      "id": "plant-output-v0.1.0",
+      "name": "CoilGauge",
+      "version": "0.1.0",
+      "status": "Measured single-plant power regression benchmark",
+      "release_commit": "88524c2f9621bdac0cda407095ac058f1d28e9c4",
+      "architecture": "Degree-5 polynomial ridge with standardized inputs",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/88524c2f9621bdac0cda407095ac058f1d28e9c4/releases/plant-output/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/88524c2f9621bdac0cda407095ac058f1d28e9c4/releases/plant-output/StackWeft-plant-output-v0.1.0.zip",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/88524c2f9621bdac0cda407095ac058f1d28e9c4/releases/plant-output/v0.1.0/verified-run/weights.json",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/88524c2f9621bdac0cda407095ac058f1d28e9c4/releases/plant-output/v0.1.0/verified-run/evaluation.json",
+      "weights_sha256": "75c2ab10ee10f4c72ad72d9330332b9254fd43cc95aa19e0397c7a2ada04aa82",
+      "held_out_split_sha256": "d1124349f5ba98614ed0a7cb0a7e070ae3ad5570af66a26e3936d22b0f6f976b",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "training_records": 5726,
+      "validation_records": 1874,
+      "held_out_records": 1968,
+      "held_out_mae_MW": 3.152621221,
+      "baseline_mae_MW": 3.677721988,
+      "data": "UCI Combined Cycle Power Plant measured CSV",
+      "data_license": "CC BY 4.0",
+      "data_source": "https://doi.org/10.24432/C5002N",
+      "runtime": "Python 3.10+ standard-library inference",
+      "inputs": "AT (C), V (cm Hg), AP (mbar), RH (%)",
+      "output": "Full-load output in MW",
+      "use": "Single-plant power output estimation benchmark",
+      "limits": "No chronological or external plant test; no operational dispatch or control.",
+      "complete_weights": true,
+      "run": "python inference.py verified-run/example.json"
     }
   ]
 }

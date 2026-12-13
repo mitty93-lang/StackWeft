@@ -451,6 +451,24 @@
       "sha256": "05aac71c14d5e772a7bbbf7791aee4e984c98c159984be8c820bddce9f69417b",
       "tests": 5,
       "commit": "463b976ca19f94da48eb3bc2e56e1d0af97aabd7"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.24",
+      "source": "releases/catalogue/v0.1.24",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.24.zip",
+      "sha256": "26eb6680046b5a128133aa0c8ed6c41c1a8574597ebc30a4840c2a13d0630fcf",
+      "tests": 128,
+      "commit": "88524c2f9621bdac0cda407095ac058f1d28e9c4"
+    },
+    {
+      "id": "plant-output",
+      "version": "0.1.0",
+      "source": "releases/plant-output/v0.1.0",
+      "zip": "releases/plant-output/StackWeft-plant-output-v0.1.0.zip",
+      "sha256": "c55dec8d6eb445bc826cc76ece274d434eb555009026a0d9d06f5a7c95e9606c",
+      "tests": 6,
+      "commit": "88524c2f9621bdac0cda407095ac058f1d28e9c4"
     }
   ]
 }

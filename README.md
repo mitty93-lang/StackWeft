@@ -1,13 +1,13 @@
 # StackWeft
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 496 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 526 named offerings** with official sources.
 
 ## Start here
 
 New releases start with a plain-language **About** section and a **Quick start**. Read those first to see who the release is for, what you can do with it, and what publishing the source or weights lets you inspect, reproduce, or adapt. Setup and evaluation details follow in the [release documentation standard](project/model-release-standard.md).
 
-- [Current industry catalogue](releases/catalogue/v0.1.23/README.md) · [JSON](releases/catalogue/v0.1.23/catalogue-v0.1.23.json) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/463b976ca19f94da48eb3bc2e56e1d0af97aabd7/releases/catalogue/StackWeft-catalogue-v0.1.23.zip)
+- [Current industry catalogue](releases/catalogue/v0.1.24/README.md) · [JSON](releases/catalogue/v0.1.24/catalogue-v0.1.24.json) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/88524c2f9621bdac0cda407095ac058f1d28e9c4/releases/catalogue/StackWeft-catalogue-v0.1.24.zip) · SHA-256 `26eb6680046b5a128133aa0c8ed6c41c1a8574597ebc30a4840c2a13d0630fcf`
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
@@ -245,3 +245,11 @@ Forecasts next-hour PM2.5 from open monitoring records. Across 101,824 held-out 
 ### LetterForm v0.1.0
 
 Classifies isolated English letters from the published ISOLET speech features. Held-out speaker accuracy was 95.77% versus 87.17% for the baseline. [Model card](models/letterform-voice-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/463b976ca19f94da48eb3bc2e56e1d0af97aabd7/releases/letterform-voice/v0.1.0/verified-run/weights.json) · [Package](https://raw.githubusercontent.com/mitty93-lang/StackWeft/463b976ca19f94da48eb3bc2e56e1d0af97aabd7/releases/letterform-voice/StackWeft-letterform-voice-v0.1.0.zip)
+
+## CanaryWeft | Catalogue v0.1.24
+
+CanaryWeft checks paired model predictions on the same measured cases and blocks a failing segment even when the aggregate improves. This catalogue round adds 30 offerings: one per domain, spanning products, resources, services and tools. [Quick start](releases/catalogue/v0.1.24/README.md) · [Sources](releases/catalogue/v0.1.24/cross-domain-round15.json) · [Download](https://raw.githubusercontent.com/mitty93-lang/StackWeft/88524c2f9621bdac0cda407095ac058f1d28e9c4/releases/catalogue/StackWeft-catalogue-v0.1.24.zip).
+
+## CoilGauge v0.1.0
+
+Estimates full-load electrical output from four measured inputs. Held-out MAE was **3.153 MW** versus **3.678 MW** for the linear baseline on 1,968 observations from the same plant. [Model card](models/plant-output-v0.1.0/MODEL-CARD.md) · [Complete weights](https://github.com/mitty93-lang/StackWeft/blob/88524c2f9621bdac0cda407095ac058f1d28e9c4/releases/plant-output/v0.1.0/verified-run/weights.json) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/88524c2f9621bdac0cda407095ac058f1d28e9c4/releases/plant-output/StackWeft-plant-output-v0.1.0.zip).
