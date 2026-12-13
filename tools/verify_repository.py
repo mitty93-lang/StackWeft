@@ -79,6 +79,18 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("critical-temperature-"):
+        module = import_local("stackweft_criticalweft", release / "inference.py")
+        ex = json.loads((weights.parent / "example.json").read_text(encoding="utf-8"))
+        expected = json.loads((weights.parent / "example-result.json").read_text(encoding="utf-8"))
+        require(module.predict(module.validate(model), ex) == expected, "CriticalWeft example result changed")
+        ev = json.loads((weights.parent / "evaluation.json").read_text(encoding="utf-8"))
+        tst = ev["splits"]["test"]
+        require(tst["sha256"] == entry["held_out_split_sha256"], "CriticalWeft split digest differs")
+        require(tst["rows"] == entry["held_out_records"] and tst["groups"] == entry["held_out_groups"], "CriticalWeft holdout count differs")
+        require(ev["test"]["model"]["mae_k"] == entry["held_out_mae_k"], "CriticalWeft headline score differs")
+        require(ev["test"]["ridge"]["mae_k"] == entry["baseline_mae_k"], "CriticalWeft baseline differs")
+        return
     if case.startswith("drive-signature-"):
         module = import_local("stackweft_drivesignature", release / "inference.py")
         ex = json.loads((weights.parent / "example.json").read_text(encoding="utf-8"))

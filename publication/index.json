@@ -523,6 +523,42 @@
       "sha256": "b4d376033f34f6fe201eec2a78b03dccfd2f47409dcd05c8be827d04dff9d792",
       "tests": 5,
       "commit": "20560428c0a87b6b8293a72bf0fab81a1a28a2cf"
+    },
+    {
+      "source": "releases/catalogue/v0.1.28",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.28.zip",
+      "version": "0.1.28",
+      "tests": 13,
+      "id": "catalogue",
+      "commit": "be3e106d639a8a58878bd75cbcc82eeb9d8f4d88",
+      "sha256": "719c00ba756bbe44ee835b32e020a4b61090ccce968c7f720c27b5d243b386e4"
+    },
+    {
+      "source": "releases/critical-temperature/v0.1.0",
+      "zip": "releases/critical-temperature/StackWeft-critical-temperature-v0.1.0.zip",
+      "version": "0.1.0",
+      "tests": 5,
+      "id": "critical-temperature",
+      "commit": "be3e106d639a8a58878bd75cbcc82eeb9d8f4d88",
+      "sha256": "f00a57c15453deb064a80a245653a03f530f5c33d6f28be276dd8d0ef949391c"
+    },
+    {
+      "source": "releases/metro-hour-benchmark/v0.1.0",
+      "zip": "releases/metro-hour-benchmark/StackWeft-metro-hour-benchmark-v0.1.0.zip",
+      "version": "0.1.0",
+      "tests": 7,
+      "id": "metro-hour-benchmark",
+      "commit": "be3e106d639a8a58878bd75cbcc82eeb9d8f4d88",
+      "sha256": "d2f9908182f9632ec1baf337931725aa11a9e0a85b761b5e50eb95272239f992"
+    },
+    {
+      "source": "releases/foldfence/v0.1.0",
+      "zip": "releases/foldfence/StackWeft-foldfence-v0.1.0.zip",
+      "version": "0.1.0",
+      "tests": 9,
+      "id": "foldfence",
+      "commit": "be3e106d639a8a58878bd75cbcc82eeb9d8f4d88",
+      "sha256": "4c8be2026a0a1e790c6cb152411d92bab7163fc67455cb793a5e3ff72d9f2914"
     }
   ]
 }

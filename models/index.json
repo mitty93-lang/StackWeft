@@ -938,6 +938,42 @@
       "output": "Laboratory condition ID and winning logit",
       "use": "Reproduce a historical motor-condition feature benchmark",
       "limits": "No raw signal processing, deployment, live device control, or independent machine IDs"
+    },
+    {
+      "id": "critical-temperature-v0.1.0",
+      "name": "CriticalWeft",
+      "version": "0.1.0",
+      "status": "Historical materials-science held-out element-set benchmark",
+      "architecture": "24-tree ExtraTrees regressor with 81 features",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "be3e106d639a8a58878bd75cbcc82eeb9d8f4d88",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/critical-temperature/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "1afe873d8d2fc57fb2419e15be02393369d8df1d95c7ff08e1594399f067fc63",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/critical-temperature/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/critical-temperature/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/critical-temperature/StackWeft-critical-temperature-v0.1.0.zip",
+      "archive_sha256": "f00a57c15453deb064a80a245653a03f530f5c33d6f28be276dd8d0ef949391c",
+      "training_records": 14631,
+      "validation_records": 3367,
+      "held_out_records": 3265,
+      "held_out_groups": 673,
+      "held_out_split_sha256": "0a97d80075e3a414cfd9aa03b3a07fceb0426b6af5913a7e7f14d37f83f170e4",
+      "held_out_mae_k": 9.0321919,
+      "baseline_mae_k": 12.11767728,
+      "median_mae_k": 25.46507317,
+      "data": "UCI Superconductivty Data measured critical temperatures",
+      "data_source": "https://doi.org/10.24432/C53P47",
+      "data_license": "CC BY 4.0",
+      "runtime": "Python 3.11+ standard-library inference",
+      "complete_weights": true,
+      "run": "python inference.py verified-run/example.json",
+      "inputs": "81 materials composition-derived descriptors",
+      "output": "Critical temperature estimate in kelvin",
+      "use": "Replay historic materials data and compare regressors",
+      "limits": "No prediction of whether a material superconducts; no independent site validation.",
+      "catalogue_ids": [
+        "SW-26-01"
+      ]
     }
   ]
 }

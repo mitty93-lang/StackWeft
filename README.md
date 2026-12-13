@@ -1,9 +1,20 @@
 # StackWeft
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
-StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 616 named offerings** with official sources.
+StackWeft maps AI products, tools, resources and services across the full industry. It also develops and evaluates open-source and open-weight model projects. The current catalogue contains **30 domains, 181 category records, and 646 named offerings** with official sources.
 
-## Current release: SnapshotLoom and DriveSignature
+## Current release: EdgeWeight, CriticalWeft, MetroHour Benchmark and FoldFence
+
+This cycle adds 30 checked primary-source offerings, one in every catalogue domain, and four working open-source releases. The [coverage ledger](releases/catalogue/v0.1.28/implementation-coverage.json) distinguishes market listings and measured first-party increments from full-category completion.
+
+| Download | What it does |
+| --- | --- |
+| [EdgeWeight and catalogue ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/catalogue/StackWeft-catalogue-v0.1.28.zip) · [About](releases/catalogue/v0.1.28/EDGEWEIGHT.md) | Compresses affine weights to signed 8-bit values and checks numeric drift. On 11,000 measured inputs, winning outputs agreed on 10,847; the full packed file used 13.57% of the canonical float JSON size. |
+| [CriticalWeft complete model ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/critical-temperature/StackWeft-critical-temperature-v0.1.0.zip) · [Model card](models/critical-temperature-v0.1.0/MODEL-CARD.md) | Estimates superconducting critical temperature from 81 known descriptors. Mean absolute error was 9.03 K versus 12.12 K for ridge on 3,265 measured inputs from held-out element sets. |
+| [MetroHour Benchmark ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/metro-hour-benchmark/StackWeft-metro-hour-benchmark-v0.1.0.zip) · [About](releases/metro-hour-benchmark/v0.1.0/README.md) | Replays time-ordered highway traffic measurements so analysts can compare forecasts against fixed baselines. |
+| [FoldFence ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/foldfence/StackWeft-foldfence-v0.1.0.zip) · [About](releases/foldfence/v0.1.0/README.md) | Audits exact duplicate features during dataset curation and quarantines duplicate groups that cross train/test boundaries. |
+
+## Previous release: SnapshotLoom and DriveSignature
 
 SnapshotLoom compares keyed local CSV dataset versions for SW-04-04, with deterministic semantic hashes and column drift evidence. This release adds 30 sourced offerings, one per domain. DriveSignature uses real precomputed motor-current features and scores 5,765/11,000 on a fixed historical blocked holdout, versus 2,912/11,000 with one centroid per class. It is not a production diagnosis model.
 
@@ -23,7 +34,7 @@ BatchSpindle groups inference jobs by model and token budget. The catalogue incl
 
 New releases start with a plain-language **About** section and a **Quick start**. Read those first to see who the release is for, what you can do with it, and what publishing the source or weights lets you inspect, reproduce, or adapt. Setup and evaluation details follow in the [release documentation standard](project/model-release-standard.md).
 
-- [Current industry catalogue](releases/catalogue/v0.1.27/README.md) · [JSON](releases/catalogue/v0.1.27/catalogue-v0.1.27.json) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/20560428c0a87b6b8293a72bf0fab81a1a28a2cf/releases/catalogue/StackWeft-catalogue-v0.1.27.zip) · SHA-256 `f3a920b5a50971f00d751a830b1ac5d739a1d5d16ee9d1b69b7c2902f0a3fb11`
+- [Current industry catalogue](releases/catalogue/v0.1.28/README.md) · [JSON](releases/catalogue/v0.1.28/catalogue-v0.1.28.json) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/catalogue/StackWeft-catalogue-v0.1.28.zip) · SHA-256 `719c00ba756bbe44ee835b32e020a4b61090ccce968c7f720c27b5d243b386e4`
 - [Model library](#model-library) · [Model release standard](project/model-release-standard.md) · [R&D procedure](project/rd-procedure.md)
 - [Release index and SHA-256 digests](publication/index.json) · [License](LICENSE) · [Project attribution](NOTICE)
 
@@ -287,3 +298,9 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 Portable multinomial logistic classifier from 48 already extracted motor-current statistics. **5,765/11,000** held-out vectors correct, compared with **2,912/11,000** for the nearest-centroid baseline and **1,000/11,000** for majority. Fixed historical study with no independent machine IDs, not a production diagnosis system.
 
 Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/drive-signature-v0.1.0/MODEL-CARD.md) · [Full weights](https://github.com/mitty93-lang/StackWeft/blob/20560428c0a87b6b8293a72bf0fab81a1a28a2cf/releases/drive-signature/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/20560428c0a87b6b8293a72bf0fab81a1a28a2cf/releases/drive-signature/v0.1.0/verified-run/evaluation.json) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/20560428c0a87b6b8293a72bf0fab81a1a28a2cf/releases/drive-signature/StackWeft-drive-signature-v0.1.0.zip).
+
+### CriticalWeft v0.1.0
+
+A portable materials-science regressor using 24 trees and 81 descriptors. It scored **9.03 K** mean absolute error on **3,265** observations spanning **673** element-set families excluded from training and validation. Ridge scored 12.12 K and the training median scored 25.47 K. It estimates temperature for measured superconductivity research; it does not establish whether a new material superconducts.
+
+Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. [Model card](models/critical-temperature-v0.1.0/MODEL-CARD.md) · [Complete weights](https://github.com/mitty93-lang/StackWeft/blob/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/critical-temperature/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/critical-temperature/v0.1.0/verified-run/evaluation.json) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/be3e106d639a8a58878bd75cbcc82eeb9d8f4d88/releases/critical-temperature/StackWeft-critical-temperature-v0.1.0.zip).

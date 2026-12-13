@@ -1,0 +1,62 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T10:05:00Z",
+  "base_commit": "be4d30123cbb3d69bde31ab0364f853bfa86887f",
+  "artifact_commit": "be3e106d639a8a58878bd75cbcc82eeb9d8f4d88",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.28",
+  "new_named_offerings": 30,
+  "named_offerings": 646,
+  "market_domains": 30,
+  "market_categories": 181,
+  "new_qualified_objectives": {
+    "SW-09-06": "EdgeWeight",
+    "SW-26-01": "CriticalWeft",
+    "SW-13-02": "MetroHour Benchmark",
+    "SW-04-02": "FoldFence"
+  },
+  "releases": {
+    "catalogue": {
+      "source": "releases/catalogue/v0.1.28",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.28.zip",
+      "version": "0.1.28",
+      "tests": 13,
+      "id": "catalogue",
+      "commit": "be3e106d639a8a58878bd75cbcc82eeb9d8f4d88",
+      "sha256": "719c00ba756bbe44ee835b32e020a4b61090ccce968c7f720c27b5d243b386e4"
+    },
+    "critical-temperature": {
+      "source": "releases/critical-temperature/v0.1.0",
+      "zip": "releases/critical-temperature/StackWeft-critical-temperature-v0.1.0.zip",
+      "version": "0.1.0",
+      "tests": 5,
+      "id": "critical-temperature",
+      "commit": "be3e106d639a8a58878bd75cbcc82eeb9d8f4d88",
+      "sha256": "f00a57c15453deb064a80a245653a03f530f5c33d6f28be276dd8d0ef949391c"
+    },
+    "metro-hour-benchmark": {
+      "source": "releases/metro-hour-benchmark/v0.1.0",
+      "zip": "releases/metro-hour-benchmark/StackWeft-metro-hour-benchmark-v0.1.0.zip",
+      "version": "0.1.0",
+      "tests": 7,
+      "id": "metro-hour-benchmark",
+      "commit": "be3e106d639a8a58878bd75cbcc82eeb9d8f4d88",
+      "sha256": "d2f9908182f9632ec1baf337931725aa11a9e0a85b761b5e50eb95272239f992"
+    },
+    "foldfence": {
+      "source": "releases/foldfence/v0.1.0",
+      "zip": "releases/foldfence/StackWeft-foldfence-v0.1.0.zip",
+      "version": "0.1.0",
+      "tests": 9,
+      "id": "foldfence",
+      "commit": "be3e106d639a8a58878bd75cbcc82eeb9d8f4d88",
+      "sha256": "4c8be2026a0a1e790c6cb152411d92bab7163fc67455cb793a5e3ff72d9f2914"
+    }
+  },
+  "reproduction": {
+    "criticalweft": "Independent rerun matched all four run JSON outputs.",
+    "edgeweight": "Release CLI tests and archived numeric receipt replay.",
+    "metro_hour_benchmark": "Fixed chronological real UCI replay.",
+    "foldfence": "Exact measured UCI source benchmark and extracted ZIP tests."
+  }
+}
