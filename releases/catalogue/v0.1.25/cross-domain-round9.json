@@ -1,0 +1,392 @@
+[
+  {
+    "id": "SWO-0317",
+    "name": "AMD Instinct MI300X",
+    "provider": "AMD",
+    "category_ids": [
+      "SW-01-01"
+    ],
+    "source_url": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html",
+    "capability_sources": {
+      "SW-01-01": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0318",
+    "name": "Vultr Cloud GPU",
+    "provider": "Vultr",
+    "category_ids": [
+      "SW-02-01"
+    ],
+    "source_url": "https://docs.vultr.com/product-overviews/cloud-gpu",
+    "capability_sources": {
+      "SW-02-01": "https://docs.vultr.com/product-overviews/cloud-gpu"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0319",
+    "name": "AWS Registry of Open Data",
+    "provider": "Amazon Web Services",
+    "category_ids": [
+      "SW-03-02"
+    ],
+    "source_url": "https://registry.opendata.aws/",
+    "capability_sources": {
+      "SW-03-02": "https://registry.opendata.aws/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0320",
+    "name": "lakeFS",
+    "provider": "lakeFS",
+    "category_ids": [
+      "SW-04-04"
+    ],
+    "source_url": "https://docs.lakefs.io/",
+    "capability_sources": {
+      "SW-04-04": "https://docs.lakefs.io/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0321",
+    "name": "Supervisely data annotation",
+    "provider": "Supervisely",
+    "category_ids": [
+      "SW-05-02"
+    ],
+    "source_url": "https://docs.supervisely.com/",
+    "capability_sources": {
+      "SW-05-02": "https://docs.supervisely.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0322",
+    "name": "Hugging Face Accelerate",
+    "provider": "Hugging Face",
+    "category_ids": [
+      "SW-06-04"
+    ],
+    "source_url": "https://huggingface.co/docs/accelerate/index",
+    "capability_sources": {
+      "SW-06-04": "https://huggingface.co/docs/accelerate/index"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0323",
+    "name": "Mistral Small 3.1 24B Instruct",
+    "provider": "Mistral AI",
+    "category_ids": [
+      "SW-07-03"
+    ],
+    "source_url": "https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503",
+    "capability_sources": {
+      "SW-07-03": "https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0324",
+    "name": "Google OR-Tools",
+    "provider": "Google",
+    "category_ids": [
+      "SW-08-04"
+    ],
+    "source_url": "https://developers.google.com/optimization",
+    "capability_sources": {
+      "SW-08-04": "https://developers.google.com/optimization"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0325",
+    "name": "NVIDIA TensorRT-LLM",
+    "provider": "NVIDIA",
+    "category_ids": [
+      "SW-09-01"
+    ],
+    "source_url": "https://nvidia.github.io/TensorRT-LLM/",
+    "capability_sources": {
+      "SW-09-01": "https://nvidia.github.io/TensorRT-LLM/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0326",
+    "name": "Gradio",
+    "provider": "Gradio",
+    "category_ids": [
+      "SW-10-03"
+    ],
+    "source_url": "https://gradio.app/docs",
+    "capability_sources": {
+      "SW-10-03": "https://gradio.app/docs"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0327",
+    "name": "Redis vector search",
+    "provider": "Redis",
+    "category_ids": [
+      "SW-11-01"
+    ],
+    "source_url": "https://redis.io/docs/latest/develop/ai/search-and-query/vectors/",
+    "capability_sources": {
+      "SW-11-01": "https://redis.io/docs/latest/develop/ai/search-and-query/vectors/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0328",
+    "name": "Fiddler AI Observability",
+    "provider": "Fiddler AI",
+    "category_ids": [
+      "SW-12-01"
+    ],
+    "source_url": "https://www.fiddler.ai/",
+    "capability_sources": {
+      "SW-12-01": "https://www.fiddler.ai/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0329",
+    "name": "SWE-bench benchmark",
+    "provider": "SWE-bench contributors",
+    "category_ids": [
+      "SW-13-02"
+    ],
+    "source_url": "https://www.swebench.com/",
+    "capability_sources": {
+      "SW-13-02": "https://www.swebench.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0330",
+    "name": "Google Differential Privacy library",
+    "provider": "Google",
+    "category_ids": [
+      "SW-14-04"
+    ],
+    "source_url": "https://github.com/google/differential-privacy",
+    "capability_sources": {
+      "SW-14-04": "https://github.com/google/differential-privacy"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0331",
+    "name": "Hugging Face Model Cards",
+    "provider": "Hugging Face",
+    "category_ids": [
+      "SW-15-06"
+    ],
+    "source_url": "https://huggingface.co/docs/hub/model-cards",
+    "capability_sources": {
+      "SW-15-06": "https://huggingface.co/docs/hub/model-cards"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0332",
+    "name": "Fathom AI Notetaker",
+    "provider": "Fathom",
+    "category_ids": [
+      "SW-16-02"
+    ],
+    "source_url": "https://www.fathom.ai/",
+    "capability_sources": {
+      "SW-16-02": "https://www.fathom.ai/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0333",
+    "name": "JetBrains Junie",
+    "provider": "JetBrains",
+    "category_ids": [
+      "SW-17-01"
+    ],
+    "source_url": "https://junie.jetbrains.com/",
+    "capability_sources": {
+      "SW-17-01": "https://junie.jetbrains.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0334",
+    "name": "Dynamic Yield NextML recommendations",
+    "provider": "Dynamic Yield",
+    "category_ids": [
+      "SW-18-03"
+    ],
+    "source_url": "https://support.dynamicyield.com/hc/en-us/articles/360014180617-NextML-Algorithm-Deep-Learning-Recommendations",
+    "capability_sources": {
+      "SW-18-03": "https://support.dynamicyield.com/hc/en-us/articles/360014180617-NextML-Algorithm-Deep-Learning-Recommendations"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0335",
+    "name": "Descript AI editing",
+    "provider": "Descript",
+    "category_ids": [
+      "SW-19-05"
+    ],
+    "source_url": "https://www.descript.com/",
+    "capability_sources": {
+      "SW-19-05": "https://www.descript.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0336",
+    "name": "fast.ai Practical Deep Learning for Coders",
+    "provider": "fast.ai",
+    "category_ids": [
+      "SW-20-06"
+    ],
+    "source_url": "https://course.fast.ai/",
+    "capability_sources": {
+      "SW-20-06": "https://course.fast.ai/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0337",
+    "name": "BioImage Archive",
+    "provider": "EMBL-EBI",
+    "category_ids": [
+      "SW-21-06"
+    ],
+    "source_url": "https://www.ebi.ac.uk/bioimage-archive/",
+    "capability_sources": {
+      "SW-21-06": "https://www.ebi.ac.uk/bioimage-archive/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0338",
+    "name": "Vincent AI legal research",
+    "provider": "Clio",
+    "category_ids": [
+      "SW-22-05"
+    ],
+    "source_url": "https://vlex.com/vincent-ai",
+    "capability_sources": {
+      "SW-22-05": "https://vlex.com/vincent-ai"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0339",
+    "name": "MVTec HALCON",
+    "provider": "MVTec",
+    "category_ids": [
+      "SW-23-02"
+    ],
+    "source_url": "https://www.mvtec.com/products/halcon",
+    "capability_sources": {
+      "SW-23-02": "https://www.mvtec.com/products/halcon"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0340",
+    "name": "Luxonis DepthAI on-device inference",
+    "provider": "Luxonis",
+    "category_ids": [
+      "SW-24-03"
+    ],
+    "source_url": "https://docs.luxonis.com/software-v3/depthai/",
+    "capability_sources": {
+      "SW-24-03": "https://docs.luxonis.com/software-v3/depthai/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0341",
+    "name": "FourCastNet",
+    "provider": "NVIDIA Research",
+    "category_ids": [
+      "SW-25-03"
+    ],
+    "source_url": "https://github.com/NVlabs/FourCastNet",
+    "capability_sources": {
+      "SW-25-03": "https://github.com/NVlabs/FourCastNet"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0342",
+    "name": "OpenML benchmark suites",
+    "provider": "OpenML",
+    "category_ids": [
+      "SW-26-06"
+    ],
+    "source_url": "https://docs.openml.org/benchmark/",
+    "capability_sources": {
+      "SW-26-06": "https://docs.openml.org/benchmark/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0343",
+    "name": "FLAIM FTS emergency training simulator",
+    "provider": "FLAIM Systems",
+    "category_ids": [
+      "SW-27-04"
+    ],
+    "source_url": "https://flaimsystems.com/emergency-services",
+    "capability_sources": {
+      "SW-27-04": "https://flaimsystems.com/emergency-services"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0344",
+    "name": "Project Relate",
+    "provider": "Google",
+    "category_ids": [
+      "SW-28-02"
+    ],
+    "source_url": "https://sites.research.google/relate/",
+    "capability_sources": {
+      "SW-28-02": "https://sites.research.google/relate/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0345",
+    "name": "ONNX community and standard",
+    "provider": "Linux Foundation AI & Data",
+    "category_ids": [
+      "SW-29-06"
+    ],
+    "source_url": "https://onnx.ai/",
+    "capability_sources": {
+      "SW-29-06": "https://onnx.ai/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0346",
+    "name": "Dell XPS 13 9345 Copilot+ PC",
+    "provider": "Dell",
+    "category_ids": [
+      "SW-30-01"
+    ],
+    "source_url": "https://www.dell.com/en-us/shop/laptops/spd/xps139345",
+    "capability_sources": {
+      "SW-30-01": "https://www.dell.com/en-us/shop/laptops/spd/xps139345"
+    },
+    "observed_on": "2026-12-13"
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "id": "SWO-0527",
+    "name": "XNNPACK neural-network operators",
+    "provider": "Google",
+    "category_ids": [
+      "SW-01-04"
+    ],
+    "source_url": "https://github.com/google/XNNPACK",
+    "capability_sources": {
+      "SW-01-04": "https://github.com/google/XNNPACK"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0528",
+    "name": "KubeRay operator",
+    "provider": "KubeRay",
+    "category_ids": [
+      "SW-02-05"
+    ],
+    "source_url": "https://github.com/kuberay-project/kuberay",
+    "capability_sources": {
+      "SW-02-05": "https://github.com/kuberay-project/kuberay"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0529",
+    "name": "Global Historical Climatology Network Daily",
+    "provider": "NOAA",
+    "category_ids": [
+      "SW-03-02"
+    ],
+    "source_url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+    "capability_sources": {
+      "SW-03-02": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0530",
+    "name": "Meltano data integration",
+    "provider": "Meltano",
+    "category_ids": [
+      "SW-04-01"
+    ],
+    "source_url": "https://github.com/meltano/meltano",
+    "capability_sources": {
+      "SW-04-01": "https://github.com/meltano/meltano"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0531",
+    "name": "Diffgram data annotation",
+    "provider": "Diffgram",
+    "category_ids": [
+      "SW-05-02"
+    ],
+    "source_url": "https://github.com/diffgram/diffgram",
+    "capability_sources": {
+      "SW-05-02": "https://github.com/diffgram/diffgram"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0532",
+    "name": "JAX composable transformations",
+    "provider": "JAX",
+    "category_ids": [
+      "SW-06-02"
+    ],
+    "source_url": "https://github.com/jax-ml/jax",
+    "capability_sources": {
+      "SW-06-02": "https://github.com/jax-ml/jax"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0533",
+    "name": "IBM Granite 3.3 2B Instruct",
+    "provider": "IBM",
+    "category_ids": [
+      "SW-07-03"
+    ],
+    "source_url": "https://huggingface.co/ibm-granite/granite-3.3-2b-instruct",
+    "capability_sources": {
+      "SW-07-03": "https://huggingface.co/ibm-granite/granite-3.3-2b-instruct"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0534",
+    "name": "LightFM recommender",
+    "provider": "Lyst",
+    "category_ids": [
+      "SW-08-02"
+    ],
+    "source_url": "https://github.com/lyst/lightfm",
+    "capability_sources": {
+      "SW-08-02": "https://github.com/lyst/lightfm"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0535",
+    "name": "ExecuTorch edge inference runtime",
+    "provider": "PyTorch",
+    "category_ids": [
+      "SW-09-01"
+    ],
+    "source_url": "https://github.com/pytorch/executorch",
+    "capability_sources": {
+      "SW-09-01": "https://github.com/pytorch/executorch"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0536",
+    "name": "LLMWare application toolkit",
+    "provider": "LLMWare",
+    "category_ids": [
+      "SW-10-03"
+    ],
+    "source_url": "https://github.com/llmware-ai/llmware",
+    "capability_sources": {
+      "SW-10-03": "https://github.com/llmware-ai/llmware"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0537",
+    "name": "Apache Jena semantic web framework",
+    "provider": "Apache Software Foundation",
+    "category_ids": [
+      "SW-11-05"
+    ],
+    "source_url": "https://jena.apache.org/",
+    "capability_sources": {
+      "SW-11-05": "https://jena.apache.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0538",
+    "name": "Logfire OpenTelemetry instrumentation",
+    "provider": "Pydantic",
+    "category_ids": [
+      "SW-12-02"
+    ],
+    "source_url": "https://github.com/pydantic/logfire",
+    "capability_sources": {
+      "SW-12-02": "https://github.com/pydantic/logfire"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0539",
+    "name": "OpenAI Simple Evals",
+    "provider": "OpenAI",
+    "category_ids": [
+      "SW-13-01"
+    ],
+    "source_url": "https://github.com/openai/simple-evals",
+    "capability_sources": {
+      "SW-13-01": "https://github.com/openai/simple-evals"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0540",
+    "name": "OpenDP privacy accounting and transformations",
+    "provider": "OpenDP",
+    "category_ids": [
+      "SW-14-04"
+    ],
+    "source_url": "https://github.com/opendp/opendp",
+    "capability_sources": {
+      "SW-14-04": "https://github.com/opendp/opendp"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0541",
+    "name": "Frictionless Data Package documentation",
+    "provider": "Frictionless Data",
+    "category_ids": [
+      "SW-15-06"
+    ],
+    "source_url": "https://specs.frictionlessdata.io/data-package/",
+    "capability_sources": {
+      "SW-15-06": "https://specs.frictionlessdata.io/data-package/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0542",
+    "name": "LibreTranslate local translation",
+    "provider": "LibreTranslate",
+    "category_ids": [
+      "SW-16-05"
+    ],
+    "source_url": "https://github.com/LibreTranslate/LibreTranslate",
+    "capability_sources": {
+      "SW-16-05": "https://github.com/LibreTranslate/LibreTranslate"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0543",
+    "name": "Doxygen source documentation generator",
+    "provider": "Doxygen",
+    "category_ids": [
+      "SW-17-04"
+    ],
+    "source_url": "https://www.doxygen.nl/",
+    "capability_sources": {
+      "SW-17-04": "https://www.doxygen.nl/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0544",
+    "name": "LensKit recommendation toolkit",
+    "provider": "LensKit",
+    "category_ids": [
+      "SW-18-03"
+    ],
+    "source_url": "https://github.com/lenskit/lkpy",
+    "capability_sources": {
+      "SW-18-03": "https://github.com/lenskit/lkpy"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0545",
+    "name": "PixArt-alpha image generation",
+    "provider": "PixArt-alpha",
+    "category_ids": [
+      "SW-19-01"
+    ],
+    "source_url": "https://github.com/PixArt-alpha/PixArt-alpha",
+    "capability_sources": {
+      "SW-19-01": "https://github.com/PixArt-alpha/PixArt-alpha"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0546",
+    "name": "Made With ML engineering course",
+    "provider": "Made With ML",
+    "category_ids": [
+      "SW-20-06"
+    ],
+    "source_url": "https://madewithml.com/",
+    "capability_sources": {
+      "SW-20-06": "https://madewithml.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0547",
+    "name": "OASIS Brains imaging datasets",
+    "provider": "Washington University",
+    "category_ids": [
+      "SW-21-06"
+    ],
+    "source_url": "https://sites.wustl.edu/oasisbrains/",
+    "capability_sources": {
+      "SW-21-06": "https://sites.wustl.edu/oasisbrains/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0548",
+    "name": "FinRobot financial analysis framework",
+    "provider": "AI4Finance Foundation",
+    "category_ids": [
+      "SW-22-04"
+    ],
+    "source_url": "https://github.com/AI4Finance-Foundation/FinRobot",
+    "capability_sources": {
+      "SW-22-04": "https://github.com/AI4Finance-Foundation/FinRobot"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0549",
+    "name": "Intel Geti computer vision platform",
+    "provider": "Intel",
+    "category_ids": [
+      "SW-23-02"
+    ],
+    "source_url": "https://github.com/open-edge-platform/geti",
+    "capability_sources": {
+      "SW-23-02": "https://github.com/open-edge-platform/geti"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0550",
+    "name": "Webots robot simulation",
+    "provider": "Cyberbotics",
+    "category_ids": [
+      "SW-24-04"
+    ],
+    "source_url": "https://github.com/cyberbotics/webots",
+    "capability_sources": {
+      "SW-24-04": "https://github.com/cyberbotics/webots"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0551",
+    "name": "NASA Earthdata Worldview",
+    "provider": "NASA",
+    "category_ids": [
+      "SW-25-04"
+    ],
+    "source_url": "https://worldview.earthdata.nasa.gov/",
+    "capability_sources": {
+      "SW-25-04": "https://worldview.earthdata.nasa.gov/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0552",
+    "name": "Galaxy reproducible research platform",
+    "provider": "Galaxy Project",
+    "category_ids": [
+      "SW-26-06"
+    ],
+    "source_url": "https://galaxyproject.org/",
+    "capability_sources": {
+      "SW-26-06": "https://galaxyproject.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0553",
+    "name": "Public Safety Communications Research",
+    "provider": "NIST",
+    "category_ids": [
+      "SW-27-06"
+    ],
+    "source_url": "https://www.nist.gov/ctl/pscr",
+    "capability_sources": {
+      "SW-27-06": "https://www.nist.gov/ctl/pscr"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0554",
+    "name": "Subtitle Edit speech-to-text workflow",
+    "provider": "Subtitle Edit",
+    "category_ids": [
+      "SW-28-01"
+    ],
+    "source_url": "https://github.com/SubtitleEdit/subtitleedit",
+    "capability_sources": {
+      "SW-28-01": "https://github.com/SubtitleEdit/subtitleedit"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0555",
+    "name": "MLCommons open engineering community",
+    "provider": "MLCommons",
+    "category_ids": [
+      "SW-29-06"
+    ],
+    "source_url": "https://mlcommons.org/",
+    "capability_sources": {
+      "SW-29-06": "https://mlcommons.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0556",
+    "name": "openHAB home automation voice integration",
+    "provider": "openHAB Foundation",
+    "category_ids": [
+      "SW-30-03"
+    ],
+    "source_url": "https://www.openhab.org/docs/configuration/multimedia.html",
+    "capability_sources": {
+      "SW-30-03": "https://www.openhab.org/docs/configuration/multimedia.html"
+    },
+    "observed_on": "2026-12-13"
+  }
+]

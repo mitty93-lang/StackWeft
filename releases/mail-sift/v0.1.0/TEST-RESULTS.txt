@@ -1,0 +1,11 @@
+test_cli (test_mailsift.MailSiftTests.test_cli) ... ok
+test_example (test_mailsift.MailSiftTests.test_example) ... ok
+test_metrics (test_mailsift.MailSiftTests.test_metrics) ... ok
+test_reject_bad_range (test_mailsift.MailSiftTests.test_reject_bad_range) ... ok
+test_reject_nonfinite (test_mailsift.MailSiftTests.test_reject_nonfinite) ... ok
+test_reject_short_and_boolean (test_mailsift.MailSiftTests.test_reject_short_and_boolean) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests
+
+OK
