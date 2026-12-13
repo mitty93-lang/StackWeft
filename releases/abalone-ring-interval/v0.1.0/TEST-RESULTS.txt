@@ -1,0 +1,5 @@
+Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+KAIROS: pin the UCI source and CC BY 4.0 terms; group geometry across four frozen partitions; declare a linear ridge baseline.
+ATHOS/ALETHEIA: linear ridge validation MAE 1.55210024. Testing regularized quadratic terms on validation selected degree two with penalty 10.0 and float64 validation MAE 1.48349447.
+ATHOS: quantize model coefficients to INT16, reducing raw coefficient bytes from 440 to 110, without changing input normalization. Maximum absolute validation prediction shift: 0.00267346 rings. The package reports the measured shift rather than claiming lossless precision.
+ALETHEIA: fit the nominal 90% interval radius on the separate 646-record calibration split. Held-out MAE 1.51705506 rings versus linear 1.59464904. Coverage: 526/585. Verify standard-library and vectorized inference agreement to 1e-9 rings. Six tests passed and pinned-source replay reproduced weights and evaluation.

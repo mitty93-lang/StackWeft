@@ -1,0 +1,3 @@
+Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+Checked first-party sources for one named offering in each domain. Replaced links that no longer described the product. Comparing actual snapshots found 30 adds, zero edits or removals and 19 first listings.
+The type grid indexes category memberships once and emits counts and explicit gaps. Independent checks reconcile its totals to the full 181-row catalogue and test an exact type filter. Fixed four inherited query expectations whose live counts expanded. All 60 tests passed from the candidate ZIP.

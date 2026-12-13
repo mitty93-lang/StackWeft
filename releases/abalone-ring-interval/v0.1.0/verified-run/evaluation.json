@@ -1,0 +1,123 @@
+{
+  "alpha": 10.0,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "comparisons": [
+    {
+      "alpha": 0.1,
+      "degree": 1,
+      "mae": 1.55251385
+    },
+    {
+      "alpha": 1.0,
+      "degree": 1,
+      "mae": 1.55210024
+    },
+    {
+      "alpha": 10.0,
+      "degree": 1,
+      "mae": 1.54811977
+    },
+    {
+      "alpha": 30.0,
+      "degree": 1,
+      "mae": 1.54321184
+    },
+    {
+      "alpha": 0.1,
+      "degree": 2,
+      "mae": 1.50078951
+    },
+    {
+      "alpha": 1.0,
+      "degree": 2,
+      "mae": 1.49739817
+    },
+    {
+      "alpha": 10.0,
+      "degree": 2,
+      "mae": 1.48349447
+    },
+    {
+      "alpha": 30.0,
+      "degree": 2,
+      "mae": 1.4843204
+    }
+  ],
+  "degree": 2,
+  "partitions": {
+    "calibration": {
+      "geometry_groups": 506,
+      "records": 646,
+      "sha256": "64bd6658b9ee79975c864cfeccb97e5cea00792cc8e89617ff1fd7099fd3e58a"
+    },
+    "test": {
+      "geometry_groups": 473,
+      "records": 585,
+      "sha256": "f6b89d4ae46e0512cc3f1ae2e77ee6bc90ecbee7c26e71b58c4bf2b334d53bbc"
+    },
+    "train": {
+      "geometry_groups": 1863,
+      "records": 2338,
+      "sha256": "182338097194b95c7bf03d316e0c88771366e5ff8ce3c53f88754f16bb4d94e3"
+    },
+    "validation": {
+      "geometry_groups": 481,
+      "records": 608,
+      "sha256": "514a6a3ffee4ef69351bbe516fe32f93c50fd4c926517cac120b53e0494283b1"
+    }
+  },
+  "raw_coefficient_bytes": {
+    "binary64": 440,
+    "int16": 110
+  },
+  "runtime": {
+    "numpy": "2.3.5",
+    "platform": "Linux x86_64",
+    "python": "3.12.16"
+  },
+  "source": {
+    "archive_sha256": "755a6a67c5b266961a3f149ea13be2cfb6e6c727e48cee3c83bc0b4526210ee4",
+    "conflicting_vectors": 0,
+    "input_rows": 4177,
+    "license": "CC BY 4.0",
+    "member_sha256": "de37cdcdcaaa50c309d514f248f7c2302a5f1f88c168905eba23fe2fbc78449f",
+    "source": "https://archive.ics.uci.edu/static/public/1/abalone.zip",
+    "unique_usable": 4177
+  },
+  "test": {
+    "coverage_by_group": {
+      "F": {
+        "covered": 165,
+        "total": 189
+      },
+      "I": {
+        "covered": 180,
+        "total": 194
+      },
+      "M": {
+        "covered": 181,
+        "total": 202
+      }
+    },
+    "covered": 526,
+    "linear_mae": 1.59464904,
+    "mae": 1.51705506,
+    "median_mae": 2.37948718,
+    "radius": 3.3367221418593953,
+    "records": 585
+  },
+  "train": {
+    "covered": 2127,
+    "linear_mae": 1.60922758,
+    "mae": 1.48765464,
+    "median_mae": 2.36270317,
+    "radius": 3.3367221418593953,
+    "records": 2338
+  },
+  "validation": {
+    "full": 1.48349447,
+    "int16": 1.4834789,
+    "linear": 1.55210024,
+    "max_prediction_delta": 0.00267346
+  }
+}

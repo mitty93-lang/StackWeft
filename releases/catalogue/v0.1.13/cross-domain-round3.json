@@ -1,0 +1,392 @@
+[
+  {
+    "id": "SWO-0137",
+    "name": "Hailo-8 AI Accelerator",
+    "provider": "Hailo",
+    "category_ids": [
+      "SW-01-03"
+    ],
+    "source_url": "https://hailo.ai/products/ai-accelerators/hailo-8-ai-accelerator/",
+    "capability_sources": {
+      "SW-01-03": "https://hailo.ai/products/ai-accelerators/hailo-8-ai-accelerator/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0138",
+    "name": "GKE GPU workloads",
+    "provider": "Google Cloud",
+    "category_ids": [
+      "SW-02-02"
+    ],
+    "source_url": "https://docs.cloud.google.com/kubernetes-engine/docs/how-to/gpus",
+    "capability_sources": {
+      "SW-02-02": "https://docs.cloud.google.com/kubernetes-engine/docs/how-to/gpus"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0139",
+    "name": "Shutterstock Data Licensing",
+    "provider": "Shutterstock",
+    "category_ids": [
+      "SW-03-01"
+    ],
+    "source_url": "https://www.shutterstock.com/data-licensing",
+    "capability_sources": {
+      "SW-03-01": "https://www.shutterstock.com/data-licensing"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0140",
+    "name": "Sensitive Data Protection de-identification",
+    "provider": "Google Cloud",
+    "category_ids": [
+      "SW-04-03"
+    ],
+    "source_url": "https://docs.cloud.google.com/sensitive-data-protection/docs/deidentify-sensitive-data",
+    "capability_sources": {
+      "SW-04-03": "https://docs.cloud.google.com/sensitive-data-protection/docs/deidentify-sensitive-data"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0141",
+    "name": "Toloka Platform annotation workforce",
+    "provider": "Toloka",
+    "category_ids": [
+      "SW-05-01"
+    ],
+    "source_url": "https://toloka.ai/mturk-migration",
+    "capability_sources": {
+      "SW-05-01": "https://toloka.ai/mturk-migration"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0142",
+    "name": "PEFT",
+    "provider": "Hugging Face",
+    "category_ids": [
+      "SW-06-05"
+    ],
+    "source_url": "https://github.com/huggingface/peft",
+    "capability_sources": {
+      "SW-06-05": "https://github.com/huggingface/peft"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0143",
+    "name": "Gemma 3",
+    "provider": "Google",
+    "category_ids": [
+      "SW-07-05"
+    ],
+    "source_url": "https://huggingface.co/google/gemma-3-4b-it",
+    "capability_sources": {
+      "SW-07-05": "https://huggingface.co/google/gemma-3-4b-it"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0144",
+    "name": "Chronos-2",
+    "provider": "Amazon Science",
+    "category_ids": [
+      "SW-08-01"
+    ],
+    "source_url": "https://github.com/amazon-science/chronos-forecasting",
+    "capability_sources": {
+      "SW-08-01": "https://github.com/amazon-science/chronos-forecasting"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0145",
+    "name": "TensorRT Model Optimizer",
+    "provider": "NVIDIA",
+    "category_ids": [
+      "SW-09-02"
+    ],
+    "source_url": "https://github.com/NVIDIA/Model-Optimizer",
+    "capability_sources": {
+      "SW-09-02": "https://github.com/NVIDIA/Model-Optimizer"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0146",
+    "name": "DSPy",
+    "provider": "Stanford NLP",
+    "category_ids": [
+      "SW-10-03"
+    ],
+    "source_url": "https://github.com/stanfordnlp/dspy",
+    "capability_sources": {
+      "SW-10-03": "https://github.com/stanfordnlp/dspy"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0147",
+    "name": "Vespa hybrid search",
+    "provider": "Vespa",
+    "category_ids": [
+      "SW-11-02"
+    ],
+    "source_url": "https://docs.vespa.ai/en/learn/tutorials/hybrid-search",
+    "capability_sources": {
+      "SW-11-02": "https://docs.vespa.ai/en/learn/tutorials/hybrid-search"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0148",
+    "name": "LiteLLM Fallbacks",
+    "provider": "BerriAI",
+    "category_ids": [
+      "SW-12-04"
+    ],
+    "source_url": "https://docs.litellm.ai/docs/proxy/reliability",
+    "capability_sources": {
+      "SW-12-04": "https://docs.litellm.ai/docs/proxy/reliability"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0149",
+    "name": "OpenAI Evals",
+    "provider": "OpenAI",
+    "category_ids": [
+      "SW-13-01"
+    ],
+    "source_url": "https://github.com/openai/evals",
+    "capability_sources": {
+      "SW-13-01": "https://github.com/openai/evals"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0150",
+    "name": "NeMo Guardrails",
+    "provider": "NVIDIA",
+    "category_ids": [
+      "SW-14-02"
+    ],
+    "source_url": "https://github.com/NVIDIA-NeMo/Guardrails",
+    "capability_sources": {
+      "SW-14-02": "https://github.com/NVIDIA-NeMo/Guardrails"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0151",
+    "name": "ISO/IEC 42001 AI Management System Pre-Certification Assessment",
+    "provider": "BSI",
+    "category_ids": [
+      "SW-15-05"
+    ],
+    "source_url": "https://fcms.bsigroup.com/en-GB/products-and-services/standards/iso-iec-42001-pre-certification/",
+    "capability_sources": {
+      "SW-15-05": "https://fcms.bsigroup.com/en-GB/products-and-services/standards/iso-iec-42001-pre-certification/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0152",
+    "name": "Claude",
+    "provider": "Anthropic",
+    "category_ids": [
+      "SW-16-01"
+    ],
+    "source_url": "https://www.anthropic.com/claude",
+    "capability_sources": {
+      "SW-16-01": "https://www.anthropic.com/claude"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0153",
+    "name": "AWS Transform for .NET",
+    "provider": "AWS",
+    "category_ids": [
+      "SW-17-05"
+    ],
+    "source_url": "https://docs.aws.amazon.com/transform/latest/userguide/dotnet.html",
+    "capability_sources": {
+      "SW-17-05": "https://docs.aws.amazon.com/transform/latest/userguide/dotnet.html"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0154",
+    "name": "Google Product Studio",
+    "provider": "Google",
+    "category_ids": [
+      "SW-18-01"
+    ],
+    "source_url": "https://support.google.com/merchants/answer/13708167?hl=en",
+    "capability_sources": {
+      "SW-18-01": "https://support.google.com/merchants/answer/13708167?hl=en"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0155",
+    "name": "Audacity OpenVINO AI Effects",
+    "provider": "Intel",
+    "category_ids": [
+      "SW-19-05"
+    ],
+    "source_url": "https://github.com/intel/openvino-plugins-ai-audacity",
+    "capability_sources": {
+      "SW-19-05": "https://github.com/intel/openvino-plugins-ai-audacity"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0156",
+    "name": "Kaggle Learn Intro to Machine Learning",
+    "provider": "Kaggle",
+    "category_ids": [
+      "SW-20-06"
+    ],
+    "source_url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+    "capability_sources": {
+      "SW-20-06": "https://www.kaggle.com/learn/intro-to-machine-learning"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0157",
+    "name": "Dragon Copilot",
+    "provider": "Microsoft",
+    "category_ids": [
+      "SW-21-01"
+    ],
+    "source_url": "https://www.microsoft.com/en-us/health-solutions/clinical-workflow/dragon-copilot",
+    "capability_sources": {
+      "SW-21-01": "https://www.microsoft.com/en-us/health-solutions/clinical-workflow/dragon-copilot"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0158",
+    "name": "Document AI for lending",
+    "provider": "Google Cloud",
+    "category_ids": [
+      "SW-22-03"
+    ],
+    "source_url": "https://cloud.google.com/solutions/lending-doc-ai",
+    "capability_sources": {
+      "SW-22-03": "https://cloud.google.com/solutions/lending-doc-ai"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0159",
+    "name": "LandingLens",
+    "provider": "LandingAI",
+    "category_ids": [
+      "SW-23-02"
+    ],
+    "source_url": "https://landing.ai/landinglens",
+    "capability_sources": {
+      "SW-23-02": "https://landing.ai/landinglens"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0160",
+    "name": "LocusONE",
+    "provider": "Locus Robotics",
+    "category_ids": [
+      "SW-24-05"
+    ],
+    "source_url": "https://locusrobotics.com/platform/locusone/",
+    "capability_sources": {
+      "SW-24-05": "https://locusrobotics.com/platform/locusone/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0161",
+    "name": "Plantix",
+    "provider": "PEAT",
+    "category_ids": [
+      "SW-25-01"
+    ],
+    "source_url": "https://plantix.net/en/",
+    "capability_sources": {
+      "SW-25-01": "https://plantix.net/en/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0162",
+    "name": "ArcGIS GeoAI",
+    "provider": "Esri",
+    "category_ids": [
+      "SW-26-03"
+    ],
+    "source_url": "https://www.esri.com/en-us/capabilities/geoai/overview",
+    "capability_sources": {
+      "SW-26-03": "https://www.esri.com/en-us/capabilities/geoai/overview"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0163",
+    "name": "DHS Artificial Intelligence Strategy",
+    "provider": "US Department of Homeland Security",
+    "category_ids": [
+      "SW-27-06"
+    ],
+    "source_url": "https://www.dhs.gov/sites/default/files/2025-09/25_0926_cio_dhs_ai_strategy_for_omb_m-25-21_508.pdf",
+    "capability_sources": {
+      "SW-27-06": "https://www.dhs.gov/sites/default/files/2025-09/25_0926_cio_dhs_ai_strategy_for_omb_m-25-21_508.pdf"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0164",
+    "name": "Magnifier Detection Mode",
+    "provider": "Apple",
+    "category_ids": [
+      "SW-28-03"
+    ],
+    "source_url": "https://support.apple.com/guide/iphone/iph35c335575/ios",
+    "capability_sources": {
+      "SW-28-03": "https://support.apple.com/guide/iphone/iph35c335575/ios"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0165",
+    "name": "LF AI & Data",
+    "provider": "Linux Foundation",
+    "category_ids": [
+      "SW-29-06"
+    ],
+    "source_url": "https://lfaidata.foundation/",
+    "capability_sources": {
+      "SW-29-06": "https://lfaidata.foundation/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0166",
+    "name": "Samsung Galaxy AI",
+    "provider": "Samsung",
+    "category_ids": [
+      "SW-30-01"
+    ],
+    "source_url": "https://www.samsung.com/us/galaxy-ai/",
+    "capability_sources": {
+      "SW-30-01": "https://www.samsung.com/us/galaxy-ai/"
+    },
+    "observed_on": "2026-12-13"
+  }
+]
