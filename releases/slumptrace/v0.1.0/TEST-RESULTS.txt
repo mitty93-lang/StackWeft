@@ -1,0 +1,2 @@
+Qualification scope: actual CLI auditing and review, malformed row rejection, duplicate-ID handling, weight checks, out-of-range abstention, and fixed holdout evidence.
+Reserved 25 source IDs: model MAE 14.60368090 cm; water baseline 12.62765267 cm; median baseline 19.20 cm.
