@@ -1,0 +1,47 @@
+{
+  "schema": "stackweft.metered-usage.v1",
+  "events": [
+    {
+      "event_id": "localember-cold-1",
+      "group": "cold",
+      "sku": "cloudrun-iowa-allocated-cpu",
+      "unit": "vcpu_second",
+      "quantity": "5.5082"
+    },
+    {
+      "event_id": "localember-cold-2",
+      "group": "cold",
+      "sku": "cloudrun-iowa-allocated-cpu",
+      "unit": "vcpu_second",
+      "quantity": "5.1584"
+    },
+    {
+      "event_id": "localember-cold-3",
+      "group": "cold",
+      "sku": "cloudrun-iowa-allocated-cpu",
+      "unit": "vcpu_second",
+      "quantity": "2.058"
+    },
+    {
+      "event_id": "localember-warmed-1",
+      "group": "warmed",
+      "sku": "cloudrun-iowa-allocated-cpu",
+      "unit": "vcpu_second",
+      "quantity": "2.9508"
+    },
+    {
+      "event_id": "localember-warmed-2",
+      "group": "warmed",
+      "sku": "cloudrun-iowa-allocated-cpu",
+      "unit": "vcpu_second",
+      "quantity": "3.0058"
+    },
+    {
+      "event_id": "localember-warmed-3",
+      "group": "warmed",
+      "sku": "cloudrun-iowa-allocated-cpu",
+      "unit": "vcpu_second",
+      "quantity": "2.9326"
+    }
+  ]
+}

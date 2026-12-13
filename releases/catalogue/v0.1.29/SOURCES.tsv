@@ -1,0 +1,30 @@
+SW-01-02|Qualcomm Cloud AI 100 Ultra inference card|Qualcomm|https://www.qualcomm.com/data-center/products/cloud-ai-100-ultra
+SW-02-05|OpenKruise workload automation|CNCF OpenKruise|https://openkruise.io/
+SW-03-02|Federal Reserve FRED research database|Federal Reserve Bank of St. Louis|https://fred.stlouisfed.org/
+SW-04-01|Dagster data orchestration toolkit|Dagster Labs|https://docs.dagster.io/
+SW-05-03|Surge AI human expert feedback|Surge AI|https://www.surgehq.ai/
+SW-06-02|Equinox JAX model library|Patrick Kidger|https://github.com/patrick-kidger/equinox
+SW-07-03|Gemma 3 270M instruction-tuned weights|Google|https://huggingface.co/google/gemma-3-270m-it
+SW-08-05|AutoGluon automated model training|AutoGluon|https://auto.gluon.ai/
+SW-09-01|OpenVINO GenAI inference library|Intel|https://github.com/openvinotoolkit/openvino.genai
+SW-10-01|Azure AI Inference Python SDK|Microsoft|https://learn.microsoft.com/en-us/python/api/overview/azure/ai-inference-readme
+SW-11-04|OpenSearch ML Commons semantic search|OpenSearch Project|https://docs.opensearch.org/latest/ml-commons-plugin/
+SW-12-03|OpenCost Kubernetes cost model|CNCF OpenCost|https://www.opencost.io/
+SW-13-02|Winogender Schemas benchmark|Rachel Rudinger and coauthors|https://github.com/rudinger/winogender-schemas
+SW-14-02|OPA Gatekeeper admission policy|Open Policy Agent|https://open-policy-agent.github.io/gatekeeper/website/
+SW-15-02|OpenPages risk and compliance registers|IBM|https://www.ibm.com/products/openpages/model-risk
+SW-16-05|OPUS-MT English-to-German translation weights|Helsinki NLP|https://huggingface.co/Helsinki-NLP/opus-mt-en-de
+SW-17-04|Read the Docs software documentation hosting|Read the Docs|https://about.readthedocs.com/
+SW-18-05|Zendesk AI for customer service|Zendesk|https://www.zendesk.com/ai/
+SW-19-05|LosslessCut editing and assembly|Mikael Finstad|https://github.com/mifi/lossless-cut
+SW-20-06|edX AI courses and workforce training|edX|https://www.edx.org/learn/artificial-intelligence
+SW-21-06|BIDMC PPG and respiration dataset|PhysioNet|https://physionet.org/content/bidmc/1.0.0/
+SW-22-05|Practical Law legal guidance platform|Thomson Reuters|https://legal.thomsonreuters.com/en/products/practical-law
+SW-23-02|CV-X industrial machine vision system|KEYENCE|https://www.keyence.com/products/vision/vision-sys/cv-x100/
+SW-24-04|Drake dynamics and robotics toolkit|Drake project|https://drake.mit.edu/
+SW-25-04|Giovanni satellite and Earth-science data analysis|NASA|https://giovanni.gsfc.nasa.gov/giovanni/
+SW-26-06|Earth System Grid Federation data archive|US Department of Energy|https://esgf.llnl.gov/
+SW-27-06|DesInventar disaster loss database|UNDRR|https://www.desinventar.net/
+SW-28-06|Speech Accessibility Project speech dataset|University of Illinois Urbana-Champaign|https://speechaccessibilityproject.beckman.illinois.edu/
+SW-29-04|GSA MAS procurement resources|US General Services Administration|https://www.gsa.gov/buy-through-us/purchasing-programs/multiple-award-schedule
+SW-30-05|Ford BlueCruise hands-free driver assistance|Ford|https://www.fromtheroad.ford.com/us/en/articles/2026/bluecruise--technology-designed-for-trust-driver-collaboration

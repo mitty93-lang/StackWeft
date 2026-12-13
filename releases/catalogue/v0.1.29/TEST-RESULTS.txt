@@ -1,0 +1,6 @@
+RateLedger v0.1.0 and StackWeft catalogue v0.1.29
+Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+
+RateLedger: 8 tests for baseline accounting, CLI budget pass/fail, duplicate events, rejected unknown tariffs and unit mismatches, decimal validation, tariff provenance, separated currency budgets and input-key ambiguity.
+Catalogue: 3 tests for the 30 offerings, domain and taxonomy conservation, and real catalogue CLI.
+Measured source: six published LocalEmber CPU timing observations from the experiment's pinned benchmark receipt. Derived two-allocation-capacity scenario yields 8.8892 measured workload units and 9.2 billed units for the warmed group; exact scenario price USD 0.0002208. Identical workloads reaching a budget exactly exit zero; exceeding by USD 0.00000001 reports failure with exit 2.

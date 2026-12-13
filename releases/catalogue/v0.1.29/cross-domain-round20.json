@@ -1,0 +1,392 @@
+[
+  {
+    "id": "SWO-0647",
+    "name": "Qualcomm Cloud AI 100 Ultra inference card",
+    "provider": "Qualcomm",
+    "category_ids": [
+      "SW-01-02"
+    ],
+    "source_url": "https://www.qualcomm.com/data-center/products/cloud-ai-100-ultra",
+    "capability_sources": {
+      "SW-01-02": "https://www.qualcomm.com/data-center/products/cloud-ai-100-ultra"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0648",
+    "name": "OpenKruise workload automation",
+    "provider": "CNCF OpenKruise",
+    "category_ids": [
+      "SW-02-05"
+    ],
+    "source_url": "https://openkruise.io/",
+    "capability_sources": {
+      "SW-02-05": "https://openkruise.io/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0649",
+    "name": "Federal Reserve FRED research database",
+    "provider": "Federal Reserve Bank of St. Louis",
+    "category_ids": [
+      "SW-03-02"
+    ],
+    "source_url": "https://fred.stlouisfed.org/",
+    "capability_sources": {
+      "SW-03-02": "https://fred.stlouisfed.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0650",
+    "name": "Dagster data orchestration toolkit",
+    "provider": "Dagster Labs",
+    "category_ids": [
+      "SW-04-01"
+    ],
+    "source_url": "https://docs.dagster.io/",
+    "capability_sources": {
+      "SW-04-01": "https://docs.dagster.io/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0651",
+    "name": "Surge AI human expert feedback",
+    "provider": "Surge AI",
+    "category_ids": [
+      "SW-05-03"
+    ],
+    "source_url": "https://www.surgehq.ai/",
+    "capability_sources": {
+      "SW-05-03": "https://www.surgehq.ai/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0652",
+    "name": "Equinox JAX model library",
+    "provider": "Patrick Kidger",
+    "category_ids": [
+      "SW-06-02"
+    ],
+    "source_url": "https://github.com/patrick-kidger/equinox",
+    "capability_sources": {
+      "SW-06-02": "https://github.com/patrick-kidger/equinox"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0653",
+    "name": "Gemma 3 270M instruction-tuned weights",
+    "provider": "Google",
+    "category_ids": [
+      "SW-07-03"
+    ],
+    "source_url": "https://huggingface.co/google/gemma-3-270m-it",
+    "capability_sources": {
+      "SW-07-03": "https://huggingface.co/google/gemma-3-270m-it"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0654",
+    "name": "AutoGluon automated model training",
+    "provider": "AutoGluon",
+    "category_ids": [
+      "SW-08-05"
+    ],
+    "source_url": "https://auto.gluon.ai/",
+    "capability_sources": {
+      "SW-08-05": "https://auto.gluon.ai/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0655",
+    "name": "OpenVINO GenAI inference library",
+    "provider": "Intel",
+    "category_ids": [
+      "SW-09-01"
+    ],
+    "source_url": "https://github.com/openvinotoolkit/openvino.genai",
+    "capability_sources": {
+      "SW-09-01": "https://github.com/openvinotoolkit/openvino.genai"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0656",
+    "name": "Azure AI Inference Python SDK",
+    "provider": "Microsoft",
+    "category_ids": [
+      "SW-10-01"
+    ],
+    "source_url": "https://learn.microsoft.com/en-us/python/api/overview/azure/ai-inference-readme",
+    "capability_sources": {
+      "SW-10-01": "https://learn.microsoft.com/en-us/python/api/overview/azure/ai-inference-readme"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0657",
+    "name": "OpenSearch ML Commons semantic search",
+    "provider": "OpenSearch Project",
+    "category_ids": [
+      "SW-11-04"
+    ],
+    "source_url": "https://docs.opensearch.org/latest/ml-commons-plugin/",
+    "capability_sources": {
+      "SW-11-04": "https://docs.opensearch.org/latest/ml-commons-plugin/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0658",
+    "name": "OpenCost Kubernetes cost model",
+    "provider": "CNCF OpenCost",
+    "category_ids": [
+      "SW-12-03"
+    ],
+    "source_url": "https://www.opencost.io/",
+    "capability_sources": {
+      "SW-12-03": "https://www.opencost.io/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0659",
+    "name": "Winogender Schemas benchmark",
+    "provider": "Rachel Rudinger and coauthors",
+    "category_ids": [
+      "SW-13-02"
+    ],
+    "source_url": "https://github.com/rudinger/winogender-schemas",
+    "capability_sources": {
+      "SW-13-02": "https://github.com/rudinger/winogender-schemas"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0660",
+    "name": "OPA Gatekeeper admission policy",
+    "provider": "Open Policy Agent",
+    "category_ids": [
+      "SW-14-02"
+    ],
+    "source_url": "https://open-policy-agent.github.io/gatekeeper/website/",
+    "capability_sources": {
+      "SW-14-02": "https://open-policy-agent.github.io/gatekeeper/website/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0661",
+    "name": "OpenPages risk and compliance registers",
+    "provider": "IBM",
+    "category_ids": [
+      "SW-15-02"
+    ],
+    "source_url": "https://www.ibm.com/products/openpages/model-risk",
+    "capability_sources": {
+      "SW-15-02": "https://www.ibm.com/products/openpages/model-risk"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0662",
+    "name": "OPUS-MT English-to-German translation weights",
+    "provider": "Helsinki NLP",
+    "category_ids": [
+      "SW-16-05"
+    ],
+    "source_url": "https://huggingface.co/Helsinki-NLP/opus-mt-en-de",
+    "capability_sources": {
+      "SW-16-05": "https://huggingface.co/Helsinki-NLP/opus-mt-en-de"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0663",
+    "name": "Read the Docs software documentation hosting",
+    "provider": "Read the Docs",
+    "category_ids": [
+      "SW-17-04"
+    ],
+    "source_url": "https://about.readthedocs.com/",
+    "capability_sources": {
+      "SW-17-04": "https://about.readthedocs.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0664",
+    "name": "Zendesk AI for customer service",
+    "provider": "Zendesk",
+    "category_ids": [
+      "SW-18-05"
+    ],
+    "source_url": "https://www.zendesk.com/ai/",
+    "capability_sources": {
+      "SW-18-05": "https://www.zendesk.com/ai/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0665",
+    "name": "LosslessCut editing and assembly",
+    "provider": "Mikael Finstad",
+    "category_ids": [
+      "SW-19-05"
+    ],
+    "source_url": "https://github.com/mifi/lossless-cut",
+    "capability_sources": {
+      "SW-19-05": "https://github.com/mifi/lossless-cut"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0666",
+    "name": "edX AI courses and workforce training",
+    "provider": "edX",
+    "category_ids": [
+      "SW-20-06"
+    ],
+    "source_url": "https://www.edx.org/learn/artificial-intelligence",
+    "capability_sources": {
+      "SW-20-06": "https://www.edx.org/learn/artificial-intelligence"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0667",
+    "name": "BIDMC PPG and respiration dataset",
+    "provider": "PhysioNet",
+    "category_ids": [
+      "SW-21-06"
+    ],
+    "source_url": "https://physionet.org/content/bidmc/1.0.0/",
+    "capability_sources": {
+      "SW-21-06": "https://physionet.org/content/bidmc/1.0.0/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0668",
+    "name": "Practical Law legal guidance platform",
+    "provider": "Thomson Reuters",
+    "category_ids": [
+      "SW-22-05"
+    ],
+    "source_url": "https://legal.thomsonreuters.com/en/products/practical-law",
+    "capability_sources": {
+      "SW-22-05": "https://legal.thomsonreuters.com/en/products/practical-law"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0669",
+    "name": "CV-X industrial machine vision system",
+    "provider": "KEYENCE",
+    "category_ids": [
+      "SW-23-02"
+    ],
+    "source_url": "https://www.keyence.com/products/vision/vision-sys/cv-x100/",
+    "capability_sources": {
+      "SW-23-02": "https://www.keyence.com/products/vision/vision-sys/cv-x100/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0670",
+    "name": "Drake dynamics and robotics toolkit",
+    "provider": "Drake project",
+    "category_ids": [
+      "SW-24-04"
+    ],
+    "source_url": "https://drake.mit.edu/",
+    "capability_sources": {
+      "SW-24-04": "https://drake.mit.edu/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0671",
+    "name": "Giovanni satellite and Earth-science data analysis",
+    "provider": "NASA",
+    "category_ids": [
+      "SW-25-04"
+    ],
+    "source_url": "https://giovanni.gsfc.nasa.gov/giovanni/",
+    "capability_sources": {
+      "SW-25-04": "https://giovanni.gsfc.nasa.gov/giovanni/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0672",
+    "name": "Earth System Grid Federation data archive",
+    "provider": "US Department of Energy",
+    "category_ids": [
+      "SW-26-06"
+    ],
+    "source_url": "https://esgf.llnl.gov/",
+    "capability_sources": {
+      "SW-26-06": "https://esgf.llnl.gov/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0673",
+    "name": "DesInventar disaster loss database",
+    "provider": "UNDRR",
+    "category_ids": [
+      "SW-27-06"
+    ],
+    "source_url": "https://www.desinventar.net/",
+    "capability_sources": {
+      "SW-27-06": "https://www.desinventar.net/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0674",
+    "name": "Speech Accessibility Project speech dataset",
+    "provider": "University of Illinois Urbana-Champaign",
+    "category_ids": [
+      "SW-28-06"
+    ],
+    "source_url": "https://speechaccessibilityproject.beckman.illinois.edu/",
+    "capability_sources": {
+      "SW-28-06": "https://speechaccessibilityproject.beckman.illinois.edu/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0675",
+    "name": "GSA MAS procurement resources",
+    "provider": "US General Services Administration",
+    "category_ids": [
+      "SW-29-04"
+    ],
+    "source_url": "https://www.gsa.gov/buy-through-us/purchasing-programs/multiple-award-schedule",
+    "capability_sources": {
+      "SW-29-04": "https://www.gsa.gov/buy-through-us/purchasing-programs/multiple-award-schedule"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0676",
+    "name": "Ford BlueCruise hands-free driver assistance",
+    "provider": "Ford",
+    "category_ids": [
+      "SW-30-05"
+    ],
+    "source_url": "https://www.fromtheroad.ford.com/us/en/articles/2026/bluecruise--technology-designed-for-trust-driver-collaboration",
+    "capability_sources": {
+      "SW-30-05": "https://www.fromtheroad.ford.com/us/en/articles/2026/bluecruise--technology-designed-for-trust-driver-collaboration"
+    },
+    "observed_on": "2026-12-13"
+  }
+]

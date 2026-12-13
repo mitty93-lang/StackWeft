@@ -1,0 +1,14 @@
+{
+  "schema": "stackweft.rates.v1",
+  "rates": [
+    {
+      "sku": "cloudrun-iowa-allocated-cpu",
+      "unit": "vcpu_second",
+      "currency": "USD",
+      "unit_price": "0.000024",
+      "price_basis": "1",
+      "increment": "0.2",
+      "source": "https://cloud.google.com/run/pricing"
+    }
+  ]
+}
