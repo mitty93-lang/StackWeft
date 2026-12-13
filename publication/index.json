@@ -397,6 +397,24 @@
       "sha256": "1b46e0884150b151f1a53fadc7de00a73660296e805929636bf12b9f3fe14ccc",
       "tests": 5,
       "commit": "9cc2bec119c148f3a21eb73f55267c1c9bd9d316"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.21",
+      "source": "releases/catalogue/v0.1.21",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.21.zip",
+      "sha256": "4702a5c3543a1a50cfc45be5fdb23acfa08a5207ee7b759b81aed65574445a46",
+      "tests": 108,
+      "commit": "c783c33a9d256dfdf2facd7f81ae4b1c07436496"
+    },
+    {
+      "id": "yacht-resistance",
+      "version": "0.1.0",
+      "source": "releases/yacht-resistance/v0.1.0",
+      "zip": "releases/yacht-resistance/StackWeft-yacht-resistance-v0.1.0.zip",
+      "sha256": "670872267ba28932301a11f5cd2b9c59748b2bca0693d581adb97e5474b3afca",
+      "tests": 5,
+      "commit": "c783c33a9d256dfdf2facd7f81ae4b1c07436496"
     }
   ]
 }

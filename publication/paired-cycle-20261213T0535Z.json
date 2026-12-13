@@ -1,0 +1,23 @@
+{
+  "scheduled_for": "2026-12-13T05:35:00Z",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "c783c33a9d256dfdf2facd7f81ae4b1c07436496",
+  "catalogue_version": "0.1.21",
+  "new_named_offerings": 30,
+  "domains_represented": 30,
+  "types_represented": [
+    "product",
+    "resource",
+    "service",
+    "tool"
+  ],
+  "mapped_categories": 181,
+  "model": "yacht-resistance-v0.1.0",
+  "catalogue_zip_sha256": "4702a5c3543a1a50cfc45be5fdb23acfa08a5207ee7b759b81aed65574445a46",
+  "model_zip_sha256": "670872267ba28932301a11f5cd2b9c59748b2bca0693d581adb97e5474b3afca",
+  "tests": {
+    "catalogue": 108,
+    "model": 5
+  },
+  "real_data_training_reproduced": true
+}

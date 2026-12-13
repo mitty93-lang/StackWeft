@@ -90,6 +90,21 @@ def model_inference(entry, weights):
                 q["model"]["auc"] == entry["held_out_auc"] and q["linear_baseline"]["auc"] == entry["baseline_auc"],
                 "StoryGauge holdout evidence mismatch")
         return
+    if case.startswith("yacht-resistance-"):
+        module = import_local("stackweft_hullwake", release / "inference.py")
+        split = import_local("stackweft_hullwake_split", release / "data_split.py")
+        loaded = module.valid(model)
+        sample = module.predict(loaded, module.read(weights.parent / "example.json"))
+        require(sample == module.read(weights.parent / "example-result.json"), "HullWake sample mismatch")
+        r = module.read(weights.parent / "evaluation.json")["metrics"]["test"]
+        _, held = split.dataset(release / "yacht_hydrodynamics.data")[2]
+        h = sha((json.dumps(held, sort_keys=True, separators=(",", ":")) + "\n").encode())
+        mae = round(sum(abs(module.predict(loaded, dict(zip(module.KEYS, x[:6])))["resistance_ratio"]-x[6])
+                        for x in held)/len(held), 8)
+        require(r["sha256"] == h == entry["held_out_split_sha256"] and len(held) == entry["held_out_records"] and
+                mae == r["model"]["mae"] == entry["held_out_mae"] and
+                r["speed_baseline"]["mae"] == entry["baseline_mae"], "HullWake holdout evidence mismatch")
+        return
     if case.startswith("forest-cover-classifier-"):
         module = import_local("stackweft_canopytrace", release / "inference.py")
         result = module.predict(module.validate(model), module.read(weights.parent / "example.json"))
