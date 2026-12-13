@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Cite HarvestMorph and the original measured data if you use this release."
+title: HarvestMorph
+type: software
+version: 0.1.0
+date-released: 2026-12-13
+license: MIT
+repository-code: https://github.com/mitty93-lang/StackWeft
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+references:
+  - type: data
+    title: Rice (Cammeo and Osmancik)
+    doi: 10.24432/C5MW4Z
+    year: 2019
+    authors:
+      - family-names: Cinar
+        given-names: Ilkay
+      - family-names: Koklu
+        given-names: Murat

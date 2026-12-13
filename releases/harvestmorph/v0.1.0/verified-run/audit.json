@@ -1,0 +1,106 @@
+{
+  "batches": {
+    "example-A": {
+      "review_rows": 0,
+      "rows": 4,
+      "unflagged_counts": {
+        "Cammeo": 3,
+        "Osmancik": 1
+      },
+      "unflagged_major_axis_median": 210.0634232,
+      "unflagged_share": {
+        "Cammeo": 0.75,
+        "Osmancik": 0.25
+      }
+    },
+    "example-B": {
+      "review_rows": 0,
+      "rows": 4,
+      "unflagged_counts": {
+        "Cammeo": 2,
+        "Osmancik": 2
+      },
+      "unflagged_major_axis_median": 190.697998,
+      "unflagged_share": {
+        "Cammeo": 0.5,
+        "Osmancik": 0.5
+      }
+    }
+  },
+  "grain_rows": 8,
+  "method": "regularized",
+  "records": [
+    {
+      "batch": "example-A",
+      "grain": "1",
+      "out_of_range": [],
+      "reference": "Cammeo",
+      "review_reasons": [],
+      "score_gap": 23.8344399,
+      "suggestion": "Cammeo"
+    },
+    {
+      "batch": "example-A",
+      "grain": "2",
+      "out_of_range": [],
+      "reference": "Cammeo",
+      "review_reasons": [],
+      "score_gap": 11.9106915,
+      "suggestion": "Cammeo"
+    },
+    {
+      "batch": "example-A",
+      "grain": "3",
+      "out_of_range": [],
+      "reference": "Cammeo",
+      "review_reasons": [],
+      "score_gap": 15.4920703,
+      "suggestion": "Cammeo"
+    },
+    {
+      "batch": "example-A",
+      "grain": "4",
+      "out_of_range": [],
+      "reference": "Osmancik",
+      "review_reasons": [],
+      "score_gap": 4.7364212,
+      "suggestion": "Osmancik"
+    },
+    {
+      "batch": "example-B",
+      "grain": "1",
+      "out_of_range": [],
+      "reference": "Cammeo",
+      "review_reasons": [],
+      "score_gap": 1.8611051,
+      "suggestion": "Cammeo"
+    },
+    {
+      "batch": "example-B",
+      "grain": "2",
+      "out_of_range": [],
+      "reference": "Osmancik",
+      "review_reasons": [],
+      "score_gap": 1.7925078,
+      "suggestion": "Cammeo"
+    },
+    {
+      "batch": "example-B",
+      "grain": "3",
+      "out_of_range": [],
+      "reference": "Osmancik",
+      "review_reasons": [],
+      "score_gap": 1.1208542,
+      "suggestion": "Osmancik"
+    },
+    {
+      "batch": "example-B",
+      "grain": "4",
+      "out_of_range": [],
+      "reference": "Osmancik",
+      "review_reasons": [],
+      "score_gap": 3.8232526,
+      "suggestion": "Osmancik"
+    }
+  ]
+}

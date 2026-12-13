@@ -1,0 +1,92 @@
+{
+  "development_candidates": [
+    {
+      "alpha": 0.01,
+      "balanced_accuracy": 0.93073535,
+      "correct": 707
+    },
+    {
+      "alpha": 0.1,
+      "balanced_accuracy": 0.93532251,
+      "correct": 711
+    },
+    {
+      "alpha": 0.3,
+      "balanced_accuracy": 0.93608234,
+      "correct": 712
+    },
+    {
+      "alpha": 0.6,
+      "balanced_accuracy": 0.92880059,
+      "correct": 707
+    },
+    {
+      "alpha": 1,
+      "balanced_accuracy": 0.92379833,
+      "correct": 705
+    }
+  ],
+  "inconsistent_label_feature_groups": 0,
+  "physically_invalid_excluded": 0,
+  "qualified_unique_vectors": 3810,
+  "raw_rows": 3810,
+  "selected": {
+    "alpha": 0.3,
+    "balanced_accuracy": 0.93608234,
+    "correct": 712
+  },
+  "split": {
+    "before_selection": 2286,
+    "development": 762,
+    "holdout": 762,
+    "holdout_sha256": "28d650ca55518ffa2a80a64ba13003acd2eac6563b27b352e1911d505849ee37",
+    "refit": 3048
+  },
+  "test": {
+    "centroid": {
+      "balanced_accuracy": 0.9107967,
+      "confusion": {
+        "Cammeo": {
+          "Cammeo": 297,
+          "Osmancik": 29
+        },
+        "Osmancik": {
+          "Cammeo": 39,
+          "Osmancik": 397
+        }
+      },
+      "correct": 694,
+      "rows": 762
+    },
+    "major_axis_only": {
+      "balanced_accuracy": 0.92728091,
+      "confusion": {
+        "Cammeo": {
+          "Cammeo": 307,
+          "Osmancik": 19
+        },
+        "Osmancik": {
+          "Cammeo": 38,
+          "Osmancik": 398
+        }
+      },
+      "correct": 705,
+      "rows": 762
+    },
+    "model": {
+      "balanced_accuracy": 0.92191985,
+      "confusion": {
+        "Cammeo": {
+          "Cammeo": 305,
+          "Osmancik": 21
+        },
+        "Osmancik": {
+          "Cammeo": 40,
+          "Osmancik": 396
+        }
+      },
+      "correct": 701,
+      "rows": 762
+    }
+  }
+}
