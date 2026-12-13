@@ -1,0 +1,39 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T13:35:00Z",
+  "base_commit": "fecbcb2f39830829a8d3e0dffc8c4d972dc08afe",
+  "artifact_commit": "7b3c64bdfc930d756177c29daf3eb61414f31026",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-04-05": "SyntaxWeft CoNLL-U basic structural data quality validation"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "SyntaxWeft complete task-specific English part-of-speech model"
+  },
+  "release": {
+    "id": "syntaxweft",
+    "version": "0.1.0",
+    "source": "releases/syntaxweft/v0.1.0",
+    "zip": "releases/syntaxweft/StackWeft-syntaxweft-v0.1.0.zip",
+    "sha256": "a6c89f3f25eec67c068fae6ba6514cf259664e8e0ac42887b59b0c23e78b4283",
+    "tests": 9,
+    "commit": "7b3c64bdfc930d756177c29daf3eb61414f31026"
+  },
+  "archive_bytes": 163363,
+  "weights_sha256": "4c7e2698c5d46b70dffde57dfc854fc765787f55e0a4416f022240818ff70731",
+  "upstream_data_revision": "c5baffde1e106bcd828c520109eb905bfc3ac06f",
+  "holdout": {
+    "tokens": 25094,
+    "model_correct": 22560,
+    "baseline_correct": 20591,
+    "model_macro_f1": 0.83708843,
+    "baseline_macro_f1": 0.75203771,
+    "test_split_sha256": "b837531faddd54f5c89cf5259cfe5306b075556a9ff19b2271393df29c6b02f8"
+  },
+  "capability_reference": "https://developers.openai.com/api/docs/guides/structured-outputs",
+  "coverage_scope": "Basic treebank structural audit and word-level English tag suggestions; not full UD validator or general linguistic model."
+}

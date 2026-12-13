@@ -202,6 +202,14 @@
         "catalogue_version": "0.1.27"
       }
     ],
+    "SW-04-05": [
+      {
+        "project": "SyntaxWeft",
+        "receipt": "publication/paired-cycle-20261213T1335Z.json",
+        "source": "releases/syntaxweft/v0.1.0/README.md",
+        "cycle": "2026-12-13T13:35:00Z"
+      }
+    ],
     "SW-07-02": [
       {
         "receipt": "publication/paired-cycle-20261213T0635Z.json",
@@ -221,12 +229,34 @@
         "source": "releases/garmentcue/v0.1.0/MODEL-CARD.md",
         "project": "GarmentCue",
         "cycle": "2026-12-13T12:35:00Z"
+      },
+      {
+        "project": "SyntaxWeft",
+        "receipt": "publication/paired-cycle-20261213T1335Z.json",
+        "source": "releases/syntaxweft/v0.1.0/README.md",
+        "cycle": "2026-12-13T13:35:00Z"
+      }
+    ],
+    "SW-07-05": [
+      {
+        "receipt": "publication/paired-cycle-20261213T1205Z.json",
+        "source": "releases/digitcaption/v0.1.0/README.md",
+        "project": "DigitCaption",
+        "cycle": "2026-12-13T12:05:00Z"
       }
     ],
     "SW-08-01": [
       {
         "receipt": "publication/paired-cycle-20261213T0605Z.json",
         "model": "pm25-next-hour-v0.1.0"
+      }
+    ],
+    "SW-08-03": [
+      {
+        "project": "MeterBend",
+        "receipt": "publication/paired-cycle-20261213T1305Z.json",
+        "source": "releases/meterbend/v0.1.0/README.md",
+        "cycle": "2026-12-13T13:05:00Z"
       }
     ],
     "SW-09-03": [
@@ -246,6 +276,22 @@
       {
         "receipt": "publication/promptledger-raisinmorph-v0.1.26.json",
         "catalogue_version": "0.1.26"
+      }
+    ],
+    "SW-11-02": [
+      {
+        "receipt": "publication/paired-cycle-20261213T1135Z.json",
+        "source": "releases/lexweft/v0.1.0/README.md",
+        "project": "LexWeft",
+        "cycle": "2026-12-13T11:35:00Z"
+      }
+    ],
+    "SW-12-01": [
+      {
+        "project": "MeterBend",
+        "receipt": "publication/paired-cycle-20261213T1305Z.json",
+        "source": "releases/meterbend/v0.1.0/README.md",
+        "cycle": "2026-12-13T13:05:00Z"
       }
     ],
     "SW-12-03": [
@@ -274,6 +320,22 @@
         "catalogue_version": "0.1.22"
       }
     ],
+    "SW-18-04": [
+      {
+        "receipt": "publication/paired-cycle-20261213T1235Z.json",
+        "source": "releases/garmentcue/v0.1.0/README.md",
+        "project": "GarmentCue",
+        "cycle": "2026-12-13T12:35:00Z"
+      }
+    ],
+    "SW-25-04": [
+      {
+        "receipt": "publication/paired-cycle-20261213T1105Z.json",
+        "source": "releases/terrainweft/v0.1.0/README.md",
+        "project": "TerrainWeft",
+        "cycle": "2026-12-13T11:05:00Z"
+      }
+    ],
     "SW-25-05": [
       {
         "receipt": "publication/paired-cycle-20261213T0605Z.json",
@@ -287,28 +349,6 @@
         "cycle": "2026-12-13T10:05:00Z"
       }
     ],
-    "SW-29-04": [
-      {
-        "receipt": "publication/paired-cycle-20261213T0635Z.json",
-        "catalogue_version": "0.1.23"
-      }
-    ],
-    "SW-25-04": [
-      {
-        "receipt": "publication/paired-cycle-20261213T1105Z.json",
-        "source": "releases/terrainweft/v0.1.0/README.md",
-        "project": "TerrainWeft",
-        "cycle": "2026-12-13T11:05:00Z"
-      }
-    ],
-    "SW-11-02": [
-      {
-        "receipt": "publication/paired-cycle-20261213T1135Z.json",
-        "source": "releases/lexweft/v0.1.0/README.md",
-        "project": "LexWeft",
-        "cycle": "2026-12-13T11:35:00Z"
-      }
-    ],
     "SW-28-02": [
       {
         "receipt": "publication/paired-cycle-20261213T1205Z.json",
@@ -317,36 +357,10 @@
         "cycle": "2026-12-13T12:05:00Z"
       }
     ],
-    "SW-07-05": [
+    "SW-29-04": [
       {
-        "receipt": "publication/paired-cycle-20261213T1205Z.json",
-        "source": "releases/digitcaption/v0.1.0/README.md",
-        "project": "DigitCaption",
-        "cycle": "2026-12-13T12:05:00Z"
-      }
-    ],
-    "SW-18-04": [
-      {
-        "receipt": "publication/paired-cycle-20261213T1235Z.json",
-        "source": "releases/garmentcue/v0.1.0/README.md",
-        "project": "GarmentCue",
-        "cycle": "2026-12-13T12:35:00Z"
-      }
-    ],
-    "SW-12-01": [
-      {
-        "project": "MeterBend",
-        "receipt": "publication/paired-cycle-20261213T1305Z.json",
-        "source": "releases/meterbend/v0.1.0/README.md",
-        "cycle": "2026-12-13T13:05:00Z"
-      }
-    ],
-    "SW-08-03": [
-      {
-        "project": "MeterBend",
-        "receipt": "publication/paired-cycle-20261213T1305Z.json",
-        "source": "releases/meterbend/v0.1.0/README.md",
-        "cycle": "2026-12-13T13:05:00Z"
+        "receipt": "publication/paired-cycle-20261213T0635Z.json",
+        "catalogue_version": "0.1.23"
       }
     ]
   },
@@ -371,7 +385,6 @@
     "SW-03-06",
     "SW-04-01",
     "SW-04-03",
-    "SW-04-05",
     "SW-04-06",
     "SW-05-01",
     "SW-05-02",
@@ -523,13 +536,13 @@
       "product": 11,
       "resource": 1,
       "service": 2,
-      "tool": 7
+      "tool": 8
     },
     "without_increment": {
       "product": 77,
       "resource": 9,
       "service": 46,
-      "tool": 28
+      "tool": 27
     }
   },
   "counts_by_domain": {
@@ -574,7 +587,7 @@
       "Compute and silicon": 0,
       "Consumer devices and embedded products": 0,
       "Creative media and entertainment": 0,
-      "Data processing and stewardship": 2,
+      "Data processing and stewardship": 3,
       "Data sourcing and rights": 0,
       "Defense and emergency response market": 0,
       "Developer platforms and integration": 1,
@@ -606,7 +619,7 @@
       "Compute and silicon": 6,
       "Consumer devices and embedded products": 6,
       "Creative media and entertainment": 6,
-      "Data processing and stewardship": 4,
+      "Data processing and stewardship": 3,
       "Data sourcing and rights": 6,
       "Defense and emergency response market": 6,
       "Developer platforms and integration": 5,
@@ -631,5 +644,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261213T1305Z.json"
+  "last_receipt": "publication/paired-cycle-20261213T1335Z.json"
 }

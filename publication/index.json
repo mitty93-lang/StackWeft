@@ -622,6 +622,15 @@
       "sha256": "233674c3c4c709a76c29a291abcd85d963ac3c9d321848889d869c4ad5be3f3d",
       "tests": 9,
       "commit": "da98f8cfecc906c2032e2588766e009fd46bf6f9"
+    },
+    {
+      "id": "syntaxweft",
+      "version": "0.1.0",
+      "source": "releases/syntaxweft/v0.1.0",
+      "zip": "releases/syntaxweft/StackWeft-syntaxweft-v0.1.0.zip",
+      "sha256": "a6c89f3f25eec67c068fae6ba6514cf259664e8e0ac42887b59b0c23e78b4283",
+      "tests": 9,
+      "commit": "7b3c64bdfc930d756177c29daf3eb61414f31026"
     }
   ]
 }

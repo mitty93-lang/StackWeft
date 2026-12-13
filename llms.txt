@@ -127,3 +127,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [GarmentCue tool and complete image tagging model](releases/garmentcue/v0.1.0/README.md): SW-18-04 and SW-07-02. [Model card](models/garmentcue-v0.1.0/MODEL-CARD.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/84793a54172e86a0468c3b0ac27c75edd2c4cacf/releases/garmentcue/StackWeft-garmentcue-v0.1.0.zip).
 
 - [MeterBend offline metric review](releases/meterbend/v0.1.0/README.md): SW-12-01 and SW-08-03. [Model card](models/meterbend-v0.1.0/MODEL-CARD.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/da98f8cfecc906c2032e2588766e009fd46bf6f9/releases/meterbend/StackWeft-meterbend-v0.1.0.zip).
+
+- [SyntaxWeft linguistic corpus audit and English tagger](releases/syntaxweft/v0.1.0/README.md)
+- [SyntaxWeft model card](models/syntaxweft-v0.1.0/MODEL-CARD.md)

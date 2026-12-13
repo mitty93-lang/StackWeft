@@ -78,6 +78,19 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("syntaxweft-"):
+        module = import_local("stackweft_syntaxweft", release / "syntaxweft.py")
+        run = weights.parent
+        got = module.predict(module.read_model(weights), json.loads((run / "example.json").read_text(encoding="utf-8")))
+        want = json.loads((run / "example-result.json").read_text(encoding="utf-8"))
+        require(got == want, "SyntaxWeft example changed")
+        report, _ = module.audit((run / "example.conllu").read_bytes())
+        require(report == {"sentences": 1, "word_tokens": 8, "issues": []}, "SyntaxWeft audit changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        pred, base = ev["heldout"]["tagger"], ev["heldout"]["word_majority"]
+        require(ev["splits"]["test"]["sha256"] == entry["held_out_split_sha256"] and pred["tokens"] == entry["held_out_records"], "SyntaxWeft holdout changed")
+        require((pred["correct"], base["correct"], pred["macro_f1"], base["macro_f1"]) == (entry["held_out_correct"], entry["baseline_correct"], entry["held_out_macro_f1"], entry["baseline_macro_f1"]), "SyntaxWeft reported scores changed")
+        return
     model = json.loads(weights.read_text(encoding="utf-8"))
     if case.startswith("meterbend-"):
         module = import_local("stackweft_meterbend", release / "meterbend.py")
@@ -546,7 +559,7 @@ def verify(root, deep=False):
         weights = local_link(root, m["weights"], m["release_commit"])
         require(sidecar == m and m["attribution"] == ATTR and ATTR in card and card_path in readme,
                 f"missing model attribution, card link or metadata: {m['id']}")
-        require(weights.parent.parent in sources and weights.name == "weights.json", "model weights are not in a registered release")
+        require(weights.parent.parent in sources and weights.name == ("weights.json.gz" if m["id"].startswith("syntaxweft-") else "weights.json"), "model weights are not in a registered release")
         require(sha(weights.read_bytes()) == m["weights_sha256"], f"weights hash mismatch: {m['id']}")
         local_link(root, m["evaluation"], m["release_commit"])
         if deep:
