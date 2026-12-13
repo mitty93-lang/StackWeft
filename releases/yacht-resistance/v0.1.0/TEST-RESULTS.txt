@@ -1,0 +1,1 @@
+HullWake: 5 tests passed, including complete 70-record held-out replay and no hull overlap. Two CPU training runs matched all four output files.
