@@ -1,0 +1,45 @@
+{
+  "forecast_rows": 4,
+  "products": 4,
+  "rows": [
+    {
+      "issues": [],
+      "missing_through_issue": 0,
+      "modeled_purchased_units": 10.04344,
+      "product": "P1",
+      "target_week": 41,
+      "trailing_observed_zero_weeks": 0,
+      "week_observed_as_of": 40
+    },
+    {
+      "issues": [],
+      "missing_through_issue": 0,
+      "modeled_purchased_units": 4.357522,
+      "product": "P2",
+      "target_week": 41,
+      "trailing_observed_zero_weeks": 0,
+      "week_observed_as_of": 40
+    },
+    {
+      "issues": [
+        "three_or_more_observed_zero_weeks"
+      ],
+      "missing_through_issue": 0,
+      "modeled_purchased_units": 0.012713,
+      "product": "P215",
+      "target_week": 41,
+      "trailing_observed_zero_weeks": 17,
+      "week_observed_as_of": 40
+    },
+    {
+      "issues": [],
+      "missing_through_issue": 0,
+      "modeled_purchased_units": 8.376868,
+      "product": "P8",
+      "target_week": 41,
+      "trailing_observed_zero_weeks": 0,
+      "week_observed_as_of": 40
+    }
+  ],
+  "target_week": 41
+}

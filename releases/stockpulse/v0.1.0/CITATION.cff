@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite StockPulse and the upstream recorded dataset if you use this release."
+title: StockPulse
+type: software
+version: 0.1.0
+date-released: 2026-12-13
+license: MIT
+repository-code: https://github.com/mitty93-lang/StackWeft
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+references:
+  - type: data
+    title: Sales Transactions Weekly
+    doi: 10.24432/C5XS4Q
+    year: 2014
+    authors:
+      - family-names: Tan
+        given-names: James
