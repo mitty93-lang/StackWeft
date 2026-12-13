@@ -1,0 +1,93 @@
+[
+  {
+    "id": "SWO-0063",
+    "name": "Language Model Evaluation Harness",
+    "provider": "EleutherAI",
+    "category_ids": [
+      "SW-13-01"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://github.com/EleutherAI/lm-evaluation-harness",
+    "capability_sources": {
+      "SW-13-01": "https://github.com/EleutherAI/lm-evaluation-harness"
+    }
+  },
+  {
+    "id": "SWO-0064",
+    "name": "Massive Multitask Language Understanding (MMLU)",
+    "provider": "Hendrycks et al.",
+    "category_ids": [
+      "SW-13-02"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://github.com/hendrycks/test",
+    "capability_sources": {
+      "SW-13-02": "https://github.com/hendrycks/test"
+    }
+  },
+  {
+    "id": "SWO-0065",
+    "name": "AI Audits",
+    "provider": "Holistic AI",
+    "category_ids": [
+      "SW-13-03"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://www.holisticai.com/ai-audits",
+    "capability_sources": {
+      "SW-13-03": "https://www.holisticai.com/ai-audits"
+    }
+  },
+  {
+    "id": "SWO-0066",
+    "name": "Model Developer Evaluation",
+    "provider": "Scale AI",
+    "category_ids": [
+      "SW-13-04"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://scale.com/evaluation/model-developers",
+    "capability_sources": {
+      "SW-13-04": "https://scale.com/evaluation/model-developers"
+    }
+  },
+  {
+    "id": "SWO-0067",
+    "name": "Evaluation Experiments",
+    "provider": "Braintrust",
+    "category_ids": [
+      "SW-13-05"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://www.braintrust.dev/foundations/how-to-analyze-your-eval-results",
+    "capability_sources": {
+      "SW-13-05": "https://www.braintrust.dev/foundations/how-to-analyze-your-eval-results"
+    }
+  },
+  {
+    "id": "SWO-0068",
+    "name": "CI/CD Evaluation",
+    "provider": "Promptfoo",
+    "category_ids": [
+      "SW-13-06"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://www.promptfoo.dev/docs/integrations/ci-cd/",
+    "capability_sources": {
+      "SW-13-06": "https://www.promptfoo.dev/docs/integrations/ci-cd/"
+    }
+  },
+  {
+    "id": "SWO-0069",
+    "name": "AI Performance Assessment",
+    "provider": "BSI",
+    "category_ids": [
+      "SW-13-03"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://www.bsigroup.com/en-GB/products-and-services/standards/ai-performance/",
+    "capability_sources": {
+      "SW-13-03": "https://www.bsigroup.com/en-GB/products-and-services/standards/ai-performance/"
+    }
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "id": "SWO-0287",
+    "name": "NVIDIA H200 Tensor Core GPU",
+    "provider": "NVIDIA",
+    "category_ids": [
+      "SW-01-01"
+    ],
+    "source_url": "https://www.nvidia.com/en-us/data-center/h200/",
+    "capability_sources": {
+      "SW-01-01": "https://www.nvidia.com/en-us/data-center/h200/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0288",
+    "name": "DigitalOcean GPU Droplets",
+    "provider": "DigitalOcean",
+    "category_ids": [
+      "SW-02-01"
+    ],
+    "source_url": "https://www.digitalocean.com/products/gpu-droplets",
+    "capability_sources": {
+      "SW-02-01": "https://www.digitalocean.com/products/gpu-droplets"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0289",
+    "name": "OpenML public datasets",
+    "provider": "OpenML",
+    "category_ids": [
+      "SW-03-02"
+    ],
+    "source_url": "https://docs.openml.org/",
+    "capability_sources": {
+      "SW-03-02": "https://docs.openml.org/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0290",
+    "name": "Soda Core",
+    "provider": "Soda Data",
+    "category_ids": [
+      "SW-04-05"
+    ],
+    "source_url": "https://github.com/sodadata/soda-core",
+    "capability_sources": {
+      "SW-04-05": "https://github.com/sodadata/soda-core"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0291",
+    "name": "Argilla",
+    "provider": "Argilla",
+    "category_ids": [
+      "SW-05-02"
+    ],
+    "source_url": "https://docs.argilla.io/latest/",
+    "capability_sources": {
+      "SW-05-02": "https://docs.argilla.io/latest/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0292",
+    "name": "LMSYS MT-Bench",
+    "provider": "LMSYS",
+    "category_ids": [
+      "SW-06-01"
+    ],
+    "source_url": "https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge",
+    "capability_sources": {
+      "SW-06-01": "https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0293",
+    "name": "OLMo 2 7B",
+    "provider": "Allen Institute for AI",
+    "category_ids": [
+      "SW-07-03"
+    ],
+    "source_url": "https://huggingface.co/allenai/OLMo-2-1124-7B",
+    "capability_sources": {
+      "SW-07-03": "https://huggingface.co/allenai/OLMo-2-1124-7B"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0294",
+    "name": "TimesFM",
+    "provider": "Google Research",
+    "category_ids": [
+      "SW-08-01"
+    ],
+    "source_url": "https://github.com/google-research/timesfm",
+    "capability_sources": {
+      "SW-08-01": "https://github.com/google-research/timesfm"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0295",
+    "name": "ONNX Runtime GenAI",
+    "provider": "Microsoft",
+    "category_ids": [
+      "SW-09-01"
+    ],
+    "source_url": "https://onnxruntime.ai/docs/genai/",
+    "capability_sources": {
+      "SW-09-01": "https://onnxruntime.ai/docs/genai/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0296",
+    "name": "Marvin AI framework",
+    "provider": "Prefect",
+    "category_ids": [
+      "SW-10-03"
+    ],
+    "source_url": "https://github.com/PrefectHQ/marvin",
+    "capability_sources": {
+      "SW-10-03": "https://github.com/PrefectHQ/marvin"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0297",
+    "name": "Lancedb Vector Search",
+    "provider": "LanceDB",
+    "category_ids": [
+      "SW-11-01"
+    ],
+    "source_url": "https://docs.lancedb.com/search/vector-search/",
+    "capability_sources": {
+      "SW-11-01": "https://docs.lancedb.com/search/vector-search/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0298",
+    "name": "OpenInference instrumentation",
+    "provider": "Arize AI",
+    "category_ids": [
+      "SW-12-02"
+    ],
+    "source_url": "https://github.com/Arize-ai/openinference",
+    "capability_sources": {
+      "SW-12-02": "https://github.com/Arize-ai/openinference"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0299",
+    "name": "TruthfulQA",
+    "provider": "TruthfulQA project",
+    "category_ids": [
+      "SW-13-02"
+    ],
+    "source_url": "https://github.com/sylinrl/TruthfulQA",
+    "capability_sources": {
+      "SW-13-02": "https://github.com/sylinrl/TruthfulQA"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0300",
+    "name": "Limina private text de-identification",
+    "provider": "Limina",
+    "category_ids": [
+      "SW-14-04"
+    ],
+    "source_url": "https://docs.private-ai.com/",
+    "capability_sources": {
+      "SW-14-04": "https://docs.private-ai.com/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0301",
+    "name": "AI Management Systems ISO/IEC 42001 certification",
+    "provider": "TÜV SÜD",
+    "category_ids": [
+      "SW-15-05"
+    ],
+    "source_url": "https://www.tuvsud.com/en/services/management-system-certification/iso-iec-42001",
+    "capability_sources": {
+      "SW-15-05": "https://www.tuvsud.com/en/services/management-system-certification/iso-iec-42001"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0302",
+    "name": "Poe AI Assistant",
+    "provider": "Quora",
+    "category_ids": [
+      "SW-16-01"
+    ],
+    "source_url": "https://poe.com/explore",
+    "capability_sources": {
+      "SW-16-01": "https://poe.com/explore"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0303",
+    "name": "Amazon Q Developer",
+    "provider": "Amazon Web Services",
+    "category_ids": [
+      "SW-17-01"
+    ],
+    "source_url": "https://aws.amazon.com/q/developer/build/",
+    "capability_sources": {
+      "SW-17-01": "https://aws.amazon.com/q/developer/build/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0304",
+    "name": "Ada AI customer service",
+    "provider": "Ada",
+    "category_ids": [
+      "SW-18-05"
+    ],
+    "source_url": "https://www.ada.cx/lp/ai-customer-service/",
+    "capability_sources": {
+      "SW-18-05": "https://www.ada.cx/lp/ai-customer-service/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0305",
+    "name": "Ideogram",
+    "provider": "Ideogram",
+    "category_ids": [
+      "SW-19-01"
+    ],
+    "source_url": "https://ideogram.ai/",
+    "capability_sources": {
+      "SW-19-01": "https://ideogram.ai/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0306",
+    "name": "Hugging Face LLM Course",
+    "provider": "Hugging Face",
+    "category_ids": [
+      "SW-20-06"
+    ],
+    "source_url": "https://huggingface.co/learn/llm-course/chapter1/1",
+    "capability_sources": {
+      "SW-20-06": "https://huggingface.co/learn/llm-course/chapter1/1"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0307",
+    "name": "Benchling AI for R&D",
+    "provider": "Benchling",
+    "category_ids": [
+      "SW-21-04"
+    ],
+    "source_url": "https://www.benchling.com/ai",
+    "capability_sources": {
+      "SW-21-04": "https://www.benchling.com/ai"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0308",
+    "name": "Lexis+ with Protégé",
+    "provider": "LexisNexis",
+    "category_ids": [
+      "SW-22-05"
+    ],
+    "source_url": "https://www.lexisnexis.com/en-us/products/lexis-plus-protege.page",
+    "capability_sources": {
+      "SW-22-05": "https://www.lexisnexis.com/en-us/products/lexis-plus-protege.page"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0309",
+    "name": "GE Vernova SmartSignal",
+    "provider": "GE Vernova",
+    "category_ids": [
+      "SW-23-01"
+    ],
+    "source_url": "https://www.gevernova.com/software/products/asset-performance-management/equipment-downtime-predictive-analytics",
+    "capability_sources": {
+      "SW-23-01": "https://www.gevernova.com/software/products/asset-performance-management/equipment-downtime-predictive-analytics"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0310",
+    "name": "MuJoCo",
+    "provider": "Google DeepMind",
+    "category_ids": [
+      "SW-24-04"
+    ],
+    "source_url": "https://github.com/google-deepmind/mujoco",
+    "capability_sources": {
+      "SW-24-04": "https://github.com/google-deepmind/mujoco"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0311",
+    "name": "GenCast weather model",
+    "provider": "Google DeepMind",
+    "category_ids": [
+      "SW-25-03"
+    ],
+    "source_url": "https://deepmind.google/research/publications/68149/",
+    "capability_sources": {
+      "SW-25-03": "https://deepmind.google/research/publications/68149/"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0312",
+    "name": "GOV.UK Chat",
+    "provider": "Government Digital Service",
+    "category_ids": [
+      "SW-26-04"
+    ],
+    "source_url": "https://www.gov.uk/algorithmic-transparency-records/dsit-gov-dot-uk-chat",
+    "capability_sources": {
+      "SW-26-04": "https://www.gov.uk/algorithmic-transparency-records/dsit-gov-dot-uk-chat"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0313",
+    "name": "Responsible AI Acquisition Oversight Toolkit",
+    "provider": "U.S. Chief Digital and Artificial Intelligence Office",
+    "category_ids": [
+      "SW-27-05"
+    ],
+    "source_url": "https://www.ai.mil/Portals/137/Documents/Resources%20Page/2024-12GenAI-Responsible-AI-Toolkit.pdf?ver=zbj8sBy4p3XDtcPU8rmZhw%3D%3D#page=1",
+    "capability_sources": {
+      "SW-27-05": "https://www.ai.mil/Portals/137/Documents/Resources%20Page/2024-12GenAI-Responsible-AI-Toolkit.pdf?ver=zbj8sBy4p3XDtcPU8rmZhw%3D%3D#page=1"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0314",
+    "name": "FLEURS multilingual benchmark",
+    "provider": "Google Research",
+    "category_ids": [
+      "SW-28-06"
+    ],
+    "source_url": "https://huggingface.co/datasets/google/fleurs",
+    "capability_sources": {
+      "SW-28-06": "https://huggingface.co/datasets/google/fleurs"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0315",
+    "name": "Microsoft Marketplace AI Apps and Agents",
+    "provider": "Microsoft",
+    "category_ids": [
+      "SW-29-01"
+    ],
+    "source_url": "https://marketplace.microsoft.com/en-us/search/products?category=ai-apps-and-agents",
+    "capability_sources": {
+      "SW-29-01": "https://marketplace.microsoft.com/en-us/search/products?category=ai-apps-and-agents"
+    },
+    "observed_on": "2026-12-13"
+  },
+  {
+    "id": "SWO-0316",
+    "name": "Acer Swift 14 AI",
+    "provider": "Acer",
+    "category_ids": [
+      "SW-30-01"
+    ],
+    "source_url": "https://www.acer.com/us-en/laptops/swift/swift-14-ai",
+    "capability_sources": {
+      "SW-30-01": "https://www.acer.com/us-en/laptops/swift/swift-14-ai"
+    },
+    "observed_on": "2026-12-13"
+  }
+]

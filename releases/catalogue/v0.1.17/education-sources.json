@@ -1,0 +1,84 @@
+[
+  {
+    "id": "SWO-0036",
+    "name": "Khanmigo",
+    "provider": "Khan Academy",
+    "category_ids": [
+      "SW-20-01",
+      "SW-20-05"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://khanmigo.ai/",
+    "capability_sources": {
+      "SW-20-01": "https://khanmigo.ai/",
+      "SW-20-05": "https://support.khanacademy.org/hc/en-us/articles/14799047733645-What-teacher-tools-are-available-on-Khanmigo"
+    }
+  },
+  {
+    "id": "SWO-0037",
+    "name": "Moodle LMS AI Subsystem",
+    "provider": "Moodle",
+    "category_ids": [
+      "SW-20-02"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://docs.moodle.org/405/en/AI_subsystem",
+    "capability_sources": {
+      "SW-20-02": "https://docs.moodle.org/405/en/AI_subsystem"
+    }
+  },
+  {
+    "id": "SWO-0038",
+    "name": "Mursion AI-powered Simulations",
+    "provider": "Mursion",
+    "category_ids": [
+      "SW-20-03"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://support.mursion.com/knowledge/operating-hours",
+    "capability_sources": {
+      "SW-20-03": "https://support.mursion.com/knowledge/operating-hours"
+    }
+  },
+  {
+    "id": "SWO-0039",
+    "name": "Reading Coach",
+    "provider": "Microsoft",
+    "category_ids": [
+      "SW-20-01",
+      "SW-20-04"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://www.microsoft.com/en-us/education/blog/2025/01/an-educators-guide-to-reading-coach/",
+    "capability_sources": {
+      "SW-20-01": "https://www.microsoft.com/en-us/education/blog/2025/01/an-educators-guide-to-reading-coach/",
+      "SW-20-04": "https://www.microsoft.com/en-us/education/blog/2025/01/an-educators-guide-to-reading-coach/"
+    }
+  },
+  {
+    "id": "SWO-0040",
+    "name": "IBM SkillsBuild AI Courses",
+    "provider": "IBM",
+    "category_ids": [
+      "SW-20-06"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://skillsbuild.org/adult-learners/try-it-before-you-register",
+    "capability_sources": {
+      "SW-20-06": "https://skillsbuild.org/adult-learners/try-it-before-you-register"
+    }
+  },
+  {
+    "id": "SWO-0041",
+    "name": "IBM SkillsBuild Digital Credentials",
+    "provider": "IBM",
+    "category_ids": [
+      "SW-20-06"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://skillsbuild.org/digital-credentials",
+    "capability_sources": {
+      "SW-20-06": "https://skillsbuild.org/digital-credentials"
+    }
+  }
+]
