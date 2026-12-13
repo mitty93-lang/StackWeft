@@ -79,6 +79,17 @@ def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
     model = json.loads(weights.read_text(encoding="utf-8"))
+    if case.startswith("airfoil-noise-regressor-"):
+        module = import_local("stackweft_validation_airfoil", release / "inference.py")
+        report = module.read(weights.parent / "evaluation.json")
+        sample = module.read(weights.parent / "example.json")
+        observed = module.infer(module.validate(model), sample)
+        reference = module.read(weights.parent / "example-result.json")["estimate_db"]
+        require(abs(observed-reference) <= 1e-9, "Airfoil inference mismatch")
+        require(report["split"]["test"]["sha256"] == entry["held_out_split_sha256"] and
+                report["test"]["float32"]["mae"] == entry["held_out_mae_db"] and
+                report["test"]["linear"]["mae"] == entry["baseline_mae_db"], "Airfoil receipt mismatch")
+        return
     if case.startswith("dry-bean-shape-qda-"):
         module = import_local("stackweft_validation_drybean", release / "inference.py")
         report = module.read(weights.parent / "evaluation.json")

@@ -2,7 +2,7 @@
 
 StackWeft is an AI industry catalogue and open-weight model project by Synthicsoft Labs LLC.
 
-- [Latest catalogue](releases/catalogue/v0.1.10/catalogue-v0.1.10.json)
+- [Latest catalogue](releases/catalogue/v0.1.11/catalogue-v0.1.11.json)
 - [Developer platform and integration source records](releases/catalogue/v0.1.9/developer-sources.json)
 - [Model registry](models/index.json)
 - [Release index](publication/index.json)
@@ -48,3 +48,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [Thirty new domain sources](releases/catalogue/v0.1.10/cross-domain-sources.json)
 - [Dry Bean Shape Classifier model card](models/dry-bean-shape-qda-v0.1.0/MODEL-CARD.md) · [Complete weights](https://github.com/mitty93-lang/StackWeft/blob/58080e19be8c812e892a4a02c844995cf349b57e/releases/dry-bean-shape-qda/v0.1.0/verified-run/weights.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/58080e19be8c812e892a4a02c844995cf349b57e/releases/dry-bean-shape-qda/StackWeft-dry-bean-shape-qda-v0.1.0.zip)
+
+- [New domain sources](releases/catalogue/v0.1.11/cross-domain-round2.json)
+- [Airfoil Noise Regressor model card](models/airfoil-noise-regressor-v0.1.0/MODEL-CARD.md) · [Complete weights](https://github.com/mitty93-lang/StackWeft/blob/d88af1bbddc56aed8aba973d7410b4965e8ef265/releases/airfoil-noise-regressor/v0.1.0/verified-run/weights.json) · [ZIP](https://github.com/mitty93-lang/StackWeft/blob/d88af1bbddc56aed8aba973d7410b4965e8ef265/releases/airfoil-noise-regressor/StackWeft-airfoil-noise-regressor-v0.1.0.zip)
