@@ -793,6 +793,15 @@
       "sha256": "370d9d5a031d68a619e8f0a88ed29dd5b96a0e978605ffc29408c24065b62214",
       "tests": 10,
       "commit": "3352698e9ece163ee42f75ddd11d8c7d56642364"
+    },
+    {
+      "id": "gesturebench",
+      "version": "0.1.0",
+      "source": "releases/gesturebench/v0.1.0",
+      "zip": "releases/gesturebench/StackWeft-gesturebench-v0.1.0.zip",
+      "sha256": "2c9bea30fac57b81da2af54796ec757e0b6b43de28a7c3cbcfe6599fb17fbc54",
+      "tests": 10,
+      "commit": "f6cd9250617e9ba412885f87c5de60abf1efe17e"
     }
   ]
 }

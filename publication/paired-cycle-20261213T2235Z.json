@@ -1,0 +1,42 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-13T22:35:00Z",
+  "base_commit": "cd01b4e16ea13a355077bfc0842de23e2fcfc585",
+  "artifact_commit": "f6cd9250617e9ba412885f87c5de60abf1efe17e",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-28-04": "GestureBench offline alternative-interface research with consistent physical signal summaries, descriptive patterns and review"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "Complete original measured-data model and 24/6/6 person-disjoint qualification"
+  },
+  "release": {
+    "id": "gesturebench",
+    "version": "0.1.0",
+    "source": "releases/gesturebench/v0.1.0",
+    "zip": "releases/gesturebench/StackWeft-gesturebench-v0.1.0.zip",
+    "sha256": "2c9bea30fac57b81da2af54796ec757e0b6b43de28a7c3cbcfe6599fb17fbc54",
+    "tests": 10,
+    "commit": "f6cd9250617e9ba412885f87c5de60abf1efe17e"
+  },
+  "archive_bytes": 40577,
+  "weights_sha256": "cd7933c039d46da8317c7f099d822900bd63bfb55bdb90d51353f6a8b845cec9",
+  "data_source": "https://archive.ics.uci.edu/static/public/481/emg+data+for+gestures.zip",
+  "data_sha256": "e82247b6478e5a1c5ad621c1f2cc1bb878547c51f01f4e6226abb2a4819ce4ee",
+  "data_license": "CC BY 4.0",
+  "holdout": {
+    "split_sha256": "e47513ee8d09e7e6c5c0b5a73faea42b6f4bf74052d2be52db26b80851a2a373",
+    "windows": 2022,
+    "people": 6,
+    "correct": 1679,
+    "macro_f1": 0.82473636,
+    "baseline_correct": 1601,
+    "baseline_macro_f1": 0.78453585,
+    "majority_correct": 341
+  },
+  "coverage_scope": "Bench recordings and aggregate input research only; no live devices, participant monitoring, medical inference or tested individual accessibility suitability"
+}

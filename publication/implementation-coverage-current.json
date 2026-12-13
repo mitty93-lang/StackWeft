@@ -540,6 +540,14 @@
         "cycle": "2026-12-13T12:05:00Z"
       }
     ],
+    "SW-28-04": [
+      {
+        "project": "GestureBench",
+        "receipt": "publication/paired-cycle-20261213T2235Z.json",
+        "source": "releases/gesturebench/v0.1.0/README.md",
+        "cycle": "2026-12-13T22:35:00Z"
+      }
+    ],
     "SW-29-04": [
       {
         "receipt": "publication/paired-cycle-20261213T0635Z.json",
@@ -677,7 +685,6 @@
     "SW-27-05",
     "SW-27-06",
     "SW-28-03",
-    "SW-28-04",
     "SW-28-05",
     "SW-28-06",
     "SW-29-01",
@@ -700,13 +707,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 25,
+      "product": 26,
       "resource": 1,
       "service": 2,
       "tool": 10
     },
     "without_increment": {
-      "product": 63,
+      "product": 62,
       "resource": 9,
       "service": 46,
       "tool": 25
@@ -747,7 +754,7 @@
     },
     "verified_increment": {
       "AI operations and reliability": 2,
-      "Accessibility and inclusion": 2,
+      "Accessibility and inclusion": 3,
       "Agriculture, energy and environment": 5,
       "Cloud and data center infrastructure": 0,
       "Commercial channels and professional services": 1,
@@ -779,7 +786,7 @@
     },
     "without_increment": {
       "AI operations and reliability": 4,
-      "Accessibility and inclusion": 4,
+      "Accessibility and inclusion": 3,
       "Agriculture, energy and environment": 1,
       "Cloud and data center infrastructure": 6,
       "Commercial channels and professional services": 5,
@@ -811,5 +818,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261213T2205Z.json"
+  "last_receipt": "publication/paired-cycle-20261213T2235Z.json"
 }

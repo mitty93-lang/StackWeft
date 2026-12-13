@@ -78,6 +78,17 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("gesturebench-"):
+        module = import_local("stackweft_gesturebench", release / "gesturebench.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        req = module.read_summary((run / "example.csv").read_text(encoding="utf-8"))
+        require(module.audit(req, model) == json.loads((run / "audit.json").read_text(encoding="utf-8")), "GestureBench summary replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        q = ev["holdout"]
+        require(ev["holdout_rows_sha256"] == entry["held_out_split_sha256"] and q["model"]["windows"] == entry["held_out_records"] and ev["splits"]["holdout"]["people"] == entry["held_out_people"], "GestureBench holdout changed")
+        require((q["model"]["correct"], q["model"]["macro_f1"], q["amplitude_centroid"]["correct"], q["amplitude_centroid"]["macro_f1"]) == (entry["held_out_correct"], entry["held_out_macro_f1"], entry["baseline_correct"], entry["baseline_macro_f1"]), "GestureBench reported results changed")
+        return
     if case.startswith("relieftwin-"):
         module = import_local("stackweft_relieftwin", release / "relieftwin.py")
         run = weights.parent

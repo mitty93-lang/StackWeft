@@ -202,3 +202,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [ReliefTwin model card](models/relieftwin-v0.1.0/MODEL-CARD.md)
 - [ReliefTwin immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3352698e9ece163ee42f75ddd11d8c7d56642364/releases/relieftwin/StackWeft-relieftwin-v0.1.0.zip)
 - [ReliefTwin release receipt](publication/paired-cycle-20261213T2205Z.json)
+
+- [GestureBench recorded signal review](releases/gesturebench/v0.1.0/README.md)
+- [GestureBench model card](models/gesturebench-v0.1.0/MODEL-CARD.md)
+- [GestureBench immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f6cd9250617e9ba412885f87c5de60abf1efe17e/releases/gesturebench/StackWeft-gesturebench-v0.1.0.zip)
+- [GestureBench release receipt](publication/paired-cycle-20261213T2235Z.json)
