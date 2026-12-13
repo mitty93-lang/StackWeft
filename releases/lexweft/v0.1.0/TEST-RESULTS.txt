@@ -1,0 +1,7 @@
+LexWeft 0.1.0 qualification: nine tests cover exact three-mode held-out replay,
+source hashes and grouping, CLI link verification, normalized embeddings,
+batch/single parity, no-signal handling, local corpus isolation and duplicate IDs,
+corrupt weights, and malformed gzip.
+All training and test inputs come from the pinned CPython docs.
+4 re-created files byte-matched: weights, evaluation, held-out corpus, query list.
+The measured holdout hybrid top-five result was 76/89; BM25 alone was 75/89.

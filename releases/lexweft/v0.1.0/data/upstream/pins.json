@@ -1,0 +1,20 @@
+{
+  "faq/design.rst": "af62faf96504d1a3bf8bba480c540f417a4f82154352ffeafada33ce47d830e7",
+  "faq/extending.rst": "b5c05515ce7b8dde5472dfc4f296576fe8e017fd8dd22d9a6f83c9f4f44e3d80",
+  "faq/general.rst": "2994b737390a53f1917f90fa536ab8749cd428ecd596d964cf13ccfb05ac4125",
+  "faq/gui.rst": "ccc6f91c46b211b696749634a5ed28cf79ea6b1d1340b89bf4d05f82adb9caa6",
+  "faq/installed.rst": "c204a8fe1873944f79fdc052aed8e3b1c15c40fe9dfe377e65c072a9303c54a2",
+  "faq/library.rst": "fe417617fd50a4942e6e55316677f99ed570a1cd03edddcf816ce57d8bee41f0",
+  "faq/programming.rst": "83b175def2c71a5cd50bc44b19d90fd75243ba3383e5b5045c110bd7e50ab27a",
+  "faq/windows.rst": "fc614953032cd7f2e31ba19a63a8a012dcc034e56aa5b93fb866eb70c7e24d7d",
+  "tutorial/classes.rst": "bbc39f4b5cec87da3a060a3ac61fb25ac41619fda17d7521426e10b75fd52730",
+  "tutorial/controlflow.rst": "23337699c9bafc85bc6ba277844485dfa0de6666bc6a50c758a1be3d1860a27d",
+  "tutorial/datastructures.rst": "d5979131f53b4f51fd78bba244f378556cfb1d35a3436f87f50911fe6b4cfcc7",
+  "tutorial/errors.rst": "7786ec32cde1ccecf944e2090123e84213cd2694afabd464fd9140963829de48",
+  "tutorial/floatingpoint.rst": "8e648340d27e4ad469e40a53f8b47389d8490a7b10ea828f0bc76186c3863a55",
+  "tutorial/inputoutput.rst": "210f867a77f007c622ca3b268c0962fb49550adec8bedea5f7bb2926a6443795",
+  "tutorial/introduction.rst": "55133d0b3c62b8b54f4a2d3d94c404bc095cf21167adc6811d8ec5a113f3ae8f",
+  "tutorial/modules.rst": "919ed939a797cfdfbc2be6f18ff8f860692a8b7ac7bbd37b012307954d19e39c",
+  "tutorial/stdlib.rst": "045c799b7151cd5ddaf2f0a9868ac2338704c8fc667fdc7eca1d2f3f92667dc9",
+  "tutorial/stdlib2.rst": "b38c38bd657b4f74b3a1d4168cd93dbbc233a78c9d8d4971cbfbec4a2143e183"
+}
