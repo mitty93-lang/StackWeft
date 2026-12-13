@@ -1,0 +1,5 @@
+Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+KAIROS: pinned source and rights, decided grouped holdout by experimental setting, and defined linear and median comparisons.
+ATHOS/ALETHEIA: the transformed linear baseline gave validation MAE 4.00079104 dB. Adjusting to regularized polynomial terms selected degree four and penalty 0.3 on the validation group alone, with 2.23693659 dB float64 validation MAE.
+ATHOS: packing coefficients into binary32 values reduced raw coefficient storage 1,008 to 504 bytes with validation prediction deviation at most 0.00000714 dB. JSON and normalization are outside that byte count. The loader rejects wrong dimensions, non-finite inputs and outlying scaled feature magnitudes.
+ALETHEIA: compact model holdout MAE 2.24778804 dB vs 3.82909774 linear and 5.62895515 median. Independent standard-library inference agreed with vectorized holdout inference to 1e-8 dB. Six tests passed; pinned-source replay reproduced the weights in the recorded environment.
