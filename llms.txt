@@ -130,3 +130,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [SyntaxWeft linguistic corpus audit and English tagger](releases/syntaxweft/v0.1.0/README.md)
 - [SyntaxWeft model card](models/syntaxweft-v0.1.0/MODEL-CARD.md)
+
+- [ShelfPair basket recommender and available-stock batch utility](releases/shelfpair/v0.1.0/README.md)
+- [ShelfPair model card](models/shelfpair-v0.1.0/MODEL-CARD.md)

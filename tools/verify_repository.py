@@ -78,6 +78,20 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("shelfpair-"):
+        module = import_local("stackweft_shelfpair", release / "shelfpair.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        got = module.predict(model, json.loads((run / "example.json").read_text(encoding="utf-8")))
+        want = json.loads((run / "example-result.json").read_text(encoding="utf-8"))
+        require(got == want, "ShelfPair example changed")
+        batch = module.batch(model, (run / "example-baskets.csv").read_text(encoding="utf-8"), (run / "example-catalog.csv").read_text(encoding="utf-8"), 5)
+        require(batch == json.loads((run / "example-batch-result.json").read_text(encoding="utf-8")), "ShelfPair availability replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        pred, base = ev["heldout"]["model"], ev["heldout"]["popularity"]
+        require(ev["partitions"]["test"]["basket_projection_sha256"] == entry["held_out_split_sha256"] and pred["baskets"] == entry["held_out_records"], "ShelfPair customer holdout changed")
+        require((pred["hits_at_5"], base["hits_at_5"], pred["mrr_at_5"], base["mrr_at_5"]) == (entry["held_out_correct"], entry["baseline_correct"], entry["held_out_mrr_at_5"], entry["baseline_mrr_at_5"]), "ShelfPair scores changed")
+        return
     if case.startswith("syntaxweft-"):
         module = import_local("stackweft_syntaxweft", release / "syntaxweft.py")
         run = weights.parent

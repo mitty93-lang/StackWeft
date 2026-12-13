@@ -631,6 +631,15 @@
       "sha256": "a6c89f3f25eec67c068fae6ba6514cf259664e8e0ac42887b59b0c23e78b4283",
       "tests": 9,
       "commit": "7b3c64bdfc930d756177c29daf3eb61414f31026"
+    },
+    {
+      "id": "shelfpair",
+      "version": "0.1.0",
+      "source": "releases/shelfpair/v0.1.0",
+      "zip": "releases/shelfpair/StackWeft-shelfpair-v0.1.0.zip",
+      "sha256": "93e8c243dfbb51d977c57e83187e7bc7dbf17257f568e0f1769ea54d20382811",
+      "tests": 10,
+      "commit": "0cd0464871198dd38714e1fdadb3256d610fa1b5"
     }
   ]
 }

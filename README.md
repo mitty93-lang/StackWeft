@@ -1,6 +1,6 @@
 # StackWeft
 
-[Latest release](#current-release-syntaxweft) · [SyntaxWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7b3c64bdfc930d756177c29daf3eb61414f31026/releases/syntaxweft/StackWeft-syntaxweft-v0.1.0.zip) · [MeterBend ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/da98f8cfecc906c2032e2588766e009fd46bf6f9/releases/meterbend/StackWeft-meterbend-v0.1.0.zip) · [GarmentCue ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/84793a54172e86a0468c3b0ac27c75edd2c4cacf/releases/garmentcue/StackWeft-garmentcue-v0.1.0.zip) · [DigitCaption ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0b9446416b6b237053b454f5abd8c9476907635c/releases/digitcaption/StackWeft-digitcaption-v0.1.0.zip) · [LexWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3592731e7c209a8370ebafcaa0148b31e3bfe91e/releases/lexweft/StackWeft-lexweft-v0.1.0.zip) · [TerrainWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f0fab3427d883a6405b00162f65b1117ed1bf225/releases/terrainweft/StackWeft-terrainweft-v0.1.0.zip) · [RateLedger ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cfcc1dec760797d4a624f8b2253f61df72d9a01f/releases/catalogue/StackWeft-catalogue-v0.1.29.zip) · [CycleMark ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip) · [Catalogue](releases/catalogue/v0.1.29/README.md) · [Coverage](publication/implementation-coverage-current.json) · [Roadmap](project/ROADMAP.md) · [Release history](publication/index.json) · [Failure ledger](FAILURE-LEDGER.md)
+[Latest release](#current-release-shelfpair) · [ShelfPair ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0cd0464871198dd38714e1fdadb3256d610fa1b5/releases/shelfpair/StackWeft-shelfpair-v0.1.0.zip) · [SyntaxWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7b3c64bdfc930d756177c29daf3eb61414f31026/releases/syntaxweft/StackWeft-syntaxweft-v0.1.0.zip) · [MeterBend ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/da98f8cfecc906c2032e2588766e009fd46bf6f9/releases/meterbend/StackWeft-meterbend-v0.1.0.zip) · [GarmentCue ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/84793a54172e86a0468c3b0ac27c75edd2c4cacf/releases/garmentcue/StackWeft-garmentcue-v0.1.0.zip) · [DigitCaption ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0b9446416b6b237053b454f5abd8c9476907635c/releases/digitcaption/StackWeft-digitcaption-v0.1.0.zip) · [LexWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3592731e7c209a8370ebafcaa0148b31e3bfe91e/releases/lexweft/StackWeft-lexweft-v0.1.0.zip) · [TerrainWeft ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f0fab3427d883a6405b00162f65b1117ed1bf225/releases/terrainweft/StackWeft-terrainweft-v0.1.0.zip) · [RateLedger ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cfcc1dec760797d4a624f8b2253f61df72d9a01f/releases/catalogue/StackWeft-catalogue-v0.1.29.zip) · [CycleMark ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip) · [Catalogue](releases/catalogue/v0.1.29/README.md) · [Coverage](publication/implementation-coverage-current.json) · [Roadmap](project/ROADMAP.md) · [Release history](publication/index.json) · [Failure ledger](FAILURE-LEDGER.md)
 
 
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
@@ -29,7 +29,20 @@ python inference.py verified-run/example.json
 
 The example estimates a score of **114.79** and flags the cache size (`CACH`) as outside the training range. Read the [model card](models/cyclemark-v0.1.0/MODEL-CARD.md) for what the score means and how the model was tested.
 
-## Current release: SyntaxWeft
+## Current release: ShelfPair
+
+**In plain English:** Give ShelfPair the product codes already in a basket and it suggests products past customers often bought with them. Use it to check add-on ideas or test a recommender locally. The batch tool can exclude anything marked unavailable in your inventory file.
+
+ShelfPair recovered the hidden item in its first five suggestions for **728 of 1,836** eligible historical test baskets (39.65%). The most-popular-item baseline found **179 of 1,836** (9.75%). The ZIP includes full trained weights and both command-line workflows.
+
+[Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0cd0464871198dd38714e1fdadb3256d610fa1b5/releases/shelfpair/StackWeft-shelfpair-v0.1.0.zip) · [Quick start](releases/shelfpair/v0.1.0/README.md) · [Model card](models/shelfpair-v0.1.0/MODEL-CARD.md)
+
+```sh
+python shelfpair.py rank verified-run/example.json
+python shelfpair.py batch verified-run/example-baskets.csv verified-run/example-catalog.csv
+```
+
+## Previous release: SyntaxWeft
 
 **In plain English:** Check a language dataset for broken annotation rows and suggest grammar labels for English words. Use SyntaxWeft before importing training data or when reviewing a corpus. It marks issues by line number and runs offline.
 

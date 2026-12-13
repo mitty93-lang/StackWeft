@@ -235,6 +235,12 @@
         "receipt": "publication/paired-cycle-20261213T1335Z.json",
         "source": "releases/syntaxweft/v0.1.0/README.md",
         "cycle": "2026-12-13T13:35:00Z"
+      },
+      {
+        "project": "ShelfPair",
+        "receipt": "publication/paired-cycle-20261213T1405Z.json",
+        "source": "releases/shelfpair/v0.1.0/README.md",
+        "cycle": "2026-12-13T14:05:00Z"
       }
     ],
     "SW-07-05": [
@@ -318,6 +324,14 @@
       {
         "receipt": "publication/paired-cycle-20261213T0605Z.json",
         "catalogue_version": "0.1.22"
+      }
+    ],
+    "SW-18-03": [
+      {
+        "project": "ShelfPair",
+        "receipt": "publication/paired-cycle-20261213T1405Z.json",
+        "source": "releases/shelfpair/v0.1.0/README.md",
+        "cycle": "2026-12-13T14:05:00Z"
       }
     ],
     "SW-18-04": [
@@ -454,7 +468,6 @@
     "SW-17-06",
     "SW-18-01",
     "SW-18-02",
-    "SW-18-03",
     "SW-18-05",
     "SW-18-06",
     "SW-19-01",
@@ -533,13 +546,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 11,
+      "product": 12,
       "resource": 1,
       "service": 2,
       "tool": 8
     },
     "without_increment": {
-      "product": 77,
+      "product": 76,
       "resource": 9,
       "service": 46,
       "tool": 27
@@ -599,7 +612,7 @@
       "Industrial, logistics and mobility": 0,
       "Inference and performance": 2,
       "Labeling and synthetic data": 0,
-      "Marketing, commerce and sales": 1,
+      "Marketing, commerce and sales": 2,
       "Model products and access": 2,
       "Personal and workplace productivity": 0,
       "Predictive and decision intelligence": 2,
@@ -631,7 +644,7 @@
       "Industrial, logistics and mobility": 6,
       "Inference and performance": 5,
       "Labeling and synthetic data": 6,
-      "Marketing, commerce and sales": 5,
+      "Marketing, commerce and sales": 4,
       "Model products and access": 4,
       "Personal and workplace productivity": 6,
       "Predictive and decision intelligence": 4,
@@ -644,5 +657,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261213T1335Z.json"
+  "last_receipt": "publication/paired-cycle-20261213T1405Z.json"
 }
