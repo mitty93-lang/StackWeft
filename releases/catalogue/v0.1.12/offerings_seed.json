@@ -1,0 +1,244 @@
+[
+  {
+    "id": "SWO-0001",
+    "name": "H100 Tensor Core GPU",
+    "provider": "NVIDIA",
+    "category_ids": [
+      "SW-01-01",
+      "SW-01-02"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://www.nvidia.com/en-us/data-center/h100/"
+  },
+  {
+    "id": "SWO-0002",
+    "name": "Amazon EC2 P5",
+    "provider": "Amazon Web Services",
+    "category_ids": [
+      "SW-02-01"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://aws.amazon.com/ec2/instance-types/p5/"
+  },
+  {
+    "id": "SWO-0003",
+    "name": "Datasets library",
+    "provider": "Hugging Face",
+    "category_ids": [
+      "SW-04-01"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://huggingface.co/docs/datasets/index"
+  },
+  {
+    "id": "SWO-0004",
+    "name": "vLLM",
+    "provider": "vLLM project",
+    "category_ids": [
+      "SW-09-01"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://docs.vllm.ai/en/latest/"
+  },
+  {
+    "id": "SWO-0005",
+    "name": "MLflow",
+    "provider": "MLflow project",
+    "category_ids": [
+      "SW-06-03",
+      "SW-12-02"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://mlflow.org/docs/latest/"
+  },
+  {
+    "id": "SWO-0006",
+    "name": "Ray Train",
+    "provider": "Ray project",
+    "category_ids": [
+      "SW-06-04"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://docs.ray.io/en/latest/train/index.html"
+  },
+  {
+    "id": "SWO-0007",
+    "name": "Label Studio",
+    "provider": "Label Studio project",
+    "category_ids": [
+      "SW-05-02"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://labelstud.io/guide/"
+  },
+  {
+    "id": "SWO-0008",
+    "name": "GitHub Copilot",
+    "provider": "GitHub",
+    "category_ids": [
+      "SW-17-01"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://docs.github.com/en/copilot/get-started/about-github-copilot"
+  },
+  {
+    "id": "SWO-0009",
+    "name": "PyTorch",
+    "provider": "PyTorch Foundation",
+    "category_ids": [
+      "SW-06-02"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://pytorch.org/"
+  },
+  {
+    "id": "SWO-0010",
+    "name": "TensorFlow",
+    "provider": "TensorFlow project",
+    "category_ids": [
+      "SW-06-02"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://www.tensorflow.org/"
+  },
+  {
+    "id": "SWO-0011",
+    "name": "JAX",
+    "provider": "JAX project",
+    "category_ids": [
+      "SW-06-02"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://docs.jax.dev/en/latest/"
+  },
+  {
+    "id": "SWO-0012",
+    "name": "DVC",
+    "provider": "Iterative",
+    "category_ids": [
+      "SW-04-04"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://dvc.org/doc"
+  },
+  {
+    "id": "SWO-0013",
+    "name": "KServe",
+    "provider": "KServe project",
+    "category_ids": [
+      "SW-09-07"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://kserve.github.io/website/"
+  },
+  {
+    "id": "SWO-0014",
+    "name": "ONNX Runtime",
+    "provider": "ONNX Runtime project",
+    "category_ids": [
+      "SW-09-01"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://onnxruntime.ai/"
+  },
+  {
+    "id": "SWO-0015",
+    "name": "OpenVINO",
+    "provider": "Intel",
+    "category_ids": [
+      "SW-09-06"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://docs.openvino.ai/"
+  },
+  {
+    "id": "SWO-0016",
+    "name": "Airflow",
+    "provider": "Apache Software Foundation",
+    "category_ids": [
+      "SW-04-01"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://airflow.apache.org/"
+  },
+  {
+    "id": "SWO-0017",
+    "name": "UCI Machine Learning Repository",
+    "provider": "University of California, Irvine",
+    "category_ids": [
+      "SW-03-02"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://archive.ics.uci.edu/"
+  },
+  {
+    "id": "SWO-0018",
+    "name": "MLPerf Inference",
+    "provider": "MLCommons",
+    "category_ids": [
+      "SW-06-01"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://mlcommons.org/benchmarks/inference/"
+  },
+  {
+    "id": "SWO-0019",
+    "name": "Whisper",
+    "provider": "OpenAI",
+    "category_ids": [
+      "SW-07-02"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://github.com/openai/whisper"
+  },
+  {
+    "id": "SWO-0020",
+    "name": "LibreTranslate",
+    "provider": "LibreTranslate project",
+    "category_ids": [
+      "SW-16-05"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://libretranslate.com/"
+  },
+  {
+    "id": "SWO-0021",
+    "name": "OpenCV",
+    "provider": "OpenCV project",
+    "category_ids": [
+      "SW-24-02"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://opencv.org/"
+  },
+  {
+    "id": "SWO-0022",
+    "name": "Apache Spark MLlib",
+    "provider": "Apache Software Foundation",
+    "category_ids": [
+      "SW-06-02"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://spark.apache.org/mllib/"
+  },
+  {
+    "id": "SWO-0023",
+    "name": "ROS 2",
+    "provider": "ROS community",
+    "category_ids": [
+      "SW-24-01"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://github.com/ros2/ros2"
+  },
+  {
+    "id": "SWO-0024",
+    "name": "MONAI",
+    "provider": "Project MONAI",
+    "category_ids": [
+      "SW-21-02"
+    ],
+    "observed_on": "2026-12-12",
+    "source_url": "https://github.com/Project-MONAI/MONAI"
+  }
+]

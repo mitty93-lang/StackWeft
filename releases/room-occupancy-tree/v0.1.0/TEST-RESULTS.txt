@@ -1,0 +1,5 @@
+Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+KAIROS: checked licensed source and day-based splits; predeclared the single-light threshold baseline. Excluded sound and motion from the input.
+ATHOS/ALETHEIA: trained several six-feature trees and selected the shallowest best-F1 configuration on validation. The candidate and single-light baseline tied on validation. Independent portable inference agreed with the original tree before compaction.
+ATHOS: binary32 threshold values preserved all 2,882 validation decisions and reduced raw threshold storage from 16 to 8 bytes (excluding JSON, labels and topology). Validated bounded inputs, reachable acyclic topology and exact model metadata.
+ALETHEIA: held-out outcome was a tie and generalization fell from the validation result. The baseline remains the simpler reference. Six tests passed from the final package; pinned-source retraining reproduced weights and evaluation.
