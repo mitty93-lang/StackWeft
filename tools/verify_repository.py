@@ -78,6 +78,14 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("tracebench-"):
+        r = weights.parent
+        output = subprocess.check_output([sys.executable, str(release / "tracebench.py"), "review", str(r / "example.json"), "--weights", str(weights)], cwd=release)
+        require(json.loads(output) == json.loads((r / "example-result.json").read_text()), "TraceBench review replay differs")
+        e = json.loads((r / "evaluation.json").read_text())
+        t = e["test"]
+        require((e["test_fingerprints_sha256"], t["selected"]["total"], t["selected"]["correct"], t["last_sample_centroid"]["correct"], t["majority"]["correct"], t["routed"]["total"], t["routed"]["correct"]) == (entry["held_out_split_sha256"], entry["held_out_records"], entry["held_out_correct"], entry["baseline_endpoint_correct"], entry["baseline_majority_correct"], entry["review_gate_retained"], entry["review_gate_correct"]), "TraceBench benchmark differs")
+        return
     if case.startswith("roomload-"):
         run = weights.parent
         q = subprocess.check_output([sys.executable, str(release / "roomload.py"), "audit", str(run / "example.csv"), "--weights", str(weights)], cwd=release)

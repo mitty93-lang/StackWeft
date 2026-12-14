@@ -1,0 +1,46 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T08:05:00Z",
+  "base_commit": "f6d6bd696f34f59b4446fdfc1b917136794fcb18",
+  "artifact_commit": "f090b381572fb19d3f6930794ab2c4cf8218eb7b",
+  "release": {
+    "id": "tracebench",
+    "version": "0.1.0",
+    "source": "releases/tracebench/v0.1.0",
+    "zip": "releases/tracebench/StackWeft-tracebench-v0.1.0.zip",
+    "sha256": "22b606c3f000237a7ee744a0c2730239f68a58d9ecb84629320665f2c54d8c57",
+    "tests": 11,
+    "commit": "f090b381572fb19d3f6930794ab2c4cf8218eb7b"
+  },
+  "archive_bytes": 35146,
+  "weights_sha256": "238e2f7bdc3c409c6c878d79f9b36fe5b8f8805ca1a625faf75522538d99f061",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/138/robot%2Bexecution%2Bfailures",
+  "data_sha256": "cdfbe0b260f4a21c5249fe0da4b1baf4041959663a9182253885ee1f41a4568e",
+  "data_license": "CC BY 4.0",
+  "holdout": {
+    "last_sample_centroid": {
+      "correct": 54,
+      "macro_recall": 0.45496987,
+      "total": 109
+    },
+    "majority": {
+      "correct": 46,
+      "macro_recall": 0.23809524,
+      "total": 109
+    },
+    "routed": {
+      "correct": 47,
+      "total": 50
+    },
+    "selected": {
+      "correct": 80,
+      "macro_recall": 0.63665224,
+      "total": 109
+    }
+  },
+  "holdout_sha256": "4972b88e94e782c7fe02a6da38830775ae8143c77f067bab7a9105cea7cfe6cc",
+  "new_qualified_objectives": {
+    "SW-24-06": "Offline recorded robot force/torque review, candidate-label abstention and explicit hash-bound maintenance desk queue"
+  }
+}

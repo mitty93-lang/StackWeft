@@ -277,3 +277,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/roomload-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7a3af20e5ad1a8035ebf2144cdf6df911504eee4/releases/roomload/StackWeft-roomload-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T0735Z.json)
+
+- [TraceBench](releases/tracebench/v0.1.0/README.md)
+- [Model card](models/tracebench-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f090b381572fb19d3f6930794ab2c4cf8218eb7b/releases/tracebench/StackWeft-tracebench-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T0805Z.json)

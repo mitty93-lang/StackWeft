@@ -928,6 +928,15 @@
       "sha256": "3897f18b0b3cc55f3fb8e1158be5840f4f37be27e470f56f40b25b6c1a6e84ff",
       "tests": 11,
       "commit": "7a3af20e5ad1a8035ebf2144cdf6df911504eee4"
+    },
+    {
+      "id": "tracebench",
+      "version": "0.1.0",
+      "source": "releases/tracebench/v0.1.0",
+      "zip": "releases/tracebench/StackWeft-tracebench-v0.1.0.zip",
+      "sha256": "22b606c3f000237a7ee744a0c2730239f68a58d9ecb84629320665f2c54d8c57",
+      "tests": 11,
+      "commit": "f090b381572fb19d3f6930794ab2c4cf8218eb7b"
     }
   ]
 }

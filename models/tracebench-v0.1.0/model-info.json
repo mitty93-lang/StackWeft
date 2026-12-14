@@ -1,0 +1,32 @@
+{
+  "id": "tracebench-v0.1.0",
+  "name": "TraceBench",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "f090b381572fb19d3f6930794ab2c4cf8218eb7b",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/f090b381572fb19d3f6930794ab2c4cf8218eb7b/releases/tracebench/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "238e2f7bdc3c409c6c878d79f9b36fe5b8f8805ca1a625faf75522538d99f061",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/f090b381572fb19d3f6930794ab2c4cf8218eb7b/releases/tracebench/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/f090b381572fb19d3f6930794ab2c4cf8218eb7b/releases/tracebench/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/f090b381572fb19d3f6930794ab2c4cf8218eb7b/releases/tracebench/StackWeft-tracebench-v0.1.0.zip",
+  "archive_sha256": "22b606c3f000237a7ee744a0c2730239f68a58d9ecb84629320665f2c54d8c57",
+  "complete_weights": true,
+  "architecture": "Phase-conditioned normalized measured exemplars with development-selected abstention gate",
+  "held_out_records": 109,
+  "held_out_correct": 80,
+  "baseline_endpoint_correct": 54,
+  "baseline_majority_correct": 46,
+  "review_gate_correct": 47,
+  "review_gate_retained": 50,
+  "held_out_split_sha256": "4972b88e94e782c7fe02a6da38830775ae8143c77f067bab7a9105cea7cfe6cc",
+  "training_records": 262,
+  "data_source": "https://archive.ics.uci.edu/dataset/138/robot%2Bexecution%2Bfailures",
+  "data_license": "CC BY 4.0",
+  "data": "UCI Robot Execution Failures, DOI 10.24432/C5M89N; recorded 15-sample force/torque windows in five lab phases",
+  "catalogue_ids": [
+    "SW-24-06",
+    "SW-07-02"
+  ],
+  "run": "python tracebench.py review verified-run/example.json",
+  "holdout_scope": "109 disjoint archived trace windows. Robot/session IDs are unavailable; no physical deployment or transfer claim."
+}
