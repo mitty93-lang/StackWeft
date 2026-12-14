@@ -1,0 +1,2 @@
+TraceBench v0.1.0 was created by Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. Original code: MIT.
+The data-derived examples and trained model use Robot Execution Failures by Luis Seabra Lopes and Luis M. Camarinha-Matos, UCI DOI 10.24432/C5M89N, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The adapted example transcribes five measured windows and adds hashed IDs; example reviewer dispositions illustrate the workflow and are not training data.
