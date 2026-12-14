@@ -1,0 +1,31 @@
+{
+  "id": "strokeatlas-v0.1.0",
+  "name": "StrokeAtlas",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "6c47650a03c3259edd3d33207d5e3fc9c33b0f8a",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/6c47650a03c3259edd3d33207d5e3fc9c33b0f8a/releases/strokeatlas/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "9e49ccc7a1785b1dc46e6d9375f05dd3452294c2a7c957f719c593c5f608eeda",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/6c47650a03c3259edd3d33207d5e3fc9c33b0f8a/releases/strokeatlas/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/6c47650a03c3259edd3d33207d5e3fc9c33b0f8a/releases/strokeatlas/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/6c47650a03c3259edd3d33207d5e3fc9c33b0f8a/releases/strokeatlas/StackWeft-strokeatlas-v0.1.0.zip",
+  "archive_sha256": "136781c2fdf15f8ec45271da35880a043db00870faee59373c0433c70b36e087",
+  "complete_weights": true,
+  "architecture": "Learnt trajectory examples, development-selected velocity features and review gate",
+  "held_out_records": 80,
+  "held_out_top1": 65,
+  "held_out_top3": 73,
+  "baseline_endpoint_top1": 26,
+  "baseline_raw_top1": 61,
+  "held_out_split_sha256": "9c6780811679c6159d653d9dbb546b9fd124dc3e97d59afb51a0cef7cd1e688a",
+  "training_records": 190,
+  "data_source": "https://archive.ics.uci.edu/dataset/181/libras%2Bmovement",
+  "data_license": "CC BY 4.0",
+  "data": "UCI Libras Movement, DOI 10.24432/C5GC82; 360 genuine archived real movement trajectories across four participants",
+  "catalogue_ids": [
+    "SW-20-04",
+    "SW-07-02"
+  ],
+  "run": "python strokeatlas.py review verified-run/example.json",
+  "holdout_scope": "Exact-trajectory-disjoint archive replay only. The source did not provide per-row performer/session labels; no translation or external validation."
+}

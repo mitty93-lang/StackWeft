@@ -1,0 +1,50 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T09:05:00Z",
+  "base_commit": "5349b704405fd47746e5f20e212d3a94ac85531f",
+  "artifact_commit": "6c47650a03c3259edd3d33207d5e3fc9c33b0f8a",
+  "release": {
+    "id": "strokeatlas",
+    "version": "0.1.0",
+    "source": "releases/strokeatlas/v0.1.0",
+    "zip": "releases/strokeatlas/StackWeft-strokeatlas-v0.1.0.zip",
+    "sha256": "136781c2fdf15f8ec45271da35880a043db00870faee59373c0433c70b36e087",
+    "tests": 11,
+    "commit": "6c47650a03c3259edd3d33207d5e3fc9c33b0f8a"
+  },
+  "archive_bytes": 60917,
+  "weights_sha256": "9e49ccc7a1785b1dc46e6d9375f05dd3452294c2a7c957f719c593c5f608eeda",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/181/libras%2Bmovement",
+  "data_sha256": "486f22f63919002a991be4042d7c7489a56cbd5f40f2930a24f80744c93e7105",
+  "data_license": "CC BY 4.0",
+  "holdout": {
+    "last": {
+      "rows": 80,
+      "top1": 26,
+      "top3": 52
+    },
+    "majority": {
+      "rows": 80,
+      "top1": 6
+    },
+    "raw": {
+      "rows": 80,
+      "top1": 61,
+      "top3": 78
+    },
+    "reviewed": {
+      "rows": 55,
+      "top1": 51
+    },
+    "selected": {
+      "rows": 80,
+      "top1": 65,
+      "top3": 73
+    }
+  },
+  "holdout_sha256": "9c6780811679c6159d653d9dbb546b9fd124dc3e97d59afb51a0cef7cd1e688a",
+  "new_qualified_objectives": {
+    "SW-20-04": "Review recorded normalized movement trajectories offline, with textual and visual evidence and an abstaining archive-class model"
+  }
+}

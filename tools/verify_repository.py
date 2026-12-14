@@ -78,6 +78,14 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("strokeatlas-"):
+        r = weights.parent
+        output = subprocess.check_output([sys.executable, str(release / "strokeatlas.py"), "review", str(r / "example.json"), "--weights", str(weights)], cwd=release)
+        require(json.loads(output) == json.loads((r / "example-result.json").read_text()), "StrokeAtlas path replay differs")
+        e = json.loads((r / "evaluation.json").read_text())
+        t=e["test"]
+        require((e["holdout_sha256"],t["selected"]["rows"],t["selected"]["top1"],t["selected"]["top3"],t["last"]["top1"],t["raw"]["top1"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_top1"],entry["held_out_top3"],entry["baseline_endpoint_top1"],entry["baseline_raw_top1"]), "StrokeAtlas benchmark differs")
+        return
     if case.startswith("postscope-"):
         r = weights.parent
         output = subprocess.check_output([sys.executable, str(release / "postscope.py"), "review", str(r / "example.json"), "--weights", str(weights)], cwd=release)

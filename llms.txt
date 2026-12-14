@@ -287,3 +287,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/postscope-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b386355472953a25911d16ce926000c912f39288/releases/postscope/StackWeft-postscope-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T0835Z.json)
+
+- [StrokeAtlas](releases/strokeatlas/v0.1.0/README.md)
+- [Model card](models/strokeatlas-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/6c47650a03c3259edd3d33207d5e3fc9c33b0f8a/releases/strokeatlas/StackWeft-strokeatlas-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T0905Z.json)
