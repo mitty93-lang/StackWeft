@@ -1,0 +1,30 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T13:35:00Z",
+  "base_commit": "9600ab53c19adb94347ebbd6524623b625105b6c",
+  "artifact_commit": "67afa9feda9d56e432934850ce7aa7ecdbcfacbd",
+  "release": {
+    "id": "specimenchain",
+    "version": "0.1.0",
+    "source": "releases/specimenchain/v0.1.0",
+    "zip": "releases/specimenchain/StackWeft-specimenchain-v0.1.0.zip",
+    "sha256": "8bf8139637abb8ae8d6ce446bf6710322c2bcb57e370c90eef33b60082603ee7",
+    "tests": 14,
+    "commit": "67afa9feda9d56e432934850ce7aa7ecdbcfacbd"
+  },
+  "archive_bytes": 17337,
+  "weights_sha256": "2a664db096e44d4237f81c029f5c61ceddc1c3b98607b77aeccb6868283ee34a",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/sklearn/datasets/data/iris.csv",
+  "data_sha256": "f13ffa8fdd56fd8e6c8d16d4081a3fbd3114bcd0aae4256c43205169cd9d1449",
+  "data_license": "CC BY 4.0; named UCI dataset authors and original DOI retained",
+  "holdout": {
+    "count": 30,
+    "top1": 26,
+    "top2": 30
+  },
+  "holdout_sha256": "2b15f65717b1e37b993f1384a1f585978c0ef5a6eb61bd7dd30a37014dad15a2",
+  "new_qualified_objectives": {
+    "SW-03-05": "Exact source-to-feature-to-model research artifact lineage, SHA-256 material validation and a real fitted specimen retrieval workbench"
+  }
+}

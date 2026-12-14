@@ -2719,6 +2719,38 @@
       "run": "python cellveil.py report verified-run/example.csv",
       "frontier_capability_reference": "Google Research local-data aggregate output in federated analytics; this is a local transformation, not federated analytics or formal privacy.",
       "holdout_scope": "234 later same-contributor-case windows from one city archive; no new deployment or privacy claim."
+    },
+    {
+      "id": "specimenchain-v0.1.0",
+      "name": "SpecimenChain",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "67afa9feda9d56e432934850ce7aa7ecdbcfacbd",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/67afa9feda9d56e432934850ce7aa7ecdbcfacbd/releases/specimenchain/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "2a664db096e44d4237f81c029f5c61ceddc1c3b98607b77aeccb6868283ee34a",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/67afa9feda9d56e432934850ce7aa7ecdbcfacbd/releases/specimenchain/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/67afa9feda9d56e432934850ce7aa7ecdbcfacbd/releases/specimenchain/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/67afa9feda9d56e432934850ce7aa7ecdbcfacbd/releases/specimenchain/StackWeft-specimenchain-v0.1.0.zip",
+      "archive_sha256": "8bf8139637abb8ae8d6ce446bf6710322c2bcb57e370c90eef33b60082603ee7",
+      "complete_weights": true,
+      "architecture": "Portable fitted centroid or per-group variance profiles with tagged lineage over real numerical specimen features",
+      "held_out_records": 30,
+      "held_out_top1": 26,
+      "held_out_top2": 30,
+      "sepal_baseline_top1": 19,
+      "sepal_baseline_top2": 30,
+      "held_out_split_sha256": "2b15f65717b1e37b993f1384a1f585978c0ef5a6eb61bd7dd30a37014dad15a2",
+      "training_records": 88,
+      "data_source": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/sklearn/datasets/data/iris.csv",
+      "data_license": "CC BY 4.0",
+      "data": "Fisher Iris (DOI 10.24432/C56C76), exact scikit-learn-maintained historical numerical flower measurements",
+      "catalogue_ids": [
+        "SW-03-05",
+        "SW-07-02"
+      ],
+      "run": "python specimenchain.py retrieve verified-run/example.json",
+      "frontier_capability_reference": "Vertex AI ML Metadata documented source-to-model artifact lineage, local narrow functional scope",
+      "holdout_scope": "Exact specimen-vector groups split before tuning; archived supported group retrieval only, no safety or taxonomy determination."
     }
   ]
 }

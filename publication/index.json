@@ -1027,6 +1027,15 @@
       "sha256": "2b43d4454531fc7b919a0ef64dfde1ca793b4d1daac49c235da492397e5f40a2",
       "tests": 13,
       "commit": "4ab7902f53af0c0f5438e873d1e9de87b4d5b7a8"
+    },
+    {
+      "id": "specimenchain",
+      "version": "0.1.0",
+      "source": "releases/specimenchain/v0.1.0",
+      "zip": "releases/specimenchain/StackWeft-specimenchain-v0.1.0.zip",
+      "sha256": "8bf8139637abb8ae8d6ce446bf6710322c2bcb57e370c90eef33b60082603ee7",
+      "tests": 14,
+      "commit": "67afa9feda9d56e432934850ce7aa7ecdbcfacbd"
     }
   ]
 }

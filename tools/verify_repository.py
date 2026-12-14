@@ -78,6 +78,14 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("specimenchain-"):
+        r = weights.parent
+        q = subprocess.check_output([sys.executable, str(release / "specimenchain.py"), "retrieve", str(r / "example.json"), "--weights", str(weights)], cwd=release)
+        require(json.loads(q) == json.loads((r / "example-result.json").read_text()), "SpecimenChain retrieval differs")
+        ev = json.loads((r / "evaluation.json").read_text())
+        t = ev["test"][ev["selected"]]; b = ev["test"]["sepal_only"]
+        require((ev["heldout_sha256"],t["count"],t["top1"],t["top2"],b["top1"],b["top2"]) == tuple(entry[k] for k in ("held_out_split_sha256","held_out_records","held_out_top1","held_out_top2","sepal_baseline_top1","sepal_baseline_top2")), "SpecimenChain benchmark differs")
+        return
     if case.startswith("cellveil-"):
         r = weights.parent
         for mode, extra, expected in (
