@@ -1,0 +1,6 @@
+ReviewMantle for StackWeft.
+Creator: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+Original source code and fitted local model MIT. Original measurement credit: NOAA Global Monitoring Laboratory, Trends in Atmospheric Carbon Dioxide, Mauna Loa monthly mean series; early Scripps Institution of Oceanography readings in the original table are not used.
+https://gml.noaa.gov/ccgg/trends/data.html
+https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt
+Output estimates and worked reviewer dispositions are from this software, not NOAA forecasts, findings, scientific approvals or endorsement.

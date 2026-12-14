@@ -1,0 +1,15 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "fit": {
+    "basis": "growth",
+    "coefficients": [
+      0.187775644564,
+      0.575217456348,
+      0.138147909126,
+      0.16115587665
+    ]
+  },
+  "schema": "reviewmantle.model.v1",
+  "source_sha256": "e6d6c73cd73eab0ccc27123035a0adeab1a34584b91a06a8e6b82ad4a6664ec6",
+  "training_residual_tolerance_ppm": 0.56102993
+}

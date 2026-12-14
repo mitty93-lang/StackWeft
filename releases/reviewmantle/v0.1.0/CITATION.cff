@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: Cite ReviewMantle and the original NOAA GML record when presenting its evidence.
+title: "ReviewMantle: locally reproducible expert numeric model review dossiers"
+version: 0.1.0
+authors:
+  - given-names: Adam Joseph
+    family-names: Rivers
+    affiliation: Synthicsoft Labs LLC
+repository-code: https://github.com/mitty93-lang/StackWeft
+license: MIT
+abstract: "Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Original measured Mauna Loa series supplied by NOAA Global Monitoring Laboratory and cited separately."
