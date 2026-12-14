@@ -1,0 +1,9 @@
+# Exact input lineage
+
+Iris flower measurements: R. A. Fisher (1936), Iris, UCI Machine Learning Repository, [DOI 10.24432/C56C76](https://doi.org/10.24432/C56C76), [UCI data terms](https://archive.ics.uci.edu/dataset/53/iris) [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This package uses the [exact maintained scikit-learn Iris CSV](https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/sklearn/datasets/data/iris.csv), pinned at commit `f159b78dc59f250cdde8fe391a21f0bc871960ad`, and includes the project's [original license notice](THIRD-PARTY-SCIKIT-LEARN.txt). The source file is mirrored here at [data/upstream.csv](data/upstream.csv), SHA-256 `f13ffa8fdd56fd8e6c8d16d4081a3fbd3114bcd0aae4256c43205169cd9d1449`; Git blob `b7f746072794309a9a971949562a050e7366ceb1`. This is the maintained edition, not a claim of byte identity to the historical paper or older UCI release.
+
+The four measured quantities, in order, are sepal length, sepal width, petal length, and petal width, all in centimetres. The tool converts the original class numerals 0–2 to numeric archive group codes 1–3. It excludes both records from any identical feature-vector group before splitting; 148 of 150 remained. Split hashes keep complete identical feature-vector groups apart. Source measurement arrays are redistributed here with source credit; images are not required or included.
+
+A SHA-256 receipt identifies the exact bytes and declared dependency relationships. It is reproducibility evidence, not a signature proving the publisher's identity, a license-compliance certification, or proof of factual provenance from data alone. To independently check the intended source, compare its published pinned file to the installed copy before running the verify command.
+
+Created by Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.

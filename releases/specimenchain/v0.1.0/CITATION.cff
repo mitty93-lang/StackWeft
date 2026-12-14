@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: Cite SpecimenChain and its underlying dataset.
+title: "SpecimenChain: reproducible provenance for numerical specimen features and fitted model"
+version: 0.1.0
+authors:
+  - given-names: Adam Joseph
+    family-names: Rivers
+    affiliation: Synthicsoft Labs LLC
+license: MIT
+repository-code: https://github.com/mitty93-lang/StackWeft
+abstract: "Creator: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. Original dataset and derived numerical material CC BY 4.0 under source authors; dataset DOI 10.24432/C56C76."
