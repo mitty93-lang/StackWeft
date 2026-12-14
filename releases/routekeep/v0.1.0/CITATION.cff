@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: Cite RouteKeep and the original NOAA PSL time series separately.
+title: "RouteKeep: deterministic model routing with explicit local fallbacks"
+version: 0.1.0
+authors:
+  - given-names: Adam Joseph
+    family-names: Rivers
+    affiliation: Synthicsoft Labs LLC
+license: MIT
+repository-code: https://github.com/mitty93-lang/StackWeft
+abstract: "Creator: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. Historical series supplied by NOAA Physical Sciences Laboratory; model output is separate from NOAA data or forecasts."

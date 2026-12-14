@@ -1,0 +1,171 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "first_origin": "2006-12",
+  "input_sha256": "319ba272971d7071c2440bac165b1c6142e8ef42f2aa65a1189b73625df36481",
+  "last_origin": "2008-03",
+  "policy": "model_allowed",
+  "rows": [
+    {
+      "cause": "within_fit_support",
+      "estimate": 1.031313269,
+      "model_candidate": 1.031313269,
+      "origin": "2006-12",
+      "persistence": 1.18,
+      "route": "model",
+      "seasonal_reference": -0.23452380952,
+      "target": "2007-01"
+    },
+    {
+      "cause": "within_fit_support",
+      "estimate": 0.538869867,
+      "model_candidate": 0.538869867,
+      "origin": "2007-01",
+      "persistence": 0.69,
+      "route": "model",
+      "seasonal_reference": -0.15976190476,
+      "target": "2007-02"
+    },
+    {
+      "cause": "within_fit_support",
+      "estimate": 0.075613267,
+      "model_candidate": 0.075613267,
+      "origin": "2007-02",
+      "persistence": 0.15,
+      "route": "model",
+      "seasonal_reference": -0.21357142857,
+      "target": "2007-03"
+    },
+    {
+      "cause": "within_fit_support",
+      "estimate": -0.132290477,
+      "model_candidate": -0.132290477,
+      "origin": "2007-03",
+      "persistence": -0.09,
+      "route": "model",
+      "seasonal_reference": -0.26928571429,
+      "target": "2007-04"
+    },
+    {
+      "cause": "current_month_missing",
+      "estimate": -0.31904761905,
+      "model_candidate": null,
+      "origin": "2007-04",
+      "persistence": null,
+      "route": "seasonal_reference",
+      "seasonal_reference": -0.31904761905,
+      "target": "2007-05"
+    },
+    {
+      "cause": "missing_model_lags",
+      "estimate": -0.36,
+      "model_candidate": null,
+      "origin": "2007-05",
+      "persistence": -0.36,
+      "route": "persistence",
+      "seasonal_reference": -0.27928571429,
+      "target": "2007-06"
+    },
+    {
+      "cause": "missing_model_lags",
+      "estimate": -0.09,
+      "model_candidate": null,
+      "origin": "2007-06",
+      "persistence": -0.09,
+      "route": "persistence",
+      "seasonal_reference": -0.25785714286,
+      "target": "2007-07"
+    },
+    {
+      "cause": "within_fit_support",
+      "estimate": -0.338843229,
+      "model_candidate": -0.338843229,
+      "origin": "2007-07",
+      "persistence": -0.34,
+      "route": "model",
+      "seasonal_reference": -0.29904761905,
+      "target": "2007-08"
+    },
+    {
+      "cause": "within_fit_support",
+      "estimate": -0.666592807,
+      "model_candidate": -0.666592807,
+      "origin": "2007-08",
+      "persistence": -0.66,
+      "route": "model",
+      "seasonal_reference": -0.32214285714,
+      "target": "2007-09"
+    },
+    {
+      "cause": "within_fit_support",
+      "estimate": -1.097977084,
+      "model_candidate": -1.097977084,
+      "origin": "2007-09",
+      "persistence": -1.07,
+      "route": "model",
+      "seasonal_reference": -0.2719047619,
+      "target": "2007-10"
+    },
+    {
+      "cause": "within_fit_support",
+      "estimate": -1.27027505,
+      "model_candidate": -1.27027505,
+      "origin": "2007-10",
+      "persistence": -1.26,
+      "route": "model",
+      "seasonal_reference": -0.29619047619,
+      "target": "2007-11"
+    },
+    {
+      "cause": "within_fit_support",
+      "estimate": -1.485360967,
+      "model_candidate": -1.485360967,
+      "origin": "2007-11",
+      "persistence": -1.56,
+      "route": "model",
+      "seasonal_reference": -0.22380952381,
+      "target": "2007-12"
+    },
+    {
+      "cause": "within_fit_support",
+      "estimate": -1.429295652,
+      "model_candidate": -1.429295652,
+      "origin": "2007-12",
+      "persistence": -1.61,
+      "route": "model",
+      "seasonal_reference": -0.23452380952,
+      "target": "2008-01"
+    },
+    {
+      "cause": "within_fit_support",
+      "estimate": -1.437081182,
+      "model_candidate": -1.437081182,
+      "origin": "2008-01",
+      "persistence": -1.75,
+      "route": "model",
+      "seasonal_reference": -0.15976190476,
+      "target": "2008-02"
+    },
+    {
+      "cause": "within_fit_support",
+      "estimate": -1.381929609,
+      "model_candidate": -1.381929609,
+      "origin": "2008-02",
+      "persistence": -1.76,
+      "route": "model",
+      "seasonal_reference": -0.21357142857,
+      "target": "2008-03"
+    },
+    {
+      "cause": "within_fit_support",
+      "estimate": -0.964072102,
+      "model_candidate": -0.964072102,
+      "origin": "2008-03",
+      "persistence": -1.16,
+      "route": "model",
+      "seasonal_reference": -0.26928571429,
+      "target": "2008-04"
+    }
+  ],
+  "schema": "routekeep.forecast.v1",
+  "weights_sha256": "fd77b11df71f2dc7cb72a31e9ff2212429ba049aca08d10acc65837dbf8a9a95"
+}
