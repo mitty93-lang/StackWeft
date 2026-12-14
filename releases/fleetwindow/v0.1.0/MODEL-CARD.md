@@ -1,0 +1,11 @@
+# FleetWindow model card
+
+Created by Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. Model and tool v0.1.0. See [notice](NOTICE) and [provenance](PROVENANCE.md).
+
+**Intended use:** Offline evaluation of a citywide bicycle-rental forecast and capacity-scenario comparison by operations analysts and researchers. This is not live availability, local station inventory, a demand counterfactual, an assigned labor schedule, or a system that dispatches assets.
+
+**Model:** Portable JSON containing hourly weekday/non-workday median baselines plus 36 successive log-residual stumps. The stumps learn single feature thresholds and optional six-hour segment interactions from authentic calendar, weather and completed-rental entries. No external model dependency. Closed hours return zero. The separate exact solver applies declared resource constraints; it is not part of the learned model.
+
+**Assessment:** Fit Dec 1, 2017–Jun 30, 2018 (5,088 observed hours). Compare 8/20/36/56 stump counts only in July–August (1,488 observed hours), and select a planning buffer from 75/100/115/130/150%, also in July–August. After refitting on training and development, evaluate Sep 1–Nov 30, 2018 (2,184 hours with 1,937 operating hours). Held-out MAE 294.06091895 versus 402.94734125 for the calendar baseline. Under the declared 250 rentals per abstract unit, no more than six simultaneous units and 52 unit-hours/day, manually supplied cost coefficients and closed hours enforced, the retrospective weighted cost is 2,708,974 versus 2,739,182. These capacity units and costs are scenario assumptions, not additional training data or real costs. Benchmark uses observed weather, not forecasts. The unserved proxy compares actual rentals with assumed capacity; completed rentals do not measure latent demand. Weather measurements, system behavior and scale are particular to one city and one year. No interval coverage, production performance or generalization claim is implied.
+
+**Reproduce:** Fetch the pinned source in [provenance](PROVENANCE.md). Run `python fleetwindow.py train seoul.zip replay` (fresh directory required). Compare every `replay/*.json` with [verified-run](verified-run), where full [weights](verified-run/weights.json), [separate evaluation](verified-run/evaluation.json), and the real worked input are provided.

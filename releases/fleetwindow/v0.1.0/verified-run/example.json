@@ -1,0 +1,277 @@
+{
+  "date": "2018-09-01",
+  "hours": [
+    {
+      "holiday": false,
+      "hour": 0,
+      "humidity_pct": 83.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 0.0,
+      "temperature_c": 23.2,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 1,
+      "humidity_pct": 83.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 0.0,
+      "temperature_c": 22.7,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 2,
+      "humidity_pct": 86.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 0.0,
+      "temperature_c": 22.0,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 3,
+      "humidity_pct": 87.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 0.0,
+      "temperature_c": 21.6,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 4,
+      "humidity_pct": 88.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 0.0,
+      "temperature_c": 21.2,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 5,
+      "humidity_pct": 87.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 0.0,
+      "temperature_c": 21.1,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 6,
+      "humidity_pct": 87.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 0.0,
+      "temperature_c": 20.9,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 7,
+      "humidity_pct": 81.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 0.14,
+      "temperature_c": 21.1,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 8,
+      "humidity_pct": 64.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 0.75,
+      "temperature_c": 22.3,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 9,
+      "humidity_pct": 56.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 1.46,
+      "temperature_c": 24.1,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 10,
+      "humidity_pct": 54.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 2.13,
+      "temperature_c": 26.0,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 11,
+      "humidity_pct": 47.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 2.63,
+      "temperature_c": 27.6,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 12,
+      "humidity_pct": 46.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 2.96,
+      "temperature_c": 28.9,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 13,
+      "humidity_pct": 48.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 2.88,
+      "temperature_c": 29.4,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 14,
+      "humidity_pct": 42.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 2.37,
+      "temperature_c": 29.7,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 15,
+      "humidity_pct": 45.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 2.1,
+      "temperature_c": 30.0,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 16,
+      "humidity_pct": 41.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 1.95,
+      "temperature_c": 30.5,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 17,
+      "humidity_pct": 42.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 0.98,
+      "temperature_c": 29.6,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 18,
+      "humidity_pct": 46.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 0.58,
+      "temperature_c": 28.8,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 19,
+      "humidity_pct": 48.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 0.08,
+      "temperature_c": 27.8,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 20,
+      "humidity_pct": 49.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 0.0,
+      "temperature_c": 26.9,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 21,
+      "humidity_pct": 52.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 0.0,
+      "temperature_c": 26.0,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 22,
+      "humidity_pct": 53.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 0.0,
+      "temperature_c": 25.1,
+      "weekend": true
+    },
+    {
+      "holiday": false,
+      "hour": 23,
+      "humidity_pct": 54.0,
+      "open": true,
+      "rain_mm": 0.0,
+      "snow_cm": 0.0,
+      "solar_mj_m2": 0.0,
+      "temperature_c": 24.4,
+      "weekend": true
+    }
+  ],
+  "policy": {
+    "budget_unit_hours": 52,
+    "gap_cost": 3,
+    "max_units_per_hour": 6,
+    "per_unit": 250,
+    "switch_cost": 20,
+    "unit_hour_cost": 70
+  }
+}

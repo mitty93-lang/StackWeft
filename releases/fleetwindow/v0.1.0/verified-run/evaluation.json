@@ -1,0 +1,97 @@
+{
+  "advisory_default": "weather",
+  "dev_calendar_policy": {
+    "observed_objective": 2356079,
+    "planned_objective": 225092,
+    "switch_units": 672,
+    "uncovered_proxy": 712933,
+    "unit_hours": 2912
+  },
+  "dev_end_exclusive": "2018-09-01",
+  "dev_hours": 1488,
+  "dev_mae_by_rounds": {
+    "20": 297.08803763,
+    "36": 295.6108871,
+    "56": 306.72782258,
+    "8": 353.5
+  },
+  "dev_policies": {
+    "100": {
+      "observed_objective": 2235025,
+      "planned_objective": 2349247,
+      "switch_units": 534,
+      "uncovered_proxy": 667295,
+      "unit_hours": 3178
+    },
+    "115": {
+      "observed_objective": 2245358,
+      "planned_objective": 3007700,
+      "switch_units": 536,
+      "uncovered_proxy": 670516,
+      "unit_hours": 3187
+    },
+    "130": {
+      "observed_objective": 2240584,
+      "planned_objective": 3666961,
+      "switch_units": 524,
+      "uncovered_proxy": 668818,
+      "unit_hours": 3195
+    },
+    "150": {
+      "observed_objective": 2200837,
+      "planned_objective": 4549672,
+      "switch_units": 470,
+      "uncovered_proxy": 655789,
+      "unit_hours": 3201
+    },
+    "75": {
+      "observed_objective": 2208655,
+      "planned_objective": 1276132,
+      "switch_units": 700,
+      "uncovered_proxy": 657865,
+      "unit_hours": 3158
+    }
+  },
+  "fit_hours": 5088,
+  "held_out": {
+    "calendar": {
+      "open_hours": 1937,
+      "open_mae": 402.94734125
+    },
+    "weather": {
+      "open_hours": 1937,
+      "open_mae": 294.06091895
+    }
+  },
+  "planning_percentage": 150,
+  "policy_assumptions": {
+    "budget_unit_hours": 52,
+    "gap_cost": 3,
+    "max_units_per_hour": 6,
+    "per_unit": 250,
+    "switch_cost": 20,
+    "unit_hour_cost": 70
+  },
+  "realized_proxy": {
+    "calendar": {
+      "observed_objective": 2739182,
+      "planned_objective": 790574,
+      "switch_units": 1132,
+      "uncovered_proxy": 807444,
+      "unit_hours": 4203
+    },
+    "weather": {
+      "observed_objective": 2708974,
+      "planned_objective": 3121882,
+      "switch_units": 830,
+      "uncovered_proxy": 799878,
+      "unit_hours": 4182
+    }
+  },
+  "selected_rounds": 36,
+  "selection_on_dev_only": true,
+  "source_sha256": "139e9908f0a3544bb222386855c9ce107e96467306bb8e4ce936aab59e7baac4",
+  "test_hours": 2184,
+  "test_split_sha256": "edccc6a25877d28f9a935d7c101be8acb67febcf7bfa4abda9526ed719cad01e",
+  "train_end_exclusive": "2018-07-01"
+}

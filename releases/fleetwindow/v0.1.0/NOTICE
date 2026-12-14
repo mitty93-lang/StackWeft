@@ -1,0 +1,3 @@
+FleetWindow v0.1.0 was created by Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. Software: MIT.
+The training and held-out source, UCI Seoul Bike Sharing Demand (DOI 10.24432/C5F62R), was created by Sathishkumar Veerappampalayam Easwaramoorthy and is CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+The example day is an adapted subset of that data (selected fields, Celsius and source weather units retained, date normalized, weekend field derived; scenario policy added). The benchmark and model were fitted or computed from measurements. They do not identify riders or individual employees.

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite FleetWindow and separately cite the training data as described in NOTICE."
+title: "StackWeft FleetWindow"
+version: 0.1.0
+date-released: 2026-12-14
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+license: MIT
+repository-code: "https://github.com/mitty93-lang/StackWeft"
