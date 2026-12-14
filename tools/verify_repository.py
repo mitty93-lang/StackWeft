@@ -78,6 +78,17 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("glassfold-"):
+        module = import_local("stackweft_glassfold", release / "glassfold.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        example = json.loads((run / "example.json").read_text(encoding="utf-8"))
+        require(module.predict(model, example) == json.loads((run / "example-result.json").read_text(encoding="utf-8")), "GlassFold example changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        actual = module.harness(json.loads((run / "scorecard.json").read_text(encoding="utf-8")))
+        require(actual == {k: ev[k] for k in actual}, "GlassFold full evaluation replay changed")
+        require((ev["test_split_sha256"],ev["test_size"],ev["top1_correct"],ev["centroid_correct"],ev["test_set_included"],ev["mean_set_size"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_correct"],entry["baseline_correct"],entry["test_set_included"],entry["mean_set_size"]), "GlassFold benchmark changed")
+        return
     if case.startswith("patchquant-"):
         module = import_local("stackweft_patchquant", release / "patchquant.py")
         run = weights.parent

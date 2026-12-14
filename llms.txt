@@ -217,3 +217,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [PatchQuant model card](models/patchquant-v0.1.0/MODEL-CARD.md)
 - [PatchQuant immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/37b6397151ed9f8cc84a4298f859f8c2b5e833cf/releases/patchquant/StackWeft-patchquant-v0.1.0.zip)
 - [PatchQuant release receipt](publication/paired-cycle-20261213T2335Z.json)
+
+- [GlassFold multiclass evaluation and label-set audit](releases/glassfold/v0.1.0/README.md)
+- [GlassFold model card](models/glassfold-v0.1.0/MODEL-CARD.md)
+- [GlassFold immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0404ea4bb915346726bdb7a53f5d25f091dbff8f/releases/glassfold/StackWeft-glassfold-v0.1.0.zip)
+- [GlassFold release receipt](publication/paired-cycle-20261214T0005Z.json)

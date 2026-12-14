@@ -820,6 +820,15 @@
       "sha256": "ed820c023120f7069b7d17d46d172f118d937b40b2cd69694bb027d6ae59d83a",
       "tests": 10,
       "commit": "37b6397151ed9f8cc84a4298f859f8c2b5e833cf"
+    },
+    {
+      "id": "glassfold",
+      "version": "0.1.0",
+      "source": "releases/glassfold/v0.1.0",
+      "zip": "releases/glassfold/StackWeft-glassfold-v0.1.0.zip",
+      "sha256": "e02e084b902e04cc2f007c7859838b7e18a05774b997007be934c6c1372234b6",
+      "tests": 11,
+      "commit": "0404ea4bb915346726bdb7a53f5d25f091dbff8f"
     }
   ]
 }

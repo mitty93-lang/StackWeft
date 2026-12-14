@@ -1,0 +1,42 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T00:05:00Z",
+  "base_commit": "753895e2fec081941e7432db03df33389b177bf3",
+  "artifact_commit": "0404ea4bb915346726bdb7a53f5d25f091dbff8f",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_version": "0.1.29",
+  "named_offerings": 676,
+  "new_named_offerings": 0,
+  "catalogue_categories": 181,
+  "new_qualified_objectives": {
+    "SW-13-01": "Standalone saved-score multiclass evaluation with split conformal threshold, split-ID disjointness and per-label coverage"
+  },
+  "associated_model_objectives": {
+    "SW-07-02": "Complete standardized 7-neighbor composition model with fitted vectors and split-calibrated prediction sets"
+  },
+  "release": {
+    "id": "glassfold",
+    "version": "0.1.0",
+    "source": "releases/glassfold/v0.1.0",
+    "zip": "releases/glassfold/StackWeft-glassfold-v0.1.0.zip",
+    "sha256": "e02e084b902e04cc2f007c7859838b7e18a05774b997007be934c6c1372234b6",
+    "tests": 11,
+    "commit": "0404ea4bb915346726bdb7a53f5d25f091dbff8f"
+  },
+  "archive_bytes": 90755,
+  "weights_sha256": "c20b9fdce673710543125ce9f35e27ed14c0b5a483599dff7104a38421d5c22d",
+  "data_source": "https://archive.ics.uci.edu/static/public/42/glass+identification.zip",
+  "data_sha256": "499c07a17115bf63100bb19cc1fdefad7f464bf5dc2b168930fa2071fd6b6e65",
+  "data_license": "CC BY 4.0",
+  "holdout": {
+    "split_sha256": "bc86168795aefe09d38a5ad3f08465470f1cd90c3a4bc1496c6ff1d45b3c1229",
+    "rows": 32,
+    "correct": 23,
+    "centroid_correct": 13,
+    "majority_correct": 12,
+    "requested_set_coverage": 0.9,
+    "test_set_included": 30,
+    "mean_set_size": 1.75
+  },
+  "coverage_scope": "Historical archive; model finds shortlists for six known classes, not classwise or deployment coverage, specimen matching or certification"
+}
