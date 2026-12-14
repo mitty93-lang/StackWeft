@@ -78,6 +78,11 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("reportweft-"):
+        r=weights.parent
+        q=subprocess.check_output([sys.executable,str(release/"reportweft.py"),"example",str(r/"example.json"),str(weights)],cwd=release)
+        require(q==(r/"example-report.md").read_bytes(),"ReportWeft exact prediction differs")
+        return
     if case.startswith("catalogwire-"):
         r=weights.parent
         q=subprocess.check_output([sys.executable,str(release/"catalogwire.py"),"inspect",str(r/"example.csv"),"--weights",str(weights)],cwd=release)

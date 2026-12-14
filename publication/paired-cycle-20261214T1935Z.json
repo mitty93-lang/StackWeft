@@ -1,0 +1,29 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T16:35:00Z",
+  "base_commit": "cec847b875358500a90a7feb18fb62b210e3b950",
+  "artifact_commit": "5f0a2796e9b0186ba7d432ab5b497c87cc2b4eb8",
+  "release": {
+    "id": "reportweft",
+    "version": "0.1.0",
+    "source": "releases/reportweft/v0.1.0",
+    "zip": "releases/reportweft/StackWeft-reportweft-v0.1.0.zip",
+    "sha256": "a3bb69614a04283f06ae937ee3f047cfe983e0df1b07d70388c63a29acde54cb",
+    "tests": 7,
+    "commit": "5f0a2796e9b0186ba7d432ab5b497c87cc2b4eb8"
+  },
+  "archive_bytes": 9721,
+  "weights_sha256": "84e989885dce1dbe1285f5261381e56cf8a9d1bb2a942238e8668316e75c54ac",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
+  "data_sha256": "bd5afef65487085bb3e572619960bdea466af79f54a0b959233aa428ca6b5e2e",
+  "holdout": {
+    "annual_trend": 0.84883721,
+    "binned": 0.64883721,
+    "persistence": 0.75023256,
+    "trend": 0.72197674
+  },
+  "new_qualified_objectives": {
+    "SW-16-03": "Citation-bearing Markdown document authoring, with observed values and independent historical references separated"
+  }
+}

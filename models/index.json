@@ -3224,6 +3224,34 @@
       ],
       "run": "python catalogwire.py inspect verified-run/example.csv --weights verified-run/weights.json",
       "holdout_scope": "Later-year 2023 archive records; retrospective network metadata only, no earthquake prediction."
+    },
+    {
+      "id": "reportweft-v0.1.0",
+      "name": "ReportWeft",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "5f0a2796e9b0186ba7d432ab5b497c87cc2b4eb8",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/5f0a2796e9b0186ba7d432ab5b497c87cc2b4eb8/releases/reportweft/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "84e989885dce1dbe1285f5261381e56cf8a9d1bb2a942238e8668316e75c54ac",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/5f0a2796e9b0186ba7d432ab5b497c87cc2b4eb8/releases/reportweft/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/5f0a2796e9b0186ba7d432ab5b497c87cc2b4eb8/releases/reportweft/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/5f0a2796e9b0186ba7d432ab5b497c87cc2b4eb8/releases/reportweft/StackWeft-reportweft-v0.1.0.zip",
+      "archive_sha256": "a3bb69614a04283f06ae937ee3f047cfe983e0df1b07d70388c63a29acde54cb",
+      "complete_weights": true,
+      "architecture": "Historical conditional median for World Bank country-year electricity access",
+      "held_out_records": 430,
+      "held_out_mae_pp": 0.64883721,
+      "held_out_split_sha256": "642d11652cd906e14e6f507fbf4216d3a45b28b931ff81269ab9410de27db9fa",
+      "training_records": 3002,
+      "data_source": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
+      "data_license": "CC BY 4.0 World Bank indicator subset",
+      "data": "World Bank access to electricity, EG.ELC.ACCS.ZS country-year observations 2005–2023",
+      "catalogue_ids": [
+        "SW-16-03",
+        "SW-07-02"
+      ],
+      "run": "python reportweft.py example verified-run/example.json verified-run/weights.json",
+      "holdout_scope": "2022–2023 holdout among published country/economy access estimates, not a real-time vintage test."
     }
   ]
 }
