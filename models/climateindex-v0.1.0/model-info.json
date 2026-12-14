@@ -1,0 +1,38 @@
+{
+  "id": "climateindex-v0.1.0",
+  "name": "ClimateIndex",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "2c2f6fea239b13715622b3cb8f7828d740689f20",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/2c2f6fea239b13715622b3cb8f7828d740689f20/releases/climateindex/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "737e51917e09776667e769853ba016f342d1015a75727bc02aa1825f1edda495",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/2c2f6fea239b13715622b3cb8f7828d740689f20/releases/climateindex/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/2c2f6fea239b13715622b3cb8f7828d740689f20/releases/climateindex/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/2c2f6fea239b13715622b3cb8f7828d740689f20/releases/climateindex/StackWeft-climateindex-v0.1.0.zip",
+  "archive_sha256": "6c21d1074219476ce59554de64a939df526b4567b582c6c3be49161858680320",
+  "complete_weights": true,
+  "architecture": "Portable calendar-month intercepts, pooled linear time trend, and five complete fitted comparator coefficient sets",
+  "held_out_records": 180,
+  "held_out_mae_f": 1.77253692,
+  "held_out_split_sha256": "54202af6c70362ac60d275a88d3d8d858801f0591499adc64712562929884944",
+  "baselines_mae_f": {
+    "linear": 1.85589535,
+    "linear20": 1.80174064,
+    "linear40": 1.69924268,
+    "pooled": 1.77253692,
+    "recent30": 1.87907963,
+    "seasonal": 2.18772947
+  },
+  "training_records": 1260,
+  "refit_records": 1380,
+  "data_source": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/0/1895-2024.csv",
+  "data_license": "NOAA NCEI U.S. government data; source citation retained",
+  "data": "NOAA NCEI nClimDiv, DOI 10.7289/V5M32STR, Climate at a Glance contiguous US national monthly temperature 1895–2024",
+  "catalogue_ids": [
+    "SW-03-02",
+    "SW-07-02"
+  ],
+  "run": "python climateindex.py slice 2023-10 2024-03 --reference",
+  "frontier_capability_reference": "Azure Open Datasets curated public-data capability; offline single verified collection",
+  "holdout_scope": "180 chronological national aggregate months in 2010–2024; historical reference only, no live forecast."
+}

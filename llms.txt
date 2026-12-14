@@ -362,3 +362,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/reviewmantle-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d414aba9866b54c948956f7f6b84d54a0c0e2b63/releases/reviewmantle/StackWeft-reviewmantle-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T1605Z.json)
+
+- [ClimateIndex](releases/climateindex/v0.1.0/README.md)
+- [Model card](models/climateindex-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2c2f6fea239b13715622b3cb8f7828d740689f20/releases/climateindex/StackWeft-climateindex-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T1635Z.json)

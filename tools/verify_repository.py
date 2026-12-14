@@ -78,6 +78,20 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("climateindex-"):
+        r = weights.parent
+        script = release / "climateindex.py"
+        for args, expected in (
+            (["catalog"], "catalogue.json"),
+            (["slice", "2023-10", "2024-03", "--reference", "--weights", str(weights)], "example-slice.json"),
+        ):
+            q = subprocess.check_output([sys.executable, str(script), *args], cwd=release)
+            require(json.loads(q) == json.loads((r / expected).read_text()), "ClimateIndex CLI replay differs")
+        q = subprocess.check_output([sys.executable,str(script),"check",str(r/"example-slice.json"),"--weights",str(weights)],cwd=release)
+        require(json.loads(q)["status"]=="verified", "ClimateIndex failed receipt replay")
+        ev=json.loads((r/"evaluation.json").read_text());h=ev["holdout"]
+        require((h["rows"],h["sha256"],h["mae_f"],h["mae_f"][ev["selection"]])==tuple(entry[k] for k in ("held_out_records","held_out_split_sha256","baselines_mae_f","held_out_mae_f")), "ClimateIndex holdout differs")
+        return
     if case.startswith("reviewmantle-"):
         r = weights.parent
         for mode, args, expected in (
