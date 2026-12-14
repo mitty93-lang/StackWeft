@@ -737,6 +737,14 @@
         "source": "releases/steadyrun/v0.1.0/README.md",
         "cycle": "2026-12-14T12:05:00Z"
       }
+    ],
+    "SW-20-05": [
+      {
+        "project": "LessonWeave",
+        "receipt": "publication/paired-cycle-20261214T1235Z.json",
+        "source": "releases/lessonweave/v0.1.0/README.md",
+        "cycle": "2026-12-14T12:35:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -820,7 +828,6 @@
     "SW-19-03",
     "SW-19-06",
     "SW-20-03",
-    "SW-20-05",
     "SW-20-06",
     "SW-21-01",
     "SW-21-02",
@@ -870,13 +877,13 @@
     "verified_increment": {
       "product": 38,
       "resource": 2,
-      "service": 5,
+      "service": 6,
       "tool": 17
     },
     "without_increment": {
       "product": 50,
       "resource": 8,
-      "service": 43,
+      "service": 42,
       "tool": 18
     }
   },
@@ -926,7 +933,7 @@
       "Data sourcing and rights": 0,
       "Defense and emergency response market": 0,
       "Developer platforms and integration": 1,
-      "Education and labor development": 3,
+      "Education and labor development": 4,
       "Evaluation, verification and assurance": 3,
       "Finance, insurance and legal services": 0,
       "Governance, compliance and legal": 1,
@@ -958,7 +965,7 @@
       "Data sourcing and rights": 6,
       "Defense and emergency response market": 6,
       "Developer platforms and integration": 5,
-      "Education and labor development": 3,
+      "Education and labor development": 2,
       "Evaluation, verification and assurance": 3,
       "Finance, insurance and legal services": 6,
       "Governance, compliance and legal": 5,
@@ -979,5 +986,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261214T1205Z.json"
+  "last_receipt": "publication/paired-cycle-20261214T1235Z.json"
 }

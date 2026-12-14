@@ -322,3 +322,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/steadyrun-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/5027caffc2172061060fa2041131ddbd0c645958/releases/steadyrun/StackWeft-steadyrun-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T1205Z.json)
+
+- [LessonWeave](releases/lessonweave/v0.1.0/README.md)
+- [Model card](models/lessonweave-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/729ab92315b4efeac2f7de3eda14174dcbcd9ec9/releases/lessonweave/StackWeft-lessonweave-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T1235Z.json)

@@ -78,6 +78,17 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("lessonweave-"):
+        r = weights.parent
+        for mode, extra, expected in (
+            ("plan", [], "example-plan.json"),
+            ("review", [str(r / x) for x in ("example-plan.json","example-outcomes.json","example-choices.json")], "example-review.json"),
+        ):
+            q = subprocess.check_output([sys.executable, str(release / "lessonweave.py"), mode, str(r / "example.json"), *extra, "--weights", str(weights)], cwd=release)
+            require(json.loads(q) == json.loads((r / expected).read_text()), "LessonWeave " + mode + " replay differs")
+        ev = json.loads((r / "evaluation.json").read_text())
+        require(tuple(ev[k] for k in ("holdout_sha256","test_rows","heldout_mae","heldout_related_only_mae","heldout_median_mae")) == tuple(entry[k] for k in ("held_out_split_sha256","held_out_records","held_out_mae","related_only_mae","fit_median_mae")), "LessonWeave benchmark differs")
+        return
     if case.startswith("steadyrun-"):
         r = weights.parent
         for mode, extra, expected in (

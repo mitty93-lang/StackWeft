@@ -1,0 +1,31 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T12:35:00Z",
+  "base_commit": "52b77f98d2b87b0790948f5725003793c28b8c33",
+  "artifact_commit": "729ab92315b4efeac2f7de3eda14174dcbcd9ec9",
+  "release": {
+    "id": "lessonweave",
+    "version": "0.1.0",
+    "source": "releases/lessonweave/v0.1.0",
+    "zip": "releases/lessonweave/StackWeft-lessonweave-v0.1.0.zip",
+    "sha256": "8754696dcf71c2970de3f454e6dad605ed19587f31327b551a3e925613be0537",
+    "tests": 12,
+    "commit": "729ab92315b4efeac2f7de3eda14174dcbcd9ec9"
+  },
+  "archive_bytes": 14755,
+  "weights_sha256": "24d9638e92aee7209072f3151a159204d1a763c1f9f2d9081544f9f491e85e3d",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/257/user+knowledge+modeling",
+  "data_sha256": "26c0181d7f519582372ef5c09c533f809cdfb872bb0ad89f3f80cbcc1aecb2a7",
+  "data_license": "CC BY 4.0; named UCI dataset authors and original DOI retained",
+  "holdout": {
+    "test_rows": 145,
+    "heldout_mae": 0.2684112062,
+    "heldout_related_only_mae": 0.278117766,
+    "heldout_median_mae": 0.2613103448
+  },
+  "holdout_sha256": "67a606f433bec82d91f14659d4d87cacd9a2f5ffc114a6a2a6380f4e287a9714",
+  "new_qualified_objectives": {
+    "SW-20-05": "Cohort-level curriculum plan, explicitly reviewed study path and exact later formative outcome reconciliation"
+  }
+}

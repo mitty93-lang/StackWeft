@@ -2657,6 +2657,37 @@
       "run": "python steadyrun.py run verified-run/example.json --max-terms 1000",
       "frontier_capability_reference": "Google AI Edge LiteRT and Android Gemini Nano local execution; no model/format/accelerator compatibility claim",
       "holdout_scope": "62 historical specification rows from seven manufacturers wholly absent from fit/development; no modern use claim."
+    },
+    {
+      "id": "lessonweave-v0.1.0",
+      "name": "LessonWeave",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "729ab92315b4efeac2f7de3eda14174dcbcd9ec9",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/729ab92315b4efeac2f7de3eda14174dcbcd9ec9/releases/lessonweave/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "24d9638e92aee7209072f3151a159204d1a763c1f9f2d9081544f9f491e85e3d",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/729ab92315b4efeac2f7de3eda14174dcbcd9ec9/releases/lessonweave/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/729ab92315b4efeac2f7de3eda14174dcbcd9ec9/releases/lessonweave/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/729ab92315b4efeac2f7de3eda14174dcbcd9ec9/releases/lessonweave/StackWeft-lessonweave-v0.1.0.zip",
+      "archive_sha256": "8754696dcf71c2970de3f454e6dad605ed19587f31327b551a3e925613be0537",
+      "complete_weights": true,
+      "architecture": "Portable ridge regression with interaction terms, related-only baseline and fit median reference",
+      "held_out_records": 145,
+      "held_out_mae": 0.2684112062,
+      "related_only_mae": 0.278117766,
+      "fit_median_mae": 0.2613103448,
+      "held_out_split_sha256": "67a606f433bec82d91f14659d4d87cacd9a2f5ffc114a6a2a6380f4e287a9714",
+      "training_records": 210,
+      "data_source": "https://archive.ics.uci.edu/dataset/257/user+knowledge+modeling",
+      "data_license": "CC BY 4.0",
+      "data": "Kahraman, Colak, and Sagiroglu: UCI User Knowledge Modeling (DOI 10.24432/C5231X), measured goal exam scores, not generated knowledge labels.",
+      "catalogue_ids": [
+        "SW-20-05",
+        "SW-07-02"
+      ],
+      "run": "python lessonweave.py plan verified-run/example.json",
+      "frontier_capability_reference": "Google Gemini Guided Learning documented adaptive study assistance; curriculum review subset only, not a tutor and no parity claim.",
+      "holdout_scope": "145 authentic official held-out records; exact normalized feature tuples with training overlap excluded. No class-level efficacy claim."
     }
   ]
 }
