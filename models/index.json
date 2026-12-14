@@ -2623,6 +2623,40 @@
       "run": "python paperloom.py review verified-run/example.json",
       "frontier_capability_reference": "Google Gemini Embedding official text classification task; no service invocation or parity claim",
       "holdout_scope": "86 held-out distinct title groups with 154 available supported labels; within one conference edition, not author-disjoint."
+    },
+    {
+      "id": "steadyrun-v0.1.0",
+      "name": "SteadyRun",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "5027caffc2172061060fa2041131ddbd0c645958",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/5027caffc2172061060fa2041131ddbd0c645958/releases/steadyrun/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "4d820ac4ae11b85ac0ae631d31bfdd051aad62b7d72edca5c6a2e139bce9a45c",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/5027caffc2172061060fa2041131ddbd0c645958/releases/steadyrun/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/5027caffc2172061060fa2041131ddbd0c645958/releases/steadyrun/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/5027caffc2172061060fa2041131ddbd0c645958/releases/steadyrun/StackWeft-steadyrun-v0.1.0.zip",
+      "archive_sha256": "5fda611e25343ac3847b3d07f9f06b90f4fc3552c7f1922ce33fc5bc24a144a3",
+      "complete_weights": true,
+      "architecture": "Frozen centroid folded into generic affine logits, plus independently loadable ridge comparator",
+      "held_out_records": 62,
+      "held_out_hits": 21,
+      "held_out_macro_recall": 0.436282468,
+      "held_out_split_sha256": "3cb7a116bef61419852464c31b5186701dbcad8a1f882546f89a83d6b67ba5ba",
+      "ridge_comparator_hits": 45,
+      "ridge_comparator_macro_recall": 0.52827381,
+      "length_baseline_hits": 5,
+      "majority_hits": 11,
+      "training_records": 100,
+      "data_source": "https://archive.ics.uci.edu/dataset/10/automobile",
+      "data_license": "CC BY 4.0",
+      "data": "Jeff Schlimmer, UCI Automobile (1985 Ward Automotive Yearbook specifications), DOI 10.24432/C5B01C",
+      "catalogue_ids": [
+        "SW-09-01",
+        "SW-07-02"
+      ],
+      "run": "python steadyrun.py run verified-run/example.json --max-terms 1000",
+      "frontier_capability_reference": "Google AI Edge LiteRT and Android Gemini Nano local execution; no model/format/accelerator compatibility claim",
+      "holdout_scope": "62 historical specification rows from seven manufacturers wholly absent from fit/development; no modern use claim."
     }
   ]
 }

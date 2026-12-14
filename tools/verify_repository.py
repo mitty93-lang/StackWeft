@@ -78,6 +78,19 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("steadyrun-"):
+        r = weights.parent
+        for mode, extra, expected in (
+            ("run", ["--max-terms", "1000"], "example-result.json"),
+            ("check", [str(r / "example-result.json")], "example-check.json"),
+            ("compare", [str(r / "ridge-comparator.json"), "--max-terms", "1000"], "example-comparison.json"),
+        ):
+            q = subprocess.check_output([sys.executable, str(release / "steadyrun.py"), mode, str(r / "example.json"), *extra, "--weights", str(weights)], cwd=release)
+            require(json.loads(q) == json.loads((r / expected).read_text()), "SteadyRun " + mode + " replay differs")
+        ev = json.loads((r / "evaluation.json").read_text())
+        t = ev["test"][ev["selected"]]
+        require((ev["holdout_sha256"],t["rows"],t["hits"],t["macro_recall"],ev["test"]["ridge-1"]["hits"],ev["test"]["ridge-1"]["macro_recall"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_hits"],entry["held_out_macro_recall"],entry["ridge_comparator_hits"],entry["ridge_comparator_macro_recall"]), "SteadyRun benchmark differs")
+        return
     if case.startswith("paperloom-"):
         r = weights.parent
         q = subprocess.check_output([sys.executable, str(release / "paperloom.py"), "review", str(r / "example.json"), "--weights", str(weights)], cwd=release)

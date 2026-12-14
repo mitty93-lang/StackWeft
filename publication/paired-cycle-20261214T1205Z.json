@@ -1,0 +1,52 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T12:05:00Z",
+  "base_commit": "ed1c030d2c834130c94cf8765b6573f724b534b1",
+  "artifact_commit": "5027caffc2172061060fa2041131ddbd0c645958",
+  "release": {
+    "id": "steadyrun",
+    "version": "0.1.0",
+    "source": "releases/steadyrun/v0.1.0",
+    "zip": "releases/steadyrun/StackWeft-steadyrun-v0.1.0.zip",
+    "sha256": "5fda611e25343ac3847b3d07f9f06b90f4fc3552c7f1922ce33fc5bc24a144a3",
+    "tests": 12,
+    "commit": "5027caffc2172061060fa2041131ddbd0c645958"
+  },
+  "archive_bytes": 15832,
+  "weights_sha256": "4d820ac4ae11b85ac0ae631d31bfdd051aad62b7d72edca5c6a2e139bce9a45c",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/10/automobile",
+  "data_sha256": "0360d2379d2d505540f0c43bfe0ada96244ad2662faf9dada1629824948294ec",
+  "data_license": "CC BY 4.0; named UCI dataset authors and original DOI retained",
+  "holdout": {
+    "by_class": {
+      "convertible": [
+        0,
+        1
+      ],
+      "hardtop": [
+        0,
+        0
+      ],
+      "hatchback": [
+        8,
+        11
+      ],
+      "sedan": [
+        6,
+        42
+      ],
+      "wagon": [
+        7,
+        8
+      ]
+    },
+    "hits": 21,
+    "macro_recall": 0.436282468,
+    "rows": 62
+  },
+  "holdout_sha256": "3cb7a116bef61419852464c31b5186701dbcad8a1f882546f89a83d6b67ba5ba",
+  "new_qualified_objectives": {
+    "SW-09-01": "Safe declarative affine inference engine for bounded local CPU batches, exact receipts and alternative model comparison"
+  }
+}

@@ -1000,6 +1000,15 @@
       "sha256": "19baf7aa110c8691140efc340e9364e1c7bff65dae36137221baabd99f3b1af9",
       "tests": 11,
       "commit": "26fba7c96b6699fe9d5e45a319a4a1befe02b913"
+    },
+    {
+      "id": "steadyrun",
+      "version": "0.1.0",
+      "source": "releases/steadyrun/v0.1.0",
+      "zip": "releases/steadyrun/StackWeft-steadyrun-v0.1.0.zip",
+      "sha256": "5fda611e25343ac3847b3d07f9f06b90f4fc3552c7f1922ce33fc5bc24a144a3",
+      "tests": 12,
+      "commit": "5027caffc2172061060fa2041131ddbd0c645958"
     }
   ]
 }

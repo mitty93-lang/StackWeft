@@ -729,6 +729,14 @@
         "source": "releases/paperloom/v0.1.0/README.md",
         "cycle": "2026-12-14T11:35:00Z"
       }
+    ],
+    "SW-09-01": [
+      {
+        "project": "SteadyRun",
+        "receipt": "publication/paired-cycle-20261214T1205Z.json",
+        "source": "releases/steadyrun/v0.1.0/README.md",
+        "cycle": "2026-12-14T12:05:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -766,7 +774,6 @@
     "SW-07-03",
     "SW-07-04",
     "SW-08-06",
-    "SW-09-01",
     "SW-09-04",
     "SW-09-05",
     "SW-09-07",
@@ -864,13 +871,13 @@
       "product": 38,
       "resource": 2,
       "service": 5,
-      "tool": 16
+      "tool": 17
     },
     "without_increment": {
       "product": 50,
       "resource": 8,
       "service": 43,
-      "tool": 19
+      "tool": 18
     }
   },
   "counts_by_domain": {
@@ -925,7 +932,7 @@
       "Governance, compliance and legal": 1,
       "Health and life sciences": 0,
       "Industrial, logistics and mobility": 3,
-      "Inference and performance": 3,
+      "Inference and performance": 4,
       "Labeling and synthetic data": 0,
       "Marketing, commerce and sales": 4,
       "Model products and access": 3,
@@ -957,7 +964,7 @@
       "Governance, compliance and legal": 5,
       "Health and life sciences": 6,
       "Industrial, logistics and mobility": 3,
-      "Inference and performance": 4,
+      "Inference and performance": 3,
       "Labeling and synthetic data": 6,
       "Marketing, commerce and sales": 2,
       "Model products and access": 3,
@@ -972,5 +979,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261214T1135Z.json"
+  "last_receipt": "publication/paired-cycle-20261214T1205Z.json"
 }
