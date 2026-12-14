@@ -1,0 +1,4609 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "cases": [
+    {
+      "absolute_error": 0.000384564,
+      "group": "sugar_below_four",
+      "id": "case-0001",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000350348,
+      "group": "sugar_four_to_ten",
+      "id": "case-0002",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.0004039,
+      "group": "sugar_below_four",
+      "id": "case-0003",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000458169,
+      "group": "sugar_four_to_ten",
+      "id": "case-0004",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000420686,
+      "group": "sugar_above_ten",
+      "id": "case-0005",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000773963,
+      "group": "sugar_below_four",
+      "id": "case-0006",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000381585,
+      "group": "sugar_four_to_ten",
+      "id": "case-0007",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000456086,
+      "group": "sugar_below_four",
+      "id": "case-0008",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000801597,
+      "group": "sugar_above_ten",
+      "id": "case-0009",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000577296,
+      "group": "sugar_above_ten",
+      "id": "case-0010",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001371547,
+      "group": "sugar_below_four",
+      "id": "case-0011",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000314025,
+      "group": "sugar_four_to_ten",
+      "id": "case-0012",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00014794,
+      "group": "sugar_below_four",
+      "id": "case-0013",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 6.7233e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0014",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000226126,
+      "group": "sugar_below_four",
+      "id": "case-0015",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000209281,
+      "group": "sugar_four_to_ten",
+      "id": "case-0016",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 3.2469e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0017",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000609113,
+      "group": "sugar_above_ten",
+      "id": "case-0018",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000513966,
+      "group": "sugar_four_to_ten",
+      "id": "case-0019",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001248294,
+      "group": "sugar_four_to_ten",
+      "id": "case-0020",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000424343,
+      "group": "sugar_below_four",
+      "id": "case-0021",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000233177,
+      "group": "sugar_four_to_ten",
+      "id": "case-0022",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000651306,
+      "group": "sugar_below_four",
+      "id": "case-0023",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000118312,
+      "group": "sugar_below_four",
+      "id": "case-0024",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000176409,
+      "group": "sugar_below_four",
+      "id": "case-0025",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000781659,
+      "group": "sugar_below_four",
+      "id": "case-0026",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000553084,
+      "group": "sugar_below_four",
+      "id": "case-0027",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000687435,
+      "group": "sugar_below_four",
+      "id": "case-0028",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000125539,
+      "group": "sugar_below_four",
+      "id": "case-0029",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000208901,
+      "group": "sugar_four_to_ten",
+      "id": "case-0030",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000339018,
+      "group": "sugar_four_to_ten",
+      "id": "case-0031",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000532966,
+      "group": "sugar_below_four",
+      "id": "case-0032",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000537159,
+      "group": "sugar_below_four",
+      "id": "case-0033",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 4.4296e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0034",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001082164,
+      "group": "sugar_above_ten",
+      "id": "case-0035",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000100153,
+      "group": "sugar_four_to_ten",
+      "id": "case-0036",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000171861,
+      "group": "sugar_below_four",
+      "id": "case-0037",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001149065,
+      "group": "sugar_four_to_ten",
+      "id": "case-0038",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000407521,
+      "group": "sugar_below_four",
+      "id": "case-0039",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 5.0419e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0040",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00052396,
+      "group": "sugar_above_ten",
+      "id": "case-0041",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000232931,
+      "group": "sugar_below_four",
+      "id": "case-0042",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000350464,
+      "group": "sugar_above_ten",
+      "id": "case-0043",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 6.1758e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0044",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000292423,
+      "group": "sugar_below_four",
+      "id": "case-0045",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000676331,
+      "group": "sugar_below_four",
+      "id": "case-0046",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000694387,
+      "group": "sugar_below_four",
+      "id": "case-0047",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000151764,
+      "group": "sugar_below_four",
+      "id": "case-0048",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000626517,
+      "group": "sugar_below_four",
+      "id": "case-0049",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000186938,
+      "group": "sugar_four_to_ten",
+      "id": "case-0050",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000516454,
+      "group": "sugar_below_four",
+      "id": "case-0051",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000144804,
+      "group": "sugar_below_four",
+      "id": "case-0052",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00079908,
+      "group": "sugar_four_to_ten",
+      "id": "case-0053",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000276041,
+      "group": "sugar_above_ten",
+      "id": "case-0054",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000270381,
+      "group": "sugar_above_ten",
+      "id": "case-0055",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000137891,
+      "group": "sugar_below_four",
+      "id": "case-0056",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001083896,
+      "group": "sugar_four_to_ten",
+      "id": "case-0057",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000523874,
+      "group": "sugar_below_four",
+      "id": "case-0058",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000242266,
+      "group": "sugar_below_four",
+      "id": "case-0059",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000479064,
+      "group": "sugar_below_four",
+      "id": "case-0060",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000758216,
+      "group": "sugar_four_to_ten",
+      "id": "case-0061",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001253411,
+      "group": "sugar_above_ten",
+      "id": "case-0062",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000261019,
+      "group": "sugar_below_four",
+      "id": "case-0063",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000621142,
+      "group": "sugar_above_ten",
+      "id": "case-0064",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000736117,
+      "group": "sugar_above_ten",
+      "id": "case-0065",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000211169,
+      "group": "sugar_four_to_ten",
+      "id": "case-0066",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000671182,
+      "group": "sugar_four_to_ten",
+      "id": "case-0067",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000613818,
+      "group": "sugar_below_four",
+      "id": "case-0068",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000402159,
+      "group": "sugar_below_four",
+      "id": "case-0069",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000310333,
+      "group": "sugar_below_four",
+      "id": "case-0070",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000363482,
+      "group": "sugar_below_four",
+      "id": "case-0071",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000751571,
+      "group": "sugar_above_ten",
+      "id": "case-0072",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001927919,
+      "group": "sugar_below_four",
+      "id": "case-0073",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000412255,
+      "group": "sugar_below_four",
+      "id": "case-0074",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.0006184,
+      "group": "sugar_four_to_ten",
+      "id": "case-0075",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.0002118,
+      "group": "sugar_four_to_ten",
+      "id": "case-0076",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000570266,
+      "group": "sugar_above_ten",
+      "id": "case-0077",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000211283,
+      "group": "sugar_below_four",
+      "id": "case-0078",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000304607,
+      "group": "sugar_four_to_ten",
+      "id": "case-0079",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 2.7885e-05,
+      "group": "sugar_below_four",
+      "id": "case-0080",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000865674,
+      "group": "sugar_four_to_ten",
+      "id": "case-0081",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000809885,
+      "group": "sugar_below_four",
+      "id": "case-0082",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001536923,
+      "group": "sugar_below_four",
+      "id": "case-0083",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000137147,
+      "group": "sugar_below_four",
+      "id": "case-0084",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000247552,
+      "group": "sugar_above_ten",
+      "id": "case-0085",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000795407,
+      "group": "sugar_below_four",
+      "id": "case-0086",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000194211,
+      "group": "sugar_four_to_ten",
+      "id": "case-0087",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000834068,
+      "group": "sugar_below_four",
+      "id": "case-0088",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000614134,
+      "group": "sugar_below_four",
+      "id": "case-0089",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001276721,
+      "group": "sugar_four_to_ten",
+      "id": "case-0090",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000447145,
+      "group": "sugar_above_ten",
+      "id": "case-0091",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000101225,
+      "group": "sugar_four_to_ten",
+      "id": "case-0092",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000986198,
+      "group": "sugar_below_four",
+      "id": "case-0093",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001002678,
+      "group": "sugar_four_to_ten",
+      "id": "case-0094",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000386924,
+      "group": "sugar_below_four",
+      "id": "case-0095",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000706949,
+      "group": "sugar_four_to_ten",
+      "id": "case-0096",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000373163,
+      "group": "sugar_below_four",
+      "id": "case-0097",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 8.5436e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0098",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000252257,
+      "group": "sugar_below_four",
+      "id": "case-0099",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00012387,
+      "group": "sugar_below_four",
+      "id": "case-0100",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001596723,
+      "group": "sugar_above_ten",
+      "id": "case-0101",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.001749734,
+      "group": "sugar_four_to_ten",
+      "id": "case-0102",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000889682,
+      "group": "sugar_above_ten",
+      "id": "case-0103",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 3.3984e-05,
+      "group": "sugar_above_ten",
+      "id": "case-0104",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000391729,
+      "group": "sugar_four_to_ten",
+      "id": "case-0105",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000304135,
+      "group": "sugar_above_ten",
+      "id": "case-0106",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000540711,
+      "group": "sugar_four_to_ten",
+      "id": "case-0107",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000427594,
+      "group": "sugar_four_to_ten",
+      "id": "case-0108",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000753597,
+      "group": "sugar_above_ten",
+      "id": "case-0109",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001089219,
+      "group": "sugar_below_four",
+      "id": "case-0110",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000618796,
+      "group": "sugar_above_ten",
+      "id": "case-0111",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001324877,
+      "group": "sugar_above_ten",
+      "id": "case-0112",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000309255,
+      "group": "sugar_below_four",
+      "id": "case-0113",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000404508,
+      "group": "sugar_below_four",
+      "id": "case-0114",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000323063,
+      "group": "sugar_above_ten",
+      "id": "case-0115",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000627328,
+      "group": "sugar_four_to_ten",
+      "id": "case-0116",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000168798,
+      "group": "sugar_below_four",
+      "id": "case-0117",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000206298,
+      "group": "sugar_four_to_ten",
+      "id": "case-0118",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000436732,
+      "group": "sugar_below_four",
+      "id": "case-0119",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000769108,
+      "group": "sugar_above_ten",
+      "id": "case-0120",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000243743,
+      "group": "sugar_above_ten",
+      "id": "case-0121",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000784168,
+      "group": "sugar_above_ten",
+      "id": "case-0122",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000590467,
+      "group": "sugar_above_ten",
+      "id": "case-0123",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000210866,
+      "group": "sugar_four_to_ten",
+      "id": "case-0124",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00041154,
+      "group": "sugar_above_ten",
+      "id": "case-0125",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000626553,
+      "group": "sugar_above_ten",
+      "id": "case-0126",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001380172,
+      "group": "sugar_four_to_ten",
+      "id": "case-0127",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001255552,
+      "group": "sugar_below_four",
+      "id": "case-0128",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000270212,
+      "group": "sugar_four_to_ten",
+      "id": "case-0129",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.002182992,
+      "group": "sugar_below_four",
+      "id": "case-0130",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000588442,
+      "group": "sugar_four_to_ten",
+      "id": "case-0131",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000376349,
+      "group": "sugar_below_four",
+      "id": "case-0132",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000123784,
+      "group": "sugar_four_to_ten",
+      "id": "case-0133",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000267769,
+      "group": "sugar_four_to_ten",
+      "id": "case-0134",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001578973,
+      "group": "sugar_above_ten",
+      "id": "case-0135",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000429402,
+      "group": "sugar_below_four",
+      "id": "case-0136",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001039589,
+      "group": "sugar_above_ten",
+      "id": "case-0137",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000698688,
+      "group": "sugar_below_four",
+      "id": "case-0138",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000564535,
+      "group": "sugar_four_to_ten",
+      "id": "case-0139",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00030985,
+      "group": "sugar_below_four",
+      "id": "case-0140",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000388394,
+      "group": "sugar_four_to_ten",
+      "id": "case-0141",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000954332,
+      "group": "sugar_above_ten",
+      "id": "case-0142",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000174128,
+      "group": "sugar_below_four",
+      "id": "case-0143",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00031282,
+      "group": "sugar_below_four",
+      "id": "case-0144",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000259445,
+      "group": "sugar_four_to_ten",
+      "id": "case-0145",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000788943,
+      "group": "sugar_four_to_ten",
+      "id": "case-0146",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 1.2505e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0147",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00032952,
+      "group": "sugar_four_to_ten",
+      "id": "case-0148",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000396945,
+      "group": "sugar_above_ten",
+      "id": "case-0149",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000489583,
+      "group": "sugar_four_to_ten",
+      "id": "case-0150",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000324362,
+      "group": "sugar_below_four",
+      "id": "case-0151",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00043113,
+      "group": "sugar_below_four",
+      "id": "case-0152",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000926977,
+      "group": "sugar_below_four",
+      "id": "case-0153",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 9.451e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0154",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 3.607e-06,
+      "group": "sugar_four_to_ten",
+      "id": "case-0155",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001464805,
+      "group": "sugar_above_ten",
+      "id": "case-0156",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00035303,
+      "group": "sugar_four_to_ten",
+      "id": "case-0157",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000417501,
+      "group": "sugar_below_four",
+      "id": "case-0158",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000350084,
+      "group": "sugar_four_to_ten",
+      "id": "case-0159",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000532332,
+      "group": "sugar_below_four",
+      "id": "case-0160",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 5.0495e-05,
+      "group": "sugar_below_four",
+      "id": "case-0161",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000200985,
+      "group": "sugar_four_to_ten",
+      "id": "case-0162",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000140658,
+      "group": "sugar_above_ten",
+      "id": "case-0163",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000286104,
+      "group": "sugar_four_to_ten",
+      "id": "case-0164",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001477066,
+      "group": "sugar_below_four",
+      "id": "case-0165",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000814217,
+      "group": "sugar_four_to_ten",
+      "id": "case-0166",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000223212,
+      "group": "sugar_below_four",
+      "id": "case-0167",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000275842,
+      "group": "sugar_below_four",
+      "id": "case-0168",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000533864,
+      "group": "sugar_four_to_ten",
+      "id": "case-0169",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000318881,
+      "group": "sugar_above_ten",
+      "id": "case-0170",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000159953,
+      "group": "sugar_four_to_ten",
+      "id": "case-0171",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000533216,
+      "group": "sugar_four_to_ten",
+      "id": "case-0172",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001026303,
+      "group": "sugar_below_four",
+      "id": "case-0173",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000628193,
+      "group": "sugar_below_four",
+      "id": "case-0174",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000309636,
+      "group": "sugar_four_to_ten",
+      "id": "case-0175",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000780865,
+      "group": "sugar_four_to_ten",
+      "id": "case-0176",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001138126,
+      "group": "sugar_below_four",
+      "id": "case-0177",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000504928,
+      "group": "sugar_above_ten",
+      "id": "case-0178",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000404252,
+      "group": "sugar_below_four",
+      "id": "case-0179",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000283693,
+      "group": "sugar_above_ten",
+      "id": "case-0180",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000608622,
+      "group": "sugar_above_ten",
+      "id": "case-0181",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000226656,
+      "group": "sugar_below_four",
+      "id": "case-0182",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000532503,
+      "group": "sugar_below_four",
+      "id": "case-0183",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000541223,
+      "group": "sugar_four_to_ten",
+      "id": "case-0184",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000149411,
+      "group": "sugar_four_to_ten",
+      "id": "case-0185",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001284152,
+      "group": "sugar_above_ten",
+      "id": "case-0186",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00062132,
+      "group": "sugar_below_four",
+      "id": "case-0187",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000804463,
+      "group": "sugar_four_to_ten",
+      "id": "case-0188",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000391804,
+      "group": "sugar_four_to_ten",
+      "id": "case-0189",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000810424,
+      "group": "sugar_four_to_ten",
+      "id": "case-0190",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000205619,
+      "group": "sugar_above_ten",
+      "id": "case-0191",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 9.3458e-05,
+      "group": "sugar_below_four",
+      "id": "case-0192",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000425166,
+      "group": "sugar_below_four",
+      "id": "case-0193",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000435962,
+      "group": "sugar_four_to_ten",
+      "id": "case-0194",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000350323,
+      "group": "sugar_four_to_ten",
+      "id": "case-0195",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000497141,
+      "group": "sugar_above_ten",
+      "id": "case-0196",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 6.9265e-05,
+      "group": "sugar_below_four",
+      "id": "case-0197",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000364223,
+      "group": "sugar_four_to_ten",
+      "id": "case-0198",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000244254,
+      "group": "sugar_four_to_ten",
+      "id": "case-0199",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000327302,
+      "group": "sugar_above_ten",
+      "id": "case-0200",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000429348,
+      "group": "sugar_below_four",
+      "id": "case-0201",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000874286,
+      "group": "sugar_below_four",
+      "id": "case-0202",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000603449,
+      "group": "sugar_four_to_ten",
+      "id": "case-0203",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001667508,
+      "group": "sugar_below_four",
+      "id": "case-0204",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000745726,
+      "group": "sugar_above_ten",
+      "id": "case-0205",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000523542,
+      "group": "sugar_four_to_ten",
+      "id": "case-0206",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000771654,
+      "group": "sugar_above_ten",
+      "id": "case-0207",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000151913,
+      "group": "sugar_above_ten",
+      "id": "case-0208",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001019787,
+      "group": "sugar_four_to_ten",
+      "id": "case-0209",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 1.1225e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0210",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00053073,
+      "group": "sugar_four_to_ten",
+      "id": "case-0211",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000307839,
+      "group": "sugar_below_four",
+      "id": "case-0212",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000425753,
+      "group": "sugar_above_ten",
+      "id": "case-0213",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000108663,
+      "group": "sugar_below_four",
+      "id": "case-0214",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000933191,
+      "group": "sugar_below_four",
+      "id": "case-0215",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000455391,
+      "group": "sugar_above_ten",
+      "id": "case-0216",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 5.2274e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0217",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000617402,
+      "group": "sugar_four_to_ten",
+      "id": "case-0218",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000597958,
+      "group": "sugar_above_ten",
+      "id": "case-0219",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000133675,
+      "group": "sugar_below_four",
+      "id": "case-0220",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00035255,
+      "group": "sugar_four_to_ten",
+      "id": "case-0221",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000271768,
+      "group": "sugar_four_to_ten",
+      "id": "case-0222",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00018584,
+      "group": "sugar_above_ten",
+      "id": "case-0223",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000376721,
+      "group": "sugar_below_four",
+      "id": "case-0224",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000146447,
+      "group": "sugar_below_four",
+      "id": "case-0225",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000554802,
+      "group": "sugar_four_to_ten",
+      "id": "case-0226",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000673545,
+      "group": "sugar_above_ten",
+      "id": "case-0227",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001740375,
+      "group": "sugar_below_four",
+      "id": "case-0228",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000683922,
+      "group": "sugar_below_four",
+      "id": "case-0229",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00076372,
+      "group": "sugar_above_ten",
+      "id": "case-0230",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000190626,
+      "group": "sugar_four_to_ten",
+      "id": "case-0231",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000702915,
+      "group": "sugar_below_four",
+      "id": "case-0232",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.002139711,
+      "group": "sugar_below_four",
+      "id": "case-0233",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 1.8638e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0234",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000398687,
+      "group": "sugar_four_to_ten",
+      "id": "case-0235",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 7.8907e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0236",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000996996,
+      "group": "sugar_below_four",
+      "id": "case-0237",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 2.5431e-05,
+      "group": "sugar_above_ten",
+      "id": "case-0238",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000713293,
+      "group": "sugar_four_to_ten",
+      "id": "case-0239",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 7.1638e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0240",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001040704,
+      "group": "sugar_four_to_ten",
+      "id": "case-0241",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001124434,
+      "group": "sugar_four_to_ten",
+      "id": "case-0242",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000436155,
+      "group": "sugar_above_ten",
+      "id": "case-0243",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000592579,
+      "group": "sugar_four_to_ten",
+      "id": "case-0244",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001176552,
+      "group": "sugar_above_ten",
+      "id": "case-0245",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001114966,
+      "group": "sugar_four_to_ten",
+      "id": "case-0246",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000469291,
+      "group": "sugar_below_four",
+      "id": "case-0247",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000444068,
+      "group": "sugar_four_to_ten",
+      "id": "case-0248",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000169297,
+      "group": "sugar_above_ten",
+      "id": "case-0249",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000878008,
+      "group": "sugar_below_four",
+      "id": "case-0250",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000471941,
+      "group": "sugar_below_four",
+      "id": "case-0251",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000696221,
+      "group": "sugar_below_four",
+      "id": "case-0252",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000875669,
+      "group": "sugar_above_ten",
+      "id": "case-0253",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000783128,
+      "group": "sugar_above_ten",
+      "id": "case-0254",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000557495,
+      "group": "sugar_four_to_ten",
+      "id": "case-0255",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000114576,
+      "group": "sugar_four_to_ten",
+      "id": "case-0256",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000348462,
+      "group": "sugar_above_ten",
+      "id": "case-0257",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000638146,
+      "group": "sugar_below_four",
+      "id": "case-0258",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 9.5674e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0259",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000330944,
+      "group": "sugar_below_four",
+      "id": "case-0260",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000171877,
+      "group": "sugar_below_four",
+      "id": "case-0261",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000395682,
+      "group": "sugar_below_four",
+      "id": "case-0262",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 8.8692e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0263",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000611224,
+      "group": "sugar_below_four",
+      "id": "case-0264",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000162838,
+      "group": "sugar_below_four",
+      "id": "case-0265",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 9.0057e-05,
+      "group": "sugar_above_ten",
+      "id": "case-0266",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001018645,
+      "group": "sugar_four_to_ten",
+      "id": "case-0267",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000527787,
+      "group": "sugar_below_four",
+      "id": "case-0268",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000516424,
+      "group": "sugar_four_to_ten",
+      "id": "case-0269",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000278703,
+      "group": "sugar_below_four",
+      "id": "case-0270",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00129029,
+      "group": "sugar_four_to_ten",
+      "id": "case-0271",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000518151,
+      "group": "sugar_four_to_ten",
+      "id": "case-0272",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 2.9176e-05,
+      "group": "sugar_below_four",
+      "id": "case-0273",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000788154,
+      "group": "sugar_above_ten",
+      "id": "case-0274",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000273756,
+      "group": "sugar_below_four",
+      "id": "case-0275",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00049985,
+      "group": "sugar_above_ten",
+      "id": "case-0276",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001350891,
+      "group": "sugar_above_ten",
+      "id": "case-0277",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00012599,
+      "group": "sugar_four_to_ten",
+      "id": "case-0278",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000662726,
+      "group": "sugar_below_four",
+      "id": "case-0279",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00078002,
+      "group": "sugar_below_four",
+      "id": "case-0280",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 4.3386e-05,
+      "group": "sugar_above_ten",
+      "id": "case-0281",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000113921,
+      "group": "sugar_four_to_ten",
+      "id": "case-0282",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000630149,
+      "group": "sugar_four_to_ten",
+      "id": "case-0283",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000129708,
+      "group": "sugar_below_four",
+      "id": "case-0284",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 7.8701e-05,
+      "group": "sugar_below_four",
+      "id": "case-0285",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000348673,
+      "group": "sugar_below_four",
+      "id": "case-0286",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000175569,
+      "group": "sugar_below_four",
+      "id": "case-0287",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000578528,
+      "group": "sugar_four_to_ten",
+      "id": "case-0288",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001339414,
+      "group": "sugar_four_to_ten",
+      "id": "case-0289",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 8.0808e-05,
+      "group": "sugar_below_four",
+      "id": "case-0290",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000517533,
+      "group": "sugar_four_to_ten",
+      "id": "case-0291",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000372869,
+      "group": "sugar_four_to_ten",
+      "id": "case-0292",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00093461,
+      "group": "sugar_below_four",
+      "id": "case-0293",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000639621,
+      "group": "sugar_four_to_ten",
+      "id": "case-0294",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000519465,
+      "group": "sugar_above_ten",
+      "id": "case-0295",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000273428,
+      "group": "sugar_below_four",
+      "id": "case-0296",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000165776,
+      "group": "sugar_above_ten",
+      "id": "case-0297",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000245171,
+      "group": "sugar_below_four",
+      "id": "case-0298",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000725313,
+      "group": "sugar_below_four",
+      "id": "case-0299",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 7.3623e-05,
+      "group": "sugar_above_ten",
+      "id": "case-0300",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000381674,
+      "group": "sugar_above_ten",
+      "id": "case-0301",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000248813,
+      "group": "sugar_four_to_ten",
+      "id": "case-0302",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000117366,
+      "group": "sugar_four_to_ten",
+      "id": "case-0303",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.002152444,
+      "group": "sugar_four_to_ten",
+      "id": "case-0304",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000771806,
+      "group": "sugar_below_four",
+      "id": "case-0305",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000996667,
+      "group": "sugar_four_to_ten",
+      "id": "case-0306",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000698667,
+      "group": "sugar_above_ten",
+      "id": "case-0307",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000497603,
+      "group": "sugar_four_to_ten",
+      "id": "case-0308",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000108806,
+      "group": "sugar_below_four",
+      "id": "case-0309",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000216902,
+      "group": "sugar_four_to_ten",
+      "id": "case-0310",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000173914,
+      "group": "sugar_below_four",
+      "id": "case-0311",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.0004705,
+      "group": "sugar_above_ten",
+      "id": "case-0312",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000296184,
+      "group": "sugar_below_four",
+      "id": "case-0313",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000262768,
+      "group": "sugar_below_four",
+      "id": "case-0314",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00010338,
+      "group": "sugar_below_four",
+      "id": "case-0315",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000266523,
+      "group": "sugar_below_four",
+      "id": "case-0316",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 7.7788e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0317",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000490945,
+      "group": "sugar_below_four",
+      "id": "case-0318",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000875322,
+      "group": "sugar_above_ten",
+      "id": "case-0319",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000544646,
+      "group": "sugar_four_to_ten",
+      "id": "case-0320",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 6.4398e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0321",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000401351,
+      "group": "sugar_four_to_ten",
+      "id": "case-0322",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001051097,
+      "group": "sugar_below_four",
+      "id": "case-0323",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000670554,
+      "group": "sugar_four_to_ten",
+      "id": "case-0324",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001641622,
+      "group": "sugar_above_ten",
+      "id": "case-0325",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000506414,
+      "group": "sugar_above_ten",
+      "id": "case-0326",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 7.4058e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0327",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000863947,
+      "group": "sugar_above_ten",
+      "id": "case-0328",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000262683,
+      "group": "sugar_below_four",
+      "id": "case-0329",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00073174,
+      "group": "sugar_above_ten",
+      "id": "case-0330",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000319065,
+      "group": "sugar_below_four",
+      "id": "case-0331",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000240956,
+      "group": "sugar_below_four",
+      "id": "case-0332",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00045528,
+      "group": "sugar_below_four",
+      "id": "case-0333",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000232701,
+      "group": "sugar_four_to_ten",
+      "id": "case-0334",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 1.8426e-05,
+      "group": "sugar_below_four",
+      "id": "case-0335",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00076498,
+      "group": "sugar_below_four",
+      "id": "case-0336",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000361187,
+      "group": "sugar_below_four",
+      "id": "case-0337",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000235714,
+      "group": "sugar_below_four",
+      "id": "case-0338",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000467131,
+      "group": "sugar_four_to_ten",
+      "id": "case-0339",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 9.07e-07,
+      "group": "sugar_below_four",
+      "id": "case-0340",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000607253,
+      "group": "sugar_four_to_ten",
+      "id": "case-0341",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00013906,
+      "group": "sugar_below_four",
+      "id": "case-0342",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000210029,
+      "group": "sugar_below_four",
+      "id": "case-0343",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000308573,
+      "group": "sugar_below_four",
+      "id": "case-0344",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000600923,
+      "group": "sugar_below_four",
+      "id": "case-0345",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000467357,
+      "group": "sugar_below_four",
+      "id": "case-0346",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.0004109,
+      "group": "sugar_below_four",
+      "id": "case-0347",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001082033,
+      "group": "sugar_four_to_ten",
+      "id": "case-0348",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 6.616e-06,
+      "group": "sugar_below_four",
+      "id": "case-0349",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000736594,
+      "group": "sugar_above_ten",
+      "id": "case-0350",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000599189,
+      "group": "sugar_four_to_ten",
+      "id": "case-0351",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000146379,
+      "group": "sugar_below_four",
+      "id": "case-0352",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 1.104e-05,
+      "group": "sugar_below_four",
+      "id": "case-0353",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001084805,
+      "group": "sugar_above_ten",
+      "id": "case-0354",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000712598,
+      "group": "sugar_four_to_ten",
+      "id": "case-0355",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000368039,
+      "group": "sugar_above_ten",
+      "id": "case-0356",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 6.8234e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0357",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000689882,
+      "group": "sugar_below_four",
+      "id": "case-0358",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000344088,
+      "group": "sugar_below_four",
+      "id": "case-0359",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000145433,
+      "group": "sugar_below_four",
+      "id": "case-0360",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001356,
+      "group": "sugar_below_four",
+      "id": "case-0361",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000689813,
+      "group": "sugar_four_to_ten",
+      "id": "case-0362",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 4.6306e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0363",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000421312,
+      "group": "sugar_four_to_ten",
+      "id": "case-0364",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000524649,
+      "group": "sugar_below_four",
+      "id": "case-0365",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000594601,
+      "group": "sugar_above_ten",
+      "id": "case-0366",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000169933,
+      "group": "sugar_below_four",
+      "id": "case-0367",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000868339,
+      "group": "sugar_four_to_ten",
+      "id": "case-0368",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000432856,
+      "group": "sugar_four_to_ten",
+      "id": "case-0369",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 4.059e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0370",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00072344,
+      "group": "sugar_four_to_ten",
+      "id": "case-0371",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000192134,
+      "group": "sugar_below_four",
+      "id": "case-0372",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 2.269e-06,
+      "group": "sugar_above_ten",
+      "id": "case-0373",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000244653,
+      "group": "sugar_four_to_ten",
+      "id": "case-0374",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000120715,
+      "group": "sugar_four_to_ten",
+      "id": "case-0375",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000392516,
+      "group": "sugar_below_four",
+      "id": "case-0376",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000167594,
+      "group": "sugar_below_four",
+      "id": "case-0377",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000140002,
+      "group": "sugar_above_ten",
+      "id": "case-0378",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000192222,
+      "group": "sugar_four_to_ten",
+      "id": "case-0379",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 4.0506e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0380",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 1.1711e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0381",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000583432,
+      "group": "sugar_below_four",
+      "id": "case-0382",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00014878,
+      "group": "sugar_below_four",
+      "id": "case-0383",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000772433,
+      "group": "sugar_four_to_ten",
+      "id": "case-0384",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000134497,
+      "group": "sugar_below_four",
+      "id": "case-0385",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000139475,
+      "group": "sugar_above_ten",
+      "id": "case-0386",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 5.7478e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0387",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000600188,
+      "group": "sugar_four_to_ten",
+      "id": "case-0388",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000332386,
+      "group": "sugar_below_four",
+      "id": "case-0389",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000256829,
+      "group": "sugar_four_to_ten",
+      "id": "case-0390",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 2.4913e-05,
+      "group": "sugar_below_four",
+      "id": "case-0391",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000103928,
+      "group": "sugar_four_to_ten",
+      "id": "case-0392",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000136483,
+      "group": "sugar_below_four",
+      "id": "case-0393",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00033525,
+      "group": "sugar_above_ten",
+      "id": "case-0394",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000372389,
+      "group": "sugar_below_four",
+      "id": "case-0395",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00010051,
+      "group": "sugar_above_ten",
+      "id": "case-0396",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000374951,
+      "group": "sugar_below_four",
+      "id": "case-0397",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 5.0795e-05,
+      "group": "sugar_below_four",
+      "id": "case-0398",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000675947,
+      "group": "sugar_below_four",
+      "id": "case-0399",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00119998,
+      "group": "sugar_above_ten",
+      "id": "case-0400",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000535668,
+      "group": "sugar_above_ten",
+      "id": "case-0401",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001115599,
+      "group": "sugar_four_to_ten",
+      "id": "case-0402",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000351664,
+      "group": "sugar_four_to_ten",
+      "id": "case-0403",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 4.8618e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0404",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000822565,
+      "group": "sugar_below_four",
+      "id": "case-0405",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000657355,
+      "group": "sugar_below_four",
+      "id": "case-0406",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000838549,
+      "group": "sugar_four_to_ten",
+      "id": "case-0407",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000122239,
+      "group": "sugar_below_four",
+      "id": "case-0408",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000104486,
+      "group": "sugar_four_to_ten",
+      "id": "case-0409",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000157086,
+      "group": "sugar_four_to_ten",
+      "id": "case-0410",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000311351,
+      "group": "sugar_below_four",
+      "id": "case-0411",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000549199,
+      "group": "sugar_below_four",
+      "id": "case-0412",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001448374,
+      "group": "sugar_below_four",
+      "id": "case-0413",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000768666,
+      "group": "sugar_below_four",
+      "id": "case-0414",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 5.6585e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0415",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000725592,
+      "group": "sugar_above_ten",
+      "id": "case-0416",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00051062,
+      "group": "sugar_above_ten",
+      "id": "case-0417",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001431597,
+      "group": "sugar_above_ten",
+      "id": "case-0418",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001580421,
+      "group": "sugar_below_four",
+      "id": "case-0419",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.001250286,
+      "group": "sugar_four_to_ten",
+      "id": "case-0420",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000603795,
+      "group": "sugar_below_four",
+      "id": "case-0421",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000628605,
+      "group": "sugar_above_ten",
+      "id": "case-0422",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000557433,
+      "group": "sugar_above_ten",
+      "id": "case-0423",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000355134,
+      "group": "sugar_above_ten",
+      "id": "case-0424",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000652795,
+      "group": "sugar_below_four",
+      "id": "case-0425",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000330079,
+      "group": "sugar_below_four",
+      "id": "case-0426",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001040616,
+      "group": "sugar_below_four",
+      "id": "case-0427",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000347946,
+      "group": "sugar_above_ten",
+      "id": "case-0428",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000152183,
+      "group": "sugar_four_to_ten",
+      "id": "case-0429",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00240963,
+      "group": "sugar_four_to_ten",
+      "id": "case-0430",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000232678,
+      "group": "sugar_four_to_ten",
+      "id": "case-0431",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000326811,
+      "group": "sugar_above_ten",
+      "id": "case-0432",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000107601,
+      "group": "sugar_four_to_ten",
+      "id": "case-0433",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 4.0936e-05,
+      "group": "sugar_below_four",
+      "id": "case-0434",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001458137,
+      "group": "sugar_below_four",
+      "id": "case-0435",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000617797,
+      "group": "sugar_four_to_ten",
+      "id": "case-0436",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000536442,
+      "group": "sugar_below_four",
+      "id": "case-0437",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000668378,
+      "group": "sugar_four_to_ten",
+      "id": "case-0438",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000216586,
+      "group": "sugar_below_four",
+      "id": "case-0439",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 1.4099e-05,
+      "group": "sugar_below_four",
+      "id": "case-0440",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000537967,
+      "group": "sugar_below_four",
+      "id": "case-0441",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000478221,
+      "group": "sugar_below_four",
+      "id": "case-0442",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 5.1704e-05,
+      "group": "sugar_below_four",
+      "id": "case-0443",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000692872,
+      "group": "sugar_four_to_ten",
+      "id": "case-0444",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001154259,
+      "group": "sugar_four_to_ten",
+      "id": "case-0445",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001047908,
+      "group": "sugar_four_to_ten",
+      "id": "case-0446",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000190614,
+      "group": "sugar_four_to_ten",
+      "id": "case-0447",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000369596,
+      "group": "sugar_above_ten",
+      "id": "case-0448",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000658316,
+      "group": "sugar_below_four",
+      "id": "case-0449",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 6.5542e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0450",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001140501,
+      "group": "sugar_four_to_ten",
+      "id": "case-0451",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00024525,
+      "group": "sugar_four_to_ten",
+      "id": "case-0452",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001108277,
+      "group": "sugar_four_to_ten",
+      "id": "case-0453",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000105226,
+      "group": "sugar_below_four",
+      "id": "case-0454",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000517027,
+      "group": "sugar_above_ten",
+      "id": "case-0455",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001920769,
+      "group": "sugar_four_to_ten",
+      "id": "case-0456",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000349725,
+      "group": "sugar_four_to_ten",
+      "id": "case-0457",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000218481,
+      "group": "sugar_below_four",
+      "id": "case-0458",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00024392,
+      "group": "sugar_above_ten",
+      "id": "case-0459",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000134971,
+      "group": "sugar_above_ten",
+      "id": "case-0460",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000618564,
+      "group": "sugar_four_to_ten",
+      "id": "case-0461",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001496587,
+      "group": "sugar_below_four",
+      "id": "case-0462",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000334354,
+      "group": "sugar_below_four",
+      "id": "case-0463",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000117209,
+      "group": "sugar_above_ten",
+      "id": "case-0464",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000180361,
+      "group": "sugar_above_ten",
+      "id": "case-0465",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 6.0505e-05,
+      "group": "sugar_below_four",
+      "id": "case-0466",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000316077,
+      "group": "sugar_above_ten",
+      "id": "case-0467",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 1.448e-06,
+      "group": "sugar_below_four",
+      "id": "case-0468",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00095731,
+      "group": "sugar_four_to_ten",
+      "id": "case-0469",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000574425,
+      "group": "sugar_four_to_ten",
+      "id": "case-0470",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000114027,
+      "group": "sugar_above_ten",
+      "id": "case-0471",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000413483,
+      "group": "sugar_below_four",
+      "id": "case-0472",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000636614,
+      "group": "sugar_below_four",
+      "id": "case-0473",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001090319,
+      "group": "sugar_four_to_ten",
+      "id": "case-0474",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000191235,
+      "group": "sugar_below_four",
+      "id": "case-0475",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00195635,
+      "group": "sugar_four_to_ten",
+      "id": "case-0476",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.001095443,
+      "group": "sugar_above_ten",
+      "id": "case-0477",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000455917,
+      "group": "sugar_below_four",
+      "id": "case-0478",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 4.8056e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0479",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00066437,
+      "group": "sugar_above_ten",
+      "id": "case-0480",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000174333,
+      "group": "sugar_four_to_ten",
+      "id": "case-0481",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 1.2301e-05,
+      "group": "sugar_below_four",
+      "id": "case-0482",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000136034,
+      "group": "sugar_below_four",
+      "id": "case-0483",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000643779,
+      "group": "sugar_below_four",
+      "id": "case-0484",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000488515,
+      "group": "sugar_four_to_ten",
+      "id": "case-0485",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 7.7455e-05,
+      "group": "sugar_below_four",
+      "id": "case-0486",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000468217,
+      "group": "sugar_above_ten",
+      "id": "case-0487",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000118912,
+      "group": "sugar_below_four",
+      "id": "case-0488",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000347506,
+      "group": "sugar_below_four",
+      "id": "case-0489",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000988781,
+      "group": "sugar_four_to_ten",
+      "id": "case-0490",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 3.2326e-05,
+      "group": "sugar_below_four",
+      "id": "case-0491",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000601999,
+      "group": "sugar_above_ten",
+      "id": "case-0492",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000650991,
+      "group": "sugar_four_to_ten",
+      "id": "case-0493",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000549887,
+      "group": "sugar_above_ten",
+      "id": "case-0494",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000413811,
+      "group": "sugar_four_to_ten",
+      "id": "case-0495",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000411965,
+      "group": "sugar_four_to_ten",
+      "id": "case-0496",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000516275,
+      "group": "sugar_below_four",
+      "id": "case-0497",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000621255,
+      "group": "sugar_four_to_ten",
+      "id": "case-0498",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000647178,
+      "group": "sugar_below_four",
+      "id": "case-0499",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00044918,
+      "group": "sugar_four_to_ten",
+      "id": "case-0500",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000582932,
+      "group": "sugar_below_four",
+      "id": "case-0501",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000579814,
+      "group": "sugar_below_four",
+      "id": "case-0502",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000273426,
+      "group": "sugar_above_ten",
+      "id": "case-0503",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000310111,
+      "group": "sugar_below_four",
+      "id": "case-0504",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000466327,
+      "group": "sugar_above_ten",
+      "id": "case-0505",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 6.0659e-05,
+      "group": "sugar_below_four",
+      "id": "case-0506",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00056444,
+      "group": "sugar_below_four",
+      "id": "case-0507",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000468579,
+      "group": "sugar_four_to_ten",
+      "id": "case-0508",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.002046832,
+      "group": "sugar_below_four",
+      "id": "case-0509",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000241195,
+      "group": "sugar_below_four",
+      "id": "case-0510",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 3.127e-05,
+      "group": "sugar_below_four",
+      "id": "case-0511",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 4.1924e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0512",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001548807,
+      "group": "sugar_above_ten",
+      "id": "case-0513",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000599219,
+      "group": "sugar_below_four",
+      "id": "case-0514",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00071439,
+      "group": "sugar_below_four",
+      "id": "case-0515",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000352426,
+      "group": "sugar_four_to_ten",
+      "id": "case-0516",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000301551,
+      "group": "sugar_above_ten",
+      "id": "case-0517",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001138104,
+      "group": "sugar_four_to_ten",
+      "id": "case-0518",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000164719,
+      "group": "sugar_four_to_ten",
+      "id": "case-0519",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001049287,
+      "group": "sugar_above_ten",
+      "id": "case-0520",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00100187,
+      "group": "sugar_below_four",
+      "id": "case-0521",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000809056,
+      "group": "sugar_four_to_ten",
+      "id": "case-0522",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000851067,
+      "group": "sugar_above_ten",
+      "id": "case-0523",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00072989,
+      "group": "sugar_four_to_ten",
+      "id": "case-0524",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000586162,
+      "group": "sugar_below_four",
+      "id": "case-0525",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000792126,
+      "group": "sugar_four_to_ten",
+      "id": "case-0526",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000571454,
+      "group": "sugar_below_four",
+      "id": "case-0527",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001614799,
+      "group": "sugar_four_to_ten",
+      "id": "case-0528",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000434823,
+      "group": "sugar_four_to_ten",
+      "id": "case-0529",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00058185,
+      "group": "sugar_above_ten",
+      "id": "case-0530",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000636577,
+      "group": "sugar_four_to_ten",
+      "id": "case-0531",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001431757,
+      "group": "sugar_four_to_ten",
+      "id": "case-0532",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000152236,
+      "group": "sugar_below_four",
+      "id": "case-0533",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 2.4458e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0534",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000441217,
+      "group": "sugar_four_to_ten",
+      "id": "case-0535",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00042619,
+      "group": "sugar_below_four",
+      "id": "case-0536",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000441536,
+      "group": "sugar_four_to_ten",
+      "id": "case-0537",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.002636633,
+      "group": "sugar_below_four",
+      "id": "case-0538",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000953978,
+      "group": "sugar_below_four",
+      "id": "case-0539",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00011103,
+      "group": "sugar_four_to_ten",
+      "id": "case-0540",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000159242,
+      "group": "sugar_below_four",
+      "id": "case-0541",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00043815,
+      "group": "sugar_above_ten",
+      "id": "case-0542",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001891298,
+      "group": "sugar_four_to_ten",
+      "id": "case-0543",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000205614,
+      "group": "sugar_above_ten",
+      "id": "case-0544",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000642277,
+      "group": "sugar_four_to_ten",
+      "id": "case-0545",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000359733,
+      "group": "sugar_above_ten",
+      "id": "case-0546",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000905666,
+      "group": "sugar_four_to_ten",
+      "id": "case-0547",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000192134,
+      "group": "sugar_below_four",
+      "id": "case-0548",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000355761,
+      "group": "sugar_below_four",
+      "id": "case-0549",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 2.1455e-05,
+      "group": "sugar_below_four",
+      "id": "case-0550",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000623967,
+      "group": "sugar_above_ten",
+      "id": "case-0551",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000403166,
+      "group": "sugar_below_four",
+      "id": "case-0552",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00039095,
+      "group": "sugar_below_four",
+      "id": "case-0553",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000864125,
+      "group": "sugar_below_four",
+      "id": "case-0554",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00043002,
+      "group": "sugar_below_four",
+      "id": "case-0555",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000117602,
+      "group": "sugar_below_four",
+      "id": "case-0556",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000442889,
+      "group": "sugar_below_four",
+      "id": "case-0557",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000807241,
+      "group": "sugar_below_four",
+      "id": "case-0558",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000202112,
+      "group": "sugar_four_to_ten",
+      "id": "case-0559",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000349561,
+      "group": "sugar_four_to_ten",
+      "id": "case-0560",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000337404,
+      "group": "sugar_above_ten",
+      "id": "case-0561",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 8.3896e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0562",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000890256,
+      "group": "sugar_four_to_ten",
+      "id": "case-0563",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000214802,
+      "group": "sugar_four_to_ten",
+      "id": "case-0564",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000904803,
+      "group": "sugar_below_four",
+      "id": "case-0565",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000565951,
+      "group": "sugar_below_four",
+      "id": "case-0566",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 3.75e-07,
+      "group": "sugar_below_four",
+      "id": "case-0567",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 1.6199e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0568",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000355388,
+      "group": "sugar_above_ten",
+      "id": "case-0569",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000923192,
+      "group": "sugar_four_to_ten",
+      "id": "case-0570",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000591246,
+      "group": "sugar_four_to_ten",
+      "id": "case-0571",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000292407,
+      "group": "sugar_below_four",
+      "id": "case-0572",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000886134,
+      "group": "sugar_four_to_ten",
+      "id": "case-0573",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000764255,
+      "group": "sugar_above_ten",
+      "id": "case-0574",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001263202,
+      "group": "sugar_above_ten",
+      "id": "case-0575",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000173861,
+      "group": "sugar_above_ten",
+      "id": "case-0576",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000128284,
+      "group": "sugar_below_four",
+      "id": "case-0577",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000715552,
+      "group": "sugar_four_to_ten",
+      "id": "case-0578",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001431226,
+      "group": "sugar_four_to_ten",
+      "id": "case-0579",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000783846,
+      "group": "sugar_four_to_ten",
+      "id": "case-0580",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.002335521,
+      "group": "sugar_four_to_ten",
+      "id": "case-0581",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.001083753,
+      "group": "sugar_four_to_ten",
+      "id": "case-0582",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000356665,
+      "group": "sugar_four_to_ten",
+      "id": "case-0583",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000470438,
+      "group": "sugar_below_four",
+      "id": "case-0584",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000659532,
+      "group": "sugar_below_four",
+      "id": "case-0585",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 5.9203e-05,
+      "group": "sugar_below_four",
+      "id": "case-0586",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000242089,
+      "group": "sugar_below_four",
+      "id": "case-0587",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00096004,
+      "group": "sugar_four_to_ten",
+      "id": "case-0588",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000219582,
+      "group": "sugar_above_ten",
+      "id": "case-0589",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000494526,
+      "group": "sugar_four_to_ten",
+      "id": "case-0590",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00119477,
+      "group": "sugar_below_four",
+      "id": "case-0591",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 1.723e-06,
+      "group": "sugar_below_four",
+      "id": "case-0592",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000545208,
+      "group": "sugar_above_ten",
+      "id": "case-0593",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000190833,
+      "group": "sugar_four_to_ten",
+      "id": "case-0594",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001243318,
+      "group": "sugar_below_four",
+      "id": "case-0595",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 7.0523e-05,
+      "group": "sugar_below_four",
+      "id": "case-0596",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 2.8326e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0597",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.002212005,
+      "group": "sugar_four_to_ten",
+      "id": "case-0598",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 6.9812e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0599",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000882702,
+      "group": "sugar_four_to_ten",
+      "id": "case-0600",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000113439,
+      "group": "sugar_below_four",
+      "id": "case-0601",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000795792,
+      "group": "sugar_below_four",
+      "id": "case-0602",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000566988,
+      "group": "sugar_above_ten",
+      "id": "case-0603",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001631473,
+      "group": "sugar_below_four",
+      "id": "case-0604",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 5.7076e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0605",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000138615,
+      "group": "sugar_above_ten",
+      "id": "case-0606",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000212064,
+      "group": "sugar_above_ten",
+      "id": "case-0607",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000676126,
+      "group": "sugar_four_to_ten",
+      "id": "case-0608",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00026716,
+      "group": "sugar_below_four",
+      "id": "case-0609",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001090047,
+      "group": "sugar_four_to_ten",
+      "id": "case-0610",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000887734,
+      "group": "sugar_four_to_ten",
+      "id": "case-0611",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000353212,
+      "group": "sugar_four_to_ten",
+      "id": "case-0612",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 4.0996e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0613",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000961541,
+      "group": "sugar_four_to_ten",
+      "id": "case-0614",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000135036,
+      "group": "sugar_below_four",
+      "id": "case-0615",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000490329,
+      "group": "sugar_four_to_ten",
+      "id": "case-0616",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000726453,
+      "group": "sugar_four_to_ten",
+      "id": "case-0617",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001212376,
+      "group": "sugar_above_ten",
+      "id": "case-0618",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00042934,
+      "group": "sugar_below_four",
+      "id": "case-0619",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 5.5736e-05,
+      "group": "sugar_below_four",
+      "id": "case-0620",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000259447,
+      "group": "sugar_above_ten",
+      "id": "case-0621",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000586929,
+      "group": "sugar_four_to_ten",
+      "id": "case-0622",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 3.5294e-05,
+      "group": "sugar_above_ten",
+      "id": "case-0623",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000314241,
+      "group": "sugar_four_to_ten",
+      "id": "case-0624",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001639541,
+      "group": "sugar_four_to_ten",
+      "id": "case-0625",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 6.7195e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0626",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 6.2571e-05,
+      "group": "sugar_above_ten",
+      "id": "case-0627",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000444332,
+      "group": "sugar_four_to_ten",
+      "id": "case-0628",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000304112,
+      "group": "sugar_four_to_ten",
+      "id": "case-0629",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 3.5107e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0630",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001909167,
+      "group": "sugar_above_ten",
+      "id": "case-0631",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000487674,
+      "group": "sugar_below_four",
+      "id": "case-0632",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000446658,
+      "group": "sugar_four_to_ten",
+      "id": "case-0633",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00060898,
+      "group": "sugar_below_four",
+      "id": "case-0634",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 4.0728e-05,
+      "group": "sugar_above_ten",
+      "id": "case-0635",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001257231,
+      "group": "sugar_four_to_ten",
+      "id": "case-0636",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000669356,
+      "group": "sugar_four_to_ten",
+      "id": "case-0637",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000604438,
+      "group": "sugar_four_to_ten",
+      "id": "case-0638",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00078053,
+      "group": "sugar_below_four",
+      "id": "case-0639",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000721105,
+      "group": "sugar_above_ten",
+      "id": "case-0640",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.002486566,
+      "group": "sugar_below_four",
+      "id": "case-0641",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000325906,
+      "group": "sugar_four_to_ten",
+      "id": "case-0642",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000484458,
+      "group": "sugar_four_to_ten",
+      "id": "case-0643",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 9.1829e-05,
+      "group": "sugar_below_four",
+      "id": "case-0644",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00063636,
+      "group": "sugar_four_to_ten",
+      "id": "case-0645",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001233543,
+      "group": "sugar_below_four",
+      "id": "case-0646",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00036489,
+      "group": "sugar_below_four",
+      "id": "case-0647",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000208228,
+      "group": "sugar_below_four",
+      "id": "case-0648",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000392685,
+      "group": "sugar_below_four",
+      "id": "case-0649",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000154186,
+      "group": "sugar_below_four",
+      "id": "case-0650",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000844742,
+      "group": "sugar_below_four",
+      "id": "case-0651",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000277749,
+      "group": "sugar_below_four",
+      "id": "case-0652",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000274314,
+      "group": "sugar_four_to_ten",
+      "id": "case-0653",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 5.4299e-05,
+      "group": "sugar_below_four",
+      "id": "case-0654",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 2.0321e-05,
+      "group": "sugar_below_four",
+      "id": "case-0655",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 3.3363e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0656",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000273937,
+      "group": "sugar_four_to_ten",
+      "id": "case-0657",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000110513,
+      "group": "sugar_above_ten",
+      "id": "case-0658",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 4.1035e-05,
+      "group": "sugar_below_four",
+      "id": "case-0659",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001194798,
+      "group": "sugar_four_to_ten",
+      "id": "case-0660",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000644832,
+      "group": "sugar_below_four",
+      "id": "case-0661",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000464553,
+      "group": "sugar_four_to_ten",
+      "id": "case-0662",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000800259,
+      "group": "sugar_below_four",
+      "id": "case-0663",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 2.5909e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0664",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000236322,
+      "group": "sugar_four_to_ten",
+      "id": "case-0665",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000314306,
+      "group": "sugar_four_to_ten",
+      "id": "case-0666",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001078651,
+      "group": "sugar_below_four",
+      "id": "case-0667",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000365983,
+      "group": "sugar_below_four",
+      "id": "case-0668",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000305244,
+      "group": "sugar_four_to_ten",
+      "id": "case-0669",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000535437,
+      "group": "sugar_above_ten",
+      "id": "case-0670",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000431505,
+      "group": "sugar_four_to_ten",
+      "id": "case-0671",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000472144,
+      "group": "sugar_below_four",
+      "id": "case-0672",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000315675,
+      "group": "sugar_below_four",
+      "id": "case-0673",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00083501,
+      "group": "sugar_four_to_ten",
+      "id": "case-0674",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000478182,
+      "group": "sugar_above_ten",
+      "id": "case-0675",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.0005202,
+      "group": "sugar_four_to_ten",
+      "id": "case-0676",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000718049,
+      "group": "sugar_below_four",
+      "id": "case-0677",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 6.0908e-05,
+      "group": "sugar_below_four",
+      "id": "case-0678",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.002747022,
+      "group": "sugar_four_to_ten",
+      "id": "case-0679",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000155087,
+      "group": "sugar_below_four",
+      "id": "case-0680",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 3.8538e-05,
+      "group": "sugar_below_four",
+      "id": "case-0681",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00019143,
+      "group": "sugar_below_four",
+      "id": "case-0682",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000676956,
+      "group": "sugar_below_four",
+      "id": "case-0683",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 5.3687e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0684",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000221971,
+      "group": "sugar_below_four",
+      "id": "case-0685",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001268507,
+      "group": "sugar_four_to_ten",
+      "id": "case-0686",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000413966,
+      "group": "sugar_above_ten",
+      "id": "case-0687",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000165163,
+      "group": "sugar_above_ten",
+      "id": "case-0688",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00024841,
+      "group": "sugar_below_four",
+      "id": "case-0689",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000128227,
+      "group": "sugar_four_to_ten",
+      "id": "case-0690",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000457964,
+      "group": "sugar_four_to_ten",
+      "id": "case-0691",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000177782,
+      "group": "sugar_below_four",
+      "id": "case-0692",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000177288,
+      "group": "sugar_below_four",
+      "id": "case-0693",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001394163,
+      "group": "sugar_below_four",
+      "id": "case-0694",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000344013,
+      "group": "sugar_below_four",
+      "id": "case-0695",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000349374,
+      "group": "sugar_above_ten",
+      "id": "case-0696",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000460237,
+      "group": "sugar_above_ten",
+      "id": "case-0697",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000577408,
+      "group": "sugar_four_to_ten",
+      "id": "case-0698",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000174934,
+      "group": "sugar_below_four",
+      "id": "case-0699",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.002360654,
+      "group": "sugar_below_four",
+      "id": "case-0700",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000515544,
+      "group": "sugar_above_ten",
+      "id": "case-0701",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000339867,
+      "group": "sugar_below_four",
+      "id": "case-0702",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000507157,
+      "group": "sugar_four_to_ten",
+      "id": "case-0703",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 8.2116e-05,
+      "group": "sugar_above_ten",
+      "id": "case-0704",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000351984,
+      "group": "sugar_above_ten",
+      "id": "case-0705",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00056062,
+      "group": "sugar_below_four",
+      "id": "case-0706",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000961497,
+      "group": "sugar_below_four",
+      "id": "case-0707",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001063007,
+      "group": "sugar_above_ten",
+      "id": "case-0708",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000720006,
+      "group": "sugar_four_to_ten",
+      "id": "case-0709",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000937026,
+      "group": "sugar_four_to_ten",
+      "id": "case-0710",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000667029,
+      "group": "sugar_below_four",
+      "id": "case-0711",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001377486,
+      "group": "sugar_four_to_ten",
+      "id": "case-0712",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000396385,
+      "group": "sugar_below_four",
+      "id": "case-0713",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000281742,
+      "group": "sugar_above_ten",
+      "id": "case-0714",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000354031,
+      "group": "sugar_four_to_ten",
+      "id": "case-0715",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.0001713,
+      "group": "sugar_four_to_ten",
+      "id": "case-0716",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000400103,
+      "group": "sugar_above_ten",
+      "id": "case-0717",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001246723,
+      "group": "sugar_below_four",
+      "id": "case-0718",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000320957,
+      "group": "sugar_below_four",
+      "id": "case-0719",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000787249,
+      "group": "sugar_above_ten",
+      "id": "case-0720",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.002401183,
+      "group": "sugar_below_four",
+      "id": "case-0721",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000313509,
+      "group": "sugar_below_four",
+      "id": "case-0722",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000844813,
+      "group": "sugar_four_to_ten",
+      "id": "case-0723",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000511452,
+      "group": "sugar_four_to_ten",
+      "id": "case-0724",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000760823,
+      "group": "sugar_four_to_ten",
+      "id": "case-0725",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001586765,
+      "group": "sugar_below_four",
+      "id": "case-0726",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.00020829,
+      "group": "sugar_four_to_ten",
+      "id": "case-0727",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 7.6273e-05,
+      "group": "sugar_below_four",
+      "id": "case-0728",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000414993,
+      "group": "sugar_four_to_ten",
+      "id": "case-0729",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000845779,
+      "group": "sugar_below_four",
+      "id": "case-0730",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00012145,
+      "group": "sugar_four_to_ten",
+      "id": "case-0731",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000291543,
+      "group": "sugar_four_to_ten",
+      "id": "case-0732",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001352545,
+      "group": "sugar_above_ten",
+      "id": "case-0733",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 8.1821e-05,
+      "group": "sugar_below_four",
+      "id": "case-0734",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000670169,
+      "group": "sugar_four_to_ten",
+      "id": "case-0735",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00048705,
+      "group": "sugar_above_ten",
+      "id": "case-0736",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001278782,
+      "group": "sugar_above_ten",
+      "id": "case-0737",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000626696,
+      "group": "sugar_below_four",
+      "id": "case-0738",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000234024,
+      "group": "sugar_below_four",
+      "id": "case-0739",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000870138,
+      "group": "sugar_four_to_ten",
+      "id": "case-0740",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000374369,
+      "group": "sugar_below_four",
+      "id": "case-0741",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000394528,
+      "group": "sugar_four_to_ten",
+      "id": "case-0742",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000309451,
+      "group": "sugar_below_four",
+      "id": "case-0743",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000118324,
+      "group": "sugar_below_four",
+      "id": "case-0744",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000438152,
+      "group": "sugar_below_four",
+      "id": "case-0745",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001247197,
+      "group": "sugar_below_four",
+      "id": "case-0746",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000342987,
+      "group": "sugar_below_four",
+      "id": "case-0747",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000142894,
+      "group": "sugar_four_to_ten",
+      "id": "case-0748",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000200079,
+      "group": "sugar_below_four",
+      "id": "case-0749",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00066635,
+      "group": "sugar_below_four",
+      "id": "case-0750",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001934468,
+      "group": "sugar_four_to_ten",
+      "id": "case-0751",
+      "within_tolerance": false
+    },
+    {
+      "absolute_error": 0.000101008,
+      "group": "sugar_four_to_ten",
+      "id": "case-0752",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000952635,
+      "group": "sugar_four_to_ten",
+      "id": "case-0753",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000629468,
+      "group": "sugar_below_four",
+      "id": "case-0754",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000847462,
+      "group": "sugar_below_four",
+      "id": "case-0755",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 3.2797e-05,
+      "group": "sugar_four_to_ten",
+      "id": "case-0756",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000392171,
+      "group": "sugar_below_four",
+      "id": "case-0757",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.00054372,
+      "group": "sugar_below_four",
+      "id": "case-0758",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000106739,
+      "group": "sugar_four_to_ten",
+      "id": "case-0759",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000357119,
+      "group": "sugar_four_to_ten",
+      "id": "case-0760",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.001014458,
+      "group": "sugar_below_four",
+      "id": "case-0761",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.000129894,
+      "group": "sugar_below_four",
+      "id": "case-0762",
+      "within_tolerance": true
+    },
+    {
+      "absolute_error": 0.002373727,
+      "group": "sugar_four_to_ten",
+      "id": "case-0763",
+      "within_tolerance": false
+    }
+  ],
+  "groups": {
+    "sugar_above_ten": {
+      "cases": 153,
+      "conditions": [],
+      "mean_absolute_error": 0.000567492333,
+      "passing": 148
+    },
+    "sugar_below_four": {
+      "cases": 320,
+      "conditions": [],
+      "mean_absolute_error": 0.000504144563,
+      "passing": 306
+    },
+    "sugar_four_to_ten": {
+      "cases": 290,
+      "conditions": [],
+      "mean_absolute_error": 0.000551422672,
+      "passing": 277
+    }
+  },
+  "manifest_sha256": "a15edbd3bdeb6e83177aaafabdf30b1048296bd04875d972cb86c5bfc727722f",
+  "predictions_sha256": "53089ef0fe1763addbe5ed4116def59fc975d0fc0c846708691a7a67232c2a9f",
+  "schema": "suitemill.run.v1",
+  "status": "pass",
+  "suite_id": "white-lab-holdout",
+  "weights_sha256": "cb81725d1df7b875d32fbe5239229a37e29ce7f712e2af689da8b794c751c17f"
+}

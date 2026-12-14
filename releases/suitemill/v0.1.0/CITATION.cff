@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: Cite SuiteMill and credit the original UCI data.
+title: "SuiteMill: manifest-controlled regression suites for evaluated numerical models"
+version: 0.1.0
+authors:
+  - given-names: Adam Joseph
+    family-names: Rivers
+    affiliation: Synthicsoft Labs LLC
+repository-code: https://github.com/mitty93-lang/StackWeft
+license: MIT
+abstract: "Creator: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. Observed UCI laboratory measurements and derived data/weights retain CC BY 4.0, original DOI 10.24432/C56S3T."

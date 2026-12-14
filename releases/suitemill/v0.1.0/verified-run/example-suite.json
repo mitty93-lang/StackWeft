@@ -1,0 +1,4602 @@
+{
+  "cases": [
+    {
+      "expected": 0.9928,
+      "group": "sugar_below_four",
+      "id": "case-0001",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99118,
+      "group": "sugar_four_to_ten",
+      "id": "case-0002",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9928,
+      "group": "sugar_below_four",
+      "id": "case-0003",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9921,
+      "group": "sugar_four_to_ten",
+      "id": "case-0004",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9969,
+      "group": "sugar_above_ten",
+      "id": "case-0005",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98987,
+      "group": "sugar_below_four",
+      "id": "case-0006",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9958,
+      "group": "sugar_four_to_ten",
+      "id": "case-0007",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9911,
+      "group": "sugar_below_four",
+      "id": "case-0008",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.997,
+      "group": "sugar_above_ten",
+      "id": "case-0009",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99785,
+      "group": "sugar_above_ten",
+      "id": "case-0010",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9925,
+      "group": "sugar_below_four",
+      "id": "case-0011",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99455,
+      "group": "sugar_four_to_ten",
+      "id": "case-0012",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9909,
+      "group": "sugar_below_four",
+      "id": "case-0013",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.996,
+      "group": "sugar_four_to_ten",
+      "id": "case-0014",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99404,
+      "group": "sugar_below_four",
+      "id": "case-0015",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9947,
+      "group": "sugar_four_to_ten",
+      "id": "case-0016",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9971,
+      "group": "sugar_four_to_ten",
+      "id": "case-0017",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99776,
+      "group": "sugar_above_ten",
+      "id": "case-0018",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9952,
+      "group": "sugar_four_to_ten",
+      "id": "case-0019",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99139,
+      "group": "sugar_four_to_ten",
+      "id": "case-0020",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98961,
+      "group": "sugar_below_four",
+      "id": "case-0021",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9939,
+      "group": "sugar_four_to_ten",
+      "id": "case-0022",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99192,
+      "group": "sugar_below_four",
+      "id": "case-0023",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9928,
+      "group": "sugar_below_four",
+      "id": "case-0024",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99307,
+      "group": "sugar_below_four",
+      "id": "case-0025",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99184,
+      "group": "sugar_below_four",
+      "id": "case-0026",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9933,
+      "group": "sugar_below_four",
+      "id": "case-0027",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9936,
+      "group": "sugar_below_four",
+      "id": "case-0028",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98939,
+      "group": "sugar_below_four",
+      "id": "case-0029",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99235,
+      "group": "sugar_four_to_ten",
+      "id": "case-0030",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9945,
+      "group": "sugar_four_to_ten",
+      "id": "case-0031",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99218,
+      "group": "sugar_below_four",
+      "id": "case-0032",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99133,
+      "group": "sugar_below_four",
+      "id": "case-0033",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99056,
+      "group": "sugar_four_to_ten",
+      "id": "case-0034",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99335,
+      "group": "sugar_above_ten",
+      "id": "case-0035",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.995,
+      "group": "sugar_four_to_ten",
+      "id": "case-0036",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.993,
+      "group": "sugar_below_four",
+      "id": "case-0037",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99112,
+      "group": "sugar_four_to_ten",
+      "id": "case-0038",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9914,
+      "group": "sugar_below_four",
+      "id": "case-0039",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99189,
+      "group": "sugar_four_to_ten",
+      "id": "case-0040",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9972,
+      "group": "sugar_above_ten",
+      "id": "case-0041",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9904,
+      "group": "sugar_below_four",
+      "id": "case-0042",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9987,
+      "group": "sugar_above_ten",
+      "id": "case-0043",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99552,
+      "group": "sugar_four_to_ten",
+      "id": "case-0044",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.992,
+      "group": "sugar_below_four",
+      "id": "case-0045",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9931,
+      "group": "sugar_below_four",
+      "id": "case-0046",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9932,
+      "group": "sugar_below_four",
+      "id": "case-0047",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9932,
+      "group": "sugar_below_four",
+      "id": "case-0048",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99178,
+      "group": "sugar_below_four",
+      "id": "case-0049",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9953,
+      "group": "sugar_four_to_ten",
+      "id": "case-0050",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98944,
+      "group": "sugar_below_four",
+      "id": "case-0051",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99166,
+      "group": "sugar_below_four",
+      "id": "case-0052",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99454,
+      "group": "sugar_four_to_ten",
+      "id": "case-0053",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9973,
+      "group": "sugar_above_ten",
+      "id": "case-0054",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99692,
+      "group": "sugar_above_ten",
+      "id": "case-0055",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9935,
+      "group": "sugar_below_four",
+      "id": "case-0056",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99705,
+      "group": "sugar_four_to_ten",
+      "id": "case-0057",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9927,
+      "group": "sugar_below_four",
+      "id": "case-0058",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9906,
+      "group": "sugar_below_four",
+      "id": "case-0059",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98964,
+      "group": "sugar_below_four",
+      "id": "case-0060",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9951,
+      "group": "sugar_four_to_ten",
+      "id": "case-0061",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.998275,
+      "group": "sugar_above_ten",
+      "id": "case-0062",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9933,
+      "group": "sugar_below_four",
+      "id": "case-0063",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99517,
+      "group": "sugar_above_ten",
+      "id": "case-0064",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9976,
+      "group": "sugar_above_ten",
+      "id": "case-0065",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99715,
+      "group": "sugar_four_to_ten",
+      "id": "case-0066",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99322,
+      "group": "sugar_four_to_ten",
+      "id": "case-0067",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99182,
+      "group": "sugar_below_four",
+      "id": "case-0068",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.992,
+      "group": "sugar_below_four",
+      "id": "case-0069",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98742,
+      "group": "sugar_below_four",
+      "id": "case-0070",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98742,
+      "group": "sugar_below_four",
+      "id": "case-0071",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9978,
+      "group": "sugar_above_ten",
+      "id": "case-0072",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99402,
+      "group": "sugar_below_four",
+      "id": "case-0073",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9893,
+      "group": "sugar_below_four",
+      "id": "case-0074",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99391,
+      "group": "sugar_four_to_ten",
+      "id": "case-0075",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9962,
+      "group": "sugar_four_to_ten",
+      "id": "case-0076",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9979,
+      "group": "sugar_above_ten",
+      "id": "case-0077",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99114,
+      "group": "sugar_below_four",
+      "id": "case-0078",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99226,
+      "group": "sugar_four_to_ten",
+      "id": "case-0079",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98894,
+      "group": "sugar_below_four",
+      "id": "case-0080",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99268,
+      "group": "sugar_four_to_ten",
+      "id": "case-0081",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99002,
+      "group": "sugar_below_four",
+      "id": "case-0082",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99489,
+      "group": "sugar_below_four",
+      "id": "case-0083",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9934,
+      "group": "sugar_below_four",
+      "id": "case-0084",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99684,
+      "group": "sugar_above_ten",
+      "id": "case-0085",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99212,
+      "group": "sugar_below_four",
+      "id": "case-0086",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9956,
+      "group": "sugar_four_to_ten",
+      "id": "case-0087",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99138,
+      "group": "sugar_below_four",
+      "id": "case-0088",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99272,
+      "group": "sugar_below_four",
+      "id": "case-0089",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99242,
+      "group": "sugar_four_to_ten",
+      "id": "case-0090",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.998,
+      "group": "sugar_above_ten",
+      "id": "case-0091",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9962,
+      "group": "sugar_four_to_ten",
+      "id": "case-0092",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9901,
+      "group": "sugar_below_four",
+      "id": "case-0093",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9946,
+      "group": "sugar_four_to_ten",
+      "id": "case-0094",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9938,
+      "group": "sugar_below_four",
+      "id": "case-0095",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9955,
+      "group": "sugar_four_to_ten",
+      "id": "case-0096",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99084,
+      "group": "sugar_below_four",
+      "id": "case-0097",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99362,
+      "group": "sugar_four_to_ten",
+      "id": "case-0098",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9919,
+      "group": "sugar_below_four",
+      "id": "case-0099",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9917,
+      "group": "sugar_below_four",
+      "id": "case-0100",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.998,
+      "group": "sugar_above_ten",
+      "id": "case-0101",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99803,
+      "group": "sugar_four_to_ten",
+      "id": "case-0102",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99324,
+      "group": "sugar_above_ten",
+      "id": "case-0103",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9974,
+      "group": "sugar_above_ten",
+      "id": "case-0104",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99392,
+      "group": "sugar_four_to_ten",
+      "id": "case-0105",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9988,
+      "group": "sugar_above_ten",
+      "id": "case-0106",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9927,
+      "group": "sugar_four_to_ten",
+      "id": "case-0107",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9954,
+      "group": "sugar_four_to_ten",
+      "id": "case-0108",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9968,
+      "group": "sugar_above_ten",
+      "id": "case-0109",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9934,
+      "group": "sugar_below_four",
+      "id": "case-0110",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99492,
+      "group": "sugar_above_ten",
+      "id": "case-0111",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 1.0001,
+      "group": "sugar_above_ten",
+      "id": "case-0112",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.994,
+      "group": "sugar_below_four",
+      "id": "case-0113",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99216,
+      "group": "sugar_below_four",
+      "id": "case-0114",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9972,
+      "group": "sugar_above_ten",
+      "id": "case-0115",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9954,
+      "group": "sugar_four_to_ten",
+      "id": "case-0116",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99056,
+      "group": "sugar_below_four",
+      "id": "case-0117",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98936,
+      "group": "sugar_four_to_ten",
+      "id": "case-0118",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99251,
+      "group": "sugar_below_four",
+      "id": "case-0119",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 1.001,
+      "group": "sugar_above_ten",
+      "id": "case-0120",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99772,
+      "group": "sugar_above_ten",
+      "id": "case-0121",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99838,
+      "group": "sugar_above_ten",
+      "id": "case-0122",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.997,
+      "group": "sugar_above_ten",
+      "id": "case-0123",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9946,
+      "group": "sugar_four_to_ten",
+      "id": "case-0124",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99437,
+      "group": "sugar_above_ten",
+      "id": "case-0125",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9975,
+      "group": "sugar_above_ten",
+      "id": "case-0126",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99652,
+      "group": "sugar_four_to_ten",
+      "id": "case-0127",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.991,
+      "group": "sugar_below_four",
+      "id": "case-0128",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9937,
+      "group": "sugar_four_to_ten",
+      "id": "case-0129",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9966,
+      "group": "sugar_below_four",
+      "id": "case-0130",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99432,
+      "group": "sugar_four_to_ten",
+      "id": "case-0131",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98856,
+      "group": "sugar_below_four",
+      "id": "case-0132",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99058,
+      "group": "sugar_four_to_ten",
+      "id": "case-0133",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9913,
+      "group": "sugar_four_to_ten",
+      "id": "case-0134",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9994,
+      "group": "sugar_above_ten",
+      "id": "case-0135",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99057,
+      "group": "sugar_below_four",
+      "id": "case-0136",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 1.0,
+      "group": "sugar_above_ten",
+      "id": "case-0137",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9924,
+      "group": "sugar_below_four",
+      "id": "case-0138",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9908,
+      "group": "sugar_four_to_ten",
+      "id": "case-0139",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99138,
+      "group": "sugar_below_four",
+      "id": "case-0140",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99412,
+      "group": "sugar_four_to_ten",
+      "id": "case-0141",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99737,
+      "group": "sugar_above_ten",
+      "id": "case-0142",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.989315,
+      "group": "sugar_below_four",
+      "id": "case-0143",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9904,
+      "group": "sugar_below_four",
+      "id": "case-0144",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9949,
+      "group": "sugar_four_to_ten",
+      "id": "case-0145",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.993,
+      "group": "sugar_four_to_ten",
+      "id": "case-0146",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9932,
+      "group": "sugar_four_to_ten",
+      "id": "case-0147",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9954,
+      "group": "sugar_four_to_ten",
+      "id": "case-0148",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9958,
+      "group": "sugar_above_ten",
+      "id": "case-0149",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9962,
+      "group": "sugar_four_to_ten",
+      "id": "case-0150",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99282,
+      "group": "sugar_below_four",
+      "id": "case-0151",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9914,
+      "group": "sugar_below_four",
+      "id": "case-0152",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98959,
+      "group": "sugar_below_four",
+      "id": "case-0153",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99283,
+      "group": "sugar_four_to_ten",
+      "id": "case-0154",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.995,
+      "group": "sugar_four_to_ten",
+      "id": "case-0155",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9987,
+      "group": "sugar_above_ten",
+      "id": "case-0156",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99015,
+      "group": "sugar_four_to_ten",
+      "id": "case-0157",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99167,
+      "group": "sugar_below_four",
+      "id": "case-0158",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9932,
+      "group": "sugar_four_to_ten",
+      "id": "case-0159",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9934,
+      "group": "sugar_below_four",
+      "id": "case-0160",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9914,
+      "group": "sugar_below_four",
+      "id": "case-0161",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99642,
+      "group": "sugar_four_to_ten",
+      "id": "case-0162",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9993,
+      "group": "sugar_above_ten",
+      "id": "case-0163",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99497,
+      "group": "sugar_four_to_ten",
+      "id": "case-0164",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99125,
+      "group": "sugar_below_four",
+      "id": "case-0165",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99332,
+      "group": "sugar_four_to_ten",
+      "id": "case-0166",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9906,
+      "group": "sugar_below_four",
+      "id": "case-0167",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98816,
+      "group": "sugar_below_four",
+      "id": "case-0168",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99398,
+      "group": "sugar_four_to_ten",
+      "id": "case-0169",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9995,
+      "group": "sugar_above_ten",
+      "id": "case-0170",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9918,
+      "group": "sugar_four_to_ten",
+      "id": "case-0171",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99422,
+      "group": "sugar_four_to_ten",
+      "id": "case-0172",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99076,
+      "group": "sugar_below_four",
+      "id": "case-0173",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99091,
+      "group": "sugar_below_four",
+      "id": "case-0174",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9905,
+      "group": "sugar_four_to_ten",
+      "id": "case-0175",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.994,
+      "group": "sugar_four_to_ten",
+      "id": "case-0176",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9948,
+      "group": "sugar_below_four",
+      "id": "case-0177",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 1.0004,
+      "group": "sugar_above_ten",
+      "id": "case-0178",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99358,
+      "group": "sugar_below_four",
+      "id": "case-0179",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99884,
+      "group": "sugar_above_ten",
+      "id": "case-0180",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99354,
+      "group": "sugar_above_ten",
+      "id": "case-0181",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9918,
+      "group": "sugar_below_four",
+      "id": "case-0182",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9928,
+      "group": "sugar_below_four",
+      "id": "case-0183",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9938,
+      "group": "sugar_four_to_ten",
+      "id": "case-0184",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99601,
+      "group": "sugar_four_to_ten",
+      "id": "case-0185",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9978,
+      "group": "sugar_above_ten",
+      "id": "case-0186",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9924,
+      "group": "sugar_below_four",
+      "id": "case-0187",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99474,
+      "group": "sugar_four_to_ten",
+      "id": "case-0188",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9928,
+      "group": "sugar_four_to_ten",
+      "id": "case-0189",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9944,
+      "group": "sugar_four_to_ten",
+      "id": "case-0190",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9962,
+      "group": "sugar_above_ten",
+      "id": "case-0191",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99347,
+      "group": "sugar_below_four",
+      "id": "case-0192",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9932,
+      "group": "sugar_below_four",
+      "id": "case-0193",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99486,
+      "group": "sugar_four_to_ten",
+      "id": "case-0194",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9936,
+      "group": "sugar_four_to_ten",
+      "id": "case-0195",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.999,
+      "group": "sugar_above_ten",
+      "id": "case-0196",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99196,
+      "group": "sugar_below_four",
+      "id": "case-0197",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9959,
+      "group": "sugar_four_to_ten",
+      "id": "case-0198",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9935,
+      "group": "sugar_four_to_ten",
+      "id": "case-0199",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.999,
+      "group": "sugar_above_ten",
+      "id": "case-0200",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99183,
+      "group": "sugar_below_four",
+      "id": "case-0201",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9917,
+      "group": "sugar_below_four",
+      "id": "case-0202",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99394,
+      "group": "sugar_four_to_ten",
+      "id": "case-0203",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99346,
+      "group": "sugar_below_four",
+      "id": "case-0204",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 1.0,
+      "group": "sugar_above_ten",
+      "id": "case-0205",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9958,
+      "group": "sugar_four_to_ten",
+      "id": "case-0206",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9975,
+      "group": "sugar_above_ten",
+      "id": "case-0207",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9984,
+      "group": "sugar_above_ten",
+      "id": "case-0208",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9965,
+      "group": "sugar_four_to_ten",
+      "id": "case-0209",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9941,
+      "group": "sugar_four_to_ten",
+      "id": "case-0210",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99045,
+      "group": "sugar_four_to_ten",
+      "id": "case-0211",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9928,
+      "group": "sugar_below_four",
+      "id": "case-0212",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9977,
+      "group": "sugar_above_ten",
+      "id": "case-0213",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9928,
+      "group": "sugar_below_four",
+      "id": "case-0214",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9927,
+      "group": "sugar_below_four",
+      "id": "case-0215",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9979,
+      "group": "sugar_above_ten",
+      "id": "case-0216",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9948,
+      "group": "sugar_four_to_ten",
+      "id": "case-0217",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9956,
+      "group": "sugar_four_to_ten",
+      "id": "case-0218",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9982,
+      "group": "sugar_above_ten",
+      "id": "case-0219",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9915,
+      "group": "sugar_below_four",
+      "id": "case-0220",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9926,
+      "group": "sugar_four_to_ten",
+      "id": "case-0221",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9956,
+      "group": "sugar_four_to_ten",
+      "id": "case-0222",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9966,
+      "group": "sugar_above_ten",
+      "id": "case-0223",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99006,
+      "group": "sugar_below_four",
+      "id": "case-0224",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98912,
+      "group": "sugar_below_four",
+      "id": "case-0225",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99362,
+      "group": "sugar_four_to_ten",
+      "id": "case-0226",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99702,
+      "group": "sugar_above_ten",
+      "id": "case-0227",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.995,
+      "group": "sugar_below_four",
+      "id": "case-0228",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98914,
+      "group": "sugar_below_four",
+      "id": "case-0229",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.998,
+      "group": "sugar_above_ten",
+      "id": "case-0230",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99176,
+      "group": "sugar_four_to_ten",
+      "id": "case-0231",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99347,
+      "group": "sugar_below_four",
+      "id": "case-0232",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9962,
+      "group": "sugar_below_four",
+      "id": "case-0233",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.992,
+      "group": "sugar_four_to_ten",
+      "id": "case-0234",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99304,
+      "group": "sugar_four_to_ten",
+      "id": "case-0235",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99318,
+      "group": "sugar_four_to_ten",
+      "id": "case-0236",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99024,
+      "group": "sugar_below_four",
+      "id": "case-0237",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9958,
+      "group": "sugar_above_ten",
+      "id": "case-0238",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99188,
+      "group": "sugar_four_to_ten",
+      "id": "case-0239",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9939,
+      "group": "sugar_four_to_ten",
+      "id": "case-0240",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99578,
+      "group": "sugar_four_to_ten",
+      "id": "case-0241",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9946,
+      "group": "sugar_four_to_ten",
+      "id": "case-0242",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99672,
+      "group": "sugar_above_ten",
+      "id": "case-0243",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9938,
+      "group": "sugar_four_to_ten",
+      "id": "case-0244",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 1.0006,
+      "group": "sugar_above_ten",
+      "id": "case-0245",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99622,
+      "group": "sugar_four_to_ten",
+      "id": "case-0246",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9918,
+      "group": "sugar_below_four",
+      "id": "case-0247",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99568,
+      "group": "sugar_four_to_ten",
+      "id": "case-0248",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 1.0001,
+      "group": "sugar_above_ten",
+      "id": "case-0249",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99185,
+      "group": "sugar_below_four",
+      "id": "case-0250",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9913,
+      "group": "sugar_below_four",
+      "id": "case-0251",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99021,
+      "group": "sugar_below_four",
+      "id": "case-0252",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99825,
+      "group": "sugar_above_ten",
+      "id": "case-0253",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9984,
+      "group": "sugar_above_ten",
+      "id": "case-0254",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9956,
+      "group": "sugar_four_to_ten",
+      "id": "case-0255",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9909,
+      "group": "sugar_four_to_ten",
+      "id": "case-0256",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9986,
+      "group": "sugar_above_ten",
+      "id": "case-0257",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9923,
+      "group": "sugar_below_four",
+      "id": "case-0258",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99403,
+      "group": "sugar_four_to_ten",
+      "id": "case-0259",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9912,
+      "group": "sugar_below_four",
+      "id": "case-0260",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.991,
+      "group": "sugar_below_four",
+      "id": "case-0261",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99126,
+      "group": "sugar_below_four",
+      "id": "case-0262",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9951,
+      "group": "sugar_four_to_ten",
+      "id": "case-0263",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9908,
+      "group": "sugar_below_four",
+      "id": "case-0264",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9917,
+      "group": "sugar_below_four",
+      "id": "case-0265",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99899,
+      "group": "sugar_above_ten",
+      "id": "case-0266",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99089,
+      "group": "sugar_four_to_ten",
+      "id": "case-0267",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99047,
+      "group": "sugar_below_four",
+      "id": "case-0268",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99021,
+      "group": "sugar_four_to_ten",
+      "id": "case-0269",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9934,
+      "group": "sugar_below_four",
+      "id": "case-0270",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99276,
+      "group": "sugar_four_to_ten",
+      "id": "case-0271",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99068,
+      "group": "sugar_four_to_ten",
+      "id": "case-0272",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99045,
+      "group": "sugar_below_four",
+      "id": "case-0273",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99745,
+      "group": "sugar_above_ten",
+      "id": "case-0274",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98947,
+      "group": "sugar_below_four",
+      "id": "case-0275",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9986,
+      "group": "sugar_above_ten",
+      "id": "case-0276",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99507,
+      "group": "sugar_above_ten",
+      "id": "case-0277",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99711,
+      "group": "sugar_four_to_ten",
+      "id": "case-0278",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9932,
+      "group": "sugar_below_four",
+      "id": "case-0279",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9944,
+      "group": "sugar_below_four",
+      "id": "case-0280",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99691,
+      "group": "sugar_above_ten",
+      "id": "case-0281",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99523,
+      "group": "sugar_four_to_ten",
+      "id": "case-0282",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9982,
+      "group": "sugar_four_to_ten",
+      "id": "case-0283",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99237,
+      "group": "sugar_below_four",
+      "id": "case-0284",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99111,
+      "group": "sugar_below_four",
+      "id": "case-0285",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99154,
+      "group": "sugar_below_four",
+      "id": "case-0286",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9934,
+      "group": "sugar_below_four",
+      "id": "case-0287",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.992,
+      "group": "sugar_four_to_ten",
+      "id": "case-0288",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9946,
+      "group": "sugar_four_to_ten",
+      "id": "case-0289",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9911,
+      "group": "sugar_below_four",
+      "id": "case-0290",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9943,
+      "group": "sugar_four_to_ten",
+      "id": "case-0291",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99572,
+      "group": "sugar_four_to_ten",
+      "id": "case-0292",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98939,
+      "group": "sugar_below_four",
+      "id": "case-0293",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99366,
+      "group": "sugar_four_to_ten",
+      "id": "case-0294",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9983,
+      "group": "sugar_above_ten",
+      "id": "case-0295",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98954,
+      "group": "sugar_below_four",
+      "id": "case-0296",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99706,
+      "group": "sugar_above_ten",
+      "id": "case-0297",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9929,
+      "group": "sugar_below_four",
+      "id": "case-0298",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99105,
+      "group": "sugar_below_four",
+      "id": "case-0299",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99834,
+      "group": "sugar_above_ten",
+      "id": "case-0300",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 1.0011,
+      "group": "sugar_above_ten",
+      "id": "case-0301",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9966,
+      "group": "sugar_four_to_ten",
+      "id": "case-0302",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99604,
+      "group": "sugar_four_to_ten",
+      "id": "case-0303",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9966,
+      "group": "sugar_four_to_ten",
+      "id": "case-0304",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99296,
+      "group": "sugar_below_four",
+      "id": "case-0305",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99,
+      "group": "sugar_four_to_ten",
+      "id": "case-0306",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9973,
+      "group": "sugar_above_ten",
+      "id": "case-0307",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9958,
+      "group": "sugar_four_to_ten",
+      "id": "case-0308",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99276,
+      "group": "sugar_below_four",
+      "id": "case-0309",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99509,
+      "group": "sugar_four_to_ten",
+      "id": "case-0310",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99114,
+      "group": "sugar_below_four",
+      "id": "case-0311",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9992,
+      "group": "sugar_above_ten",
+      "id": "case-0312",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99009,
+      "group": "sugar_below_four",
+      "id": "case-0313",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99216,
+      "group": "sugar_below_four",
+      "id": "case-0314",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9929,
+      "group": "sugar_below_four",
+      "id": "case-0315",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.992,
+      "group": "sugar_below_four",
+      "id": "case-0316",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9961,
+      "group": "sugar_four_to_ten",
+      "id": "case-0317",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9928,
+      "group": "sugar_below_four",
+      "id": "case-0318",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9963,
+      "group": "sugar_above_ten",
+      "id": "case-0319",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9952,
+      "group": "sugar_four_to_ten",
+      "id": "case-0320",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99558,
+      "group": "sugar_four_to_ten",
+      "id": "case-0321",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99543,
+      "group": "sugar_four_to_ten",
+      "id": "case-0322",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99264,
+      "group": "sugar_below_four",
+      "id": "case-0323",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99495,
+      "group": "sugar_four_to_ten",
+      "id": "case-0324",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 1.0004,
+      "group": "sugar_above_ten",
+      "id": "case-0325",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99691,
+      "group": "sugar_above_ten",
+      "id": "case-0326",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9942,
+      "group": "sugar_four_to_ten",
+      "id": "case-0327",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9972,
+      "group": "sugar_above_ten",
+      "id": "case-0328",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.992,
+      "group": "sugar_below_four",
+      "id": "case-0329",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9937,
+      "group": "sugar_above_ten",
+      "id": "case-0330",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99111,
+      "group": "sugar_below_four",
+      "id": "case-0331",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99,
+      "group": "sugar_below_four",
+      "id": "case-0332",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9911,
+      "group": "sugar_below_four",
+      "id": "case-0333",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9934,
+      "group": "sugar_four_to_ten",
+      "id": "case-0334",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.992,
+      "group": "sugar_below_four",
+      "id": "case-0335",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9886,
+      "group": "sugar_below_four",
+      "id": "case-0336",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9919,
+      "group": "sugar_below_four",
+      "id": "case-0337",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9945,
+      "group": "sugar_below_four",
+      "id": "case-0338",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9945,
+      "group": "sugar_four_to_ten",
+      "id": "case-0339",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99103,
+      "group": "sugar_below_four",
+      "id": "case-0340",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99074,
+      "group": "sugar_four_to_ten",
+      "id": "case-0341",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9928,
+      "group": "sugar_below_four",
+      "id": "case-0342",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99304,
+      "group": "sugar_below_four",
+      "id": "case-0343",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99134,
+      "group": "sugar_below_four",
+      "id": "case-0344",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9938,
+      "group": "sugar_below_four",
+      "id": "case-0345",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99361,
+      "group": "sugar_below_four",
+      "id": "case-0346",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99064,
+      "group": "sugar_below_four",
+      "id": "case-0347",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9915,
+      "group": "sugar_four_to_ten",
+      "id": "case-0348",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99225,
+      "group": "sugar_below_four",
+      "id": "case-0349",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9999,
+      "group": "sugar_above_ten",
+      "id": "case-0350",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99532,
+      "group": "sugar_four_to_ten",
+      "id": "case-0351",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99,
+      "group": "sugar_below_four",
+      "id": "case-0352",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99164,
+      "group": "sugar_below_four",
+      "id": "case-0353",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9986,
+      "group": "sugar_above_ten",
+      "id": "case-0354",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99339,
+      "group": "sugar_four_to_ten",
+      "id": "case-0355",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9991,
+      "group": "sugar_above_ten",
+      "id": "case-0356",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99642,
+      "group": "sugar_four_to_ten",
+      "id": "case-0357",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9953,
+      "group": "sugar_below_four",
+      "id": "case-0358",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99416,
+      "group": "sugar_below_four",
+      "id": "case-0359",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9928,
+      "group": "sugar_below_four",
+      "id": "case-0360",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9918,
+      "group": "sugar_below_four",
+      "id": "case-0361",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99536,
+      "group": "sugar_four_to_ten",
+      "id": "case-0362",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9954,
+      "group": "sugar_four_to_ten",
+      "id": "case-0363",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9935,
+      "group": "sugar_four_to_ten",
+      "id": "case-0364",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99,
+      "group": "sugar_below_four",
+      "id": "case-0365",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99824,
+      "group": "sugar_above_ten",
+      "id": "case-0366",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99212,
+      "group": "sugar_below_four",
+      "id": "case-0367",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9918,
+      "group": "sugar_four_to_ten",
+      "id": "case-0368",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.997,
+      "group": "sugar_four_to_ten",
+      "id": "case-0369",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99018,
+      "group": "sugar_four_to_ten",
+      "id": "case-0370",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99334,
+      "group": "sugar_four_to_ten",
+      "id": "case-0371",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99138,
+      "group": "sugar_below_four",
+      "id": "case-0372",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 1.0002,
+      "group": "sugar_above_ten",
+      "id": "case-0373",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9922,
+      "group": "sugar_four_to_ten",
+      "id": "case-0374",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9928,
+      "group": "sugar_four_to_ten",
+      "id": "case-0375",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99158,
+      "group": "sugar_below_four",
+      "id": "case-0376",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99088,
+      "group": "sugar_below_four",
+      "id": "case-0377",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99838,
+      "group": "sugar_above_ten",
+      "id": "case-0378",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9935,
+      "group": "sugar_four_to_ten",
+      "id": "case-0379",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99457,
+      "group": "sugar_four_to_ten",
+      "id": "case-0380",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9959,
+      "group": "sugar_four_to_ten",
+      "id": "case-0381",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9918,
+      "group": "sugar_below_four",
+      "id": "case-0382",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99134,
+      "group": "sugar_below_four",
+      "id": "case-0383",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99437,
+      "group": "sugar_four_to_ten",
+      "id": "case-0384",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9908,
+      "group": "sugar_below_four",
+      "id": "case-0385",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99426,
+      "group": "sugar_above_ten",
+      "id": "case-0386",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9902,
+      "group": "sugar_four_to_ten",
+      "id": "case-0387",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99391,
+      "group": "sugar_four_to_ten",
+      "id": "case-0388",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99188,
+      "group": "sugar_below_four",
+      "id": "case-0389",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98964,
+      "group": "sugar_four_to_ten",
+      "id": "case-0390",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9926,
+      "group": "sugar_below_four",
+      "id": "case-0391",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9903,
+      "group": "sugar_four_to_ten",
+      "id": "case-0392",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.994,
+      "group": "sugar_below_four",
+      "id": "case-0393",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9983,
+      "group": "sugar_above_ten",
+      "id": "case-0394",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9905,
+      "group": "sugar_below_four",
+      "id": "case-0395",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 1.0008,
+      "group": "sugar_above_ten",
+      "id": "case-0396",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.993,
+      "group": "sugar_below_four",
+      "id": "case-0397",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9926,
+      "group": "sugar_below_four",
+      "id": "case-0398",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99063,
+      "group": "sugar_below_four",
+      "id": "case-0399",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9963,
+      "group": "sugar_above_ten",
+      "id": "case-0400",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9997,
+      "group": "sugar_above_ten",
+      "id": "case-0401",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9953,
+      "group": "sugar_four_to_ten",
+      "id": "case-0402",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9938,
+      "group": "sugar_four_to_ten",
+      "id": "case-0403",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9954,
+      "group": "sugar_four_to_ten",
+      "id": "case-0404",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9968,
+      "group": "sugar_below_four",
+      "id": "case-0405",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9924,
+      "group": "sugar_below_four",
+      "id": "case-0406",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9958,
+      "group": "sugar_four_to_ten",
+      "id": "case-0407",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9932,
+      "group": "sugar_below_four",
+      "id": "case-0408",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99367,
+      "group": "sugar_four_to_ten",
+      "id": "case-0409",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9948,
+      "group": "sugar_four_to_ten",
+      "id": "case-0410",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.992,
+      "group": "sugar_below_four",
+      "id": "case-0411",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9934,
+      "group": "sugar_below_four",
+      "id": "case-0412",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99238,
+      "group": "sugar_below_four",
+      "id": "case-0413",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9929,
+      "group": "sugar_below_four",
+      "id": "case-0414",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99552,
+      "group": "sugar_four_to_ten",
+      "id": "case-0415",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9982,
+      "group": "sugar_above_ten",
+      "id": "case-0416",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9976,
+      "group": "sugar_above_ten",
+      "id": "case-0417",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99942,
+      "group": "sugar_above_ten",
+      "id": "case-0418",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.994,
+      "group": "sugar_below_four",
+      "id": "case-0419",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9962,
+      "group": "sugar_four_to_ten",
+      "id": "case-0420",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9937,
+      "group": "sugar_below_four",
+      "id": "case-0421",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9972,
+      "group": "sugar_above_ten",
+      "id": "case-0422",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99773,
+      "group": "sugar_above_ten",
+      "id": "case-0423",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99518,
+      "group": "sugar_above_ten",
+      "id": "case-0424",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9932,
+      "group": "sugar_below_four",
+      "id": "case-0425",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99045,
+      "group": "sugar_below_four",
+      "id": "case-0426",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9938,
+      "group": "sugar_below_four",
+      "id": "case-0427",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9983,
+      "group": "sugar_above_ten",
+      "id": "case-0428",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99532,
+      "group": "sugar_four_to_ten",
+      "id": "case-0429",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9994,
+      "group": "sugar_four_to_ten",
+      "id": "case-0430",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99566,
+      "group": "sugar_four_to_ten",
+      "id": "case-0431",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9994,
+      "group": "sugar_above_ten",
+      "id": "case-0432",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99172,
+      "group": "sugar_four_to_ten",
+      "id": "case-0433",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.994,
+      "group": "sugar_below_four",
+      "id": "case-0434",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9944,
+      "group": "sugar_below_four",
+      "id": "case-0435",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99362,
+      "group": "sugar_four_to_ten",
+      "id": "case-0436",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98865,
+      "group": "sugar_below_four",
+      "id": "case-0437",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99594,
+      "group": "sugar_four_to_ten",
+      "id": "case-0438",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99211,
+      "group": "sugar_below_four",
+      "id": "case-0439",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9912,
+      "group": "sugar_below_four",
+      "id": "case-0440",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99044,
+      "group": "sugar_below_four",
+      "id": "case-0441",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9948,
+      "group": "sugar_below_four",
+      "id": "case-0442",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9932,
+      "group": "sugar_below_four",
+      "id": "case-0443",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9962,
+      "group": "sugar_four_to_ten",
+      "id": "case-0444",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9979,
+      "group": "sugar_four_to_ten",
+      "id": "case-0445",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.993,
+      "group": "sugar_four_to_ten",
+      "id": "case-0446",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99442,
+      "group": "sugar_four_to_ten",
+      "id": "case-0447",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9981,
+      "group": "sugar_above_ten",
+      "id": "case-0448",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99076,
+      "group": "sugar_below_four",
+      "id": "case-0449",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.995,
+      "group": "sugar_four_to_ten",
+      "id": "case-0450",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99244,
+      "group": "sugar_four_to_ten",
+      "id": "case-0451",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9922,
+      "group": "sugar_four_to_ten",
+      "id": "case-0452",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.993,
+      "group": "sugar_four_to_ten",
+      "id": "case-0453",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98976,
+      "group": "sugar_below_four",
+      "id": "case-0454",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99626,
+      "group": "sugar_above_ten",
+      "id": "case-0455",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.998,
+      "group": "sugar_four_to_ten",
+      "id": "case-0456",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9938,
+      "group": "sugar_four_to_ten",
+      "id": "case-0457",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9921,
+      "group": "sugar_below_four",
+      "id": "case-0458",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99769,
+      "group": "sugar_above_ten",
+      "id": "case-0459",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9947,
+      "group": "sugar_above_ten",
+      "id": "case-0460",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99642,
+      "group": "sugar_four_to_ten",
+      "id": "case-0461",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9929,
+      "group": "sugar_below_four",
+      "id": "case-0462",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98865,
+      "group": "sugar_below_four",
+      "id": "case-0463",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99302,
+      "group": "sugar_above_ten",
+      "id": "case-0464",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9978,
+      "group": "sugar_above_ten",
+      "id": "case-0465",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9917,
+      "group": "sugar_below_four",
+      "id": "case-0466",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9982,
+      "group": "sugar_above_ten",
+      "id": "case-0467",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9924,
+      "group": "sugar_below_four",
+      "id": "case-0468",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.992,
+      "group": "sugar_four_to_ten",
+      "id": "case-0469",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9945,
+      "group": "sugar_four_to_ten",
+      "id": "case-0470",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9978,
+      "group": "sugar_above_ten",
+      "id": "case-0471",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9942,
+      "group": "sugar_below_four",
+      "id": "case-0472",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99396,
+      "group": "sugar_below_four",
+      "id": "case-0473",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99334,
+      "group": "sugar_four_to_ten",
+      "id": "case-0474",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99177,
+      "group": "sugar_below_four",
+      "id": "case-0475",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99395,
+      "group": "sugar_four_to_ten",
+      "id": "case-0476",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9954,
+      "group": "sugar_above_ten",
+      "id": "case-0477",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99044,
+      "group": "sugar_below_four",
+      "id": "case-0478",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99458,
+      "group": "sugar_four_to_ten",
+      "id": "case-0479",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99596,
+      "group": "sugar_above_ten",
+      "id": "case-0480",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9952,
+      "group": "sugar_four_to_ten",
+      "id": "case-0481",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99207,
+      "group": "sugar_below_four",
+      "id": "case-0482",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9915,
+      "group": "sugar_below_four",
+      "id": "case-0483",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98918,
+      "group": "sugar_below_four",
+      "id": "case-0484",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.996,
+      "group": "sugar_four_to_ten",
+      "id": "case-0485",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9909,
+      "group": "sugar_below_four",
+      "id": "case-0486",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9981,
+      "group": "sugar_above_ten",
+      "id": "case-0487",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9928,
+      "group": "sugar_below_four",
+      "id": "case-0488",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9912,
+      "group": "sugar_below_four",
+      "id": "case-0489",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9942,
+      "group": "sugar_four_to_ten",
+      "id": "case-0490",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9936,
+      "group": "sugar_below_four",
+      "id": "case-0491",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99464,
+      "group": "sugar_above_ten",
+      "id": "case-0492",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99445,
+      "group": "sugar_four_to_ten",
+      "id": "case-0493",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99248,
+      "group": "sugar_above_ten",
+      "id": "case-0494",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9938,
+      "group": "sugar_four_to_ten",
+      "id": "case-0495",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9922,
+      "group": "sugar_four_to_ten",
+      "id": "case-0496",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99075,
+      "group": "sugar_below_four",
+      "id": "case-0497",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99076,
+      "group": "sugar_four_to_ten",
+      "id": "case-0498",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99024,
+      "group": "sugar_below_four",
+      "id": "case-0499",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99323,
+      "group": "sugar_four_to_ten",
+      "id": "case-0500",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9914,
+      "group": "sugar_below_four",
+      "id": "case-0501",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99077,
+      "group": "sugar_below_four",
+      "id": "case-0502",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 1.00044,
+      "group": "sugar_above_ten",
+      "id": "case-0503",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9936,
+      "group": "sugar_below_four",
+      "id": "case-0504",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9993,
+      "group": "sugar_above_ten",
+      "id": "case-0505",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98993,
+      "group": "sugar_below_four",
+      "id": "case-0506",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99289,
+      "group": "sugar_below_four",
+      "id": "case-0507",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.995,
+      "group": "sugar_four_to_ten",
+      "id": "case-0508",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9949,
+      "group": "sugar_below_four",
+      "id": "case-0509",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99112,
+      "group": "sugar_below_four",
+      "id": "case-0510",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9927,
+      "group": "sugar_below_four",
+      "id": "case-0511",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99574,
+      "group": "sugar_four_to_ten",
+      "id": "case-0512",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9983,
+      "group": "sugar_above_ten",
+      "id": "case-0513",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9932,
+      "group": "sugar_below_four",
+      "id": "case-0514",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9926,
+      "group": "sugar_below_four",
+      "id": "case-0515",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9962,
+      "group": "sugar_four_to_ten",
+      "id": "case-0516",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9975,
+      "group": "sugar_above_ten",
+      "id": "case-0517",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99787,
+      "group": "sugar_four_to_ten",
+      "id": "case-0518",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99591,
+      "group": "sugar_four_to_ten",
+      "id": "case-0519",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9937,
+      "group": "sugar_above_ten",
+      "id": "case-0520",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99173,
+      "group": "sugar_below_four",
+      "id": "case-0521",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99007,
+      "group": "sugar_four_to_ten",
+      "id": "case-0522",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9991,
+      "group": "sugar_above_ten",
+      "id": "case-0523",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9949,
+      "group": "sugar_four_to_ten",
+      "id": "case-0524",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99095,
+      "group": "sugar_below_four",
+      "id": "case-0525",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99,
+      "group": "sugar_four_to_ten",
+      "id": "case-0526",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9902,
+      "group": "sugar_below_four",
+      "id": "case-0527",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99771,
+      "group": "sugar_four_to_ten",
+      "id": "case-0528",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99512,
+      "group": "sugar_four_to_ten",
+      "id": "case-0529",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99955,
+      "group": "sugar_above_ten",
+      "id": "case-0530",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9932,
+      "group": "sugar_four_to_ten",
+      "id": "case-0531",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99572,
+      "group": "sugar_four_to_ten",
+      "id": "case-0532",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9906,
+      "group": "sugar_below_four",
+      "id": "case-0533",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99466,
+      "group": "sugar_four_to_ten",
+      "id": "case-0534",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99313,
+      "group": "sugar_four_to_ten",
+      "id": "case-0535",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9925,
+      "group": "sugar_below_four",
+      "id": "case-0536",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99397,
+      "group": "sugar_four_to_ten",
+      "id": "case-0537",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9956,
+      "group": "sugar_below_four",
+      "id": "case-0538",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99001,
+      "group": "sugar_below_four",
+      "id": "case-0539",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9948,
+      "group": "sugar_four_to_ten",
+      "id": "case-0540",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99271,
+      "group": "sugar_below_four",
+      "id": "case-0541",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99886,
+      "group": "sugar_above_ten",
+      "id": "case-0542",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9974,
+      "group": "sugar_four_to_ten",
+      "id": "case-0543",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99873,
+      "group": "sugar_above_ten",
+      "id": "case-0544",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99114,
+      "group": "sugar_four_to_ten",
+      "id": "case-0545",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9963,
+      "group": "sugar_above_ten",
+      "id": "case-0546",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99477,
+      "group": "sugar_four_to_ten",
+      "id": "case-0547",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9899,
+      "group": "sugar_below_four",
+      "id": "case-0548",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9899,
+      "group": "sugar_below_four",
+      "id": "case-0549",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99159,
+      "group": "sugar_below_four",
+      "id": "case-0550",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99704,
+      "group": "sugar_above_ten",
+      "id": "case-0551",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9942,
+      "group": "sugar_below_four",
+      "id": "case-0552",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9903,
+      "group": "sugar_below_four",
+      "id": "case-0553",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9942,
+      "group": "sugar_below_four",
+      "id": "case-0554",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.993,
+      "group": "sugar_below_four",
+      "id": "case-0555",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9914,
+      "group": "sugar_below_four",
+      "id": "case-0556",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99091,
+      "group": "sugar_below_four",
+      "id": "case-0557",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98978,
+      "group": "sugar_below_four",
+      "id": "case-0558",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9948,
+      "group": "sugar_four_to_ten",
+      "id": "case-0559",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99134,
+      "group": "sugar_four_to_ten",
+      "id": "case-0560",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9959,
+      "group": "sugar_above_ten",
+      "id": "case-0561",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99318,
+      "group": "sugar_four_to_ten",
+      "id": "case-0562",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9945,
+      "group": "sugar_four_to_ten",
+      "id": "case-0563",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9963,
+      "group": "sugar_four_to_ten",
+      "id": "case-0564",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99295,
+      "group": "sugar_below_four",
+      "id": "case-0565",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99202,
+      "group": "sugar_below_four",
+      "id": "case-0566",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99174,
+      "group": "sugar_below_four",
+      "id": "case-0567",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99272,
+      "group": "sugar_four_to_ten",
+      "id": "case-0568",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99524,
+      "group": "sugar_above_ten",
+      "id": "case-0569",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99582,
+      "group": "sugar_four_to_ten",
+      "id": "case-0570",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99696,
+      "group": "sugar_four_to_ten",
+      "id": "case-0571",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99058,
+      "group": "sugar_below_four",
+      "id": "case-0572",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9939,
+      "group": "sugar_four_to_ten",
+      "id": "case-0573",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99544,
+      "group": "sugar_above_ten",
+      "id": "case-0574",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 1.0,
+      "group": "sugar_above_ten",
+      "id": "case-0575",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99775,
+      "group": "sugar_above_ten",
+      "id": "case-0576",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99089,
+      "group": "sugar_below_four",
+      "id": "case-0577",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.992,
+      "group": "sugar_four_to_ten",
+      "id": "case-0578",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99018,
+      "group": "sugar_four_to_ten",
+      "id": "case-0579",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99406,
+      "group": "sugar_four_to_ten",
+      "id": "case-0580",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9962,
+      "group": "sugar_four_to_ten",
+      "id": "case-0581",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9939,
+      "group": "sugar_four_to_ten",
+      "id": "case-0582",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99537,
+      "group": "sugar_four_to_ten",
+      "id": "case-0583",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9938,
+      "group": "sugar_below_four",
+      "id": "case-0584",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9944,
+      "group": "sugar_below_four",
+      "id": "case-0585",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99382,
+      "group": "sugar_below_four",
+      "id": "case-0586",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9927,
+      "group": "sugar_below_four",
+      "id": "case-0587",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.994,
+      "group": "sugar_four_to_ten",
+      "id": "case-0588",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9978,
+      "group": "sugar_above_ten",
+      "id": "case-0589",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.991,
+      "group": "sugar_four_to_ten",
+      "id": "case-0590",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99116,
+      "group": "sugar_below_four",
+      "id": "case-0591",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9923,
+      "group": "sugar_below_four",
+      "id": "case-0592",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9978,
+      "group": "sugar_above_ten",
+      "id": "case-0593",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99262,
+      "group": "sugar_four_to_ten",
+      "id": "case-0594",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98984,
+      "group": "sugar_below_four",
+      "id": "case-0595",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9917,
+      "group": "sugar_below_four",
+      "id": "case-0596",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99425,
+      "group": "sugar_four_to_ten",
+      "id": "case-0597",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.996,
+      "group": "sugar_four_to_ten",
+      "id": "case-0598",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9953,
+      "group": "sugar_four_to_ten",
+      "id": "case-0599",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99244,
+      "group": "sugar_four_to_ten",
+      "id": "case-0600",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9918,
+      "group": "sugar_below_four",
+      "id": "case-0601",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99392,
+      "group": "sugar_below_four",
+      "id": "case-0602",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99794,
+      "group": "sugar_above_ten",
+      "id": "case-0603",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9941,
+      "group": "sugar_below_four",
+      "id": "case-0604",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9953,
+      "group": "sugar_four_to_ten",
+      "id": "case-0605",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.997,
+      "group": "sugar_above_ten",
+      "id": "case-0606",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99706,
+      "group": "sugar_above_ten",
+      "id": "case-0607",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9948,
+      "group": "sugar_four_to_ten",
+      "id": "case-0608",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9932,
+      "group": "sugar_below_four",
+      "id": "case-0609",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9982,
+      "group": "sugar_four_to_ten",
+      "id": "case-0610",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9923,
+      "group": "sugar_four_to_ten",
+      "id": "case-0611",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99622,
+      "group": "sugar_four_to_ten",
+      "id": "case-0612",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9939,
+      "group": "sugar_four_to_ten",
+      "id": "case-0613",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99184,
+      "group": "sugar_four_to_ten",
+      "id": "case-0614",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9924,
+      "group": "sugar_below_four",
+      "id": "case-0615",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98944,
+      "group": "sugar_four_to_ten",
+      "id": "case-0616",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99512,
+      "group": "sugar_four_to_ten",
+      "id": "case-0617",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9984,
+      "group": "sugar_above_ten",
+      "id": "case-0618",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9903,
+      "group": "sugar_below_four",
+      "id": "case-0619",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98916,
+      "group": "sugar_below_four",
+      "id": "case-0620",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99699,
+      "group": "sugar_above_ten",
+      "id": "case-0621",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9964,
+      "group": "sugar_four_to_ten",
+      "id": "case-0622",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 1.0002,
+      "group": "sugar_above_ten",
+      "id": "case-0623",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9945,
+      "group": "sugar_four_to_ten",
+      "id": "case-0624",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.998,
+      "group": "sugar_four_to_ten",
+      "id": "case-0625",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99324,
+      "group": "sugar_four_to_ten",
+      "id": "case-0626",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99835,
+      "group": "sugar_above_ten",
+      "id": "case-0627",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99675,
+      "group": "sugar_four_to_ten",
+      "id": "case-0628",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99226,
+      "group": "sugar_four_to_ten",
+      "id": "case-0629",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99612,
+      "group": "sugar_four_to_ten",
+      "id": "case-0630",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 1.0004,
+      "group": "sugar_above_ten",
+      "id": "case-0631",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9924,
+      "group": "sugar_below_four",
+      "id": "case-0632",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.995,
+      "group": "sugar_four_to_ten",
+      "id": "case-0633",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9935,
+      "group": "sugar_below_four",
+      "id": "case-0634",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99946,
+      "group": "sugar_above_ten",
+      "id": "case-0635",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9966,
+      "group": "sugar_four_to_ten",
+      "id": "case-0636",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99358,
+      "group": "sugar_four_to_ten",
+      "id": "case-0637",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9964,
+      "group": "sugar_four_to_ten",
+      "id": "case-0638",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.993,
+      "group": "sugar_below_four",
+      "id": "case-0639",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99947,
+      "group": "sugar_above_ten",
+      "id": "case-0640",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9953,
+      "group": "sugar_below_four",
+      "id": "case-0641",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99542,
+      "group": "sugar_four_to_ten",
+      "id": "case-0642",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99519,
+      "group": "sugar_four_to_ten",
+      "id": "case-0643",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9909,
+      "group": "sugar_below_four",
+      "id": "case-0644",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99116,
+      "group": "sugar_four_to_ten",
+      "id": "case-0645",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9894,
+      "group": "sugar_below_four",
+      "id": "case-0646",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9936,
+      "group": "sugar_below_four",
+      "id": "case-0647",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9914,
+      "group": "sugar_below_four",
+      "id": "case-0648",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99078,
+      "group": "sugar_below_four",
+      "id": "case-0649",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.992,
+      "group": "sugar_below_four",
+      "id": "case-0650",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9948,
+      "group": "sugar_below_four",
+      "id": "case-0651",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9934,
+      "group": "sugar_below_four",
+      "id": "case-0652",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9949,
+      "group": "sugar_four_to_ten",
+      "id": "case-0653",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9924,
+      "group": "sugar_below_four",
+      "id": "case-0654",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99238,
+      "group": "sugar_below_four",
+      "id": "case-0655",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9944,
+      "group": "sugar_four_to_ten",
+      "id": "case-0656",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99278,
+      "group": "sugar_four_to_ten",
+      "id": "case-0657",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99469,
+      "group": "sugar_above_ten",
+      "id": "case-0658",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99121,
+      "group": "sugar_below_four",
+      "id": "case-0659",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99222,
+      "group": "sugar_four_to_ten",
+      "id": "case-0660",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9932,
+      "group": "sugar_below_four",
+      "id": "case-0661",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99536,
+      "group": "sugar_four_to_ten",
+      "id": "case-0662",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99,
+      "group": "sugar_below_four",
+      "id": "case-0663",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9935,
+      "group": "sugar_four_to_ten",
+      "id": "case-0664",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99537,
+      "group": "sugar_four_to_ten",
+      "id": "case-0665",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9934,
+      "group": "sugar_four_to_ten",
+      "id": "case-0666",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9938,
+      "group": "sugar_below_four",
+      "id": "case-0667",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9927,
+      "group": "sugar_below_four",
+      "id": "case-0668",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9945,
+      "group": "sugar_four_to_ten",
+      "id": "case-0669",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99622,
+      "group": "sugar_above_ten",
+      "id": "case-0670",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9945,
+      "group": "sugar_four_to_ten",
+      "id": "case-0671",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.993,
+      "group": "sugar_below_four",
+      "id": "case-0672",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99069,
+      "group": "sugar_below_four",
+      "id": "case-0673",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98934,
+      "group": "sugar_four_to_ten",
+      "id": "case-0674",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99898,
+      "group": "sugar_above_ten",
+      "id": "case-0675",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.995,
+      "group": "sugar_four_to_ten",
+      "id": "case-0676",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99215,
+      "group": "sugar_below_four",
+      "id": "case-0677",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.991,
+      "group": "sugar_below_four",
+      "id": "case-0678",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9965,
+      "group": "sugar_four_to_ten",
+      "id": "case-0679",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99125,
+      "group": "sugar_below_four",
+      "id": "case-0680",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9906,
+      "group": "sugar_below_four",
+      "id": "case-0681",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99076,
+      "group": "sugar_below_four",
+      "id": "case-0682",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9932,
+      "group": "sugar_below_four",
+      "id": "case-0683",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.989,
+      "group": "sugar_four_to_ten",
+      "id": "case-0684",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99298,
+      "group": "sugar_below_four",
+      "id": "case-0685",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9974,
+      "group": "sugar_four_to_ten",
+      "id": "case-0686",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99742,
+      "group": "sugar_above_ten",
+      "id": "case-0687",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9996,
+      "group": "sugar_above_ten",
+      "id": "case-0688",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99041,
+      "group": "sugar_below_four",
+      "id": "case-0689",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99151,
+      "group": "sugar_four_to_ten",
+      "id": "case-0690",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99608,
+      "group": "sugar_four_to_ten",
+      "id": "case-0691",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99154,
+      "group": "sugar_below_four",
+      "id": "case-0692",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9897,
+      "group": "sugar_below_four",
+      "id": "case-0693",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9936,
+      "group": "sugar_below_four",
+      "id": "case-0694",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99179,
+      "group": "sugar_below_four",
+      "id": "case-0695",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9976,
+      "group": "sugar_above_ten",
+      "id": "case-0696",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99655,
+      "group": "sugar_above_ten",
+      "id": "case-0697",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9962,
+      "group": "sugar_four_to_ten",
+      "id": "case-0698",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9941,
+      "group": "sugar_below_four",
+      "id": "case-0699",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.995,
+      "group": "sugar_below_four",
+      "id": "case-0700",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99778,
+      "group": "sugar_above_ten",
+      "id": "case-0701",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.993,
+      "group": "sugar_below_four",
+      "id": "case-0702",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9941,
+      "group": "sugar_four_to_ten",
+      "id": "case-0703",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99773,
+      "group": "sugar_above_ten",
+      "id": "case-0704",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99699,
+      "group": "sugar_above_ten",
+      "id": "case-0705",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9926,
+      "group": "sugar_below_four",
+      "id": "case-0706",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9944,
+      "group": "sugar_below_four",
+      "id": "case-0707",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99402,
+      "group": "sugar_above_ten",
+      "id": "case-0708",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99334,
+      "group": "sugar_four_to_ten",
+      "id": "case-0709",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9956,
+      "group": "sugar_four_to_ten",
+      "id": "case-0710",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98834,
+      "group": "sugar_below_four",
+      "id": "case-0711",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99119,
+      "group": "sugar_four_to_ten",
+      "id": "case-0712",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9928,
+      "group": "sugar_below_four",
+      "id": "case-0713",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9986,
+      "group": "sugar_above_ten",
+      "id": "case-0714",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99578,
+      "group": "sugar_four_to_ten",
+      "id": "case-0715",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9951,
+      "group": "sugar_four_to_ten",
+      "id": "case-0716",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9999,
+      "group": "sugar_above_ten",
+      "id": "case-0717",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9934,
+      "group": "sugar_below_four",
+      "id": "case-0718",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99212,
+      "group": "sugar_below_four",
+      "id": "case-0719",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99976,
+      "group": "sugar_above_ten",
+      "id": "case-0720",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99455,
+      "group": "sugar_below_four",
+      "id": "case-0721",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99185,
+      "group": "sugar_below_four",
+      "id": "case-0722",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99058,
+      "group": "sugar_four_to_ten",
+      "id": "case-0723",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99123,
+      "group": "sugar_four_to_ten",
+      "id": "case-0724",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99151,
+      "group": "sugar_four_to_ten",
+      "id": "case-0725",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.994,
+      "group": "sugar_below_four",
+      "id": "case-0726",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9968,
+      "group": "sugar_four_to_ten",
+      "id": "case-0727",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9918,
+      "group": "sugar_below_four",
+      "id": "case-0728",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98946,
+      "group": "sugar_four_to_ten",
+      "id": "case-0729",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9945,
+      "group": "sugar_below_four",
+      "id": "case-0730",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9955,
+      "group": "sugar_four_to_ten",
+      "id": "case-0731",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99154,
+      "group": "sugar_four_to_ten",
+      "id": "case-0732",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99795,
+      "group": "sugar_above_ten",
+      "id": "case-0733",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99051,
+      "group": "sugar_below_four",
+      "id": "case-0734",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98956,
+      "group": "sugar_four_to_ten",
+      "id": "case-0735",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9982,
+      "group": "sugar_above_ten",
+      "id": "case-0736",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9979,
+      "group": "sugar_above_ten",
+      "id": "case-0737",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98758,
+      "group": "sugar_below_four",
+      "id": "case-0738",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99114,
+      "group": "sugar_below_four",
+      "id": "case-0739",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9938,
+      "group": "sugar_four_to_ten",
+      "id": "case-0740",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9914,
+      "group": "sugar_below_four",
+      "id": "case-0741",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.996,
+      "group": "sugar_four_to_ten",
+      "id": "case-0742",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99158,
+      "group": "sugar_below_four",
+      "id": "case-0743",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9912,
+      "group": "sugar_below_four",
+      "id": "case-0744",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9908,
+      "group": "sugar_below_four",
+      "id": "case-0745",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9933,
+      "group": "sugar_below_four",
+      "id": "case-0746",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.98928,
+      "group": "sugar_below_four",
+      "id": "case-0747",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99595,
+      "group": "sugar_four_to_ten",
+      "id": "case-0748",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9937,
+      "group": "sugar_below_four",
+      "id": "case-0749",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9918,
+      "group": "sugar_below_four",
+      "id": "case-0750",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9966,
+      "group": "sugar_four_to_ten",
+      "id": "case-0751",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99014,
+      "group": "sugar_four_to_ten",
+      "id": "case-0752",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99622,
+      "group": "sugar_four_to_ten",
+      "id": "case-0753",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99035,
+      "group": "sugar_below_four",
+      "id": "case-0754",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9931,
+      "group": "sugar_below_four",
+      "id": "case-0755",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99152,
+      "group": "sugar_four_to_ten",
+      "id": "case-0756",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99255,
+      "group": "sugar_below_four",
+      "id": "case-0757",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9921,
+      "group": "sugar_below_four",
+      "id": "case-0758",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9925,
+      "group": "sugar_four_to_ten",
+      "id": "case-0759",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9958,
+      "group": "sugar_four_to_ten",
+      "id": "case-0760",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99268,
+      "group": "sugar_below_four",
+      "id": "case-0761",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.99018,
+      "group": "sugar_below_four",
+      "id": "case-0762",
+      "tolerance": 0.0015
+    },
+    {
+      "expected": 0.9973,
+      "group": "sugar_four_to_ten",
+      "id": "case-0763",
+      "tolerance": 0.0015
+    }
+  ],
+  "input_sha256": "8975e98a15a3ca9cc958a0c31c1623b858123c116b03ba1a3321b1668d18f731",
+  "requirements": {
+    "sugar_above_ten": {
+      "mae_limit": 0.001,
+      "minimum_cases": 50,
+      "required_pass_fraction": 0.75
+    },
+    "sugar_below_four": {
+      "mae_limit": 0.001,
+      "minimum_cases": 50,
+      "required_pass_fraction": 0.75
+    },
+    "sugar_four_to_ten": {
+      "mae_limit": 0.001,
+      "minimum_cases": 50,
+      "required_pass_fraction": 0.75
+    }
+  },
+  "schema": "suitemill.suite.v1",
+  "suite_id": "white-lab-holdout"
+}

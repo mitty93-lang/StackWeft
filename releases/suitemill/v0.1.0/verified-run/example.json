@@ -1,0 +1,7632 @@
+[
+  {
+    "id": "case-0001",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.063,
+      "fixed acidity": 6.9,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 136.0
+    }
+  },
+  {
+    "id": "case-0002",
+    "measurements": {
+      "alcohol": 12.5,
+      "chlorides": 0.029,
+      "fixed acidity": 7.0,
+      "residual sugar": 6.1,
+      "total sulfur dioxide": 76.0
+    }
+  },
+  {
+    "id": "case-0003",
+    "measurements": {
+      "alcohol": 11.5,
+      "chlorides": 0.035,
+      "fixed acidity": 8.3,
+      "residual sugar": 3.2,
+      "total sulfur dioxide": 101.0
+    }
+  },
+  {
+    "id": "case-0004",
+    "measurements": {
+      "alcohol": 11.6,
+      "chlorides": 0.034,
+      "fixed acidity": 6.3,
+      "residual sugar": 6.3,
+      "total sulfur dioxide": 152.0
+    }
+  },
+  {
+    "id": "case-0005",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.04,
+      "fixed acidity": 6.8,
+      "residual sugar": 11.5,
+      "total sulfur dioxide": 223.0
+    }
+  },
+  {
+    "id": "case-0006",
+    "measurements": {
+      "alcohol": 12.4,
+      "chlorides": 0.037,
+      "fixed acidity": 6.2,
+      "residual sugar": 3.5,
+      "total sulfur dioxide": 155.0
+    }
+  },
+  {
+    "id": "case-0007",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.047,
+      "fixed acidity": 6.6,
+      "residual sugar": 7.8,
+      "total sulfur dioxide": 186.0
+    }
+  },
+  {
+    "id": "case-0008",
+    "measurements": {
+      "alcohol": 11.3,
+      "chlorides": 0.038,
+      "fixed acidity": 5.8,
+      "residual sugar": 3.3,
+      "total sulfur dioxide": 153.0
+    }
+  },
+  {
+    "id": "case-0009",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.05,
+      "fixed acidity": 6.7,
+      "residual sugar": 13.1,
+      "total sulfur dioxide": 205.0
+    }
+  },
+  {
+    "id": "case-0010",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.072,
+      "fixed acidity": 7.9,
+      "residual sugar": 15.6,
+      "total sulfur dioxide": 229.0
+    }
+  },
+  {
+    "id": "case-0011",
+    "measurements": {
+      "alcohol": 11.7,
+      "chlorides": 0.046,
+      "fixed acidity": 7.1,
+      "residual sugar": 1.8,
+      "total sulfur dioxide": 114.0
+    }
+  },
+  {
+    "id": "case-0012",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.048,
+      "fixed acidity": 6.7,
+      "residual sugar": 8.9,
+      "total sulfur dioxide": 111.0
+    }
+  },
+  {
+    "id": "case-0013",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.041,
+      "fixed acidity": 6.2,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 117.0
+    }
+  },
+  {
+    "id": "case-0014",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.049,
+      "fixed acidity": 6.6,
+      "residual sugar": 7.7,
+      "total sulfur dioxide": 217.0
+    }
+  },
+  {
+    "id": "case-0015",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.053,
+      "fixed acidity": 8.3,
+      "residual sugar": 2.5,
+      "total sulfur dioxide": 72.0
+    }
+  },
+  {
+    "id": "case-0016",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.056,
+      "fixed acidity": 7.3,
+      "residual sugar": 6.4,
+      "total sulfur dioxide": 168.0
+    }
+  },
+  {
+    "id": "case-0017",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.07,
+      "fixed acidity": 7.2,
+      "residual sugar": 9.5,
+      "total sulfur dioxide": 172.0
+    }
+  },
+  {
+    "id": "case-0018",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.094,
+      "fixed acidity": 7.6,
+      "residual sugar": 11.7,
+      "total sulfur dioxide": 181.0
+    }
+  },
+  {
+    "id": "case-0019",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.175,
+      "fixed acidity": 6.0,
+      "residual sugar": 7.4,
+      "total sulfur dioxide": 159.0
+    }
+  },
+  {
+    "id": "case-0020",
+    "measurements": {
+      "alcohol": 12.3,
+      "chlorides": 0.026,
+      "fixed acidity": 6.9,
+      "residual sugar": 8.3,
+      "total sulfur dioxide": 113.0
+    }
+  },
+  {
+    "id": "case-0021",
+    "measurements": {
+      "alcohol": 12.7,
+      "chlorides": 0.025,
+      "fixed acidity": 6.0,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 111.0
+    }
+  },
+  {
+    "id": "case-0022",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.066,
+      "fixed acidity": 6.2,
+      "residual sugar": 4.4,
+      "total sulfur dioxide": 207.0
+    }
+  },
+  {
+    "id": "case-0023",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.061,
+      "fixed acidity": 7.2,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 120.0
+    }
+  },
+  {
+    "id": "case-0024",
+    "measurements": {
+      "alcohol": 11.5,
+      "chlorides": 0.051,
+      "fixed acidity": 8.1,
+      "residual sugar": 3.8,
+      "total sulfur dioxide": 129.0
+    }
+  },
+  {
+    "id": "case-0025",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.079,
+      "fixed acidity": 5.7,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 137.0
+    }
+  },
+  {
+    "id": "case-0026",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.026,
+      "fixed acidity": 8.5,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 58.0
+    }
+  },
+  {
+    "id": "case-0027",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.043,
+      "fixed acidity": 5.8,
+      "residual sugar": 1.8,
+      "total sulfur dioxide": 69.0
+    }
+  },
+  {
+    "id": "case-0028",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.048,
+      "fixed acidity": 7.2,
+      "residual sugar": 2.4,
+      "total sulfur dioxide": 149.0
+    }
+  },
+  {
+    "id": "case-0029",
+    "measurements": {
+      "alcohol": 12.8,
+      "chlorides": 0.027,
+      "fixed acidity": 6.7,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 125.0
+    }
+  },
+  {
+    "id": "case-0030",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.031,
+      "fixed acidity": 7.0,
+      "residual sugar": 6.4,
+      "total sulfur dioxide": 115.0
+    }
+  },
+  {
+    "id": "case-0031",
+    "measurements": {
+      "alcohol": 10.6,
+      "chlorides": 0.038,
+      "fixed acidity": 8.4,
+      "residual sugar": 6.7,
+      "total sulfur dioxide": 132.0
+    }
+  },
+  {
+    "id": "case-0032",
+    "measurements": {
+      "alcohol": 10.0,
+      "chlorides": 0.022,
+      "fixed acidity": 7.2,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 116.0
+    }
+  },
+  {
+    "id": "case-0033",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.05,
+      "fixed acidity": 7.5,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 131.0
+    }
+  },
+  {
+    "id": "case-0034",
+    "measurements": {
+      "alcohol": 13.0,
+      "chlorides": 0.034,
+      "fixed acidity": 6.7,
+      "residual sugar": 4.75,
+      "total sulfur dioxide": 134.0
+    }
+  },
+  {
+    "id": "case-0035",
+    "measurements": {
+      "alcohol": 11.5,
+      "chlorides": 0.041,
+      "fixed acidity": 7.1,
+      "residual sugar": 10.4,
+      "total sulfur dioxide": 114.0
+    }
+  },
+  {
+    "id": "case-0036",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.049,
+      "fixed acidity": 6.4,
+      "residual sugar": 5.5,
+      "total sulfur dioxide": 176.0
+    }
+  },
+  {
+    "id": "case-0037",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.061,
+      "fixed acidity": 6.5,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 151.0
+    }
+  },
+  {
+    "id": "case-0038",
+    "measurements": {
+      "alcohol": 11.5,
+      "chlorides": 0.029,
+      "fixed acidity": 6.6,
+      "residual sugar": 5.35,
+      "total sulfur dioxide": 106.0
+    }
+  },
+  {
+    "id": "case-0039",
+    "measurements": {
+      "alcohol": 11.9,
+      "chlorides": 0.03,
+      "fixed acidity": 8.3,
+      "residual sugar": 2.1,
+      "total sulfur dioxide": 162.0
+    }
+  },
+  {
+    "id": "case-0040",
+    "measurements": {
+      "alcohol": 11.9,
+      "chlorides": 0.038,
+      "fixed acidity": 6.4,
+      "residual sugar": 5.8,
+      "total sulfur dioxide": 111.0
+    }
+  },
+  {
+    "id": "case-0041",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.043,
+      "fixed acidity": 6.8,
+      "residual sugar": 11.9,
+      "total sulfur dioxide": 230.0
+    }
+  },
+  {
+    "id": "case-0042",
+    "measurements": {
+      "alcohol": 12.7,
+      "chlorides": 0.033,
+      "fixed acidity": 6.4,
+      "residual sugar": 3.2,
+      "total sulfur dioxide": 124.0
+    }
+  },
+  {
+    "id": "case-0043",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.043,
+      "fixed acidity": 7.2,
+      "residual sugar": 16.2,
+      "total sulfur dioxide": 103.0
+    }
+  },
+  {
+    "id": "case-0044",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.066,
+      "fixed acidity": 6.9,
+      "residual sugar": 6.2,
+      "total sulfur dioxide": 176.0
+    }
+  },
+  {
+    "id": "case-0045",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.03,
+      "fixed acidity": 7.4,
+      "residual sugar": 2.7,
+      "total sulfur dioxide": 107.0
+    }
+  },
+  {
+    "id": "case-0046",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.05,
+      "fixed acidity": 6.2,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 74.0
+    }
+  },
+  {
+    "id": "case-0047",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.038,
+      "fixed acidity": 5.9,
+      "residual sugar": 0.8,
+      "total sulfur dioxide": 63.0
+    }
+  },
+  {
+    "id": "case-0048",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.042,
+      "fixed acidity": 5.4,
+      "residual sugar": 2.8,
+      "total sulfur dioxide": 80.0
+    }
+  },
+  {
+    "id": "case-0049",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.048,
+      "fixed acidity": 8.4,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 113.0
+    }
+  },
+  {
+    "id": "case-0050",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.123,
+      "fixed acidity": 6.8,
+      "residual sugar": 6.6,
+      "total sulfur dioxide": 116.0
+    }
+  },
+  {
+    "id": "case-0051",
+    "measurements": {
+      "alcohol": 12.4,
+      "chlorides": 0.034,
+      "fixed acidity": 6.5,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 145.0
+    }
+  },
+  {
+    "id": "case-0052",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.042,
+      "fixed acidity": 7.0,
+      "residual sugar": 2.2,
+      "total sulfur dioxide": 177.0
+    }
+  },
+  {
+    "id": "case-0053",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.044,
+      "fixed acidity": 6.8,
+      "residual sugar": 8.6,
+      "total sulfur dioxide": 104.0
+    }
+  },
+  {
+    "id": "case-0054",
+    "measurements": {
+      "alcohol": 12.0,
+      "chlorides": 0.03,
+      "fixed acidity": 7.7,
+      "residual sugar": 19.6,
+      "total sulfur dioxide": 135.0
+    }
+  },
+  {
+    "id": "case-0055",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.031,
+      "fixed acidity": 7.8,
+      "residual sugar": 10.4,
+      "total sulfur dioxide": 194.0
+    }
+  },
+  {
+    "id": "case-0056",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.056,
+      "fixed acidity": 6.8,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 137.0
+    }
+  },
+  {
+    "id": "case-0057",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.081,
+      "fixed acidity": 6.9,
+      "residual sugar": 5.95,
+      "total sulfur dioxide": 303.0
+    }
+  },
+  {
+    "id": "case-0058",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.035,
+      "fixed acidity": 6.5,
+      "residual sugar": 1.7,
+      "total sulfur dioxide": 144.0
+    }
+  },
+  {
+    "id": "case-0059",
+    "measurements": {
+      "alcohol": 12.5,
+      "chlorides": 0.031,
+      "fixed acidity": 7.5,
+      "residual sugar": 1.7,
+      "total sulfur dioxide": 109.0
+    }
+  },
+  {
+    "id": "case-0060",
+    "measurements": {
+      "alcohol": 12.7,
+      "chlorides": 0.047,
+      "fixed acidity": 6.5,
+      "residual sugar": 2.5,
+      "total sulfur dioxide": 148.0
+    }
+  },
+  {
+    "id": "case-0061",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.047,
+      "fixed acidity": 7.8,
+      "residual sugar": 7.7,
+      "total sulfur dioxide": 98.0
+    }
+  },
+  {
+    "id": "case-0062",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.047,
+      "fixed acidity": 6.4,
+      "residual sugar": 14.7,
+      "total sulfur dioxide": 183.0
+    }
+  },
+  {
+    "id": "case-0063",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.052,
+      "fixed acidity": 6.8,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 127.0
+    }
+  },
+  {
+    "id": "case-0064",
+    "measurements": {
+      "alcohol": 10.3,
+      "chlorides": 0.044,
+      "fixed acidity": 6.9,
+      "residual sugar": 10.5,
+      "total sulfur dioxide": 139.0
+    }
+  },
+  {
+    "id": "case-0065",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.052,
+      "fixed acidity": 8.1,
+      "residual sugar": 11.1,
+      "total sulfur dioxide": 158.0
+    }
+  },
+  {
+    "id": "case-0066",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.056,
+      "fixed acidity": 7.8,
+      "residual sugar": 9.5,
+      "total sulfur dioxide": 213.0
+    }
+  },
+  {
+    "id": "case-0067",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.059,
+      "fixed acidity": 7.2,
+      "residual sugar": 6.9,
+      "total sulfur dioxide": 128.0
+    }
+  },
+  {
+    "id": "case-0068",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.028,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.8,
+      "total sulfur dioxide": 132.0
+    }
+  },
+  {
+    "id": "case-0069",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.034,
+      "fixed acidity": 6.1,
+      "residual sugar": 1.7,
+      "total sulfur dioxide": 136.0
+    }
+  },
+  {
+    "id": "case-0070",
+    "measurements": {
+      "alcohol": 13.6,
+      "chlorides": 0.029,
+      "fixed acidity": 5.3,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 93.0
+    }
+  },
+  {
+    "id": "case-0071",
+    "measurements": {
+      "alcohol": 13.6,
+      "chlorides": 0.029,
+      "fixed acidity": 5.4,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 93.0
+    }
+  },
+  {
+    "id": "case-0072",
+    "measurements": {
+      "alcohol": 9.7,
+      "chlorides": 0.058,
+      "fixed acidity": 7.0,
+      "residual sugar": 16.4,
+      "total sulfur dioxide": 110.0
+    }
+  },
+  {
+    "id": "case-0073",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.045,
+      "fixed acidity": 6.8,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 164.0
+    }
+  },
+  {
+    "id": "case-0074",
+    "measurements": {
+      "alcohol": 12.3,
+      "chlorides": 0.023,
+      "fixed acidity": 5.7,
+      "residual sugar": 2.2,
+      "total sulfur dioxide": 95.0
+    }
+  },
+  {
+    "id": "case-0075",
+    "measurements": {
+      "alcohol": 9.73333333333333,
+      "chlorides": 0.069,
+      "fixed acidity": 5.7,
+      "residual sugar": 6.3,
+      "total sulfur dioxide": 182.0
+    }
+  },
+  {
+    "id": "case-0076",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.048,
+      "fixed acidity": 7.3,
+      "residual sugar": 7.5,
+      "total sulfur dioxide": 152.0
+    }
+  },
+  {
+    "id": "case-0077",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.036,
+      "fixed acidity": 6.7,
+      "residual sugar": 15.7,
+      "total sulfur dioxide": 179.0
+    }
+  },
+  {
+    "id": "case-0078",
+    "measurements": {
+      "alcohol": 11.5,
+      "chlorides": 0.029,
+      "fixed acidity": 6.5,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 138.0
+    }
+  },
+  {
+    "id": "case-0079",
+    "measurements": {
+      "alcohol": 12.3,
+      "chlorides": 0.04,
+      "fixed acidity": 6.9,
+      "residual sugar": 7.7,
+      "total sulfur dioxide": 135.0
+    }
+  },
+  {
+    "id": "case-0080",
+    "measurements": {
+      "alcohol": 13.5,
+      "chlorides": 0.033,
+      "fixed acidity": 6.5,
+      "residual sugar": 2.2,
+      "total sulfur dioxide": 107.0
+    }
+  },
+  {
+    "id": "case-0081",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.041,
+      "fixed acidity": 6.5,
+      "residual sugar": 7.3,
+      "total sulfur dioxide": 115.0
+    }
+  },
+  {
+    "id": "case-0082",
+    "measurements": {
+      "alcohol": 12.3,
+      "chlorides": 0.033,
+      "fixed acidity": 5.2,
+      "residual sugar": 1.7,
+      "total sulfur dioxide": 74.0
+    }
+  },
+  {
+    "id": "case-0083",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.054,
+      "fixed acidity": 6.8,
+      "residual sugar": 3.5,
+      "total sulfur dioxide": 189.0
+    }
+  },
+  {
+    "id": "case-0084",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.05,
+      "fixed acidity": 7.8,
+      "residual sugar": 1.8,
+      "total sulfur dioxide": 127.0
+    }
+  },
+  {
+    "id": "case-0085",
+    "measurements": {
+      "alcohol": 10.3,
+      "chlorides": 0.042,
+      "fixed acidity": 5.9,
+      "residual sugar": 14.5,
+      "total sulfur dioxide": 115.0
+    }
+  },
+  {
+    "id": "case-0086",
+    "measurements": {
+      "alcohol": 10.4666666666667,
+      "chlorides": 0.036,
+      "fixed acidity": 4.9,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 168.0
+    }
+  },
+  {
+    "id": "case-0087",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.056,
+      "fixed acidity": 6.2,
+      "residual sugar": 7.9,
+      "total sulfur dioxide": 206.0
+    }
+  },
+  {
+    "id": "case-0088",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.05,
+      "fixed acidity": 7.4,
+      "residual sugar": 2.6,
+      "total sulfur dioxide": 132.0
+    }
+  },
+  {
+    "id": "case-0089",
+    "measurements": {
+      "alcohol": 10.0,
+      "chlorides": 0.028,
+      "fixed acidity": 8.5,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 95.0
+    }
+  },
+  {
+    "id": "case-0090",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.028,
+      "fixed acidity": 8.8,
+      "residual sugar": 5.0,
+      "total sulfur dioxide": 120.0
+    }
+  },
+  {
+    "id": "case-0091",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.04,
+      "fixed acidity": 7.3,
+      "residual sugar": 12.7,
+      "total sulfur dioxide": 140.0
+    }
+  },
+  {
+    "id": "case-0092",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.048,
+      "fixed acidity": 6.3,
+      "residual sugar": 7.7,
+      "total sulfur dioxide": 186.0
+    }
+  },
+  {
+    "id": "case-0093",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.038,
+      "fixed acidity": 6.9,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 101.0
+    }
+  },
+  {
+    "id": "case-0094",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.03,
+      "fixed acidity": 6.0,
+      "residual sugar": 6.3,
+      "total sulfur dioxide": 129.0
+    }
+  },
+  {
+    "id": "case-0095",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.064,
+      "fixed acidity": 6.2,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 132.0
+    }
+  },
+  {
+    "id": "case-0096",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.046,
+      "fixed acidity": 6.4,
+      "residual sugar": 7.8,
+      "total sulfur dioxide": 192.0
+    }
+  },
+  {
+    "id": "case-0097",
+    "measurements": {
+      "alcohol": 11.5,
+      "chlorides": 0.017,
+      "fixed acidity": 6.7,
+      "residual sugar": 2.7,
+      "total sulfur dioxide": 80.0
+    }
+  },
+  {
+    "id": "case-0098",
+    "measurements": {
+      "alcohol": 10.15,
+      "chlorides": 0.036,
+      "fixed acidity": 6.0,
+      "residual sugar": 6.0,
+      "total sulfur dioxide": 111.0
+    }
+  },
+  {
+    "id": "case-0099",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.037,
+      "fixed acidity": 7.7,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 124.0
+    }
+  },
+  {
+    "id": "case-0100",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.038,
+      "fixed acidity": 7.2,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 110.0
+    }
+  },
+  {
+    "id": "case-0101",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.074,
+      "fixed acidity": 8.5,
+      "residual sugar": 16.2,
+      "total sulfur dioxide": 197.0
+    }
+  },
+  {
+    "id": "case-0102",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.08,
+      "fixed acidity": 6.3,
+      "residual sugar": 8.8,
+      "total sulfur dioxide": 212.0
+    }
+  },
+  {
+    "id": "case-0103",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.037,
+      "fixed acidity": 4.8,
+      "residual sugar": 10.2,
+      "total sulfur dioxide": 112.0
+    }
+  },
+  {
+    "id": "case-0104",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.033,
+      "fixed acidity": 6.5,
+      "residual sugar": 11.5,
+      "total sulfur dioxide": 165.0
+    }
+  },
+  {
+    "id": "case-0105",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.043,
+      "fixed acidity": 6.5,
+      "residual sugar": 5.7,
+      "total sulfur dioxide": 197.0
+    }
+  },
+  {
+    "id": "case-0106",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.055,
+      "fixed acidity": 8.7,
+      "residual sugar": 13.8,
+      "total sulfur dioxide": 198.0
+    }
+  },
+  {
+    "id": "case-0107",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.036,
+      "fixed acidity": 6.2,
+      "residual sugar": 4.9,
+      "total sulfur dioxide": 134.0
+    }
+  },
+  {
+    "id": "case-0108",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.04,
+      "fixed acidity": 6.7,
+      "residual sugar": 9.4,
+      "total sulfur dioxide": 166.0
+    }
+  },
+  {
+    "id": "case-0109",
+    "measurements": {
+      "alcohol": 10.0,
+      "chlorides": 0.048,
+      "fixed acidity": 8.1,
+      "residual sugar": 11.8,
+      "total sulfur dioxide": 212.0
+    }
+  },
+  {
+    "id": "case-0110",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.05,
+      "fixed acidity": 5.7,
+      "residual sugar": 1.9,
+      "total sulfur dioxide": 93.0
+    }
+  },
+  {
+    "id": "case-0111",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.042,
+      "fixed acidity": 6.6,
+      "residual sugar": 11.8,
+      "total sulfur dioxide": 137.0
+    }
+  },
+  {
+    "id": "case-0112",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.057,
+      "fixed acidity": 8.6,
+      "residual sugar": 15.55,
+      "total sulfur dioxide": 366.5
+    }
+  },
+  {
+    "id": "case-0113",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.052,
+      "fixed acidity": 8.4,
+      "residual sugar": 2.1,
+      "total sulfur dioxide": 104.0
+    }
+  },
+  {
+    "id": "case-0114",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.04,
+      "fixed acidity": 6.4,
+      "residual sugar": 3.0,
+      "total sulfur dioxide": 98.0
+    }
+  },
+  {
+    "id": "case-0115",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.034,
+      "fixed acidity": 5.9,
+      "residual sugar": 12.5,
+      "total sulfur dioxide": 152.0
+    }
+  },
+  {
+    "id": "case-0116",
+    "measurements": {
+      "alcohol": 9.7,
+      "chlorides": 0.037,
+      "fixed acidity": 6.4,
+      "residual sugar": 6.4,
+      "total sulfur dioxide": 161.0
+    }
+  },
+  {
+    "id": "case-0117",
+    "measurements": {
+      "alcohol": 11.8,
+      "chlorides": 0.039,
+      "fixed acidity": 6.3,
+      "residual sugar": 2.3,
+      "total sulfur dioxide": 109.0
+    }
+  },
+  {
+    "id": "case-0118",
+    "measurements": {
+      "alcohol": 13.3,
+      "chlorides": 0.036,
+      "fixed acidity": 6.2,
+      "residual sugar": 4.0,
+      "total sulfur dioxide": 92.0
+    }
+  },
+  {
+    "id": "case-0119",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.047,
+      "fixed acidity": 7.0,
+      "residual sugar": 1.8,
+      "total sulfur dioxide": 91.0
+    }
+  },
+  {
+    "id": "case-0120",
+    "measurements": {
+      "alcohol": 8.7,
+      "chlorides": 0.048,
+      "fixed acidity": 6.8,
+      "residual sugar": 22.0,
+      "total sulfur dioxide": 167.0
+    }
+  },
+  {
+    "id": "case-0121",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.044,
+      "fixed acidity": 6.6,
+      "residual sugar": 12.8,
+      "total sulfur dioxide": 158.0
+    }
+  },
+  {
+    "id": "case-0122",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.067,
+      "fixed acidity": 7.5,
+      "residual sugar": 14.95,
+      "total sulfur dioxide": 178.0
+    }
+  },
+  {
+    "id": "case-0123",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.041,
+      "fixed acidity": 5.2,
+      "residual sugar": 13.5,
+      "total sulfur dioxide": 142.0
+    }
+  },
+  {
+    "id": "case-0124",
+    "measurements": {
+      "alcohol": 10.0,
+      "chlorides": 0.063,
+      "fixed acidity": 7.1,
+      "residual sugar": 6.1,
+      "total sulfur dioxide": 164.0
+    }
+  },
+  {
+    "id": "case-0125",
+    "measurements": {
+      "alcohol": 11.5,
+      "chlorides": 0.031,
+      "fixed acidity": 5.5,
+      "residual sugar": 14.0,
+      "total sulfur dioxide": 99.0
+    }
+  },
+  {
+    "id": "case-0126",
+    "measurements": {
+      "alcohol": 8.9,
+      "chlorides": 0.048,
+      "fixed acidity": 6.1,
+      "residual sugar": 12.8,
+      "total sulfur dioxide": 229.0
+    }
+  },
+  {
+    "id": "case-0127",
+    "measurements": {
+      "alcohol": 10.3,
+      "chlorides": 0.055,
+      "fixed acidity": 7.0,
+      "residual sugar": 7.5,
+      "total sulfur dioxide": 218.0
+    }
+  },
+  {
+    "id": "case-0128",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.035,
+      "fixed acidity": 7.0,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 151.0
+    }
+  },
+  {
+    "id": "case-0129",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.043,
+      "fixed acidity": 5.3,
+      "residual sugar": 6.6,
+      "total sulfur dioxide": 141.0
+    }
+  },
+  {
+    "id": "case-0130",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.046,
+      "fixed acidity": 9.9,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 185.0
+    }
+  },
+  {
+    "id": "case-0131",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.052,
+      "fixed acidity": 5.4,
+      "residual sugar": 7.8,
+      "total sulfur dioxide": 91.0
+    }
+  },
+  {
+    "id": "case-0132",
+    "measurements": {
+      "alcohol": 13.2,
+      "chlorides": 0.036,
+      "fixed acidity": 5.4,
+      "residual sugar": 2.7,
+      "total sulfur dioxide": 128.0
+    }
+  },
+  {
+    "id": "case-0133",
+    "measurements": {
+      "alcohol": 12.4,
+      "chlorides": 0.033,
+      "fixed acidity": 6.1,
+      "residual sugar": 4.4,
+      "total sulfur dioxide": 109.0
+    }
+  },
+  {
+    "id": "case-0134",
+    "measurements": {
+      "alcohol": 12.5,
+      "chlorides": 0.025,
+      "fixed acidity": 5.7,
+      "residual sugar": 7.0,
+      "total sulfur dioxide": 173.0
+    }
+  },
+  {
+    "id": "case-0135",
+    "measurements": {
+      "alcohol": 8.9,
+      "chlorides": 0.064,
+      "fixed acidity": 6.1,
+      "residual sugar": 12.6,
+      "total sulfur dioxide": 162.0
+    }
+  },
+  {
+    "id": "case-0136",
+    "measurements": {
+      "alcohol": 11.5,
+      "chlorides": 0.104,
+      "fixed acidity": 7.1,
+      "residual sugar": 1.0,
+      "total sulfur dioxide": 54.0
+    }
+  },
+  {
+    "id": "case-0137",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.066,
+      "fixed acidity": 7.4,
+      "residual sugar": 19.8,
+      "total sulfur dioxide": 195.0
+    }
+  },
+  {
+    "id": "case-0138",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.042,
+      "fixed acidity": 9.2,
+      "residual sugar": 0.9,
+      "total sulfur dioxide": 61.0
+    }
+  },
+  {
+    "id": "case-0139",
+    "measurements": {
+      "alcohol": 12.6,
+      "chlorides": 0.042,
+      "fixed acidity": 5.6,
+      "residual sugar": 4.8,
+      "total sulfur dioxide": 72.0
+    }
+  },
+  {
+    "id": "case-0140",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.044,
+      "fixed acidity": 5.8,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 110.0
+    }
+  },
+  {
+    "id": "case-0141",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.098,
+      "fixed acidity": 6.8,
+      "residual sugar": 4.6,
+      "total sulfur dioxide": 127.0
+    }
+  },
+  {
+    "id": "case-0142",
+    "measurements": {
+      "alcohol": 9.7,
+      "chlorides": 0.064,
+      "fixed acidity": 7.1,
+      "residual sugar": 15.5,
+      "total sulfur dioxide": 115.5
+    }
+  },
+  {
+    "id": "case-0143",
+    "measurements": {
+      "alcohol": 13.0,
+      "chlorides": 0.021,
+      "fixed acidity": 6.3,
+      "residual sugar": 1.8,
+      "total sulfur dioxide": 101.0
+    }
+  },
+  {
+    "id": "case-0144",
+    "measurements": {
+      "alcohol": 11.7,
+      "chlorides": 0.039,
+      "fixed acidity": 6.9,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 98.0
+    }
+  },
+  {
+    "id": "case-0145",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.044,
+      "fixed acidity": 7.2,
+      "residual sugar": 4.5,
+      "total sulfur dioxide": 109.0
+    }
+  },
+  {
+    "id": "case-0146",
+    "measurements": {
+      "alcohol": 10.9,
+      "chlorides": 0.049,
+      "fixed acidity": 8.0,
+      "residual sugar": 5.6,
+      "total sulfur dioxide": 97.0
+    }
+  },
+  {
+    "id": "case-0147",
+    "measurements": {
+      "alcohol": 11.5,
+      "chlorides": 0.036,
+      "fixed acidity": 6.9,
+      "residual sugar": 6.6,
+      "total sulfur dioxide": 172.0
+    }
+  },
+  {
+    "id": "case-0148",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.058,
+      "fixed acidity": 6.7,
+      "residual sugar": 6.4,
+      "total sulfur dioxide": 151.0
+    }
+  },
+  {
+    "id": "case-0149",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.035,
+      "fixed acidity": 8.0,
+      "residual sugar": 11.7,
+      "total sulfur dioxide": 131.0
+    }
+  },
+  {
+    "id": "case-0150",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.054,
+      "fixed acidity": 7.1,
+      "residual sugar": 9.6,
+      "total sulfur dioxide": 162.0
+    }
+  },
+  {
+    "id": "case-0151",
+    "measurements": {
+      "alcohol": 10.0,
+      "chlorides": 0.048,
+      "fixed acidity": 5.6,
+      "residual sugar": 2.5,
+      "total sulfur dioxide": 125.0
+    }
+  },
+  {
+    "id": "case-0152",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.05,
+      "fixed acidity": 7.1,
+      "residual sugar": 2.3,
+      "total sulfur dioxide": 156.0
+    }
+  },
+  {
+    "id": "case-0153",
+    "measurements": {
+      "alcohol": 13.0,
+      "chlorides": 0.024,
+      "fixed acidity": 7.8,
+      "residual sugar": 3.4,
+      "total sulfur dioxide": 99.0
+    }
+  },
+  {
+    "id": "case-0154",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.047,
+      "fixed acidity": 6.8,
+      "residual sugar": 4.9,
+      "total sulfur dioxide": 130.0
+    }
+  },
+  {
+    "id": "case-0155",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.04,
+      "fixed acidity": 7.0,
+      "residual sugar": 5.8,
+      "total sulfur dioxide": 136.0
+    }
+  },
+  {
+    "id": "case-0156",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.048,
+      "fixed acidity": 9.0,
+      "residual sugar": 10.4,
+      "total sulfur dioxide": 195.0
+    }
+  },
+  {
+    "id": "case-0157",
+    "measurements": {
+      "alcohol": 12.8,
+      "chlorides": 0.032,
+      "fixed acidity": 6.7,
+      "residual sugar": 4.3,
+      "total sulfur dioxide": 99.0
+    }
+  },
+  {
+    "id": "case-0158",
+    "measurements": {
+      "alcohol": 10.6,
+      "chlorides": 0.037,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 160.0
+    }
+  },
+  {
+    "id": "case-0159",
+    "measurements": {
+      "alcohol": 11.3,
+      "chlorides": 0.028,
+      "fixed acidity": 9.0,
+      "residual sugar": 4.9,
+      "total sulfur dioxide": 95.0
+    }
+  },
+  {
+    "id": "case-0160",
+    "measurements": {
+      "alcohol": 9.7,
+      "chlorides": 0.047,
+      "fixed acidity": 6.8,
+      "residual sugar": 2.7,
+      "total sulfur dioxide": 218.5
+    }
+  },
+  {
+    "id": "case-0161",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.063,
+      "fixed acidity": 6.1,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 87.0
+    }
+  },
+  {
+    "id": "case-0162",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.057,
+      "fixed acidity": 6.4,
+      "residual sugar": 8.8,
+      "total sulfur dioxide": 221.0
+    }
+  },
+  {
+    "id": "case-0163",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.048,
+      "fixed acidity": 5.9,
+      "residual sugar": 18.2,
+      "total sulfur dioxide": 168.0
+    }
+  },
+  {
+    "id": "case-0164",
+    "measurements": {
+      "alcohol": 10.6,
+      "chlorides": 0.029,
+      "fixed acidity": 9.0,
+      "residual sugar": 6.7,
+      "total sulfur dioxide": 162.0
+    }
+  },
+  {
+    "id": "case-0165",
+    "measurements": {
+      "alcohol": 11.6,
+      "chlorides": 0.038,
+      "fixed acidity": 5.2,
+      "residual sugar": 1.45,
+      "total sulfur dioxide": 44.0
+    }
+  },
+  {
+    "id": "case-0166",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.049,
+      "fixed acidity": 6.8,
+      "residual sugar": 7.6,
+      "total sulfur dioxide": 107.0
+    }
+  },
+  {
+    "id": "case-0167",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.026,
+      "fixed acidity": 5.0,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 115.0
+    }
+  },
+  {
+    "id": "case-0168",
+    "measurements": {
+      "alcohol": 13.1,
+      "chlorides": 0.024,
+      "fixed acidity": 4.4,
+      "residual sugar": 2.8,
+      "total sulfur dioxide": 111.0
+    }
+  },
+  {
+    "id": "case-0169",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.052,
+      "fixed acidity": 6.0,
+      "residual sugar": 5.7,
+      "total sulfur dioxide": 152.0
+    }
+  },
+  {
+    "id": "case-0170",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.048,
+      "fixed acidity": 7.4,
+      "residual sugar": 16.95,
+      "total sulfur dioxide": 190.0
+    }
+  },
+  {
+    "id": "case-0171",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.035,
+      "fixed acidity": 7.7,
+      "residual sugar": 4.9,
+      "total sulfur dioxide": 109.0
+    }
+  },
+  {
+    "id": "case-0172",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.05,
+      "fixed acidity": 7.6,
+      "residual sugar": 4.6,
+      "total sulfur dioxide": 98.0
+    }
+  },
+  {
+    "id": "case-0173",
+    "measurements": {
+      "alcohol": 12.0,
+      "chlorides": 0.032,
+      "fixed acidity": 5.5,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 100.0
+    }
+  },
+  {
+    "id": "case-0174",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.049,
+      "fixed acidity": 6.7,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 112.0
+    }
+  },
+  {
+    "id": "case-0175",
+    "measurements": {
+      "alcohol": 11.8,
+      "chlorides": 0.029,
+      "fixed acidity": 5.3,
+      "residual sugar": 4.2,
+      "total sulfur dioxide": 100.0
+    }
+  },
+  {
+    "id": "case-0176",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.03,
+      "fixed acidity": 7.4,
+      "residual sugar": 9.3,
+      "total sulfur dioxide": 132.0
+    }
+  },
+  {
+    "id": "case-0177",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.046,
+      "fixed acidity": 9.2,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 130.0
+    }
+  },
+  {
+    "id": "case-0178",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.046,
+      "fixed acidity": 9.8,
+      "residual sugar": 15.4,
+      "total sulfur dioxide": 119.0
+    }
+  },
+  {
+    "id": "case-0179",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.035,
+      "fixed acidity": 5.9,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 247.0
+    }
+  },
+  {
+    "id": "case-0180",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.05,
+      "fixed acidity": 7.5,
+      "residual sugar": 13.1,
+      "total sulfur dioxide": 180.0
+    }
+  },
+  {
+    "id": "case-0181",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.034,
+      "fixed acidity": 8.0,
+      "residual sugar": 11.0,
+      "total sulfur dioxide": 70.0
+    }
+  },
+  {
+    "id": "case-0182",
+    "measurements": {
+      "alcohol": 11.3,
+      "chlorides": 0.044,
+      "fixed acidity": 7.3,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 143.0
+    }
+  },
+  {
+    "id": "case-0183",
+    "measurements": {
+      "alcohol": 10.6,
+      "chlorides": 0.038,
+      "fixed acidity": 6.7,
+      "residual sugar": 2.1,
+      "total sulfur dioxide": 130.0
+    }
+  },
+  {
+    "id": "case-0184",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.031,
+      "fixed acidity": 6.6,
+      "residual sugar": 7.7,
+      "total sulfur dioxide": 135.0
+    }
+  },
+  {
+    "id": "case-0185",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.037,
+      "fixed acidity": 6.8,
+      "residual sugar": 8.3,
+      "total sulfur dioxide": 173.0
+    }
+  },
+  {
+    "id": "case-0186",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.063,
+      "fixed acidity": 7.3,
+      "residual sugar": 14.3,
+      "total sulfur dioxide": 191.0
+    }
+  },
+  {
+    "id": "case-0187",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.046,
+      "fixed acidity": 6.0,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 113.0
+    }
+  },
+  {
+    "id": "case-0188",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.094,
+      "fixed acidity": 7.1,
+      "residual sugar": 6.3,
+      "total sulfur dioxide": 166.0
+    }
+  },
+  {
+    "id": "case-0189",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.034,
+      "fixed acidity": 7.0,
+      "residual sugar": 4.9,
+      "total sulfur dioxide": 127.0
+    }
+  },
+  {
+    "id": "case-0190",
+    "measurements": {
+      "alcohol": 10.9,
+      "chlorides": 0.033,
+      "fixed acidity": 5.9,
+      "residual sugar": 7.9,
+      "total sulfur dioxide": 130.0
+    }
+  },
+  {
+    "id": "case-0191",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.036,
+      "fixed acidity": 7.5,
+      "residual sugar": 11.1,
+      "total sulfur dioxide": 119.0
+    }
+  },
+  {
+    "id": "case-0192",
+    "measurements": {
+      "alcohol": 8.8,
+      "chlorides": 0.053,
+      "fixed acidity": 6.0,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 124.0
+    }
+  },
+  {
+    "id": "case-0193",
+    "measurements": {
+      "alcohol": 8.8,
+      "chlorides": 0.04,
+      "fixed acidity": 5.7,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 169.0
+    }
+  },
+  {
+    "id": "case-0194",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.035,
+      "fixed acidity": 6.2,
+      "residual sugar": 8.5,
+      "total sulfur dioxide": 108.0
+    }
+  },
+  {
+    "id": "case-0195",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.04,
+      "fixed acidity": 6.9,
+      "residual sugar": 4.8,
+      "total sulfur dioxide": 131.0
+    }
+  },
+  {
+    "id": "case-0196",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.04,
+      "fixed acidity": 7.1,
+      "residual sugar": 16.5,
+      "total sulfur dioxide": 171.0
+    }
+  },
+  {
+    "id": "case-0197",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.045,
+      "fixed acidity": 7.2,
+      "residual sugar": 1.7,
+      "total sulfur dioxide": 161.0
+    }
+  },
+  {
+    "id": "case-0198",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.053,
+      "fixed acidity": 6.5,
+      "residual sugar": 8.0,
+      "total sulfur dioxide": 196.0
+    }
+  },
+  {
+    "id": "case-0199",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.019,
+      "fixed acidity": 6.8,
+      "residual sugar": 7.05,
+      "total sulfur dioxide": 188.0
+    }
+  },
+  {
+    "id": "case-0200",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.045,
+      "fixed acidity": 7.2,
+      "residual sugar": 16.7,
+      "total sulfur dioxide": 200.0
+    }
+  },
+  {
+    "id": "case-0201",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.026,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.8,
+      "total sulfur dioxide": 128.0
+    }
+  },
+  {
+    "id": "case-0202",
+    "measurements": {
+      "alcohol": 11.5,
+      "chlorides": 0.035,
+      "fixed acidity": 6.1,
+      "residual sugar": 2.1,
+      "total sulfur dioxide": 100.0
+    }
+  },
+  {
+    "id": "case-0203",
+    "measurements": {
+      "alcohol": 11.7,
+      "chlorides": 0.034,
+      "fixed acidity": 6.3,
+      "residual sugar": 8.2,
+      "total sulfur dioxide": 199.0
+    }
+  },
+  {
+    "id": "case-0204",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.05,
+      "fixed acidity": 6.8,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 65.0
+    }
+  },
+  {
+    "id": "case-0205",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.059,
+      "fixed acidity": 7.5,
+      "residual sugar": 18.9,
+      "total sulfur dioxide": 170.0
+    }
+  },
+  {
+    "id": "case-0206",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.212,
+      "fixed acidity": 6.3,
+      "residual sugar": 8.1,
+      "total sulfur dioxide": 150.0
+    }
+  },
+  {
+    "id": "case-0207",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.046,
+      "fixed acidity": 7.2,
+      "residual sugar": 12.5,
+      "total sulfur dioxide": 179.0
+    }
+  },
+  {
+    "id": "case-0208",
+    "measurements": {
+      "alcohol": 8.8,
+      "chlorides": 0.054,
+      "fixed acidity": 7.8,
+      "residual sugar": 12.2,
+      "total sulfur dioxide": 138.0
+    }
+  },
+  {
+    "id": "case-0209",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.169,
+      "fixed acidity": 7.0,
+      "residual sugar": 5.3,
+      "total sulfur dioxide": 162.0
+    }
+  },
+  {
+    "id": "case-0210",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.042,
+      "fixed acidity": 7.8,
+      "residual sugar": 7.0,
+      "total sulfur dioxide": 161.0
+    }
+  },
+  {
+    "id": "case-0211",
+    "measurements": {
+      "alcohol": 12.7,
+      "chlorides": 0.03,
+      "fixed acidity": 6.7,
+      "residual sugar": 5.4,
+      "total sulfur dioxide": 94.0
+    }
+  },
+  {
+    "id": "case-0212",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.092,
+      "fixed acidity": 6.4,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 158.0
+    }
+  },
+  {
+    "id": "case-0213",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.047,
+      "fixed acidity": 6.3,
+      "residual sugar": 14.7,
+      "total sulfur dioxide": 198.0
+    }
+  },
+  {
+    "id": "case-0214",
+    "measurements": {
+      "alcohol": 10.9,
+      "chlorides": 0.024,
+      "fixed acidity": 7.3,
+      "residual sugar": 3.6,
+      "total sulfur dioxide": 116.0
+    }
+  },
+  {
+    "id": "case-0215",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.13,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 140.0
+    }
+  },
+  {
+    "id": "case-0216",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.038,
+      "fixed acidity": 6.5,
+      "residual sugar": 13.1,
+      "total sulfur dioxide": 241.0
+    }
+  },
+  {
+    "id": "case-0217",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.054,
+      "fixed acidity": 6.4,
+      "residual sugar": 7.5,
+      "total sulfur dioxide": 151.0
+    }
+  },
+  {
+    "id": "case-0218",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.08,
+      "fixed acidity": 6.0,
+      "residual sugar": 9.7,
+      "total sulfur dioxide": 159.0
+    }
+  },
+  {
+    "id": "case-0219",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.039,
+      "fixed acidity": 7.5,
+      "residual sugar": 14.8,
+      "total sulfur dioxide": 204.0
+    }
+  },
+  {
+    "id": "case-0220",
+    "measurements": {
+      "alcohol": 10.9,
+      "chlorides": 0.039,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 67.0
+    }
+  },
+  {
+    "id": "case-0221",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.041,
+      "fixed acidity": 7.1,
+      "residual sugar": 6.5,
+      "total sulfur dioxide": 111.0
+    }
+  },
+  {
+    "id": "case-0222",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.17,
+      "fixed acidity": 6.6,
+      "residual sugar": 6.5,
+      "total sulfur dioxide": 201.0
+    }
+  },
+  {
+    "id": "case-0223",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.046,
+      "fixed acidity": 6.6,
+      "residual sugar": 11.3,
+      "total sulfur dioxide": 110.0
+    }
+  },
+  {
+    "id": "case-0224",
+    "measurements": {
+      "alcohol": 12.0,
+      "chlorides": 0.036,
+      "fixed acidity": 6.8,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 108.0
+    }
+  },
+  {
+    "id": "case-0225",
+    "measurements": {
+      "alcohol": 13.0,
+      "chlorides": 0.032,
+      "fixed acidity": 6.7,
+      "residual sugar": 1.0,
+      "total sulfur dioxide": 71.0
+    }
+  },
+  {
+    "id": "case-0226",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.039,
+      "fixed acidity": 7.9,
+      "residual sugar": 6.7,
+      "total sulfur dioxide": 64.0
+    }
+  },
+  {
+    "id": "case-0227",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.056,
+      "fixed acidity": 6.6,
+      "residual sugar": 13.9,
+      "total sulfur dioxide": 95.0
+    }
+  },
+  {
+    "id": "case-0228",
+    "measurements": {
+      "alcohol": 10.9,
+      "chlorides": 0.052,
+      "fixed acidity": 8.2,
+      "residual sugar": 2.7,
+      "total sulfur dioxide": 190.0
+    }
+  },
+  {
+    "id": "case-0229",
+    "measurements": {
+      "alcohol": 12.4,
+      "chlorides": 0.04,
+      "fixed acidity": 6.4,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 105.0
+    }
+  },
+  {
+    "id": "case-0230",
+    "measurements": {
+      "alcohol": 8.8,
+      "chlorides": 0.033,
+      "fixed acidity": 7.6,
+      "residual sugar": 12.9,
+      "total sulfur dioxide": 170.0
+    }
+  },
+  {
+    "id": "case-0231",
+    "measurements": {
+      "alcohol": 12.5,
+      "chlorides": 0.033,
+      "fixed acidity": 7.0,
+      "residual sugar": 5.7,
+      "total sulfur dioxide": 204.0
+    }
+  },
+  {
+    "id": "case-0232",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.069,
+      "fixed acidity": 6.4,
+      "residual sugar": 3.4,
+      "total sulfur dioxide": 146.0
+    }
+  },
+  {
+    "id": "case-0233",
+    "measurements": {
+      "alcohol": 10.3,
+      "chlorides": 0.05,
+      "fixed acidity": 9.4,
+      "residual sugar": 2.2,
+      "total sulfur dioxide": 119.0
+    }
+  },
+  {
+    "id": "case-0234",
+    "measurements": {
+      "alcohol": 12.3,
+      "chlorides": 0.037,
+      "fixed acidity": 8.0,
+      "residual sugar": 5.0,
+      "total sulfur dioxide": 101.0
+    }
+  },
+  {
+    "id": "case-0235",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.05,
+      "fixed acidity": 7.3,
+      "residual sugar": 6.5,
+      "total sulfur dioxide": 102.0
+    }
+  },
+  {
+    "id": "case-0236",
+    "measurements": {
+      "alcohol": 11.95,
+      "chlorides": 0.029,
+      "fixed acidity": 6.8,
+      "residual sugar": 8.9,
+      "total sulfur dioxide": 128.0
+    }
+  },
+  {
+    "id": "case-0237",
+    "measurements": {
+      "alcohol": 12.0,
+      "chlorides": 0.046,
+      "fixed acidity": 6.5,
+      "residual sugar": 3.5,
+      "total sulfur dioxide": 147.0
+    }
+  },
+  {
+    "id": "case-0238",
+    "measurements": {
+      "alcohol": 11.8,
+      "chlorides": 0.034,
+      "fixed acidity": 7.6,
+      "residual sugar": 14.0,
+      "total sulfur dioxide": 156.0
+    }
+  },
+  {
+    "id": "case-0239",
+    "measurements": {
+      "alcohol": 11.45,
+      "chlorides": 0.021,
+      "fixed acidity": 6.1,
+      "residual sugar": 6.6,
+      "total sulfur dioxide": 132.0
+    }
+  },
+  {
+    "id": "case-0240",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.041,
+      "fixed acidity": 6.8,
+      "residual sugar": 7.0,
+      "total sulfur dioxide": 118.0
+    }
+  },
+  {
+    "id": "case-0241",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.054,
+      "fixed acidity": 7.7,
+      "residual sugar": 5.9,
+      "total sulfur dioxide": 148.0
+    }
+  },
+  {
+    "id": "case-0242",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.046,
+      "fixed acidity": 6.7,
+      "residual sugar": 4.7,
+      "total sulfur dioxide": 161.0
+    }
+  },
+  {
+    "id": "case-0243",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.04,
+      "fixed acidity": 6.4,
+      "residual sugar": 13.9,
+      "total sulfur dioxide": 135.0
+    }
+  },
+  {
+    "id": "case-0244",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.036,
+      "fixed acidity": 7.9,
+      "residual sugar": 6.7,
+      "total sulfur dioxide": 117.0
+    }
+  },
+  {
+    "id": "case-0245",
+    "measurements": {
+      "alcohol": 8.8,
+      "chlorides": 0.053,
+      "fixed acidity": 8.1,
+      "residual sugar": 14.1,
+      "total sulfur dioxide": 145.0
+    }
+  },
+  {
+    "id": "case-0246",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.047,
+      "fixed acidity": 7.0,
+      "residual sugar": 6.85,
+      "total sulfur dioxide": 220.0
+    }
+  },
+  {
+    "id": "case-0247",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.038,
+      "fixed acidity": 6.8,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 111.0
+    }
+  },
+  {
+    "id": "case-0248",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.038,
+      "fixed acidity": 7.2,
+      "residual sugar": 8.7,
+      "total sulfur dioxide": 154.0
+    }
+  },
+  {
+    "id": "case-0249",
+    "measurements": {
+      "alcohol": 8.7,
+      "chlorides": 0.042,
+      "fixed acidity": 6.8,
+      "residual sugar": 18.15,
+      "total sulfur dioxide": 146.0
+    }
+  },
+  {
+    "id": "case-0250",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.032,
+      "fixed acidity": 6.0,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 148.0
+    }
+  },
+  {
+    "id": "case-0251",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.045,
+      "fixed acidity": 5.7,
+      "residual sugar": 3.7,
+      "total sulfur dioxide": 151.0
+    }
+  },
+  {
+    "id": "case-0252",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.035,
+      "fixed acidity": 6.7,
+      "residual sugar": 3.5,
+      "total sulfur dioxide": 105.0
+    }
+  },
+  {
+    "id": "case-0253",
+    "measurements": {
+      "alcohol": 8.7,
+      "chlorides": 0.056,
+      "fixed acidity": 7.4,
+      "residual sugar": 13.7,
+      "total sulfur dioxide": 168.0
+    }
+  },
+  {
+    "id": "case-0254",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.055,
+      "fixed acidity": 6.8,
+      "residual sugar": 13.6,
+      "total sulfur dioxide": 180.0
+    }
+  },
+  {
+    "id": "case-0255",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.054,
+      "fixed acidity": 7.6,
+      "residual sugar": 4.3,
+      "total sulfur dioxide": 111.0
+    }
+  },
+  {
+    "id": "case-0256",
+    "measurements": {
+      "alcohol": 12.6,
+      "chlorides": 0.039,
+      "fixed acidity": 6.8,
+      "residual sugar": 4.6,
+      "total sulfur dioxide": 124.0
+    }
+  },
+  {
+    "id": "case-0257",
+    "measurements": {
+      "alcohol": 10.0,
+      "chlorides": 0.045,
+      "fixed acidity": 7.6,
+      "residual sugar": 14.5,
+      "total sulfur dioxide": 212.0
+    }
+  },
+  {
+    "id": "case-0258",
+    "measurements": {
+      "alcohol": 11.3,
+      "chlorides": 0.038,
+      "fixed acidity": 6.1,
+      "residual sugar": 2.0,
+      "total sulfur dioxide": 249.5
+    }
+  },
+  {
+    "id": "case-0259",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.041,
+      "fixed acidity": 5.9,
+      "residual sugar": 6.4,
+      "total sulfur dioxide": 120.0
+    }
+  },
+  {
+    "id": "case-0260",
+    "measurements": {
+      "alcohol": 12.0,
+      "chlorides": 0.038,
+      "fixed acidity": 7.4,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 116.0
+    }
+  },
+  {
+    "id": "case-0261",
+    "measurements": {
+      "alcohol": 10.9,
+      "chlorides": 0.057,
+      "fixed acidity": 6.2,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 82.0
+    }
+  },
+  {
+    "id": "case-0262",
+    "measurements": {
+      "alcohol": 10.9,
+      "chlorides": 0.031,
+      "fixed acidity": 5.6,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 97.0
+    }
+  },
+  {
+    "id": "case-0263",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.05,
+      "fixed acidity": 8.1,
+      "residual sugar": 6.9,
+      "total sulfur dioxide": 97.0
+    }
+  },
+  {
+    "id": "case-0264",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.144,
+      "fixed acidity": 6.1,
+      "residual sugar": 2.8,
+      "total sulfur dioxide": 65.0
+    }
+  },
+  {
+    "id": "case-0265",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.031,
+      "fixed acidity": 7.1,
+      "residual sugar": 2.0,
+      "total sulfur dioxide": 128.0
+    }
+  },
+  {
+    "id": "case-0266",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.048,
+      "fixed acidity": 7.3,
+      "residual sugar": 15.5,
+      "total sulfur dioxide": 203.0
+    }
+  },
+  {
+    "id": "case-0267",
+    "measurements": {
+      "alcohol": 11.5,
+      "chlorides": 0.031,
+      "fixed acidity": 6.9,
+      "residual sugar": 4.2,
+      "total sulfur dioxide": 80.0
+    }
+  },
+  {
+    "id": "case-0268",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.023,
+      "fixed acidity": 6.9,
+      "residual sugar": 1.15,
+      "total sulfur dioxide": 105.0
+    }
+  },
+  {
+    "id": "case-0269",
+    "measurements": {
+      "alcohol": 13.6,
+      "chlorides": 0.04,
+      "fixed acidity": 7.1,
+      "residual sugar": 6.2,
+      "total sulfur dioxide": 139.0
+    }
+  },
+  {
+    "id": "case-0270",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.042,
+      "fixed acidity": 8.8,
+      "residual sugar": 3.2,
+      "total sulfur dioxide": 126.0
+    }
+  },
+  {
+    "id": "case-0271",
+    "measurements": {
+      "alcohol": 10.9,
+      "chlorides": 0.029,
+      "fixed acidity": 7.5,
+      "residual sugar": 6.5,
+      "total sulfur dioxide": 160.0
+    }
+  },
+  {
+    "id": "case-0272",
+    "measurements": {
+      "alcohol": 12.7,
+      "chlorides": 0.039,
+      "fixed acidity": 6.1,
+      "residual sugar": 6.3,
+      "total sulfur dioxide": 136.0
+    }
+  },
+  {
+    "id": "case-0273",
+    "measurements": {
+      "alcohol": 11.3,
+      "chlorides": 0.048,
+      "fixed acidity": 5.3,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 119.0
+    }
+  },
+  {
+    "id": "case-0274",
+    "measurements": {
+      "alcohol": 8.9,
+      "chlorides": 0.039,
+      "fixed acidity": 6.2,
+      "residual sugar": 13.0,
+      "total sulfur dioxide": 233.0
+    }
+  },
+  {
+    "id": "case-0275",
+    "measurements": {
+      "alcohol": 13.3,
+      "chlorides": 0.044,
+      "fixed acidity": 7.2,
+      "residual sugar": 2.0,
+      "total sulfur dioxide": 171.0
+    }
+  },
+  {
+    "id": "case-0276",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.055,
+      "fixed acidity": 7.2,
+      "residual sugar": 14.4,
+      "total sulfur dioxide": 205.0
+    }
+  },
+  {
+    "id": "case-0277",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.033,
+      "fixed acidity": 8.5,
+      "residual sugar": 11.1,
+      "total sulfur dioxide": 97.0
+    }
+  },
+  {
+    "id": "case-0278",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.126,
+      "fixed acidity": 7.5,
+      "residual sugar": 8.7,
+      "total sulfur dioxide": 199.0
+    }
+  },
+  {
+    "id": "case-0279",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.05,
+      "fixed acidity": 7.3,
+      "residual sugar": 2.0,
+      "total sulfur dioxide": 92.0
+    }
+  },
+  {
+    "id": "case-0280",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.039,
+      "fixed acidity": 9.6,
+      "residual sugar": 1.45,
+      "total sulfur dioxide": 223.0
+    }
+  },
+  {
+    "id": "case-0281",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.053,
+      "fixed acidity": 6.3,
+      "residual sugar": 11.1,
+      "total sulfur dioxide": 177.0
+    }
+  },
+  {
+    "id": "case-0282",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.047,
+      "fixed acidity": 6.2,
+      "residual sugar": 7.1,
+      "total sulfur dioxide": 201.0
+    }
+  },
+  {
+    "id": "case-0283",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.042,
+      "fixed acidity": 8.3,
+      "residual sugar": 10.0,
+      "total sulfur dioxide": 169.0
+    }
+  },
+  {
+    "id": "case-0284",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.034,
+      "fixed acidity": 6.4,
+      "residual sugar": 3.9,
+      "total sulfur dioxide": 140.0
+    }
+  },
+  {
+    "id": "case-0285",
+    "measurements": {
+      "alcohol": 12.1,
+      "chlorides": 0.04,
+      "fixed acidity": 6.5,
+      "residual sugar": 3.6,
+      "total sulfur dioxide": 121.0
+    }
+  },
+  {
+    "id": "case-0286",
+    "measurements": {
+      "alcohol": 10.6,
+      "chlorides": 0.035,
+      "fixed acidity": 5.6,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 102.0
+    }
+  },
+  {
+    "id": "case-0287",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.036,
+      "fixed acidity": 6.9,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 117.0
+    }
+  },
+  {
+    "id": "case-0288",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.044,
+      "fixed acidity": 5.8,
+      "residual sugar": 4.2,
+      "total sulfur dioxide": 158.0
+    }
+  },
+  {
+    "id": "case-0289",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.048,
+      "fixed acidity": 6.4,
+      "residual sugar": 5.4,
+      "total sulfur dioxide": 164.0
+    }
+  },
+  {
+    "id": "case-0290",
+    "measurements": {
+      "alcohol": 12.1,
+      "chlorides": 0.028,
+      "fixed acidity": 7.7,
+      "residual sugar": 1.8,
+      "total sulfur dioxide": 168.0
+    }
+  },
+  {
+    "id": "case-0291",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.048,
+      "fixed acidity": 6.3,
+      "residual sugar": 6.3,
+      "total sulfur dioxide": 146.0
+    }
+  },
+  {
+    "id": "case-0292",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.045,
+      "fixed acidity": 6.2,
+      "residual sugar": 7.9,
+      "total sulfur dioxide": 208.0
+    }
+  },
+  {
+    "id": "case-0293",
+    "measurements": {
+      "alcohol": 11.9,
+      "chlorides": 0.034,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 108.0
+    }
+  },
+  {
+    "id": "case-0294",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.04,
+      "fixed acidity": 6.5,
+      "residual sugar": 7.0,
+      "total sulfur dioxide": 113.0
+    }
+  },
+  {
+    "id": "case-0295",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.096,
+      "fixed acidity": 7.6,
+      "residual sugar": 10.4,
+      "total sulfur dioxide": 177.0
+    }
+  },
+  {
+    "id": "case-0296",
+    "measurements": {
+      "alcohol": 12.5,
+      "chlorides": 0.029,
+      "fixed acidity": 6.5,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 116.0
+    }
+  },
+  {
+    "id": "case-0297",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.043,
+      "fixed acidity": 7.5,
+      "residual sugar": 12.7,
+      "total sulfur dioxide": 163.0
+    }
+  },
+  {
+    "id": "case-0298",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.041,
+      "fixed acidity": 7.7,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 102.0
+    }
+  },
+  {
+    "id": "case-0299",
+    "measurements": {
+      "alcohol": 12.8,
+      "chlorides": 0.044,
+      "fixed acidity": 7.3,
+      "residual sugar": 2.7,
+      "total sulfur dioxide": 108.0
+    }
+  },
+  {
+    "id": "case-0300",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.046,
+      "fixed acidity": 6.6,
+      "residual sugar": 14.4,
+      "total sulfur dioxide": 118.0
+    }
+  },
+  {
+    "id": "case-0301",
+    "measurements": {
+      "alcohol": 8.8,
+      "chlorides": 0.084,
+      "fixed acidity": 7.5,
+      "residual sugar": 18.35,
+      "total sulfur dioxide": 139.0
+    }
+  },
+  {
+    "id": "case-0302",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.047,
+      "fixed acidity": 7.3,
+      "residual sugar": 8.2,
+      "total sulfur dioxide": 207.0
+    }
+  },
+  {
+    "id": "case-0303",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.047,
+      "fixed acidity": 6.6,
+      "residual sugar": 8.0,
+      "total sulfur dioxide": 189.0
+    }
+  },
+  {
+    "id": "case-0304",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.062,
+      "fixed acidity": 7.7,
+      "residual sugar": 4.5,
+      "total sulfur dioxide": 115.0
+    }
+  },
+  {
+    "id": "case-0305",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.043,
+      "fixed acidity": 7.6,
+      "residual sugar": 2.1,
+      "total sulfur dioxide": 98.0
+    }
+  },
+  {
+    "id": "case-0306",
+    "measurements": {
+      "alcohol": 13.0,
+      "chlorides": 0.038,
+      "fixed acidity": 6.8,
+      "residual sugar": 5.7,
+      "total sulfur dioxide": 130.0
+    }
+  },
+  {
+    "id": "case-0307",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.049,
+      "fixed acidity": 7.4,
+      "residual sugar": 12.1,
+      "total sulfur dioxide": 122.0
+    }
+  },
+  {
+    "id": "case-0308",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.053,
+      "fixed acidity": 7.5,
+      "residual sugar": 4.6,
+      "total sulfur dioxide": 134.0
+    }
+  },
+  {
+    "id": "case-0309",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.046,
+      "fixed acidity": 5.7,
+      "residual sugar": 2.5,
+      "total sulfur dioxide": 125.0
+    }
+  },
+  {
+    "id": "case-0310",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.041,
+      "fixed acidity": 7.0,
+      "residual sugar": 7.2,
+      "total sulfur dioxide": 90.0
+    }
+  },
+  {
+    "id": "case-0311",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.039,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 131.0
+    }
+  },
+  {
+    "id": "case-0312",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.047,
+      "fixed acidity": 7.2,
+      "residual sugar": 18.15,
+      "total sulfur dioxide": 182.0
+    }
+  },
+  {
+    "id": "case-0313",
+    "measurements": {
+      "alcohol": 12.0,
+      "chlorides": 0.04,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 101.0
+    }
+  },
+  {
+    "id": "case-0314",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.043,
+      "fixed acidity": 7.0,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 104.0
+    }
+  },
+  {
+    "id": "case-0315",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.05,
+      "fixed acidity": 6.1,
+      "residual sugar": 2.2,
+      "total sulfur dioxide": 154.0
+    }
+  },
+  {
+    "id": "case-0316",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.039,
+      "fixed acidity": 7.9,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 107.0
+    }
+  },
+  {
+    "id": "case-0317",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.053,
+      "fixed acidity": 6.7,
+      "residual sugar": 8.0,
+      "total sulfur dioxide": 202.0
+    }
+  },
+  {
+    "id": "case-0318",
+    "measurements": {
+      "alcohol": 10.9,
+      "chlorides": 0.044,
+      "fixed acidity": 8.2,
+      "residual sugar": 1.0,
+      "total sulfur dioxide": 118.0
+    }
+  },
+  {
+    "id": "case-0319",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.032,
+      "fixed acidity": 7.2,
+      "residual sugar": 11.6,
+      "total sulfur dioxide": 214.0
+    }
+  },
+  {
+    "id": "case-0320",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.042,
+      "fixed acidity": 6.6,
+      "residual sugar": 4.9,
+      "total sulfur dioxide": 180.0
+    }
+  },
+  {
+    "id": "case-0321",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.024,
+      "fixed acidity": 8.9,
+      "residual sugar": 8.1,
+      "total sulfur dioxide": 202.0
+    }
+  },
+  {
+    "id": "case-0322",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.045,
+      "fixed acidity": 8.0,
+      "residual sugar": 7.6,
+      "total sulfur dioxide": 204.0
+    }
+  },
+  {
+    "id": "case-0323",
+    "measurements": {
+      "alcohol": 10.9,
+      "chlorides": 0.036,
+      "fixed acidity": 6.7,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 92.0
+    }
+  },
+  {
+    "id": "case-0324",
+    "measurements": {
+      "alcohol": 9.7,
+      "chlorides": 0.05,
+      "fixed acidity": 6.4,
+      "residual sugar": 8.4,
+      "total sulfur dioxide": 180.0
+    }
+  },
+  {
+    "id": "case-0325",
+    "measurements": {
+      "alcohol": 8.9,
+      "chlorides": 0.055,
+      "fixed acidity": 8.4,
+      "residual sugar": 11.8,
+      "total sulfur dioxide": 170.0
+    }
+  },
+  {
+    "id": "case-0326",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.04,
+      "fixed acidity": 6.2,
+      "residual sugar": 16.8,
+      "total sulfur dioxide": 129.0
+    }
+  },
+  {
+    "id": "case-0327",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.069,
+      "fixed acidity": 6.3,
+      "residual sugar": 6.9,
+      "total sulfur dioxide": 117.0
+    }
+  },
+  {
+    "id": "case-0328",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.049,
+      "fixed acidity": 6.5,
+      "residual sugar": 15.2,
+      "total sulfur dioxide": 217.0
+    }
+  },
+  {
+    "id": "case-0329",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.036,
+      "fixed acidity": 7.2,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 85.0
+    }
+  },
+  {
+    "id": "case-0330",
+    "measurements": {
+      "alcohol": 11.5,
+      "chlorides": 0.038,
+      "fixed acidity": 7.1,
+      "residual sugar": 11.0,
+      "total sulfur dioxide": 66.0
+    }
+  },
+  {
+    "id": "case-0331",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.036,
+      "fixed acidity": 5.7,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 89.0
+    }
+  },
+  {
+    "id": "case-0332",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.029,
+      "fixed acidity": 6.2,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 81.0
+    }
+  },
+  {
+    "id": "case-0333",
+    "measurements": {
+      "alcohol": 12.4,
+      "chlorides": 0.033,
+      "fixed acidity": 8.3,
+      "residual sugar": 1.15,
+      "total sulfur dioxide": 96.0
+    }
+  },
+  {
+    "id": "case-0334",
+    "measurements": {
+      "alcohol": 11.7,
+      "chlorides": 0.031,
+      "fixed acidity": 6.1,
+      "residual sugar": 8.4,
+      "total sulfur dioxide": 170.0
+    }
+  },
+  {
+    "id": "case-0335",
+    "measurements": {
+      "alcohol": 10.3,
+      "chlorides": 0.044,
+      "fixed acidity": 6.3,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 116.0
+    }
+  },
+  {
+    "id": "case-0336",
+    "measurements": {
+      "alcohol": 13.4,
+      "chlorides": 0.047,
+      "fixed acidity": 6.8,
+      "residual sugar": 2.1,
+      "total sulfur dioxide": 147.0
+    }
+  },
+  {
+    "id": "case-0337",
+    "measurements": {
+      "alcohol": 11.3,
+      "chlorides": 0.027,
+      "fixed acidity": 7.8,
+      "residual sugar": 3.2,
+      "total sulfur dioxide": 87.0
+    }
+  },
+  {
+    "id": "case-0338",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.041,
+      "fixed acidity": 9.2,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 130.0
+    }
+  },
+  {
+    "id": "case-0339",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.034,
+      "fixed acidity": 8.5,
+      "residual sugar": 9.25,
+      "total sulfur dioxide": 142.0
+    }
+  },
+  {
+    "id": "case-0340",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.075,
+      "fixed acidity": 7.0,
+      "residual sugar": 1.0,
+      "total sulfur dioxide": 71.0
+    }
+  },
+  {
+    "id": "case-0341",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.029,
+      "fixed acidity": 6.5,
+      "residual sugar": 4.8,
+      "total sulfur dioxide": 128.0
+    }
+  },
+  {
+    "id": "case-0342",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.048,
+      "fixed acidity": 6.0,
+      "residual sugar": 2.2,
+      "total sulfur dioxide": 153.0
+    }
+  },
+  {
+    "id": "case-0343",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.042,
+      "fixed acidity": 7.1,
+      "residual sugar": 1.0,
+      "total sulfur dioxide": 144.0
+    }
+  },
+  {
+    "id": "case-0344",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.065,
+      "fixed acidity": 7.4,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 140.0
+    }
+  },
+  {
+    "id": "case-0345",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.093,
+      "fixed acidity": 6.4,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 136.0
+    }
+  },
+  {
+    "id": "case-0346",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.053,
+      "fixed acidity": 6.9,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 186.0
+    }
+  },
+  {
+    "id": "case-0347",
+    "measurements": {
+      "alcohol": 11.9,
+      "chlorides": 0.045,
+      "fixed acidity": 7.0,
+      "residual sugar": 2.3,
+      "total sulfur dioxide": 118.0
+    }
+  },
+  {
+    "id": "case-0348",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.03,
+      "fixed acidity": 6.3,
+      "residual sugar": 4.0,
+      "total sulfur dioxide": 125.0
+    }
+  },
+  {
+    "id": "case-0349",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.041,
+      "fixed acidity": 6.4,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 136.0
+    }
+  },
+  {
+    "id": "case-0350",
+    "measurements": {
+      "alcohol": 8.6,
+      "chlorides": 0.057,
+      "fixed acidity": 7.3,
+      "residual sugar": 17.95,
+      "total sulfur dioxide": 149.0
+    }
+  },
+  {
+    "id": "case-0351",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.047,
+      "fixed acidity": 7.4,
+      "residual sugar": 9.1,
+      "total sulfur dioxide": 95.0
+    }
+  },
+  {
+    "id": "case-0352",
+    "measurements": {
+      "alcohol": 12.6,
+      "chlorides": 0.03,
+      "fixed acidity": 6.8,
+      "residual sugar": 2.1,
+      "total sulfur dioxide": 139.0
+    }
+  },
+  {
+    "id": "case-0353",
+    "measurements": {
+      "alcohol": 11.6,
+      "chlorides": 0.053,
+      "fixed acidity": 7.6,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 193.0
+    }
+  },
+  {
+    "id": "case-0354",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.048,
+      "fixed acidity": 6.7,
+      "residual sugar": 12.85,
+      "total sulfur dioxide": 161.0
+    }
+  },
+  {
+    "id": "case-0355",
+    "measurements": {
+      "alcohol": 11.3333333333333,
+      "chlorides": 0.051,
+      "fixed acidity": 6.5,
+      "residual sugar": 9.15,
+      "total sulfur dioxide": 166.0
+    }
+  },
+  {
+    "id": "case-0356",
+    "measurements": {
+      "alcohol": 8.9,
+      "chlorides": 0.044,
+      "fixed acidity": 6.6,
+      "residual sugar": 14.4,
+      "total sulfur dioxide": 177.0
+    }
+  },
+  {
+    "id": "case-0357",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.037,
+      "fixed acidity": 6.6,
+      "residual sugar": 10.0,
+      "total sulfur dioxide": 157.0
+    }
+  },
+  {
+    "id": "case-0358",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.041,
+      "fixed acidity": 8.9,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 188.0
+    }
+  },
+  {
+    "id": "case-0359",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.054,
+      "fixed acidity": 8.4,
+      "residual sugar": 2.8,
+      "total sulfur dioxide": 89.0
+    }
+  },
+  {
+    "id": "case-0360",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.046,
+      "fixed acidity": 7.4,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 135.0
+    }
+  },
+  {
+    "id": "case-0361",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.039,
+      "fixed acidity": 7.0,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 125.0
+    }
+  },
+  {
+    "id": "case-0362",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.044,
+      "fixed acidity": 6.0,
+      "residual sugar": 9.7,
+      "total sulfur dioxide": 98.0
+    }
+  },
+  {
+    "id": "case-0363",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.045,
+      "fixed acidity": 7.0,
+      "residual sugar": 8.7,
+      "total sulfur dioxide": 222.0
+    }
+  },
+  {
+    "id": "case-0364",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.034,
+      "fixed acidity": 8.0,
+      "residual sugar": 7.7,
+      "total sulfur dioxide": 98.0
+    }
+  },
+  {
+    "id": "case-0365",
+    "measurements": {
+      "alcohol": 12.7,
+      "chlorides": 0.032,
+      "fixed acidity": 7.2,
+      "residual sugar": 2.7,
+      "total sulfur dioxide": 151.0
+    }
+  },
+  {
+    "id": "case-0366",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.061,
+      "fixed acidity": 6.3,
+      "residual sugar": 16.0,
+      "total sulfur dioxide": 141.0
+    }
+  },
+  {
+    "id": "case-0367",
+    "measurements": {
+      "alcohol": 10.5666666666667,
+      "chlorides": 0.048,
+      "fixed acidity": 6.5,
+      "residual sugar": 1.7,
+      "total sulfur dioxide": 177.0
+    }
+  },
+  {
+    "id": "case-0368",
+    "measurements": {
+      "alcohol": 11.8,
+      "chlorides": 0.031,
+      "fixed acidity": 7.9,
+      "residual sugar": 5.3,
+      "total sulfur dioxide": 117.0
+    }
+  },
+  {
+    "id": "case-0369",
+    "measurements": {
+      "alcohol": 10.0,
+      "chlorides": 0.044,
+      "fixed acidity": 8.1,
+      "residual sugar": 9.7,
+      "total sulfur dioxide": 162.0
+    }
+  },
+  {
+    "id": "case-0370",
+    "measurements": {
+      "alcohol": 13.0,
+      "chlorides": 0.038,
+      "fixed acidity": 6.6,
+      "residual sugar": 4.0,
+      "total sulfur dioxide": 98.0
+    }
+  },
+  {
+    "id": "case-0371",
+    "measurements": {
+      "alcohol": 10.3,
+      "chlorides": 0.033,
+      "fixed acidity": 7.2,
+      "residual sugar": 5.6,
+      "total sulfur dioxide": 120.0
+    }
+  },
+  {
+    "id": "case-0372",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.062,
+      "fixed acidity": 5.8,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 140.0
+    }
+  },
+  {
+    "id": "case-0373",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.042,
+      "fixed acidity": 7.0,
+      "residual sugar": 18.75,
+      "total sulfur dioxide": 157.0
+    }
+  },
+  {
+    "id": "case-0374",
+    "measurements": {
+      "alcohol": 12.0,
+      "chlorides": 0.031,
+      "fixed acidity": 8.5,
+      "residual sugar": 4.7,
+      "total sulfur dioxide": 92.0
+    }
+  },
+  {
+    "id": "case-0375",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.036,
+      "fixed acidity": 6.3,
+      "residual sugar": 4.5,
+      "total sulfur dioxide": 157.0
+    }
+  },
+  {
+    "id": "case-0376",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.047,
+      "fixed acidity": 6.2,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 119.0
+    }
+  },
+  {
+    "id": "case-0377",
+    "measurements": {
+      "alcohol": 11.7,
+      "chlorides": 0.038,
+      "fixed acidity": 6.9,
+      "residual sugar": 2.4,
+      "total sulfur dioxide": 76.0
+    }
+  },
+  {
+    "id": "case-0378",
+    "measurements": {
+      "alcohol": 8.7,
+      "chlorides": 0.041,
+      "fixed acidity": 7.5,
+      "residual sugar": 12.1,
+      "total sulfur dioxide": 161.0
+    }
+  },
+  {
+    "id": "case-0379",
+    "measurements": {
+      "alcohol": 11.3,
+      "chlorides": 0.06,
+      "fixed acidity": 7.2,
+      "residual sugar": 7.2,
+      "total sulfur dioxide": 132.0
+    }
+  },
+  {
+    "id": "case-0380",
+    "measurements": {
+      "alcohol": 11.6,
+      "chlorides": 0.035,
+      "fixed acidity": 8.0,
+      "residual sugar": 10.0,
+      "total sulfur dioxide": 108.0
+    }
+  },
+  {
+    "id": "case-0381",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.038,
+      "fixed acidity": 6.5,
+      "residual sugar": 7.8,
+      "total sulfur dioxide": 219.0
+    }
+  },
+  {
+    "id": "case-0382",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.04,
+      "fixed acidity": 8.5,
+      "residual sugar": 0.7,
+      "total sulfur dioxide": 25.0
+    }
+  },
+  {
+    "id": "case-0383",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.031,
+      "fixed acidity": 6.0,
+      "residual sugar": 3.0,
+      "total sulfur dioxide": 118.0
+    }
+  },
+  {
+    "id": "case-0384",
+    "measurements": {
+      "alcohol": 10.6,
+      "chlorides": 0.041,
+      "fixed acidity": 6.8,
+      "residual sugar": 4.8,
+      "total sulfur dioxide": 198.0
+    }
+  },
+  {
+    "id": "case-0385",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.031,
+      "fixed acidity": 5.8,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 114.0
+    }
+  },
+  {
+    "id": "case-0386",
+    "measurements": {
+      "alcohol": 11.8,
+      "chlorides": 0.038,
+      "fixed acidity": 5.9,
+      "residual sugar": 12.8,
+      "total sulfur dioxide": 132.0
+    }
+  },
+  {
+    "id": "case-0387",
+    "measurements": {
+      "alcohol": 13.0,
+      "chlorides": 0.036,
+      "fixed acidity": 6.5,
+      "residual sugar": 4.1,
+      "total sulfur dioxide": 131.0
+    }
+  },
+  {
+    "id": "case-0388",
+    "measurements": {
+      "alcohol": 9.75,
+      "chlorides": 0.069,
+      "fixed acidity": 5.7,
+      "residual sugar": 6.3,
+      "total sulfur dioxide": 182.0
+    }
+  },
+  {
+    "id": "case-0389",
+    "measurements": {
+      "alcohol": 12.6,
+      "chlorides": 0.039,
+      "fixed acidity": 9.6,
+      "residual sugar": 2.0,
+      "total sulfur dioxide": 120.0
+    }
+  },
+  {
+    "id": "case-0390",
+    "measurements": {
+      "alcohol": 13.1,
+      "chlorides": 0.039,
+      "fixed acidity": 5.9,
+      "residual sugar": 4.7,
+      "total sulfur dioxide": 94.0
+    }
+  },
+  {
+    "id": "case-0391",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.052,
+      "fixed acidity": 7.1,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 169.0
+    }
+  },
+  {
+    "id": "case-0392",
+    "measurements": {
+      "alcohol": 12.6,
+      "chlorides": 0.04,
+      "fixed acidity": 6.4,
+      "residual sugar": 4.0,
+      "total sulfur dioxide": 81.0
+    }
+  },
+  {
+    "id": "case-0393",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.073,
+      "fixed acidity": 7.1,
+      "residual sugar": 1.7,
+      "total sulfur dioxide": 165.0
+    }
+  },
+  {
+    "id": "case-0394",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.056,
+      "fixed acidity": 7.6,
+      "residual sugar": 12.0,
+      "total sulfur dioxide": 143.0
+    }
+  },
+  {
+    "id": "case-0395",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.035,
+      "fixed acidity": 7.0,
+      "residual sugar": 3.0,
+      "total sulfur dioxide": 102.0
+    }
+  },
+  {
+    "id": "case-0396",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.054,
+      "fixed acidity": 7.6,
+      "residual sugar": 18.35,
+      "total sulfur dioxide": 197.0
+    }
+  },
+  {
+    "id": "case-0397",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.046,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 134.0
+    }
+  },
+  {
+    "id": "case-0398",
+    "measurements": {
+      "alcohol": 10.6,
+      "chlorides": 0.042,
+      "fixed acidity": 8.7,
+      "residual sugar": 0.6,
+      "total sulfur dioxide": 71.0
+    }
+  },
+  {
+    "id": "case-0399",
+    "measurements": {
+      "alcohol": 12.4,
+      "chlorides": 0.027,
+      "fixed acidity": 6.6,
+      "residual sugar": 2.0,
+      "total sulfur dioxide": 79.0
+    }
+  },
+  {
+    "id": "case-0400",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.049,
+      "fixed acidity": 6.1,
+      "residual sugar": 10.5,
+      "total sulfur dioxide": 124.0
+    }
+  },
+  {
+    "id": "case-0401",
+    "measurements": {
+      "alcohol": 9.7,
+      "chlorides": 0.034,
+      "fixed acidity": 11.8,
+      "residual sugar": 11.1,
+      "total sulfur dioxide": 123.0
+    }
+  },
+  {
+    "id": "case-0402",
+    "measurements": {
+      "alcohol": 10.6,
+      "chlorides": 0.051,
+      "fixed acidity": 7.9,
+      "residual sugar": 5.2,
+      "total sulfur dioxide": 157.0
+    }
+  },
+  {
+    "id": "case-0403",
+    "measurements": {
+      "alcohol": 11.5,
+      "chlorides": 0.039,
+      "fixed acidity": 9.0,
+      "residual sugar": 7.2,
+      "total sulfur dioxide": 84.0
+    }
+  },
+  {
+    "id": "case-0404",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.069,
+      "fixed acidity": 7.0,
+      "residual sugar": 7.4,
+      "total sulfur dioxide": 160.0
+    }
+  },
+  {
+    "id": "case-0405",
+    "measurements": {
+      "alcohol": 8.5,
+      "chlorides": 0.066,
+      "fixed acidity": 9.1,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 182.0
+    }
+  },
+  {
+    "id": "case-0406",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.093,
+      "fixed acidity": 6.2,
+      "residual sugar": 1.7,
+      "total sulfur dioxide": 161.0
+    }
+  },
+  {
+    "id": "case-0407",
+    "measurements": {
+      "alcohol": 8.9,
+      "chlorides": 0.046,
+      "fixed acidity": 6.9,
+      "residual sugar": 8.1,
+      "total sulfur dioxide": 180.0
+    }
+  },
+  {
+    "id": "case-0408",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.047,
+      "fixed acidity": 7.1,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 134.0
+    }
+  },
+  {
+    "id": "case-0409",
+    "measurements": {
+      "alcohol": 12.1,
+      "chlorides": 0.03,
+      "fixed acidity": 7.6,
+      "residual sugar": 9.5,
+      "total sulfur dioxide": 136.0
+    }
+  },
+  {
+    "id": "case-0410",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.048,
+      "fixed acidity": 6.2,
+      "residual sugar": 6.5,
+      "total sulfur dioxide": 186.0
+    }
+  },
+  {
+    "id": "case-0411",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.027,
+      "fixed acidity": 6.8,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 93.0
+    }
+  },
+  {
+    "id": "case-0412",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.042,
+      "fixed acidity": 8.3,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 47.0
+    }
+  },
+  {
+    "id": "case-0413",
+    "measurements": {
+      "alcohol": 11.3,
+      "chlorides": 0.043,
+      "fixed acidity": 5.0,
+      "residual sugar": 2.7,
+      "total sulfur dioxide": 153.0
+    }
+  },
+  {
+    "id": "case-0414",
+    "measurements": {
+      "alcohol": 10.9,
+      "chlorides": 0.03,
+      "fixed acidity": 7.4,
+      "residual sugar": 1.7,
+      "total sulfur dioxide": 128.0
+    }
+  },
+  {
+    "id": "case-0415",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.065,
+      "fixed acidity": 6.9,
+      "residual sugar": 6.2,
+      "total sulfur dioxide": 178.0
+    }
+  },
+  {
+    "id": "case-0416",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.035,
+      "fixed acidity": 6.6,
+      "residual sugar": 15.8,
+      "total sulfur dioxide": 188.0
+    }
+  },
+  {
+    "id": "case-0417",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.04,
+      "fixed acidity": 7.0,
+      "residual sugar": 19.8,
+      "total sulfur dioxide": 67.0
+    }
+  },
+  {
+    "id": "case-0418",
+    "measurements": {
+      "alcohol": 10.0,
+      "chlorides": 0.048,
+      "fixed acidity": 7.9,
+      "residual sugar": 13.3,
+      "total sulfur dioxide": 212.0
+    }
+  },
+  {
+    "id": "case-0419",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.046,
+      "fixed acidity": 7.0,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 62.0
+    }
+  },
+  {
+    "id": "case-0420",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.028,
+      "fixed acidity": 7.1,
+      "residual sugar": 8.7,
+      "total sulfur dioxide": 184.0
+    }
+  },
+  {
+    "id": "case-0421",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.172,
+      "fixed acidity": 6.7,
+      "residual sugar": 2.5,
+      "total sulfur dioxide": 158.0
+    }
+  },
+  {
+    "id": "case-0422",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.044,
+      "fixed acidity": 6.5,
+      "residual sugar": 13.3,
+      "total sulfur dioxide": 224.0
+    }
+  },
+  {
+    "id": "case-0423",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.084,
+      "fixed acidity": 7.6,
+      "residual sugar": 11.7,
+      "total sulfur dioxide": 170.0
+    }
+  },
+  {
+    "id": "case-0424",
+    "measurements": {
+      "alcohol": 12.0,
+      "chlorides": 0.024,
+      "fixed acidity": 7.1,
+      "residual sugar": 14.8,
+      "total sulfur dioxide": 142.0
+    }
+  },
+  {
+    "id": "case-0425",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.137,
+      "fixed acidity": 6.9,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 123.0
+    }
+  },
+  {
+    "id": "case-0426",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.035,
+      "fixed acidity": 6.9,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 82.0
+    }
+  },
+  {
+    "id": "case-0427",
+    "measurements": {
+      "alcohol": 10.6,
+      "chlorides": 0.028,
+      "fixed acidity": 7.2,
+      "residual sugar": 2.5,
+      "total sulfur dioxide": 157.0
+    }
+  },
+  {
+    "id": "case-0428",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.042,
+      "fixed acidity": 7.4,
+      "residual sugar": 14.2,
+      "total sulfur dioxide": 204.0
+    }
+  },
+  {
+    "id": "case-0429",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.055,
+      "fixed acidity": 6.8,
+      "residual sugar": 9.85,
+      "total sulfur dioxide": 103.0
+    }
+  },
+  {
+    "id": "case-0430",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.052,
+      "fixed acidity": 9.8,
+      "residual sugar": 8.6,
+      "total sulfur dioxide": 187.0
+    }
+  },
+  {
+    "id": "case-0431",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.042,
+      "fixed acidity": 7.0,
+      "residual sugar": 6.1,
+      "total sulfur dioxide": 184.0
+    }
+  },
+  {
+    "id": "case-0432",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.039,
+      "fixed acidity": 6.8,
+      "residual sugar": 17.5,
+      "total sulfur dioxide": 153.0
+    }
+  },
+  {
+    "id": "case-0433",
+    "measurements": {
+      "alcohol": 12.3,
+      "chlorides": 0.032,
+      "fixed acidity": 6.6,
+      "residual sugar": 6.7,
+      "total sulfur dioxide": 91.0
+    }
+  },
+  {
+    "id": "case-0434",
+    "measurements": {
+      "alcohol": 10.0,
+      "chlorides": 0.053,
+      "fixed acidity": 8.7,
+      "residual sugar": 2.3,
+      "total sulfur dioxide": 114.0
+    }
+  },
+  {
+    "id": "case-0435",
+    "measurements": {
+      "alcohol": 10.3,
+      "chlorides": 0.048,
+      "fixed acidity": 8.3,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 72.0
+    }
+  },
+  {
+    "id": "case-0436",
+    "measurements": {
+      "alcohol": 9.73333333333333,
+      "chlorides": 0.066,
+      "fixed acidity": 5.2,
+      "residual sugar": 6.2,
+      "total sulfur dioxide": 187.0
+    }
+  },
+  {
+    "id": "case-0437",
+    "measurements": {
+      "alcohol": 12.7,
+      "chlorides": 0.034,
+      "fixed acidity": 6.0,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 104.0
+    }
+  },
+  {
+    "id": "case-0438",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.056,
+      "fixed acidity": 6.9,
+      "residual sugar": 9.4,
+      "total sulfur dioxide": 183.0
+    }
+  },
+  {
+    "id": "case-0439",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.053,
+      "fixed acidity": 6.4,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 186.0
+    }
+  },
+  {
+    "id": "case-0440",
+    "measurements": {
+      "alcohol": 11.6,
+      "chlorides": 0.038,
+      "fixed acidity": 6.5,
+      "residual sugar": 2.7,
+      "total sulfur dioxide": 107.0
+    }
+  },
+  {
+    "id": "case-0441",
+    "measurements": {
+      "alcohol": 12.0,
+      "chlorides": 0.048,
+      "fixed acidity": 7.3,
+      "residual sugar": 2.3,
+      "total sulfur dioxide": 87.0
+    }
+  },
+  {
+    "id": "case-0442",
+    "measurements": {
+      "alcohol": 8.7,
+      "chlorides": 0.052,
+      "fixed acidity": 6.1,
+      "residual sugar": 3.1,
+      "total sulfur dioxide": 104.0
+    }
+  },
+  {
+    "id": "case-0443",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.063,
+      "fixed acidity": 6.0,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 120.0
+    }
+  },
+  {
+    "id": "case-0444",
+    "measurements": {
+      "alcohol": 8.9,
+      "chlorides": 0.081,
+      "fixed acidity": 6.3,
+      "residual sugar": 10.0,
+      "total sulfur dioxide": 126.0
+    }
+  },
+  {
+    "id": "case-0445",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.05,
+      "fixed acidity": 8.3,
+      "residual sugar": 8.2,
+      "total sulfur dioxide": 122.0
+    }
+  },
+  {
+    "id": "case-0446",
+    "measurements": {
+      "alcohol": 11.8,
+      "chlorides": 0.026,
+      "fixed acidity": 9.0,
+      "residual sugar": 8.1,
+      "total sulfur dioxide": 71.0
+    }
+  },
+  {
+    "id": "case-0447",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.04,
+      "fixed acidity": 5.8,
+      "residual sugar": 7.3,
+      "total sulfur dioxide": 145.0
+    }
+  },
+  {
+    "id": "case-0448",
+    "measurements": {
+      "alcohol": 8.7,
+      "chlorides": 0.037,
+      "fixed acidity": 7.2,
+      "residual sugar": 12.5,
+      "total sulfur dioxide": 156.0
+    }
+  },
+  {
+    "id": "case-0449",
+    "measurements": {
+      "alcohol": 12.5,
+      "chlorides": 0.029,
+      "fixed acidity": 7.2,
+      "residual sugar": 2.0,
+      "total sulfur dioxide": 63.0
+    }
+  },
+  {
+    "id": "case-0450",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.04,
+      "fixed acidity": 6.3,
+      "residual sugar": 6.6,
+      "total sulfur dioxide": 141.0
+    }
+  },
+  {
+    "id": "case-0451",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.03,
+      "fixed acidity": 6.9,
+      "residual sugar": 6.9,
+      "total sulfur dioxide": 116.0
+    }
+  },
+  {
+    "id": "case-0452",
+    "measurements": {
+      "alcohol": 12.1,
+      "chlorides": 0.028,
+      "fixed acidity": 7.0,
+      "residual sugar": 7.1,
+      "total sulfur dioxide": 104.0
+    }
+  },
+  {
+    "id": "case-0453",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.049,
+      "fixed acidity": 6.8,
+      "residual sugar": 5.1,
+      "total sulfur dioxide": 82.0
+    }
+  },
+  {
+    "id": "case-0454",
+    "measurements": {
+      "alcohol": 12.1,
+      "chlorides": 0.03,
+      "fixed acidity": 5.4,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 121.0
+    }
+  },
+  {
+    "id": "case-0455",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.032,
+      "fixed acidity": 6.6,
+      "residual sugar": 10.1,
+      "total sulfur dioxide": 81.0
+    }
+  },
+  {
+    "id": "case-0456",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.052,
+      "fixed acidity": 9.3,
+      "residual sugar": 7.3,
+      "total sulfur dioxide": 146.0
+    }
+  },
+  {
+    "id": "case-0457",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.036,
+      "fixed acidity": 7.5,
+      "residual sugar": 7.0,
+      "total sulfur dioxide": 161.0
+    }
+  },
+  {
+    "id": "case-0458",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.119,
+      "fixed acidity": 6.0,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 104.0
+    }
+  },
+  {
+    "id": "case-0459",
+    "measurements": {
+      "alcohol": 8.7,
+      "chlorides": 0.059,
+      "fixed acidity": 6.2,
+      "residual sugar": 12.1,
+      "total sulfur dioxide": 171.0
+    }
+  },
+  {
+    "id": "case-0460",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.03,
+      "fixed acidity": 5.6,
+      "residual sugar": 10.6,
+      "total sulfur dioxide": 119.0
+    }
+  },
+  {
+    "id": "case-0461",
+    "measurements": {
+      "alcohol": 8.5,
+      "chlorides": 0.034,
+      "fixed acidity": 6.3,
+      "residual sugar": 5.9,
+      "total sulfur dioxide": 152.0
+    }
+  },
+  {
+    "id": "case-0462",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.047,
+      "fixed acidity": 6.9,
+      "residual sugar": 1.7,
+      "total sulfur dioxide": 134.0
+    }
+  },
+  {
+    "id": "case-0463",
+    "measurements": {
+      "alcohol": 12.9,
+      "chlorides": 0.023,
+      "fixed acidity": 6.5,
+      "residual sugar": 1.0,
+      "total sulfur dioxide": 80.0
+    }
+  },
+  {
+    "id": "case-0464",
+    "measurements": {
+      "alcohol": 12.9,
+      "chlorides": 0.029,
+      "fixed acidity": 6.6,
+      "residual sugar": 11.3,
+      "total sulfur dioxide": 110.0
+    }
+  },
+  {
+    "id": "case-0465",
+    "measurements": {
+      "alcohol": 8.7,
+      "chlorides": 0.045,
+      "fixed acidity": 7.5,
+      "residual sugar": 10.9,
+      "total sulfur dioxide": 133.0
+    }
+  },
+  {
+    "id": "case-0466",
+    "measurements": {
+      "alcohol": 11.3,
+      "chlorides": 0.042,
+      "fixed acidity": 7.4,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 156.0
+    }
+  },
+  {
+    "id": "case-0467",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.06,
+      "fixed acidity": 7.3,
+      "residual sugar": 13.3,
+      "total sulfur dioxide": 196.0
+    }
+  },
+  {
+    "id": "case-0468",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.054,
+      "fixed acidity": 6.9,
+      "residual sugar": 3.0,
+      "total sulfur dioxide": 99.0
+    }
+  },
+  {
+    "id": "case-0469",
+    "measurements": {
+      "alcohol": 12.3,
+      "chlorides": 0.039,
+      "fixed acidity": 5.7,
+      "residual sugar": 5.7,
+      "total sulfur dioxide": 98.0
+    }
+  },
+  {
+    "id": "case-0470",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.048,
+      "fixed acidity": 7.0,
+      "residual sugar": 5.1,
+      "total sulfur dioxide": 168.0
+    }
+  },
+  {
+    "id": "case-0471",
+    "measurements": {
+      "alcohol": 8.8,
+      "chlorides": 0.047,
+      "fixed acidity": 7.5,
+      "residual sugar": 11.0,
+      "total sulfur dioxide": 133.0
+    }
+  },
+  {
+    "id": "case-0472",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.048,
+      "fixed acidity": 6.7,
+      "residual sugar": 2.8,
+      "total sulfur dioxide": 137.0
+    }
+  },
+  {
+    "id": "case-0473",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.036,
+      "fixed acidity": 8.1,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 119.0
+    }
+  },
+  {
+    "id": "case-0474",
+    "measurements": {
+      "alcohol": 10.9333333333333,
+      "chlorides": 0.041,
+      "fixed acidity": 6.4,
+      "residual sugar": 9.65,
+      "total sulfur dioxide": 119.0
+    }
+  },
+  {
+    "id": "case-0475",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.042,
+      "fixed acidity": 7.1,
+      "residual sugar": 2.2,
+      "total sulfur dioxide": 201.0
+    }
+  },
+  {
+    "id": "case-0476",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.037,
+      "fixed acidity": 9.4,
+      "residual sugar": 8.5,
+      "total sulfur dioxide": 208.0
+    }
+  },
+  {
+    "id": "case-0477",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.035,
+      "fixed acidity": 7.0,
+      "residual sugar": 12.3,
+      "total sulfur dioxide": 172.0
+    }
+  },
+  {
+    "id": "case-0478",
+    "measurements": {
+      "alcohol": 12.25,
+      "chlorides": 0.044,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 93.0
+    }
+  },
+  {
+    "id": "case-0479",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.053,
+      "fixed acidity": 5.8,
+      "residual sugar": 5.0,
+      "total sulfur dioxide": 106.0
+    }
+  },
+  {
+    "id": "case-0480",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.049,
+      "fixed acidity": 6.9,
+      "residual sugar": 12.7,
+      "total sulfur dioxide": 195.0
+    }
+  },
+  {
+    "id": "case-0481",
+    "measurements": {
+      "alcohol": 10.0,
+      "chlorides": 0.043,
+      "fixed acidity": 7.8,
+      "residual sugar": 7.0,
+      "total sulfur dioxide": 149.0
+    }
+  },
+  {
+    "id": "case-0482",
+    "measurements": {
+      "alcohol": 10.3,
+      "chlorides": 0.05,
+      "fixed acidity": 5.4,
+      "residual sugar": 2.3,
+      "total sulfur dioxide": 145.0
+    }
+  },
+  {
+    "id": "case-0483",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.025,
+      "fixed acidity": 7.4,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 55.0
+    }
+  },
+  {
+    "id": "case-0484",
+    "measurements": {
+      "alcohol": 12.4,
+      "chlorides": 0.033,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 111.0
+    }
+  },
+  {
+    "id": "case-0485",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.046,
+      "fixed acidity": 8.2,
+      "residual sugar": 8.0,
+      "total sulfur dioxide": 223.0
+    }
+  },
+  {
+    "id": "case-0486",
+    "measurements": {
+      "alcohol": 11.7,
+      "chlorides": 0.028,
+      "fixed acidity": 6.7,
+      "residual sugar": 2.5,
+      "total sulfur dioxide": 84.0
+    }
+  },
+  {
+    "id": "case-0487",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.057,
+      "fixed acidity": 5.9,
+      "residual sugar": 12.0,
+      "total sulfur dioxide": 224.0
+    }
+  },
+  {
+    "id": "case-0488",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.036,
+      "fixed acidity": 5.9,
+      "residual sugar": 1.0,
+      "total sulfur dioxide": 114.0
+    }
+  },
+  {
+    "id": "case-0489",
+    "measurements": {
+      "alcohol": 11.6,
+      "chlorides": 0.038,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.7,
+      "total sulfur dioxide": 101.0
+    }
+  },
+  {
+    "id": "case-0490",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.048,
+      "fixed acidity": 6.4,
+      "residual sugar": 5.5,
+      "total sulfur dioxide": 172.0
+    }
+  },
+  {
+    "id": "case-0491",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.05,
+      "fixed acidity": 8.0,
+      "residual sugar": 1.8,
+      "total sulfur dioxide": 84.0
+    }
+  },
+  {
+    "id": "case-0492",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.056,
+      "fixed acidity": 5.6,
+      "residual sugar": 10.7,
+      "total sulfur dioxide": 171.0
+    }
+  },
+  {
+    "id": "case-0493",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.041,
+      "fixed acidity": 5.4,
+      "residual sugar": 4.8,
+      "total sulfur dioxide": 113.0
+    }
+  },
+  {
+    "id": "case-0494",
+    "measurements": {
+      "alcohol": 12.4,
+      "chlorides": 0.036,
+      "fixed acidity": 3.8,
+      "residual sugar": 11.1,
+      "total sulfur dioxide": 114.0
+    }
+  },
+  {
+    "id": "case-0495",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.043,
+      "fixed acidity": 6.8,
+      "residual sugar": 5.5,
+      "total sulfur dioxide": 114.0
+    }
+  },
+  {
+    "id": "case-0496",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.03,
+      "fixed acidity": 5.6,
+      "residual sugar": 4.5,
+      "total sulfur dioxide": 112.0
+    }
+  },
+  {
+    "id": "case-0497",
+    "measurements": {
+      "alcohol": 11.8,
+      "chlorides": 0.033,
+      "fixed acidity": 7.2,
+      "residual sugar": 2.7,
+      "total sulfur dioxide": 94.0
+    }
+  },
+  {
+    "id": "case-0498",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.031,
+      "fixed acidity": 7.2,
+      "residual sugar": 4.5,
+      "total sulfur dioxide": 73.0
+    }
+  },
+  {
+    "id": "case-0499",
+    "measurements": {
+      "alcohol": 12.3,
+      "chlorides": 0.035,
+      "fixed acidity": 6.8,
+      "residual sugar": 3.4,
+      "total sulfur dioxide": 122.0
+    }
+  },
+  {
+    "id": "case-0500",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.049,
+      "fixed acidity": 6.4,
+      "residual sugar": 7.4,
+      "total sulfur dioxide": 169.0
+    }
+  },
+  {
+    "id": "case-0501",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.045,
+      "fixed acidity": 7.2,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 106.0
+    }
+  },
+  {
+    "id": "case-0502",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.029,
+      "fixed acidity": 8.3,
+      "residual sugar": 2.0,
+      "total sulfur dioxide": 141.0
+    }
+  },
+  {
+    "id": "case-0503",
+    "measurements": {
+      "alcohol": 8.7,
+      "chlorides": 0.085,
+      "fixed acidity": 7.2,
+      "residual sugar": 18.8,
+      "total sulfur dioxide": 111.0
+    }
+  },
+  {
+    "id": "case-0504",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.043,
+      "fixed acidity": 7.6,
+      "residual sugar": 1.9,
+      "total sulfur dioxide": 134.0
+    }
+  },
+  {
+    "id": "case-0505",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.084,
+      "fixed acidity": 6.5,
+      "residual sugar": 16.8,
+      "total sulfur dioxide": 222.0
+    }
+  },
+  {
+    "id": "case-0506",
+    "measurements": {
+      "alcohol": 11.7,
+      "chlorides": 0.035,
+      "fixed acidity": 5.8,
+      "residual sugar": 1.0,
+      "total sulfur dioxide": 86.0
+    }
+  },
+  {
+    "id": "case-0507",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.049,
+      "fixed acidity": 6.8,
+      "residual sugar": 1.0,
+      "total sulfur dioxide": 113.0
+    }
+  },
+  {
+    "id": "case-0508",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.04,
+      "fixed acidity": 6.5,
+      "residual sugar": 5.2,
+      "total sulfur dioxide": 140.0
+    }
+  },
+  {
+    "id": "case-0509",
+    "measurements": {
+      "alcohol": 10.9,
+      "chlorides": 0.072,
+      "fixed acidity": 8.1,
+      "residual sugar": 1.9,
+      "total sulfur dioxide": 159.0
+    }
+  },
+  {
+    "id": "case-0510",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.039,
+      "fixed acidity": 7.1,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 97.0
+    }
+  },
+  {
+    "id": "case-0511",
+    "measurements": {
+      "alcohol": 9.7,
+      "chlorides": 0.059,
+      "fixed acidity": 6.5,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 101.0
+    }
+  },
+  {
+    "id": "case-0512",
+    "measurements": {
+      "alcohol": 10.0,
+      "chlorides": 0.052,
+      "fixed acidity": 7.3,
+      "residual sugar": 9.3,
+      "total sulfur dioxide": 86.0
+    }
+  },
+  {
+    "id": "case-0513",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.053,
+      "fixed acidity": 6.5,
+      "residual sugar": 12.0,
+      "total sulfur dioxide": 177.0
+    }
+  },
+  {
+    "id": "case-0514",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.11,
+      "fixed acidity": 5.9,
+      "residual sugar": 2.2,
+      "total sulfur dioxide": 138.0
+    }
+  },
+  {
+    "id": "case-0515",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.028,
+      "fixed acidity": 8.9,
+      "residual sugar": 1.0,
+      "total sulfur dioxide": 24.0
+    }
+  },
+  {
+    "id": "case-0516",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.044,
+      "fixed acidity": 6.4,
+      "residual sugar": 9.7,
+      "total sulfur dioxide": 140.0
+    }
+  },
+  {
+    "id": "case-0517",
+    "measurements": {
+      "alcohol": 8.7,
+      "chlorides": 0.043,
+      "fixed acidity": 6.9,
+      "residual sugar": 11.2,
+      "total sulfur dioxide": 142.0
+    }
+  },
+  {
+    "id": "case-0518",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.053,
+      "fixed acidity": 6.6,
+      "residual sugar": 9.7,
+      "total sulfur dioxide": 226.0
+    }
+  },
+  {
+    "id": "case-0519",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.055,
+      "fixed acidity": 6.0,
+      "residual sugar": 7.0,
+      "total sulfur dioxide": 194.0
+    }
+  },
+  {
+    "id": "case-0520",
+    "measurements": {
+      "alcohol": 10.9666666666667,
+      "chlorides": 0.048,
+      "fixed acidity": 6.0,
+      "residual sugar": 10.8,
+      "total sulfur dioxide": 149.0
+    }
+  },
+  {
+    "id": "case-0521",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.041,
+      "fixed acidity": 6.7,
+      "residual sugar": 3.7,
+      "total sulfur dioxide": 76.0
+    }
+  },
+  {
+    "id": "case-0522",
+    "measurements": {
+      "alcohol": 12.4,
+      "chlorides": 0.016,
+      "fixed acidity": 6.1,
+      "residual sugar": 5.0,
+      "total sulfur dioxide": 113.0
+    }
+  },
+  {
+    "id": "case-0523",
+    "measurements": {
+      "alcohol": 8.8,
+      "chlorides": 0.066,
+      "fixed acidity": 6.3,
+      "residual sugar": 17.9,
+      "total sulfur dioxide": 161.0
+    }
+  },
+  {
+    "id": "case-0524",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.047,
+      "fixed acidity": 6.6,
+      "residual sugar": 8.0,
+      "total sulfur dioxide": 168.0
+    }
+  },
+  {
+    "id": "case-0525",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.032,
+      "fixed acidity": 6.8,
+      "residual sugar": 1.8,
+      "total sulfur dioxide": 130.0
+    }
+  },
+  {
+    "id": "case-0526",
+    "measurements": {
+      "alcohol": 12.4,
+      "chlorides": 0.03,
+      "fixed acidity": 6.8,
+      "residual sugar": 4.0,
+      "total sulfur dioxide": 79.0
+    }
+  },
+  {
+    "id": "case-0527",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.019,
+      "fixed acidity": 5.7,
+      "residual sugar": 2.2,
+      "total sulfur dioxide": 65.0
+    }
+  },
+  {
+    "id": "case-0528",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.096,
+      "fixed acidity": 6.2,
+      "residual sugar": 7.7,
+      "total sulfur dioxide": 210.0
+    }
+  },
+  {
+    "id": "case-0529",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.044,
+      "fixed acidity": 5.9,
+      "residual sugar": 7.9,
+      "total sulfur dioxide": 197.0
+    }
+  },
+  {
+    "id": "case-0530",
+    "measurements": {
+      "alcohol": 8.8,
+      "chlorides": 0.048,
+      "fixed acidity": 6.4,
+      "residual sugar": 14.4,
+      "total sulfur dioxide": 228.0
+    }
+  },
+  {
+    "id": "case-0531",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.041,
+      "fixed acidity": 6.9,
+      "residual sugar": 4.7,
+      "total sulfur dioxide": 148.0
+    }
+  },
+  {
+    "id": "case-0532",
+    "measurements": {
+      "alcohol": 10.3,
+      "chlorides": 0.06,
+      "fixed acidity": 7.7,
+      "residual sugar": 4.8,
+      "total sulfur dioxide": 156.0
+    }
+  },
+  {
+    "id": "case-0533",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.031,
+      "fixed acidity": 5.6,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 68.0
+    }
+  },
+  {
+    "id": "case-0534",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.075,
+      "fixed acidity": 6.0,
+      "residual sugar": 5.3,
+      "total sulfur dioxide": 201.0
+    }
+  },
+  {
+    "id": "case-0535",
+    "measurements": {
+      "alcohol": 10.5333333333333,
+      "chlorides": 0.046,
+      "fixed acidity": 6.2,
+      "residual sugar": 5.6,
+      "total sulfur dioxide": 178.0
+    }
+  },
+  {
+    "id": "case-0536",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.043,
+      "fixed acidity": 6.9,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 149.0
+    }
+  },
+  {
+    "id": "case-0537",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.036,
+      "fixed acidity": 7.1,
+      "residual sugar": 7.8,
+      "total sulfur dioxide": 128.0
+    }
+  },
+  {
+    "id": "case-0538",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.042,
+      "fixed acidity": 6.2,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 138.0
+    }
+  },
+  {
+    "id": "case-0539",
+    "measurements": {
+      "alcohol": 12.9,
+      "chlorides": 0.102,
+      "fixed acidity": 9.0,
+      "residual sugar": 2.1,
+      "total sulfur dioxide": 76.0
+    }
+  },
+  {
+    "id": "case-0540",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.044,
+      "fixed acidity": 8.0,
+      "residual sugar": 5.7,
+      "total sulfur dioxide": 124.0
+    }
+  },
+  {
+    "id": "case-0541",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.058,
+      "fixed acidity": 6.8,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 133.0
+    }
+  },
+  {
+    "id": "case-0542",
+    "measurements": {
+      "alcohol": 8.7,
+      "chlorides": 0.051,
+      "fixed acidity": 8.1,
+      "residual sugar": 13.6,
+      "total sulfur dioxide": 134.0
+    }
+  },
+  {
+    "id": "case-0543",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.048,
+      "fixed acidity": 7.5,
+      "residual sugar": 7.7,
+      "total sulfur dioxide": 180.0
+    }
+  },
+  {
+    "id": "case-0544",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.043,
+      "fixed acidity": 8.2,
+      "residual sugar": 13.9,
+      "total sulfur dioxide": 171.0
+    }
+  },
+  {
+    "id": "case-0545",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.032,
+      "fixed acidity": 5.0,
+      "residual sugar": 4.6,
+      "total sulfur dioxide": 124.0
+    }
+  },
+  {
+    "id": "case-0546",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.053,
+      "fixed acidity": 6.8,
+      "residual sugar": 10.1,
+      "total sulfur dioxide": 151.0
+    }
+  },
+  {
+    "id": "case-0547",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.038,
+      "fixed acidity": 5.6,
+      "residual sugar": 4.3,
+      "total sulfur dioxide": 97.0
+    }
+  },
+  {
+    "id": "case-0548",
+    "measurements": {
+      "alcohol": 12.6,
+      "chlorides": 0.034,
+      "fixed acidity": 6.9,
+      "residual sugar": 1.8,
+      "total sulfur dioxide": 136.0
+    }
+  },
+  {
+    "id": "case-0549",
+    "measurements": {
+      "alcohol": 12.0,
+      "chlorides": 0.037,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 115.0
+    }
+  },
+  {
+    "id": "case-0550",
+    "measurements": {
+      "alcohol": 11.3,
+      "chlorides": 0.025,
+      "fixed acidity": 6.7,
+      "residual sugar": 2.8,
+      "total sulfur dioxide": 107.0
+    }
+  },
+  {
+    "id": "case-0551",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.049,
+      "fixed acidity": 7.0,
+      "residual sugar": 13.3,
+      "total sulfur dioxide": 120.0
+    }
+  },
+  {
+    "id": "case-0552",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.04,
+      "fixed acidity": 8.8,
+      "residual sugar": 1.8,
+      "total sulfur dioxide": 148.0
+    }
+  },
+  {
+    "id": "case-0553",
+    "measurements": {
+      "alcohol": 12.9,
+      "chlorides": 0.032,
+      "fixed acidity": 7.1,
+      "residual sugar": 2.2,
+      "total sulfur dioxide": 113.0
+    }
+  },
+  {
+    "id": "case-0554",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.2,
+      "fixed acidity": 6.4,
+      "residual sugar": 3.6,
+      "total sulfur dioxide": 181.0
+    }
+  },
+  {
+    "id": "case-0555",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.029,
+      "fixed acidity": 7.1,
+      "residual sugar": 0.8,
+      "total sulfur dioxide": 86.0
+    }
+  },
+  {
+    "id": "case-0556",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.055,
+      "fixed acidity": 6.0,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 168.0
+    }
+  },
+  {
+    "id": "case-0557",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.057,
+      "fixed acidity": 6.4,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 125.0
+    }
+  },
+  {
+    "id": "case-0558",
+    "measurements": {
+      "alcohol": 12.0,
+      "chlorides": 0.041,
+      "fixed acidity": 7.3,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 94.0
+    }
+  },
+  {
+    "id": "case-0559",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.036,
+      "fixed acidity": 6.4,
+      "residual sugar": 6.7,
+      "total sulfur dioxide": 223.0
+    }
+  },
+  {
+    "id": "case-0560",
+    "measurements": {
+      "alcohol": 12.7,
+      "chlorides": 0.022,
+      "fixed acidity": 6.5,
+      "residual sugar": 7.7,
+      "total sulfur dioxide": 97.0
+    }
+  },
+  {
+    "id": "case-0561",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.046,
+      "fixed acidity": 7.5,
+      "residual sugar": 10.7,
+      "total sulfur dioxide": 95.0
+    }
+  },
+  {
+    "id": "case-0562",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.043,
+      "fixed acidity": 6.2,
+      "residual sugar": 5.0,
+      "total sulfur dioxide": 188.0
+    }
+  },
+  {
+    "id": "case-0563",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.056,
+      "fixed acidity": 7.0,
+      "residual sugar": 5.0,
+      "total sulfur dioxide": 122.0
+    }
+  },
+  {
+    "id": "case-0564",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.053,
+      "fixed acidity": 7.6,
+      "residual sugar": 8.6,
+      "total sulfur dioxide": 146.0
+    }
+  },
+  {
+    "id": "case-0565",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.04,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 114.0
+    }
+  },
+  {
+    "id": "case-0566",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.036,
+      "fixed acidity": 5.8,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 70.0
+    }
+  },
+  {
+    "id": "case-0567",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.05,
+      "fixed acidity": 7.0,
+      "residual sugar": 1.8,
+      "total sulfur dioxide": 189.0
+    }
+  },
+  {
+    "id": "case-0568",
+    "measurements": {
+      "alcohol": 12.4,
+      "chlorides": 0.028,
+      "fixed acidity": 7.3,
+      "residual sugar": 8.2,
+      "total sulfur dioxide": 111.0
+    }
+  },
+  {
+    "id": "case-0569",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.041,
+      "fixed acidity": 5.7,
+      "residual sugar": 12.2,
+      "total sulfur dioxide": 127.0
+    }
+  },
+  {
+    "id": "case-0570",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.039,
+      "fixed acidity": 6.5,
+      "residual sugar": 10.0,
+      "total sulfur dioxide": 227.0
+    }
+  },
+  {
+    "id": "case-0571",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.052,
+      "fixed acidity": 6.9,
+      "residual sugar": 10.0,
+      "total sulfur dioxide": 131.0
+    }
+  },
+  {
+    "id": "case-0572",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.036,
+      "fixed acidity": 6.7,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 86.0
+    }
+  },
+  {
+    "id": "case-0573",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.034,
+      "fixed acidity": 7.3,
+      "residual sugar": 9.4,
+      "total sulfur dioxide": 134.0
+    }
+  },
+  {
+    "id": "case-0574",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.052,
+      "fixed acidity": 6.8,
+      "residual sugar": 11.9,
+      "total sulfur dioxide": 149.0
+    }
+  },
+  {
+    "id": "case-0575",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.045,
+      "fixed acidity": 6.5,
+      "residual sugar": 16.5,
+      "total sulfur dioxide": 166.0
+    }
+  },
+  {
+    "id": "case-0576",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.044,
+      "fixed acidity": 6.8,
+      "residual sugar": 11.6,
+      "total sulfur dioxide": 220.0
+    }
+  },
+  {
+    "id": "case-0577",
+    "measurements": {
+      "alcohol": 11.5,
+      "chlorides": 0.04,
+      "fixed acidity": 6.4,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 86.0
+    }
+  },
+  {
+    "id": "case-0578",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.032,
+      "fixed acidity": 7.4,
+      "residual sugar": 4.3,
+      "total sulfur dioxide": 95.0
+    }
+  },
+  {
+    "id": "case-0579",
+    "measurements": {
+      "alcohol": 13.1,
+      "chlorides": 0.035,
+      "fixed acidity": 7.6,
+      "residual sugar": 4.6,
+      "total sulfur dioxide": 294.0
+    }
+  },
+  {
+    "id": "case-0580",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.036,
+      "fixed acidity": 8.0,
+      "residual sugar": 9.7,
+      "total sulfur dioxide": 85.0
+    }
+  },
+  {
+    "id": "case-0581",
+    "measurements": {
+      "alcohol": 11.9,
+      "chlorides": 0.046,
+      "fixed acidity": 6.3,
+      "residual sugar": 10.0,
+      "total sulfur dioxide": 212.0
+    }
+  },
+  {
+    "id": "case-0582",
+    "measurements": {
+      "alcohol": 11.7,
+      "chlorides": 0.036,
+      "fixed acidity": 8.4,
+      "residual sugar": 5.1,
+      "total sulfur dioxide": 77.0
+    }
+  },
+  {
+    "id": "case-0583",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.046,
+      "fixed acidity": 6.9,
+      "residual sugar": 7.8,
+      "total sulfur dioxide": 171.0
+    }
+  },
+  {
+    "id": "case-0584",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.117,
+      "fixed acidity": 6.7,
+      "residual sugar": 1.65,
+      "total sulfur dioxide": 240.0
+    }
+  },
+  {
+    "id": "case-0585",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.059,
+      "fixed acidity": 7.6,
+      "residual sugar": 2.0,
+      "total sulfur dioxide": 175.0
+    }
+  },
+  {
+    "id": "case-0586",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.069,
+      "fixed acidity": 7.7,
+      "residual sugar": 2.0,
+      "total sulfur dioxide": 134.0
+    }
+  },
+  {
+    "id": "case-0587",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.048,
+      "fixed acidity": 6.4,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 84.0
+    }
+  },
+  {
+    "id": "case-0588",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.04,
+      "fixed acidity": 6.8,
+      "residual sugar": 4.7,
+      "total sulfur dioxide": 103.0
+    }
+  },
+  {
+    "id": "case-0589",
+    "measurements": {
+      "alcohol": 8.9,
+      "chlorides": 0.065,
+      "fixed acidity": 6.5,
+      "residual sugar": 11.8,
+      "total sulfur dioxide": 225.0
+    }
+  },
+  {
+    "id": "case-0590",
+    "measurements": {
+      "alcohol": 12.4,
+      "chlorides": 0.033,
+      "fixed acidity": 6.8,
+      "residual sugar": 5.0,
+      "total sulfur dioxide": 156.0
+    }
+  },
+  {
+    "id": "case-0591",
+    "measurements": {
+      "alcohol": 11.6,
+      "chlorides": 0.037,
+      "fixed acidity": 7.7,
+      "residual sugar": 3.8,
+      "total sulfur dioxide": 139.0
+    }
+  },
+  {
+    "id": "case-0592",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.037,
+      "fixed acidity": 7.5,
+      "residual sugar": 2.6,
+      "total sulfur dioxide": 125.0
+    }
+  },
+  {
+    "id": "case-0593",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.042,
+      "fixed acidity": 6.5,
+      "residual sugar": 15.4,
+      "total sulfur dioxide": 195.0
+    }
+  },
+  {
+    "id": "case-0594",
+    "measurements": {
+      "alcohol": 12.6,
+      "chlorides": 0.023,
+      "fixed acidity": 6.7,
+      "residual sugar": 9.0,
+      "total sulfur dioxide": 109.0
+    }
+  },
+  {
+    "id": "case-0595",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.04,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 85.0
+    }
+  },
+  {
+    "id": "case-0596",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.038,
+      "fixed acidity": 6.4,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 110.0
+    }
+  },
+  {
+    "id": "case-0597",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.04,
+      "fixed acidity": 6.3,
+      "residual sugar": 5.8,
+      "total sulfur dioxide": 144.0
+    }
+  },
+  {
+    "id": "case-0598",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.044,
+      "fixed acidity": 8.1,
+      "residual sugar": 4.3,
+      "total sulfur dioxide": 172.0
+    }
+  },
+  {
+    "id": "case-0599",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.052,
+      "fixed acidity": 8.4,
+      "residual sugar": 5.4,
+      "total sulfur dioxide": 150.0
+    }
+  },
+  {
+    "id": "case-0600",
+    "measurements": {
+      "alcohol": 10.9,
+      "chlorides": 0.025,
+      "fixed acidity": 7.4,
+      "residual sugar": 6.1,
+      "total sulfur dioxide": 40.0
+    }
+  },
+  {
+    "id": "case-0601",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.047,
+      "fixed acidity": 6.9,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 132.0
+    }
+  },
+  {
+    "id": "case-0602",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.054,
+      "fixed acidity": 7.7,
+      "residual sugar": 3.3,
+      "total sulfur dioxide": 143.0
+    }
+  },
+  {
+    "id": "case-0603",
+    "measurements": {
+      "alcohol": 9.7,
+      "chlorides": 0.04,
+      "fixed acidity": 6.7,
+      "residual sugar": 12.1,
+      "total sulfur dioxide": 248.0
+    }
+  },
+  {
+    "id": "case-0604",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.052,
+      "fixed acidity": 7.0,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 128.0
+    }
+  },
+  {
+    "id": "case-0605",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.033,
+      "fixed acidity": 7.0,
+      "residual sugar": 8.5,
+      "total sulfur dioxide": 253.0
+    }
+  },
+  {
+    "id": "case-0606",
+    "measurements": {
+      "alcohol": 9.7,
+      "chlorides": 0.042,
+      "fixed acidity": 6.1,
+      "residual sugar": 12.0,
+      "total sulfur dioxide": 210.0
+    }
+  },
+  {
+    "id": "case-0607",
+    "measurements": {
+      "alcohol": 10.6,
+      "chlorides": 0.03,
+      "fixed acidity": 9.0,
+      "residual sugar": 12.1,
+      "total sulfur dioxide": 177.0
+    }
+  },
+  {
+    "id": "case-0608",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.042,
+      "fixed acidity": 9.2,
+      "residual sugar": 6.2,
+      "total sulfur dioxide": 93.0
+    }
+  },
+  {
+    "id": "case-0609",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.172,
+      "fixed acidity": 6.3,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 108.0
+    }
+  },
+  {
+    "id": "case-0610",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.046,
+      "fixed acidity": 8.3,
+      "residual sugar": 9.2,
+      "total sulfur dioxide": 126.0
+    }
+  },
+  {
+    "id": "case-0611",
+    "measurements": {
+      "alcohol": 11.6,
+      "chlorides": 0.023,
+      "fixed acidity": 6.1,
+      "residual sugar": 4.0,
+      "total sulfur dioxide": 112.0
+    }
+  },
+  {
+    "id": "case-0612",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.036,
+      "fixed acidity": 6.2,
+      "residual sugar": 8.9,
+      "total sulfur dioxide": 155.0
+    }
+  },
+  {
+    "id": "case-0613",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.048,
+      "fixed acidity": 6.9,
+      "residual sugar": 5.4,
+      "total sulfur dioxide": 108.0
+    }
+  },
+  {
+    "id": "case-0614",
+    "measurements": {
+      "alcohol": 11.3,
+      "chlorides": 0.041,
+      "fixed acidity": 7.5,
+      "residual sugar": 4.1,
+      "total sulfur dioxide": 163.0
+    }
+  },
+  {
+    "id": "case-0615",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.057,
+      "fixed acidity": 5.9,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 128.0
+    }
+  },
+  {
+    "id": "case-0616",
+    "measurements": {
+      "alcohol": 13.4,
+      "chlorides": 0.033,
+      "fixed acidity": 5.4,
+      "residual sugar": 6.4,
+      "total sulfur dioxide": 102.0
+    }
+  },
+  {
+    "id": "case-0617",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.056,
+      "fixed acidity": 6.9,
+      "residual sugar": 9.9,
+      "total sulfur dioxide": 91.0
+    }
+  },
+  {
+    "id": "case-0618",
+    "measurements": {
+      "alcohol": 8.7,
+      "chlorides": 0.05,
+      "fixed acidity": 7.4,
+      "residual sugar": 15.5,
+      "total sulfur dioxide": 135.0
+    }
+  },
+  {
+    "id": "case-0619",
+    "measurements": {
+      "alcohol": 12.0,
+      "chlorides": 0.048,
+      "fixed acidity": 7.6,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 76.0
+    }
+  },
+  {
+    "id": "case-0620",
+    "measurements": {
+      "alcohol": 12.7,
+      "chlorides": 0.029,
+      "fixed acidity": 5.9,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 102.0
+    }
+  },
+  {
+    "id": "case-0621",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.053,
+      "fixed acidity": 7.4,
+      "residual sugar": 11.8,
+      "total sulfur dioxide": 173.0
+    }
+  },
+  {
+    "id": "case-0622",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.036,
+      "fixed acidity": 6.9,
+      "residual sugar": 10.0,
+      "total sulfur dioxide": 167.0
+    }
+  },
+  {
+    "id": "case-0623",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.055,
+      "fixed acidity": 7.3,
+      "residual sugar": 17.3,
+      "total sulfur dioxide": 197.0
+    }
+  },
+  {
+    "id": "case-0624",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.047,
+      "fixed acidity": 6.7,
+      "residual sugar": 6.2,
+      "total sulfur dioxide": 117.0
+    }
+  },
+  {
+    "id": "case-0625",
+    "measurements": {
+      "alcohol": 10.0,
+      "chlorides": 0.044,
+      "fixed acidity": 8.0,
+      "residual sugar": 9.0,
+      "total sulfur dioxide": 185.0
+    }
+  },
+  {
+    "id": "case-0626",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.054,
+      "fixed acidity": 6.8,
+      "residual sugar": 6.6,
+      "total sulfur dioxide": 65.0
+    }
+  },
+  {
+    "id": "case-0627",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.031,
+      "fixed acidity": 6.2,
+      "residual sugar": 15.3,
+      "total sulfur dioxide": 185.0
+    }
+  },
+  {
+    "id": "case-0628",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.034,
+      "fixed acidity": 6.6,
+      "residual sugar": 8.9,
+      "total sulfur dioxide": 133.0
+    }
+  },
+  {
+    "id": "case-0629",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.045,
+      "fixed acidity": 6.8,
+      "residual sugar": 7.4,
+      "total sulfur dioxide": 143.0
+    }
+  },
+  {
+    "id": "case-0630",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.05,
+      "fixed acidity": 7.9,
+      "residual sugar": 7.4,
+      "total sulfur dioxide": 152.0
+    }
+  },
+  {
+    "id": "case-0631",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.051,
+      "fixed acidity": 6.5,
+      "residual sugar": 16.3,
+      "total sulfur dioxide": 197.0
+    }
+  },
+  {
+    "id": "case-0632",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.036,
+      "fixed acidity": 7.1,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 124.0
+    }
+  },
+  {
+    "id": "case-0633",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.045,
+      "fixed acidity": 9.0,
+      "residual sugar": 5.9,
+      "total sulfur dioxide": 159.0
+    }
+  },
+  {
+    "id": "case-0634",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.043,
+      "fixed acidity": 6.9,
+      "residual sugar": 1.9,
+      "total sulfur dioxide": 136.0
+    }
+  },
+  {
+    "id": "case-0635",
+    "measurements": {
+      "alcohol": 8.8,
+      "chlorides": 0.039,
+      "fixed acidity": 6.2,
+      "residual sugar": 17.2,
+      "total sulfur dioxide": 130.0
+    }
+  },
+  {
+    "id": "case-0636",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.054,
+      "fixed acidity": 7.2,
+      "residual sugar": 7.1,
+      "total sulfur dioxide": 224.0
+    }
+  },
+  {
+    "id": "case-0637",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.042,
+      "fixed acidity": 6.9,
+      "residual sugar": 6.3,
+      "total sulfur dioxide": 109.0
+    }
+  },
+  {
+    "id": "case-0638",
+    "measurements": {
+      "alcohol": 8.8,
+      "chlorides": 0.051,
+      "fixed acidity": 6.1,
+      "residual sugar": 9.0,
+      "total sulfur dioxide": 259.0
+    }
+  },
+  {
+    "id": "case-0639",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.047,
+      "fixed acidity": 7.7,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 106.0
+    }
+  },
+  {
+    "id": "case-0640",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.051,
+      "fixed acidity": 7.1,
+      "residual sugar": 14.5,
+      "total sulfur dioxide": 156.0
+    }
+  },
+  {
+    "id": "case-0641",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.053,
+      "fixed acidity": 6.8,
+      "residual sugar": 2.4,
+      "total sulfur dioxide": 182.0
+    }
+  },
+  {
+    "id": "case-0642",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.047,
+      "fixed acidity": 6.3,
+      "residual sugar": 7.9,
+      "total sulfur dioxide": 215.0
+    }
+  },
+  {
+    "id": "case-0643",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.174,
+      "fixed acidity": 6.0,
+      "residual sugar": 7.3,
+      "total sulfur dioxide": 159.0
+    }
+  },
+  {
+    "id": "case-0644",
+    "measurements": {
+      "alcohol": 11.5,
+      "chlorides": 0.036,
+      "fixed acidity": 6.9,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 55.0
+    }
+  },
+  {
+    "id": "case-0645",
+    "measurements": {
+      "alcohol": 12.3,
+      "chlorides": 0.043,
+      "fixed acidity": 6.8,
+      "residual sugar": 5.2,
+      "total sulfur dioxide": 176.0
+    }
+  },
+  {
+    "id": "case-0646",
+    "measurements": {
+      "alcohol": 14.0,
+      "chlorides": 0.025,
+      "fixed acidity": 5.8,
+      "residual sugar": 2.6,
+      "total sulfur dioxide": 120.0
+    }
+  },
+  {
+    "id": "case-0647",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.053,
+      "fixed acidity": 7.1,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 183.0
+    }
+  },
+  {
+    "id": "case-0648",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.047,
+      "fixed acidity": 6.8,
+      "residual sugar": 1.9,
+      "total sulfur dioxide": 101.0
+    }
+  },
+  {
+    "id": "case-0649",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.041,
+      "fixed acidity": 6.0,
+      "residual sugar": 2.0,
+      "total sulfur dioxide": 95.0
+    }
+  },
+  {
+    "id": "case-0650",
+    "measurements": {
+      "alcohol": 11.6,
+      "chlorides": 0.054,
+      "fixed acidity": 8.0,
+      "residual sugar": 2.0,
+      "total sulfur dioxide": 121.0
+    }
+  },
+  {
+    "id": "case-0651",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.053,
+      "fixed acidity": 7.9,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 150.0
+    }
+  },
+  {
+    "id": "case-0652",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.047,
+      "fixed acidity": 7.6,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 142.0
+    }
+  },
+  {
+    "id": "case-0653",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.06,
+      "fixed acidity": 6.7,
+      "residual sugar": 5.4,
+      "total sulfur dioxide": 105.0
+    }
+  },
+  {
+    "id": "case-0654",
+    "measurements": {
+      "alcohol": 10.3,
+      "chlorides": 0.049,
+      "fixed acidity": 6.3,
+      "residual sugar": 1.8,
+      "total sulfur dioxide": 163.0
+    }
+  },
+  {
+    "id": "case-0655",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.043,
+      "fixed acidity": 6.3,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 155.0
+    }
+  },
+  {
+    "id": "case-0656",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.042,
+      "fixed acidity": 7.6,
+      "residual sugar": 6.5,
+      "total sulfur dioxide": 160.0
+    }
+  },
+  {
+    "id": "case-0657",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.04,
+      "fixed acidity": 6.3,
+      "residual sugar": 4.7,
+      "total sulfur dioxide": 168.0
+    }
+  },
+  {
+    "id": "case-0658",
+    "measurements": {
+      "alcohol": 10.9,
+      "chlorides": 0.039,
+      "fixed acidity": 6.7,
+      "residual sugar": 10.2,
+      "total sulfur dioxide": 115.0
+    }
+  },
+  {
+    "id": "case-0659",
+    "measurements": {
+      "alcohol": 11.3,
+      "chlorides": 0.034,
+      "fixed acidity": 6.8,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 102.0
+    }
+  },
+  {
+    "id": "case-0660",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.045,
+      "fixed acidity": 6.0,
+      "residual sugar": 7.6,
+      "total sulfur dioxide": 118.0
+    }
+  },
+  {
+    "id": "case-0661",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.133,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 136.0
+    }
+  },
+  {
+    "id": "case-0662",
+    "measurements": {
+      "alcohol": 9.5,
+      "chlorides": 0.051,
+      "fixed acidity": 6.5,
+      "residual sugar": 8.0,
+      "total sulfur dioxide": 197.0
+    }
+  },
+  {
+    "id": "case-0663",
+    "measurements": {
+      "alcohol": 13.4,
+      "chlorides": 0.034,
+      "fixed acidity": 6.6,
+      "residual sugar": 2.8,
+      "total sulfur dioxide": 85.0
+    }
+  },
+  {
+    "id": "case-0664",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.052,
+      "fixed acidity": 6.8,
+      "residual sugar": 6.2,
+      "total sulfur dioxide": 106.0
+    }
+  },
+  {
+    "id": "case-0665",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.048,
+      "fixed acidity": 6.6,
+      "residual sugar": 7.2,
+      "total sulfur dioxide": 178.0
+    }
+  },
+  {
+    "id": "case-0666",
+    "measurements": {
+      "alcohol": 10.6,
+      "chlorides": 0.034,
+      "fixed acidity": 7.0,
+      "residual sugar": 4.0,
+      "total sulfur dioxide": 127.0
+    }
+  },
+  {
+    "id": "case-0667",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.036,
+      "fixed acidity": 7.2,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 73.0
+    }
+  },
+  {
+    "id": "case-0668",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.041,
+      "fixed acidity": 7.4,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 99.0
+    }
+  },
+  {
+    "id": "case-0669",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.038,
+      "fixed acidity": 6.7,
+      "residual sugar": 5.0,
+      "total sulfur dioxide": 157.0
+    }
+  },
+  {
+    "id": "case-0670",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.04,
+      "fixed acidity": 6.6,
+      "residual sugar": 11.9,
+      "total sulfur dioxide": 159.0
+    }
+  },
+  {
+    "id": "case-0671",
+    "measurements": {
+      "alcohol": 9.9,
+      "chlorides": 0.034,
+      "fixed acidity": 6.7,
+      "residual sugar": 4.7,
+      "total sulfur dioxide": 156.0
+    }
+  },
+  {
+    "id": "case-0672",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.042,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 140.0
+    }
+  },
+  {
+    "id": "case-0673",
+    "measurements": {
+      "alcohol": 11.55,
+      "chlorides": 0.052,
+      "fixed acidity": 5.9,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 86.0
+    }
+  },
+  {
+    "id": "case-0674",
+    "measurements": {
+      "alcohol": 13.4,
+      "chlorides": 0.032,
+      "fixed acidity": 6.2,
+      "residual sugar": 6.1,
+      "total sulfur dioxide": 86.0
+    }
+  },
+  {
+    "id": "case-0675",
+    "measurements": {
+      "alcohol": 9.7,
+      "chlorides": 0.054,
+      "fixed acidity": 7.5,
+      "residual sugar": 14.8,
+      "total sulfur dioxide": 174.0
+    }
+  },
+  {
+    "id": "case-0676",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.067,
+      "fixed acidity": 6.9,
+      "residual sugar": 5.0,
+      "total sulfur dioxide": 150.0
+    }
+  },
+  {
+    "id": "case-0677",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.021,
+      "fixed acidity": 7.1,
+      "residual sugar": 3.8,
+      "total sulfur dioxide": 142.0
+    }
+  },
+  {
+    "id": "case-0678",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.047,
+      "fixed acidity": 5.6,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 127.0
+    }
+  },
+  {
+    "id": "case-0679",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.061,
+      "fixed acidity": 7.4,
+      "residual sugar": 5.7,
+      "total sulfur dioxide": 94.0
+    }
+  },
+  {
+    "id": "case-0680",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.038,
+      "fixed acidity": 6.0,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 138.0
+    }
+  },
+  {
+    "id": "case-0681",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.033,
+      "fixed acidity": 5.3,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 97.0
+    }
+  },
+  {
+    "id": "case-0682",
+    "measurements": {
+      "alcohol": 12.0,
+      "chlorides": 0.021,
+      "fixed acidity": 6.15,
+      "residual sugar": 3.2,
+      "total sulfur dioxide": 80.0
+    }
+  },
+  {
+    "id": "case-0683",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.033,
+      "fixed acidity": 6.2,
+      "residual sugar": 0.9,
+      "total sulfur dioxide": 51.0
+    }
+  },
+  {
+    "id": "case-0684",
+    "measurements": {
+      "alcohol": 12.8,
+      "chlorides": 0.03,
+      "fixed acidity": 3.9,
+      "residual sugar": 4.2,
+      "total sulfur dioxide": 118.0
+    }
+  },
+  {
+    "id": "case-0685",
+    "measurements": {
+      "alcohol": 9.7,
+      "chlorides": 0.032,
+      "fixed acidity": 6.5,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 112.0
+    }
+  },
+  {
+    "id": "case-0686",
+    "measurements": {
+      "alcohol": 9.7,
+      "chlorides": 0.055,
+      "fixed acidity": 7.4,
+      "residual sugar": 8.2,
+      "total sulfur dioxide": 188.0
+    }
+  },
+  {
+    "id": "case-0687",
+    "measurements": {
+      "alcohol": 12.0,
+      "chlorides": 0.032,
+      "fixed acidity": 7.7,
+      "residual sugar": 19.95,
+      "total sulfur dioxide": 164.0
+    }
+  },
+  {
+    "id": "case-0688",
+    "measurements": {
+      "alcohol": 9.7,
+      "chlorides": 0.036,
+      "fixed acidity": 8.0,
+      "residual sugar": 17.2,
+      "total sulfur dioxide": 219.0
+    }
+  },
+  {
+    "id": "case-0689",
+    "measurements": {
+      "alcohol": 11.8,
+      "chlorides": 0.019,
+      "fixed acidity": 6.8,
+      "residual sugar": 2.0,
+      "total sulfur dioxide": 72.0
+    }
+  },
+  {
+    "id": "case-0690",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.031,
+      "fixed acidity": 5.9,
+      "residual sugar": 6.4,
+      "total sulfur dioxide": 134.0
+    }
+  },
+  {
+    "id": "case-0691",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.05,
+      "fixed acidity": 7.4,
+      "residual sugar": 9.6,
+      "total sulfur dioxide": 134.0
+    }
+  },
+  {
+    "id": "case-0692",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.054,
+      "fixed acidity": 7.2,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 105.0
+    }
+  },
+  {
+    "id": "case-0693",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.031,
+      "fixed acidity": 6.3,
+      "residual sugar": 1.8,
+      "total sulfur dioxide": 61.0
+    }
+  },
+  {
+    "id": "case-0694",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.06,
+      "fixed acidity": 7.5,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 75.0
+    }
+  },
+  {
+    "id": "case-0695",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.042,
+      "fixed acidity": 6.1,
+      "residual sugar": 2.8,
+      "total sulfur dioxide": 162.0
+    }
+  },
+  {
+    "id": "case-0696",
+    "measurements": {
+      "alcohol": 8.8,
+      "chlorides": 0.044,
+      "fixed acidity": 6.8,
+      "residual sugar": 11.8,
+      "total sulfur dioxide": 163.0
+    }
+  },
+  {
+    "id": "case-0697",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.05,
+      "fixed acidity": 6.9,
+      "residual sugar": 13.3,
+      "total sulfur dioxide": 132.0
+    }
+  },
+  {
+    "id": "case-0698",
+    "measurements": {
+      "alcohol": 8.9,
+      "chlorides": 0.052,
+      "fixed acidity": 6.6,
+      "residual sugar": 8.5,
+      "total sulfur dioxide": 211.0
+    }
+  },
+  {
+    "id": "case-0699",
+    "measurements": {
+      "alcohol": 10.0,
+      "chlorides": 0.049,
+      "fixed acidity": 8.6,
+      "residual sugar": 2.2,
+      "total sulfur dioxide": 111.0
+    }
+  },
+  {
+    "id": "case-0700",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.047,
+      "fixed acidity": 5.7,
+      "residual sugar": 2.3,
+      "total sulfur dioxide": 189.0
+    }
+  },
+  {
+    "id": "case-0701",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.038,
+      "fixed acidity": 7.4,
+      "residual sugar": 12.3,
+      "total sulfur dioxide": 183.0
+    }
+  },
+  {
+    "id": "case-0702",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.032,
+      "fixed acidity": 7.6,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 106.0
+    }
+  },
+  {
+    "id": "case-0703",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.04,
+      "fixed acidity": 8.2,
+      "residual sugar": 5.2,
+      "total sulfur dioxide": 100.0
+    }
+  },
+  {
+    "id": "case-0704",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.034,
+      "fixed acidity": 7.2,
+      "residual sugar": 11.4,
+      "total sulfur dioxide": 174.0
+    }
+  },
+  {
+    "id": "case-0705",
+    "measurements": {
+      "alcohol": 8.8,
+      "chlorides": 0.094,
+      "fixed acidity": 6.1,
+      "residual sugar": 10.6,
+      "total sulfur dioxide": 169.0
+    }
+  },
+  {
+    "id": "case-0706",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.046,
+      "fixed acidity": 6.7,
+      "residual sugar": 2.1,
+      "total sulfur dioxide": 96.0
+    }
+  },
+  {
+    "id": "case-0707",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.068,
+      "fixed acidity": 7.6,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 55.0
+    }
+  },
+  {
+    "id": "case-0708",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.03,
+      "fixed acidity": 6.0,
+      "residual sugar": 12.0,
+      "total sulfur dioxide": 98.0
+    }
+  },
+  {
+    "id": "case-0709",
+    "measurements": {
+      "alcohol": 10.3,
+      "chlorides": 0.032,
+      "fixed acidity": 7.2,
+      "residual sugar": 5.6,
+      "total sulfur dioxide": 120.0
+    }
+  },
+  {
+    "id": "case-0710",
+    "measurements": {
+      "alcohol": 9.7,
+      "chlorides": 0.044,
+      "fixed acidity": 7.1,
+      "residual sugar": 6.0,
+      "total sulfur dioxide": 77.0
+    }
+  },
+  {
+    "id": "case-0711",
+    "measurements": {
+      "alcohol": 12.9,
+      "chlorides": 0.037,
+      "fixed acidity": 6.2,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 86.0
+    }
+  },
+  {
+    "id": "case-0712",
+    "measurements": {
+      "alcohol": 12.2,
+      "chlorides": 0.034,
+      "fixed acidity": 6.7,
+      "residual sugar": 7.9,
+      "total sulfur dioxide": 123.0
+    }
+  },
+  {
+    "id": "case-0713",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.047,
+      "fixed acidity": 6.8,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 167.0
+    }
+  },
+  {
+    "id": "case-0714",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.05,
+      "fixed acidity": 7.5,
+      "residual sugar": 12.7,
+      "total sulfur dioxide": 209.0
+    }
+  },
+  {
+    "id": "case-0715",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.119,
+      "fixed acidity": 7.15,
+      "residual sugar": 9.6,
+      "total sulfur dioxide": 178.0
+    }
+  },
+  {
+    "id": "case-0716",
+    "measurements": {
+      "alcohol": 9.3,
+      "chlorides": 0.137,
+      "fixed acidity": 6.6,
+      "residual sugar": 5.3,
+      "total sulfur dioxide": 163.0
+    }
+  },
+  {
+    "id": "case-0717",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.042,
+      "fixed acidity": 8.0,
+      "residual sugar": 17.55,
+      "total sulfur dioxide": 233.0
+    }
+  },
+  {
+    "id": "case-0718",
+    "measurements": {
+      "alcohol": 11.1,
+      "chlorides": 0.047,
+      "fixed acidity": 7.6,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 154.0
+    }
+  },
+  {
+    "id": "case-0719",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.039,
+      "fixed acidity": 7.1,
+      "residual sugar": 1.4,
+      "total sulfur dioxide": 128.0
+    }
+  },
+  {
+    "id": "case-0720",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.083,
+      "fixed acidity": 6.4,
+      "residual sugar": 20.2,
+      "total sulfur dioxide": 157.0
+    }
+  },
+  {
+    "id": "case-0721",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.046,
+      "fixed acidity": 6.0,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 182.0
+    }
+  },
+  {
+    "id": "case-0722",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.044,
+      "fixed acidity": 6.5,
+      "residual sugar": 2.0,
+      "total sulfur dioxide": 90.0
+    }
+  },
+  {
+    "id": "case-0723",
+    "measurements": {
+      "alcohol": 11.8,
+      "chlorides": 0.035,
+      "fixed acidity": 5.9,
+      "residual sugar": 5.0,
+      "total sulfur dioxide": 97.0
+    }
+  },
+  {
+    "id": "case-0724",
+    "measurements": {
+      "alcohol": 12.5,
+      "chlorides": 0.035,
+      "fixed acidity": 6.9,
+      "residual sugar": 6.0,
+      "total sulfur dioxide": 141.0
+    }
+  },
+  {
+    "id": "case-0725",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.038,
+      "fixed acidity": 6.4,
+      "residual sugar": 4.5,
+      "total sulfur dioxide": 119.0
+    }
+  },
+  {
+    "id": "case-0726",
+    "measurements": {
+      "alcohol": 10.3,
+      "chlorides": 0.051,
+      "fixed acidity": 6.0,
+      "residual sugar": 2.3,
+      "total sulfur dioxide": 147.0
+    }
+  },
+  {
+    "id": "case-0727",
+    "measurements": {
+      "alcohol": 9.1,
+      "chlorides": 0.049,
+      "fixed acidity": 6.7,
+      "residual sugar": 9.2,
+      "total sulfur dioxide": 150.0
+    }
+  },
+  {
+    "id": "case-0728",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.04,
+      "fixed acidity": 7.3,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 173.0
+    }
+  },
+  {
+    "id": "case-0729",
+    "measurements": {
+      "alcohol": 13.0,
+      "chlorides": 0.032,
+      "fixed acidity": 5.8,
+      "residual sugar": 4.3,
+      "total sulfur dioxide": 115.0
+    }
+  },
+  {
+    "id": "case-0730",
+    "measurements": {
+      "alcohol": 9.6,
+      "chlorides": 0.055,
+      "fixed acidity": 7.5,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 153.0
+    }
+  },
+  {
+    "id": "case-0731",
+    "measurements": {
+      "alcohol": 10.3,
+      "chlorides": 0.046,
+      "fixed acidity": 6.8,
+      "residual sugar": 8.9,
+      "total sulfur dioxide": 188.0
+    }
+  },
+  {
+    "id": "case-0732",
+    "measurements": {
+      "alcohol": 13.1,
+      "chlorides": 0.031,
+      "fixed acidity": 6.5,
+      "residual sugar": 7.8,
+      "total sulfur dioxide": 216.0
+    }
+  },
+  {
+    "id": "case-0733",
+    "measurements": {
+      "alcohol": 9.8,
+      "chlorides": 0.039,
+      "fixed acidity": 6.6,
+      "residual sugar": 11.4,
+      "total sulfur dioxide": 165.0
+    }
+  },
+  {
+    "id": "case-0734",
+    "measurements": {
+      "alcohol": 11.6,
+      "chlorides": 0.039,
+      "fixed acidity": 6.0,
+      "residual sugar": 1.1,
+      "total sulfur dioxide": 126.0
+    }
+  },
+  {
+    "id": "case-0735",
+    "measurements": {
+      "alcohol": 12.6,
+      "chlorides": 0.032,
+      "fixed acidity": 5.0,
+      "residual sugar": 4.5,
+      "total sulfur dioxide": 178.0
+    }
+  },
+  {
+    "id": "case-0736",
+    "measurements": {
+      "alcohol": 9.0,
+      "chlorides": 0.047,
+      "fixed acidity": 7.5,
+      "residual sugar": 13.2,
+      "total sulfur dioxide": 179.0
+    }
+  },
+  {
+    "id": "case-0737",
+    "measurements": {
+      "alcohol": 8.9,
+      "chlorides": 0.066,
+      "fixed acidity": 7.4,
+      "residual sugar": 14.0,
+      "total sulfur dioxide": 198.0
+    }
+  },
+  {
+    "id": "case-0738",
+    "measurements": {
+      "alcohol": 13.55,
+      "chlorides": 0.037,
+      "fixed acidity": 5.5,
+      "residual sugar": 1.7,
+      "total sulfur dioxide": 118.0
+    }
+  },
+  {
+    "id": "case-0739",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.034,
+      "fixed acidity": 6.4,
+      "residual sugar": 0.9,
+      "total sulfur dioxide": 114.0
+    }
+  },
+  {
+    "id": "case-0740",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.034,
+      "fixed acidity": 7.9,
+      "residual sugar": 7.35,
+      "total sulfur dioxide": 154.0
+    }
+  },
+  {
+    "id": "case-0741",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.032,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.5,
+      "total sulfur dioxide": 112.0
+    }
+  },
+  {
+    "id": "case-0742",
+    "measurements": {
+      "alcohol": 10.0,
+      "chlorides": 0.044,
+      "fixed acidity": 7.8,
+      "residual sugar": 7.5,
+      "total sulfur dioxide": 160.0
+    }
+  },
+  {
+    "id": "case-0743",
+    "measurements": {
+      "alcohol": 11.2,
+      "chlorides": 0.057,
+      "fixed acidity": 8.0,
+      "residual sugar": 1.0,
+      "total sulfur dioxide": 111.0
+    }
+  },
+  {
+    "id": "case-0744",
+    "measurements": {
+      "alcohol": 11.5,
+      "chlorides": 0.04,
+      "fixed acidity": 6.5,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 148.0
+    }
+  },
+  {
+    "id": "case-0745",
+    "measurements": {
+      "alcohol": 11.4,
+      "chlorides": 0.046,
+      "fixed acidity": 6.4,
+      "residual sugar": 2.0,
+      "total sulfur dioxide": 133.0
+    }
+  },
+  {
+    "id": "case-0746",
+    "measurements": {
+      "alcohol": 10.5,
+      "chlorides": 0.038,
+      "fixed acidity": 6.2,
+      "residual sugar": 1.7,
+      "total sulfur dioxide": 150.0
+    }
+  },
+  {
+    "id": "case-0747",
+    "measurements": {
+      "alcohol": 13.0,
+      "chlorides": 0.023,
+      "fixed acidity": 6.2,
+      "residual sugar": 1.9,
+      "total sulfur dioxide": 56.0
+    }
+  },
+  {
+    "id": "case-0748",
+    "measurements": {
+      "alcohol": 9.4,
+      "chlorides": 0.045,
+      "fixed acidity": 6.9,
+      "residual sugar": 7.2,
+      "total sulfur dioxide": 190.0
+    }
+  },
+  {
+    "id": "case-0749",
+    "measurements": {
+      "alcohol": 9.2,
+      "chlorides": 0.065,
+      "fixed acidity": 6.2,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 143.0
+    }
+  },
+  {
+    "id": "case-0750",
+    "measurements": {
+      "alcohol": 12.4,
+      "chlorides": 0.048,
+      "fixed acidity": 9.0,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 107.0
+    }
+  },
+  {
+    "id": "case-0751",
+    "measurements": {
+      "alcohol": 11.0,
+      "chlorides": 0.061,
+      "fixed acidity": 7.7,
+      "residual sugar": 8.1,
+      "total sulfur dioxide": 144.0
+    }
+  },
+  {
+    "id": "case-0752",
+    "measurements": {
+      "alcohol": 13.4,
+      "chlorides": 0.069,
+      "fixed acidity": 6.7,
+      "residual sugar": 4.3,
+      "total sulfur dioxide": 114.0
+    }
+  },
+  {
+    "id": "case-0753",
+    "measurements": {
+      "alcohol": 10.1,
+      "chlorides": 0.047,
+      "fixed acidity": 7.0,
+      "residual sugar": 7.3,
+      "total sulfur dioxide": 220.0
+    }
+  },
+  {
+    "id": "case-0754",
+    "measurements": {
+      "alcohol": 12.4,
+      "chlorides": 0.02,
+      "fixed acidity": 6.6,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 89.0
+    }
+  },
+  {
+    "id": "case-0755",
+    "measurements": {
+      "alcohol": 10.7,
+      "chlorides": 0.06,
+      "fixed acidity": 7.5,
+      "residual sugar": 1.2,
+      "total sulfur dioxide": 111.0
+    }
+  },
+  {
+    "id": "case-0756",
+    "measurements": {
+      "alcohol": 11.9,
+      "chlorides": 0.036,
+      "fixed acidity": 5.8,
+      "residual sugar": 5.9,
+      "total sulfur dioxide": 73.0
+    }
+  },
+  {
+    "id": "case-0757",
+    "measurements": {
+      "alcohol": 10.4,
+      "chlorides": 0.03,
+      "fixed acidity": 8.1,
+      "residual sugar": 1.7,
+      "total sulfur dioxide": 103.0
+    }
+  },
+  {
+    "id": "case-0758",
+    "measurements": {
+      "alcohol": 10.6,
+      "chlorides": 0.076,
+      "fixed acidity": 8.5,
+      "residual sugar": 1.0,
+      "total sulfur dioxide": 57.0
+    }
+  },
+  {
+    "id": "case-0759",
+    "measurements": {
+      "alcohol": 13.0,
+      "chlorides": 0.028,
+      "fixed acidity": 8.1,
+      "residual sugar": 8.2,
+      "total sulfur dioxide": 142.0
+    }
+  },
+  {
+    "id": "case-0760",
+    "measurements": {
+      "alcohol": 9.7,
+      "chlorides": 0.038,
+      "fixed acidity": 6.5,
+      "residual sugar": 7.6,
+      "total sulfur dioxide": 203.0
+    }
+  },
+  {
+    "id": "case-0761",
+    "measurements": {
+      "alcohol": 10.8,
+      "chlorides": 0.027,
+      "fixed acidity": 6.3,
+      "residual sugar": 1.6,
+      "total sulfur dioxide": 141.0
+    }
+  },
+  {
+    "id": "case-0762",
+    "measurements": {
+      "alcohol": 11.7333333333333,
+      "chlorides": 0.036,
+      "fixed acidity": 6.0,
+      "residual sugar": 1.3,
+      "total sulfur dioxide": 118.0
+    }
+  },
+  {
+    "id": "case-0763",
+    "measurements": {
+      "alcohol": 10.2,
+      "chlorides": 0.057,
+      "fixed acidity": 6.8,
+      "residual sugar": 7.0,
+      "total sulfur dioxide": 208.0
+    }
+  }
+]
