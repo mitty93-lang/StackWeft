@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: Cite ThermoLite and the underlying SML2010 data.
+title: "ThermoLite: offline compact indoor temperature forecasting and reconciliation"
+version: 0.1.0
+authors:
+  - given-names: Adam Joseph
+    family-names: Rivers
+    affiliation: Synthicsoft Labs LLC
+repository-code: https://github.com/mitty93-lang/StackWeft
+license: MIT
+abstract: "Creator: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. Data and fitted weights retain original CC BY 4.0 attribution; SML2010 DOI 10.24432/C5RS3S."

@@ -1,0 +1,184 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "forecast_sha256": "30592344fb7971aae8298cc6167b92ef363d2e131084993eb59e3769f4a2820b",
+  "outcomes_sha256": "1f7f20a3ca6c9410b7b8f6eadcc9227c2a5a532fa025064ef2f1274f3abfeeb5",
+  "records": [
+    {
+      "drift_c": 21.6434,
+      "estimate_c": 21.554737,
+      "measured_c": 21.8067,
+      "origin_utc": "2012-04-18T10:00:00Z",
+      "persistence_c": 20.7507,
+      "signed_drift_minus_measured_c": -0.1633,
+      "signed_estimate_minus_measured_c": -0.251963,
+      "status": "model",
+      "target_utc": "2012-04-18T11:00:00Z"
+    },
+    {
+      "drift_c": 21.898,
+      "estimate_c": 21.806413,
+      "measured_c": 22.0453,
+      "origin_utc": "2012-04-18T10:15:00Z",
+      "persistence_c": 20.976,
+      "signed_drift_minus_measured_c": -0.1473,
+      "signed_estimate_minus_measured_c": -0.238887,
+      "status": "model",
+      "target_utc": "2012-04-18T11:15:00Z"
+    },
+    {
+      "drift_c": 22.1907,
+      "estimate_c": 22.09585,
+      "measured_c": 22.228,
+      "origin_utc": "2012-04-18T10:30:00Z",
+      "persistence_c": 21.236,
+      "signed_drift_minus_measured_c": -0.0373,
+      "signed_estimate_minus_measured_c": -0.13215,
+      "status": "model",
+      "target_utc": "2012-04-18T11:30:00Z"
+    },
+    {
+      "drift_c": 22.5467,
+      "estimate_c": 22.445862,
+      "measured_c": 22.3933,
+      "origin_utc": "2012-04-18T10:45:00Z",
+      "persistence_c": 21.532,
+      "signed_drift_minus_measured_c": 0.1534,
+      "signed_estimate_minus_measured_c": 0.052562,
+      "status": "model",
+      "target_utc": "2012-04-18T11:45:00Z"
+    },
+    {
+      "drift_c": 22.8627,
+      "estimate_c": 22.757741,
+      "measured_c": 22.5173,
+      "origin_utc": "2012-04-18T11:00:00Z",
+      "persistence_c": 21.8067,
+      "signed_drift_minus_measured_c": 0.3454,
+      "signed_estimate_minus_measured_c": 0.240441,
+      "status": "model",
+      "target_utc": "2012-04-18T12:00:00Z"
+    },
+    {
+      "drift_c": 23.1146,
+      "estimate_c": 23.008314,
+      "measured_c": 22.5813,
+      "origin_utc": "2012-04-18T11:15:00Z",
+      "persistence_c": 22.0453,
+      "signed_drift_minus_measured_c": 0.5333,
+      "signed_estimate_minus_measured_c": 0.427014,
+      "status": "model",
+      "target_utc": "2012-04-18T12:15:00Z"
+    },
+    {
+      "drift_c": 23.22,
+      "estimate_c": 23.121427,
+      "measured_c": 22.7893,
+      "origin_utc": "2012-04-18T11:30:00Z",
+      "persistence_c": 22.228,
+      "signed_drift_minus_measured_c": 0.4307,
+      "signed_estimate_minus_measured_c": 0.332127,
+      "status": "model",
+      "target_utc": "2012-04-18T12:30:00Z"
+    },
+    {
+      "drift_c": 23.2546,
+      "estimate_c": 23.16907,
+      "measured_c": 22.9827,
+      "origin_utc": "2012-04-18T11:45:00Z",
+      "persistence_c": 22.3933,
+      "signed_drift_minus_measured_c": 0.2719,
+      "signed_estimate_minus_measured_c": 0.18637,
+      "status": "model",
+      "target_utc": "2012-04-18T12:45:00Z"
+    },
+    {
+      "drift_c": 23.2279,
+      "estimate_c": 23.157409,
+      "measured_c": 23.2027,
+      "origin_utc": "2012-04-18T12:00:00Z",
+      "persistence_c": 22.5173,
+      "signed_drift_minus_measured_c": 0.0252,
+      "signed_estimate_minus_measured_c": -0.045291,
+      "status": "model",
+      "target_utc": "2012-04-18T13:00:00Z"
+    },
+    {
+      "drift_c": 23.1173,
+      "estimate_c": 23.064232,
+      "measured_c": 23.3867,
+      "origin_utc": "2012-04-18T12:15:00Z",
+      "persistence_c": 22.5813,
+      "signed_drift_minus_measured_c": -0.2694,
+      "signed_estimate_minus_measured_c": -0.322468,
+      "status": "model",
+      "target_utc": "2012-04-18T13:15:00Z"
+    },
+    {
+      "drift_c": 23.3506,
+      "estimate_c": 23.295008,
+      "measured_c": 23.572,
+      "origin_utc": "2012-04-18T12:30:00Z",
+      "persistence_c": 22.7893,
+      "signed_drift_minus_measured_c": -0.2214,
+      "signed_estimate_minus_measured_c": -0.276992,
+      "status": "model",
+      "target_utc": "2012-04-18T13:30:00Z"
+    },
+    {
+      "drift_c": 23.5721,
+      "estimate_c": 23.513703,
+      "measured_c": 23.7573,
+      "origin_utc": "2012-04-18T12:45:00Z",
+      "persistence_c": 22.9827,
+      "signed_drift_minus_measured_c": -0.1852,
+      "signed_estimate_minus_measured_c": -0.243597,
+      "status": "model",
+      "target_utc": "2012-04-18T13:45:00Z"
+    },
+    {
+      "drift_c": 23.8881,
+      "estimate_c": 23.820123,
+      "measured_c": 23.9333,
+      "origin_utc": "2012-04-18T13:00:00Z",
+      "persistence_c": 23.2027,
+      "signed_drift_minus_measured_c": -0.0452,
+      "signed_estimate_minus_measured_c": -0.113177,
+      "status": "model",
+      "target_utc": "2012-04-18T14:00:00Z"
+    },
+    {
+      "drift_c": 24.1921,
+      "estimate_c": 24.112148,
+      "measured_c": 24.112,
+      "origin_utc": "2012-04-18T13:15:00Z",
+      "persistence_c": 23.3867,
+      "signed_drift_minus_measured_c": 0.0801,
+      "signed_estimate_minus_measured_c": 0.000148,
+      "status": "model",
+      "target_utc": "2012-04-18T14:15:00Z"
+    },
+    {
+      "drift_c": 24.3547,
+      "estimate_c": 24.277014,
+      "measured_c": 24.2813,
+      "origin_utc": "2012-04-18T13:30:00Z",
+      "persistence_c": 23.572,
+      "signed_drift_minus_measured_c": 0.0734,
+      "signed_estimate_minus_measured_c": -0.004286,
+      "status": "model",
+      "target_utc": "2012-04-18T14:30:00Z"
+    },
+    {
+      "drift_c": 24.5319,
+      "estimate_c": 24.455022,
+      "measured_c": 24.428,
+      "origin_utc": "2012-04-18T13:45:00Z",
+      "persistence_c": 23.7573,
+      "signed_drift_minus_measured_c": 0.1039,
+      "signed_estimate_minus_measured_c": 0.027022,
+      "status": "model",
+      "target_utc": "2012-04-18T14:45:00Z"
+    }
+  ],
+  "schema": "thermolite.reconciliation.v1"
+}
