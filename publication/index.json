@@ -856,6 +856,15 @@
       "sha256": "0732b7b3e33c43a6b8e61106aaed650414baab58413f2820a601431b0d85e1c8",
       "tests": 10,
       "commit": "4defbc17f84fd3699bf366d41979078552d137c7"
+    },
+    {
+      "id": "recipebench",
+      "version": "0.1.0",
+      "source": "releases/recipebench/v0.1.0",
+      "zip": "releases/recipebench/StackWeft-recipebench-v0.1.0.zip",
+      "sha256": "8fc2b6f1bcd95e51059b00f01bb31eec980740b49460d9a9877b7aed62c1fb0a",
+      "tests": 10,
+      "commit": "20133708308843f2f287f4169025b041800d6cdb"
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T01:35:00Z",
+  "base_commit": "1041e0a38898b44d7a9282ebe4dc4f586e6f0f9e",
+  "artifact_commit": "20133708308843f2f287f4169025b041800d6cdb",
+  "release": {
+    "id": "recipebench",
+    "version": "0.1.0",
+    "source": "releases/recipebench/v0.1.0",
+    "zip": "releases/recipebench/StackWeft-recipebench-v0.1.0.zip",
+    "sha256": "8fc2b6f1bcd95e51059b00f01bb31eec980740b49460d9a9877b7aed62c1fb0a",
+    "tests": 10,
+    "commit": "20133708308843f2f287f4169025b041800d6cdb"
+  },
+  "archive_bytes": 17046,
+  "weights_sha256": "bfbe61f487a0c20a641003b1979d1cadee51a958a826eb2a8f26423ba49e9be3",
+  "data_source": "https://doi.org/10.24432/C5030X",
+  "data_sha256": "647e6a61683ed23f48c7b04e1e2be78835eca8758b32267603fc42a1479dbfb8",
+  "data_license": "CC BY 4.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_qualified_objectives": {
+    "SW-08-05": "Offline budgeted tabular model selection, declared group validation, portable model and comparison evidence"
+  },
+  "holdout": {
+    "rows": 77,
+    "split_sha256": "a3a36fa704f4c396e55eee78f8394ad2bdfcf740b78fefc5f0e17560ef6ec494",
+    "correct": 68,
+    "raw_baseline": 67,
+    "majority": 59
+  }
+}

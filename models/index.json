@@ -2126,6 +2126,35 @@
       ],
       "run": "python silhouettedesk.py audit verified-run/example.json",
       "holdout_scope": "Two held-out archive files; same four photographed physical objects across partitions"
+    },
+    {
+      "id": "recipebench-v0.1.0",
+      "name": "RecipeBench",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "20133708308843f2f287f4169025b041800d6cdb",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/20133708308843f2f287f4169025b041800d6cdb/releases/recipebench/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "bfbe61f487a0c20a641003b1979d1cadee51a958a826eb2a8f26423ba49e9be3",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/20133708308843f2f287f4169025b041800d6cdb/releases/recipebench/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/20133708308843f2f287f4169025b041800d6cdb/releases/recipebench/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/20133708308843f2f287f4169025b041800d6cdb/releases/recipebench/StackWeft-recipebench-v0.1.0.zip",
+      "archive_sha256": "8fc2b6f1bcd95e51059b00f01bb31eec980740b49460d9a9877b7aed62c1fb0a",
+      "complete_weights": true,
+      "architecture": "Budgeted selection over three transforms and three variance shrinkage levels; Gaussian classifier",
+      "held_out_records": 77,
+      "held_out_correct": 68,
+      "baseline_correct": 67,
+      "held_out_split_sha256": "a3a36fa704f4c396e55eee78f8394ad2bdfcf740b78fefc5f0e17560ef6ec494",
+      "training_records": 363,
+      "data_source": "https://doi.org/10.24432/C5030X",
+      "data_license": "CC BY 4.0",
+      "data": "Margarida Cardoso's UCI Wholesale customers",
+      "catalogue_ids": [
+        "SW-08-05",
+        "SW-07-02"
+      ],
+      "run": "python recipebench.py predict verified-run/weights.json verified-run/example.json",
+      "holdout_scope": "Entire reported region 1, 77 authentic records; group labels shape split only"
     }
   ]
 }
