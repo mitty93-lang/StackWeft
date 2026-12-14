@@ -1,0 +1,110 @@
+[
+  {
+    "matched_terms": 13,
+    "suggestions": [
+      {
+        "code": "B",
+        "name": "Philosophy and related fields"
+      },
+      {
+        "code": "Q",
+        "name": "Science"
+      },
+      {
+        "code": "P",
+        "name": "Language and literature"
+      }
+    ],
+    "title": "Discourse on the Method of Rightly Conducting One's Reason and of Seeking Truth in the Sciences"
+  },
+  {
+    "matched_terms": 5,
+    "suggestions": [
+      {
+        "code": "P",
+        "name": "Language and literature"
+      },
+      {
+        "code": "D",
+        "name": "World history"
+      },
+      {
+        "code": "H",
+        "name": "Social sciences"
+      }
+    ],
+    "title": "The Anglo-Saxon Chronicle"
+  },
+  {
+    "matched_terms": 1,
+    "suggestions": [
+      {
+        "code": "P",
+        "name": "Language and literature"
+      },
+      {
+        "code": "D",
+        "name": "World history"
+      },
+      {
+        "code": "B",
+        "name": "Philosophy and related fields"
+      }
+    ],
+    "title": "The crowd"
+  },
+  {
+    "matched_terms": 9,
+    "suggestions": [
+      {
+        "code": "P",
+        "name": "Language and literature"
+      },
+      {
+        "code": "D",
+        "name": "World history"
+      },
+      {
+        "code": "B",
+        "name": "Philosophy and related fields"
+      }
+    ],
+    "title": "Confessio Amantis; Or, Tales of the Seven Deadly Sins"
+  },
+  {
+    "matched_terms": 5,
+    "suggestions": [
+      {
+        "code": "B",
+        "name": "Philosophy and related fields"
+      },
+      {
+        "code": "P",
+        "name": "Language and literature"
+      },
+      {
+        "code": "Q",
+        "name": "Science"
+      }
+    ],
+    "title": "Essays; Political, Economical, and Philosophical — Volume 1"
+  },
+  {
+    "matched_terms": 8,
+    "suggestions": [
+      {
+        "code": "T",
+        "name": "Technology"
+      },
+      {
+        "code": "B",
+        "name": "Philosophy and related fields"
+      },
+      {
+        "code": "P",
+        "name": "Language and literature"
+      }
+    ],
+    "title": "Zen and the Art of the Internet"
+  }
+]
