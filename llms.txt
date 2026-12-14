@@ -402,3 +402,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/vectordock-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/a0f12cea2bdda1342c7825a92d8031c7b341f8c1/releases/vectordock/StackWeft-vectordock-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T2005Z.json)
+
+- [WeightVault](releases/weightvault/v0.1.0/README.md)
+- [Model card](models/weightvault-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/44b6480244c0dd03e1f04668491e8fe767d12f9d/releases/weightvault/StackWeft-weightvault-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T2035Z.json)

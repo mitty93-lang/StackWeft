@@ -78,6 +78,14 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("weightvault-"):
+        r=weights.parent
+        cmd=[sys.executable,str(release/"weightvault.py")]
+        q=json.loads(subprocess.check_output([*cmd,"verify",str(r)],cwd=release))
+        require(q=={"status":"verified","weights":24,"mode":"global"},"WeightVault complete restore differs")
+        q=subprocess.check_output([*cmd,"predict",str(r),str(r/"example.json")],cwd=release)
+        require(q==(r/"example-result.json").read_bytes(),"WeightVault exact inference differs")
+        return
     if case.startswith("vectordock-"):
         import tempfile
         r=weights.parent

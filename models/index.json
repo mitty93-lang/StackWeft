@@ -3280,6 +3280,34 @@
       ],
       "run": "python vectordock.py import-model observations.sqlite ozone-archive verified-run/weights.json",
       "holdout_scope": "Whole 2004 held out; archived labels and no air-quality use."
+    },
+    {
+      "id": "weightvault-v0.1.0",
+      "name": "WeightVault",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "44b6480244c0dd03e1f04668491e8fe767d12f9d",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/44b6480244c0dd03e1f04668491e8fe767d12f9d/releases/weightvault/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "0a762058bbef9efacbbb1881059a0cdb3a3b403cc64a7337b474ee2223d2aaca",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/44b6480244c0dd03e1f04668491e8fe767d12f9d/releases/weightvault/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/44b6480244c0dd03e1f04668491e8fe767d12f9d/releases/weightvault/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/44b6480244c0dd03e1f04668491e8fe767d12f9d/releases/weightvault/StackWeft-weightvault-v0.1.0.zip",
+      "archive_sha256": "543702016f606369023a33c05d9761e5c636857416cfe5e185f3c82c669d99be",
+      "complete_weights": true,
+      "architecture": "Complete trained F64 medians in interoperable safetensors and portable JSON",
+      "held_out_records": 3976,
+      "held_out_mae": 149.91876258,
+      "held_out_split_sha256": "64e143be276cd34deaa5cc7f81156ecbf4752a38ba56a6101b715b0b983b18f7",
+      "training_records": 3020,
+      "data_source": "https://doi.org/10.24432/C5R60S",
+      "data_license": "CC BY 4.0 UCI Facebook Live Sellers historic aggregate counts",
+      "data": "UCI documented historical aggregate post reactions, DOI 10.24432/C5R60S",
+      "catalogue_ids": [
+        "SW-07-03",
+        "SW-07-02"
+      ],
+      "run": "python weightvault.py predict verified-run verified-run/example.json",
+      "holdout_scope": "3,976 held-out whole-date archive rows; no present platform prediction or targeting."
     }
   ]
 }

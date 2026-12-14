@@ -865,6 +865,14 @@
         "source": "releases/vectordock/v0.1.0/README.md",
         "cycle": "2026-12-14T16:35:00Z"
       }
+    ],
+    "SW-07-03": [
+      {
+        "project": "WeightVault",
+        "receipt": "publication/paired-cycle-20261214T2035Z.json",
+        "source": "releases/weightvault/v0.1.0/README.md",
+        "cycle": "2026-12-14T16:35:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -894,7 +902,6 @@
     "SW-06-04",
     "SW-06-06",
     "SW-07-01",
-    "SW-07-03",
     "SW-07-04",
     "SW-08-06",
     "SW-09-04",
@@ -981,13 +988,13 @@
     },
     "verified_increment": {
       "product": 42,
-      "resource": 4,
+      "resource": 5,
       "service": 10,
       "tool": 22
     },
     "without_increment": {
       "product": 46,
-      "resource": 6,
+      "resource": 5,
       "service": 38,
       "tool": 13
     }
@@ -1047,7 +1054,7 @@
       "Inference and performance": 4,
       "Labeling and synthetic data": 1,
       "Marketing, commerce and sales": 4,
-      "Model products and access": 3,
+      "Model products and access": 4,
       "Personal and workplace productivity": 3,
       "Predictive and decision intelligence": 5,
       "Research and model development": 3,
@@ -1079,7 +1086,7 @@
       "Inference and performance": 3,
       "Labeling and synthetic data": 5,
       "Marketing, commerce and sales": 2,
-      "Model products and access": 3,
+      "Model products and access": 2,
       "Personal and workplace productivity": 3,
       "Predictive and decision intelligence": 1,
       "Research and model development": 3,
@@ -1091,5 +1098,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261214T2005Z.json"
+  "last_receipt": "publication/paired-cycle-20261214T2035Z.json"
 }

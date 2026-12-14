@@ -1,0 +1,29 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T16:35:00Z",
+  "base_commit": "a6588bce3838402cac3438c66bc9f259b5c71980",
+  "artifact_commit": "44b6480244c0dd03e1f04668491e8fe767d12f9d",
+  "release": {
+    "id": "weightvault",
+    "version": "0.1.0",
+    "source": "releases/weightvault/v0.1.0",
+    "zip": "releases/weightvault/StackWeft-weightvault-v0.1.0.zip",
+    "sha256": "543702016f606369023a33c05d9761e5c636857416cfe5e185f3c82c669d99be",
+    "tests": 8,
+    "commit": "44b6480244c0dd03e1f04668491e8fe767d12f9d"
+  },
+  "archive_bytes": 11414,
+  "weights_sha256": "0a762058bbef9efacbbb1881059a0cdb3a3b403cc64a7337b474ee2223d2aaca",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://doi.org/10.24432/C5R60S",
+  "data_sha256": "b8166d06d0376775a026eeee1a929836948bd4e7f84c03f3b1b08a0543df97b1",
+  "holdout": {
+    "global": 149.91876258,
+    "hour": 152.96856137,
+    "type": 152.64763581,
+    "weekend": 155.74195171
+  },
+  "new_qualified_objectives": {
+    "SW-07-03": "SWO-0293 downloadable complete open checkpoint subset: safe tensor and JSON mirror, manifest, restore and offline inference; not language model or broad category parity"
+  }
+}
