@@ -407,3 +407,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/weightvault-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/44b6480244c0dd03e1f04668491e8fe767d12f9d/releases/weightvault/StackWeft-weightvault-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T2035Z.json)
+
+- [ParallelProof](releases/parallelproof/v0.1.0/README.md)
+- [Model card](models/parallelproof-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/da90be345bd5df6a08ea3caacdcdef5f50674e1b/releases/parallelproof/StackWeft-parallelproof-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T2105Z.json)

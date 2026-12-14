@@ -1,0 +1,97 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T16:35:00Z",
+  "base_commit": "6510c4e81e84beae19d7ee7bb26f39574b0164e2",
+  "artifact_commit": "da90be345bd5df6a08ea3caacdcdef5f50674e1b",
+  "release": {
+    "id": "parallelproof",
+    "version": "0.1.0",
+    "source": "releases/parallelproof/v0.1.0",
+    "zip": "releases/parallelproof/StackWeft-parallelproof-v0.1.0.zip",
+    "sha256": "c98df0f4abe13c5e904756b9c96b4f38136ea03ad81f39edb0d46b2a25d49310",
+    "tests": 8,
+    "commit": "da90be345bd5df6a08ea3caacdcdef5f50674e1b"
+  },
+  "archive_bytes": 44527,
+  "weights_sha256": "518ba9ab1e6f58d1a4b20d5ec2df513d9c01d794c9b690d0550e14fb9ffe32d1",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://github.com/facebookresearch/flores/tree/main/flores200",
+  "data_sha256": "b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6",
+  "holdout": [
+    {
+      "by_locale": {
+        "bos_Latn": {
+          "bos_Latn": 238,
+          "hrv_Latn": 270,
+          "pol_Latn": 1,
+          "slk_Latn": 3,
+          "slv_Latn": 500
+        },
+        "ces_Latn": {
+          "ces_Latn": 994,
+          "slk_Latn": 17,
+          "slv_Latn": 1
+        },
+        "hrv_Latn": {
+          "bos_Latn": 241,
+          "ces_Latn": 1,
+          "hrv_Latn": 289,
+          "slk_Latn": 2,
+          "slv_Latn": 479
+        },
+        "pol_Latn": {
+          "pol_Latn": 1011,
+          "slv_Latn": 1
+        },
+        "slk_Latn": {
+          "ces_Latn": 42,
+          "slk_Latn": 965,
+          "slv_Latn": 5
+        },
+        "slv_Latn": {
+          "ces_Latn": 1,
+          "hrv_Latn": 4,
+          "pol_Latn": 1,
+          "slk_Latn": 4,
+          "slv_Latn": 1002
+        }
+      },
+      "right": 4499,
+      "rows": 6072
+    },
+    {
+      "by_locale": {
+        "bos_Latn": {
+          "bos_Latn": 630,
+          "hrv_Latn": 382
+        },
+        "ces_Latn": {
+          "ces_Latn": 1007,
+          "pol_Latn": 1,
+          "slk_Latn": 4
+        },
+        "hrv_Latn": {
+          "bos_Latn": 386,
+          "hrv_Latn": 622,
+          "slv_Latn": 4
+        },
+        "pol_Latn": {
+          "pol_Latn": 1012
+        },
+        "slk_Latn": {
+          "ces_Latn": 2,
+          "slk_Latn": 1010
+        },
+        "slv_Latn": {
+          "bos_Latn": 3,
+          "slv_Latn": 1009
+        }
+      },
+      "right": 5290,
+      "rows": 6072
+    }
+  ],
+  "new_qualified_objectives": {
+    "SW-28-06": "SWO-0374 exact six-language matched text corpus variant: official archive extraction, aligned row and per-segment digest integrity, and original model QA"
+  }
+}

@@ -78,6 +78,15 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("parallelproof-"):
+        r=weights.parent
+        cmd=[sys.executable,str(release/"parallelproof.py")]
+        args=[str(r/"fixture.json"),str(r/"fixture-manifest.json")]
+        q=json.loads(subprocess.check_output([*cmd,"verify",*args],cwd=release))
+        require(q=={"status":"exact","rows":6,"locales":6},"ParallelProof alignment differs")
+        q=subprocess.check_output([*cmd,"qualify",*args,str(weights)],cwd=release)
+        require(q==(r/"fixture-result.json").read_bytes(),"ParallelProof exact QA inference differs")
+        return
     if case.startswith("weightvault-"):
         r=weights.parent
         cmd=[sys.executable,str(release/"weightvault.py")]
