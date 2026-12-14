@@ -1,0 +1,1 @@
+{"heldout_records":314,"heldout_sha256":"28d9318b8947d471531d047d88ae266ca28f563dcadbff3515284de557133db2","holdout":{"mean_pixel_mse":0.17132382,"rank6_pixel_mse":0.10795393},"removed_exact_duplicates":0,"source_sha256":"f43228ae3da5ea6a3c95069d53450b86166770e3b719dcc333182128fe08d4b1","train_records":1279}
