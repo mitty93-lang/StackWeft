@@ -1,0 +1,1 @@
+{"cohort_sha256":"2fdc85ab2731037bd3b0d78042d094ec2f1eb6e8fd1bd9ebd0e5d96b975cf6b7","dataset_sha256":"abd40d6142b5e30fea73ff7292f91dcdd8b64bf3b3f36e20f96c37f5d14f06fb","direction":"lower","left":"median","metric":"MAE log1p(area)","right":"ridge","right_minus_left":-0.00330249,"rows":134,"unit":"log1p(hectares)","winner":"right"}
