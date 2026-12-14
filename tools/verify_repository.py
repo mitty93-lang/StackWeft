@@ -78,6 +78,17 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("routekeep-"):
+        r = weights.parent
+        for mode, args, expected in (
+            ("forecast", [str(r / "example.json"), "2006-12", "2008-03", "--weights", str(weights)], "example-forecast.json"),
+            ("review", [str(r / g) for g in ("example.json","example-forecast.json","example-observations.json")] + ["--weights", str(weights)], "example-review.json"),
+        ):
+            q = subprocess.check_output([sys.executable, str(release / "routekeep.py"), mode, *args], cwd=release)
+            require(json.loads(q) == json.loads((r / expected).read_text()), "RouteKeep " + mode + " replay differs")
+        ev = json.loads((r / "evaluation.json").read_text())
+        require(tuple(ev[k] for k in ("test_count","test_model_or_persistence_mae_c","persistence_mae_c","drift_mae_c","seasonal_reference_mae_c","heldout_sha256")) == tuple(entry[k] for k in ("held_out_records","held_out_mae_c","persistence_mae_c","drift_mae_c","seasonal_reference_mae_c","held_out_split_sha256")), "RouteKeep evidence differs")
+        return
     if case.startswith("suitemill-"):
         r = weights.parent
         for mode, args, expected in (

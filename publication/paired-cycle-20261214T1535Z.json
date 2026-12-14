@@ -1,0 +1,32 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T15:35:00Z",
+  "base_commit": "263e22dbc9e68aae73b2927df7c1796c92771397",
+  "artifact_commit": "903f150539adfa465b8b295a896f9a7bd795f290",
+  "release": {
+    "id": "routekeep",
+    "version": "0.1.0",
+    "source": "releases/routekeep/v0.1.0",
+    "zip": "releases/routekeep/StackWeft-routekeep-v0.1.0.zip",
+    "sha256": "975fcd311f5f57b1d9f0671a301a2768ea9cd578b2857415f2a79004a7777fcf",
+    "tests": 13,
+    "commit": "903f150539adfa465b8b295a896f9a7bd795f290"
+  },
+  "archive_bytes": 17482,
+  "weights_sha256": "fd77b11df71f2dc7cb72a31e9ff2212429ba049aca08d10acc65837dbf8a9a95",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://psl.noaa.gov/data/correlation/nina34.anom.data",
+  "data_sha256": "1210f88fb9e281b3f1adf180b2238509d0d98b7ba0e88dd12b7e97ab7ee86fea",
+  "data_license": "NOAA PSL publicly reusable original government data with original attribution; no agency endorsement",
+  "holdout": {
+    "test_count": 216,
+    "test_model_or_persistence_mae_c": 0.2064054866,
+    "persistence_mae_c": 0.2194907407,
+    "drift_mae_c": 0.2252314815,
+    "seasonal_reference_mae_c": 0.7122420635
+  },
+  "holdout_sha256": "e11e7d17f081d889103c14c2c8965c7a445b4b8a7fd9d93e3ecc21d7225f6984",
+  "new_qualified_objectives": {
+    "SW-12-04": "Exact local support-based model/persistence/seasonal-or-abstain routing and retrospective outcome replay"
+  }
+}

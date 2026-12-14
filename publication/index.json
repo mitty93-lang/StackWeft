@@ -1063,6 +1063,15 @@
       "sha256": "5cbe85bc965e4d17b9d12b96ddb1dd1c1d2efed5f2ca489a2f957759632e47c3",
       "tests": 14,
       "commit": "eb905896c07c919e145fc0b1bc67a85e5762f0b5"
+    },
+    {
+      "id": "routekeep",
+      "version": "0.1.0",
+      "source": "releases/routekeep/v0.1.0",
+      "zip": "releases/routekeep/StackWeft-routekeep-v0.1.0.zip",
+      "sha256": "975fcd311f5f57b1d9f0671a301a2768ea9cd578b2857415f2a79004a7777fcf",
+      "tests": 13,
+      "commit": "903f150539adfa465b8b295a896f9a7bd795f290"
     }
   ]
 }
