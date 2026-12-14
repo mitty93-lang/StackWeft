@@ -1,0 +1,55 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T06:05:00Z",
+  "base_commit": "da2db63992c8406b31c17af930c16fae8924754d",
+  "artifact_commit": "5ffeafeb266e1166db440b74097badb81ed6bfc6",
+  "release": {
+    "id": "lexbridge",
+    "version": "0.1.0",
+    "source": "releases/lexbridge/v0.1.0",
+    "zip": "releases/lexbridge/StackWeft-lexbridge-v0.1.0.zip",
+    "sha256": "8aa4b857b41c32547ab035b2103b6c757b3e72005f0e4f3449f2bd607eba40c2",
+    "tests": 11,
+    "commit": "5ffeafeb266e1166db440b74097badb81ed6bfc6"
+  },
+  "archive_bytes": 337856,
+  "weights_sha256": "5675ca427a6fdc81d52d50dacee9479ab591d26f85f308701381bdd1829ebee0",
+  "data_source": "https://github.com/mozilla-l10n/firefox-l10n/tree/3b8b172d86378ccef7c2748a4b7bc24859a0f7c1/de",
+  "data_sha256": "83407c70a3ca4ba29d9fe4158abfd6a6eff34eba7a462f10e929761fb27dd154",
+  "data_license": "MPL-2.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_qualified_objectives": {
+    "SW-16-05": "English–German Fluent translation-memory workflow: extract, review and export explicitly approved labels"
+  },
+  "holdout": {
+    "rows": 945,
+    "split_sha256": "fc45fb0536b18dff065ec2dc47a147811c5ad0033b279b30eff9b6bbd8c623f8",
+    "selected": {
+      "exact_source_top1_correct": 192,
+      "fuzzy_only_rows": 46,
+      "fuzzy_only_top3_reference": 5,
+      "rows": 945,
+      "rows_with_suggestion": 355,
+      "top1_reference": 197,
+      "top3_reference": 223
+    },
+    "token_baseline": {
+      "exact_source_top1_correct": 192,
+      "fuzzy_only_rows": 636,
+      "fuzzy_only_top3_reference": 7,
+      "rows": 945,
+      "rows_with_suggestion": 945,
+      "top1_reference": 198,
+      "top3_reference": 225
+    },
+    "unfiltered_weighted": {
+      "exact_source_top1_correct": 192,
+      "fuzzy_only_rows": 636,
+      "fuzzy_only_top3_reference": 8,
+      "rows": 945,
+      "rows_with_suggestion": 945,
+      "top1_reference": 199,
+      "top3_reference": 226
+    }
+  }
+}

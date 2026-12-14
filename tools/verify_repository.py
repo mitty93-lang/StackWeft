@@ -78,6 +78,14 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("lexbridge-"):
+        run = weights.parent
+        q = subprocess.check_output([sys.executable, str(release / "lexbridge.py"), "review", str(run / "example.json")], cwd=release)
+        require(json.loads(q) == json.loads((run / "example-result.json").read_text(encoding="utf-8")), "LexBridge model replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        m, b = ev["heldout"]["selected"], ev["heldout"]["token_jaccard"]
+        require((ev["held_out_sha256"],m["rows"],m["top3_reference"],b["top3_reference"],m["rows_with_suggestion"],b["rows_with_suggestion"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_top3_matches"],entry["baseline_top3_matches"],entry["held_out_suggested_rows"],entry["baseline_suggested_rows"]), "LexBridge benchmark changed")
+        return
     if case.startswith("trialstamp-"):
         run = weights.parent
         q = subprocess.check_output([sys.executable, str(release / "benchmark.py"), "predict", str(weights), str(run / "example.json")], cwd=release)

@@ -2184,6 +2184,37 @@
       ],
       "run": "python trialstamp.py compare verified-run/median-receipt.json verified-run/ridge-receipt.json",
       "holdout_scope": "134 distinct source records in three held-out grid columns, same park and study only."
+    },
+    {
+      "id": "lexbridge-v0.1.0",
+      "name": "LexBridge",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "5ffeafeb266e1166db440b74097badb81ed6bfc6",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/5ffeafeb266e1166db440b74097badb81ed6bfc6/releases/lexbridge/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "5675ca427a6fdc81d52d50dacee9479ab591d26f85f308701381bdd1829ebee0",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/5ffeafeb266e1166db440b74097badb81ed6bfc6/releases/lexbridge/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/5ffeafeb266e1166db440b74097badb81ed6bfc6/releases/lexbridge/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/5ffeafeb266e1166db440b74097badb81ed6bfc6/releases/lexbridge/StackWeft-lexbridge-v0.1.0.zip",
+      "archive_sha256": "8aa4b857b41c32547ab035b2103b6c757b3e72005f0e4f3449f2bd607eba40c2",
+      "complete_weights": true,
+      "architecture": "Training-IDF weighted character trigrams and development-frozen review threshold",
+      "held_out_records": 945,
+      "held_out_top3_matches": 223,
+      "baseline_top3_matches": 225,
+      "held_out_suggested_rows": 355,
+      "baseline_suggested_rows": 945,
+      "held_out_split_sha256": "fc45fb0536b18dff065ec2dc47a147811c5ad0033b279b30eff9b6bbd8c623f8",
+      "training_records": 1903,
+      "data_source": "https://github.com/mozilla-l10n/firefox-l10n/tree/3b8b172d86378ccef7c2748a4b7bc24859a0f7c1/de",
+      "data_license": "MPL-2.0, complete original Fluent sources supplied",
+      "data": "68 authentic pinned Mozilla English/German Fluent source files",
+      "catalogue_ids": [
+        "SW-16-05",
+        "SW-07-02"
+      ],
+      "run": "python lexbridge.py review verified-run/example.json",
+      "holdout_scope": "Eight separate source modules; natural recurring UI labels allowed, exact normalized German reference scoring"
     }
   ]
 }

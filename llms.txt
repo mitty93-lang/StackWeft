@@ -247,3 +247,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/trialstamp-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/83752e198a53217c213e25b268887b0d64a7f669/releases/trialstamp/StackWeft-trialstamp-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T0205Z.json)
+
+- [LexBridge](releases/lexbridge/v0.1.0/README.md)
+- [Model card](models/lexbridge-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/5ffeafeb266e1166db440b74097badb81ed6bfc6/releases/lexbridge/StackWeft-lexbridge-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T0605Z.json)
