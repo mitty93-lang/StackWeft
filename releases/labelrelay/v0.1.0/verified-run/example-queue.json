@@ -1,0 +1,141 @@
+{
+  "analysis_only": true,
+  "cases_sha256": "af83c7ef2522063a7d72a2d8ff11f0266296f47cfce5b03702b42963329b5785",
+  "items": [
+    {
+      "alternatives": [
+        1,
+        9,
+        0
+      ],
+      "id": "uci-heldout-01",
+      "margin": 0.13412462,
+      "priority": "review-first",
+      "suggested_digit": 1
+    },
+    {
+      "alternatives": [
+        1,
+        9,
+        0
+      ],
+      "id": "uci-heldout-02",
+      "margin": 0.2453842,
+      "priority": "review-first",
+      "suggested_digit": 1
+    },
+    {
+      "alternatives": [
+        1,
+        9,
+        7
+      ],
+      "id": "uci-heldout-03",
+      "margin": 0.42225007,
+      "priority": "standard-review",
+      "suggested_digit": 1
+    },
+    {
+      "alternatives": [
+        1,
+        7,
+        9
+      ],
+      "id": "uci-heldout-04",
+      "margin": 0.66022042,
+      "priority": "standard-review",
+      "suggested_digit": 1
+    },
+    {
+      "alternatives": [
+        1,
+        7,
+        9
+      ],
+      "id": "uci-heldout-05",
+      "margin": 0.70343363,
+      "priority": "standard-review",
+      "suggested_digit": 1
+    },
+    {
+      "alternatives": [
+        1,
+        7,
+        9
+      ],
+      "id": "uci-heldout-06",
+      "margin": 0.70553742,
+      "priority": "standard-review",
+      "suggested_digit": 1
+    },
+    {
+      "alternatives": [
+        1,
+        7,
+        3
+      ],
+      "id": "uci-heldout-12",
+      "margin": 0.72544746,
+      "priority": "standard-review",
+      "suggested_digit": 1
+    },
+    {
+      "alternatives": [
+        0,
+        9,
+        4
+      ],
+      "id": "uci-heldout-11",
+      "margin": 0.72611115,
+      "priority": "standard-review",
+      "suggested_digit": 0
+    },
+    {
+      "alternatives": [
+        1,
+        7,
+        3
+      ],
+      "id": "uci-heldout-09",
+      "margin": 0.7306957,
+      "priority": "standard-review",
+      "suggested_digit": 1
+    },
+    {
+      "alternatives": [
+        1,
+        7,
+        3
+      ],
+      "id": "uci-heldout-10",
+      "margin": 0.73497533,
+      "priority": "standard-review",
+      "suggested_digit": 1
+    },
+    {
+      "alternatives": [
+        1,
+        7,
+        3
+      ],
+      "id": "uci-heldout-08",
+      "margin": 0.75329612,
+      "priority": "standard-review",
+      "suggested_digit": 1
+    },
+    {
+      "alternatives": [
+        1,
+        7,
+        3
+      ],
+      "id": "uci-heldout-07",
+      "margin": 0.79127972,
+      "priority": "standard-review",
+      "suggested_digit": 1
+    }
+  ],
+  "queue_id": "4205c61f1db52a5966290b66cf453f1c5e06f8b8c7546fbc38e9f6f1be5c79ee",
+  "schema": "labelrelay.queue.v1",
+  "weights_sha256": "9172310a016ba90de0bf896a2d9e1cc4bf5943e92905964777effb2d17bdadc3"
+}

@@ -1,0 +1,55 @@
+{
+  "cases_sha256": "af83c7ef2522063a7d72a2d8ff11f0266296f47cfce5b03702b42963329b5785",
+  "decisions_sha256": "ee08e0bb88207f18a59dbbffe3e1f384718e9007f51212f574b715cba4e2e418",
+  "labels": [
+    {
+      "digit": 1,
+      "id": "uci-heldout-01",
+      "overrode_suggestion": false
+    },
+    {
+      "digit": 1,
+      "id": "uci-heldout-02",
+      "overrode_suggestion": false
+    },
+    {
+      "digit": 1,
+      "id": "uci-heldout-03",
+      "overrode_suggestion": false
+    },
+    {
+      "digit": 1,
+      "id": "uci-heldout-04",
+      "overrode_suggestion": false
+    },
+    {
+      "digit": 1,
+      "id": "uci-heldout-05",
+      "overrode_suggestion": false
+    },
+    {
+      "digit": 1,
+      "id": "uci-heldout-06",
+      "overrode_suggestion": false
+    },
+    {
+      "digit": 1,
+      "id": "uci-heldout-07",
+      "overrode_suggestion": false
+    },
+    {
+      "digit": 1,
+      "id": "uci-heldout-08",
+      "overrode_suggestion": false
+    }
+  ],
+  "queue_id": "4205c61f1db52a5966290b66cf453f1c5e06f8b8c7546fbc38e9f6f1be5c79ee",
+  "schema": "labelrelay.label-receipt.v1",
+  "unresolved": [
+    "uci-heldout-09",
+    "uci-heldout-10",
+    "uci-heldout-11",
+    "uci-heldout-12"
+  ],
+  "weights_sha256": "9172310a016ba90de0bf896a2d9e1cc4bf5943e92905964777effb2d17bdadc3"
+}
