@@ -1,0 +1,7 @@
+{
+  "accepted_paths": {
+    "archive-example-1": "practice_then_check",
+    "archive-example-2": "review_prerequisite"
+  },
+  "plan_sha256": "6cc3ce22bceeb0655d13e7b2c914589d407cdbc93f9a3d6942b893bfb0917425"
+}

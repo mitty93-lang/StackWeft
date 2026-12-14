@@ -1,0 +1,25 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "base": {
+    "coefficients": [
+      0.586140599764,
+      -0.291061273069
+    ],
+    "form": "related"
+  },
+  "fit_median": 0.5,
+  "fitted": {
+    "coefficients": [
+      0.523416130289,
+      0.052334663677,
+      0.019731722288,
+      0.048076865528,
+      -0.626716818241,
+      0.553747545124,
+      0.124498337365,
+      0.235568692693
+    ],
+    "form": "interactions"
+  },
+  "schema": "lessonweave.regression.v1"
+}

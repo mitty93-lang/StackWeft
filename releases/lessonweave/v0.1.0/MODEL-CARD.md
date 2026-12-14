@@ -1,0 +1,11 @@
+# LessonWeave model card
+
+**Function.** Provides locally computed descriptive cohort signals for curriculum review and a hash-linked path approval and later outcome review. Catalogue SW-20-05 Curriculum development and SW-07-02 trained models. [Gemini Guided Learning](https://blog.google/products-and-platforms/products/education/guided-learning/) documents study guidance adapted to educational needs. LessonWeave addresses one narrow offline function: a rudimentary cohort-level planning reference and subsequent outcome review. It is not a conversational tutor, was not compared with Gemini and claims no parity.
+
+**Model and data.** Fitted ridge regression of measured goal exam scores; no source knowledge-class target. Linear and fixed interaction features were fit on 210 real observations and chosen on 48 separate development rows by MAE. The final model uses seven numeric terms, including fixed interactions; a fitted related-exam-only channel and fit-only constant median remain visible. The route cue is a transparent heuristic for educator review, not a learned intervention policy. The public workbook's 145 test rows were kept apart; no normalized four-input duplicates crossed from development/training into test. Within the source study, person-level identifiers and measurement timing are not supplied for stronger conclusions.
+
+**Results.** Same 145 separate records: mean absolute error 0.2684112062 fitted, 0.278117766 related-only, 0.2613103448 training median. The training median beat the fitted model on this evaluation. Error measures are per measured record, not evidence of performance on real classrooms or of intervention benefit. Learner-level scoring is not an output of the workflow.
+
+**Replay.** [Complete weights](verified-run/weights.json) and [evaluation](verified-run/evaluation.json) accompany inference and examples. With Python and the legacy workbook reader `xlrd==2.0.1`, fetch the pinned [source](PROVENANCE.md) and run `python lessonweave.py train original.zip replay`; the seven generated files are included. Training is the only command that needs the workbook parser. Original toolkit MIT; source, reformatted sample rows, and fitted weights CC BY 4.0 under the exact original data attribution. See [guide](README.md) and [notice](NOTICE).
+
+Created by Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.

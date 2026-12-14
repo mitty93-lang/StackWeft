@@ -1,0 +1,132 @@
+[
+  {
+    "cohort": "archive-example-1",
+    "measurements": [
+      {
+        "goal_repetition": 0.1,
+        "goal_study": 0.0,
+        "related_exam": 0.26,
+        "related_study": 0.5
+      },
+      {
+        "goal_repetition": 0.05,
+        "goal_study": 0.05,
+        "related_exam": 0.6,
+        "related_study": 0.55
+      },
+      {
+        "goal_repetition": 0.18,
+        "goal_study": 0.08,
+        "related_exam": 0.6,
+        "related_study": 0.63
+      },
+      {
+        "goal_repetition": 0.2,
+        "goal_study": 0.2,
+        "related_exam": 0.67,
+        "related_study": 0.68
+      },
+      {
+        "goal_repetition": 0.22,
+        "goal_study": 0.22,
+        "related_exam": 0.3,
+        "related_study": 0.9
+      },
+      {
+        "goal_repetition": 0.14,
+        "goal_study": 0.14,
+        "related_exam": 0.5,
+        "related_study": 0.7
+      },
+      {
+        "goal_repetition": 0.16,
+        "goal_study": 0.16,
+        "related_exam": 0.5,
+        "related_study": 0.8
+      },
+      {
+        "goal_repetition": 0.12,
+        "goal_study": 0.12,
+        "related_exam": 0.68,
+        "related_study": 0.75
+      },
+      {
+        "goal_repetition": 0.2,
+        "goal_study": 0.2,
+        "related_exam": 0.77,
+        "related_study": 0.88
+      },
+      {
+        "goal_repetition": 0.25,
+        "goal_study": 0.16,
+        "related_exam": 0.1,
+        "related_study": 0.01
+      }
+    ]
+  },
+  {
+    "cohort": "archive-example-2",
+    "measurements": [
+      {
+        "goal_repetition": 0.29,
+        "goal_study": 0.11,
+        "related_exam": 0.05,
+        "related_study": 0.2
+      },
+      {
+        "goal_repetition": 0.26,
+        "goal_study": 0.18,
+        "related_exam": 0.4,
+        "related_study": 0.05
+      },
+      {
+        "goal_repetition": 0.32,
+        "goal_study": 0.21,
+        "related_exam": 0.5,
+        "related_study": 0.25
+      },
+      {
+        "goal_repetition": 0.28,
+        "goal_study": 0.13,
+        "related_exam": 0.75,
+        "related_study": 0.18
+      },
+      {
+        "goal_repetition": 0.29,
+        "goal_study": 0.23,
+        "related_exam": 0.18,
+        "related_study": 0.45
+      },
+      {
+        "goal_repetition": 0.27,
+        "goal_study": 0.1,
+        "related_exam": 0.45,
+        "related_study": 0.35
+      },
+      {
+        "goal_repetition": 0.31,
+        "goal_study": 0.22,
+        "related_exam": 0.88,
+        "related_study": 0.42
+      },
+      {
+        "goal_repetition": 0.25,
+        "goal_study": 0.0,
+        "related_exam": 0.09,
+        "related_study": 0.5
+      },
+      {
+        "goal_repetition": 0.29,
+        "goal_study": 0.05,
+        "related_exam": 0.14,
+        "related_study": 0.58
+      },
+      {
+        "goal_repetition": 0.3,
+        "goal_study": 0.1,
+        "related_exam": 0.28,
+        "related_study": 0.58
+      }
+    ]
+  }
+]
