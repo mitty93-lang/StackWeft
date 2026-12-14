@@ -78,6 +78,11 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("catalogwire-"):
+        r=weights.parent
+        q=subprocess.check_output([sys.executable,str(release/"catalogwire.py"),"inspect",str(r/"example.csv"),"--weights",str(weights)],cwd=release)
+        require(json.loads(q)==json.loads((r/"example-result.json").read_text()),"CatalogWire exact prediction differs")
+        return
     if case.startswith("benchfold-"):
         r=weights.parent
         q=subprocess.check_output([sys.executable,str(release/"benchfold.py"),"predict",str(weights),str(r/"example.json")],cwd=release)

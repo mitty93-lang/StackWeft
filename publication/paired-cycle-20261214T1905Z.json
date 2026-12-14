@@ -1,0 +1,28 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T16:35:00Z",
+  "base_commit": "d4781e8a9f1aae169daefc6c0fe8409377346add",
+  "artifact_commit": "f1fede27c8adf0129ef4c1026b79aef1055c21ab",
+  "release": {
+    "id": "catalogwire",
+    "version": "0.1.0",
+    "source": "releases/catalogwire/v0.1.0",
+    "zip": "releases/catalogwire/StackWeft-catalogwire-v0.1.0.zip",
+    "sha256": "2fcc1d2dd5b0825edd6a742b3f6fc7d3d44167548ef60db2ca3c2f3662e3591f",
+    "tests": 7,
+    "commit": "f1fede27c8adf0129ef4c1026b79aef1055c21ab"
+  },
+  "archive_bytes": 9883,
+  "weights_sha256": "156261ede857144190e4efd4bc47f69c4c18c5bd65dd18252b8a824b4e9b989c",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://earthquake.usgs.gov/fdsnws/event/1/",
+  "data_sha256": "30ec902609bc48b8f2c51d4b6f0b3921b8f26b862a6eaf0e212882ed106ff162",
+  "holdout": {
+    "depth": 17.95096154,
+    "lat": 18.65576923,
+    "lat_depth": 17.38557692
+  },
+  "new_qualified_objectives": {
+    "SW-10-01": "Typed offline USGS FDSN CSV client, read-only filtering and archive metadata comparisons"
+  }
+}

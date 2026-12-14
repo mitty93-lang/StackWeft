@@ -387,3 +387,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/benchfold-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/1f68745f88c7a00e768bddec4f85db25815d5cf6/releases/benchfold/StackWeft-benchfold-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T1835Z.json)
+
+- [CatalogWire](releases/catalogwire/v0.1.0/README.md)
+- [Model card](models/catalogwire-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f1fede27c8adf0129ef4c1026b79aef1055c21ab/releases/catalogwire/StackWeft-catalogwire-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T1905Z.json)

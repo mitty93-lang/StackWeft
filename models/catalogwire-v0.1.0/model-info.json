@@ -1,0 +1,28 @@
+{
+  "id": "catalogwire-v0.1.0",
+  "name": "CatalogWire",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "f1fede27c8adf0129ef4c1026b79aef1055c21ab",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/f1fede27c8adf0129ef4c1026b79aef1055c21ab/releases/catalogwire/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "156261ede857144190e4efd4bc47f69c4c18c5bd65dd18252b8a824b4e9b989c",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/f1fede27c8adf0129ef4c1026b79aef1055c21ab/releases/catalogwire/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/f1fede27c8adf0129ef4c1026b79aef1055c21ab/releases/catalogwire/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/f1fede27c8adf0129ef4c1026b79aef1055c21ab/releases/catalogwire/StackWeft-catalogwire-v0.1.0.zip",
+  "archive_sha256": "2fcc1d2dd5b0825edd6a742b3f6fc7d3d44167548ef60db2ca3c2f3662e3591f",
+  "complete_weights": true,
+  "architecture": "Three portable support-qualified historical gap bucket models",
+  "held_out_records": 520,
+  "held_out_mae_deg": 17.38557692,
+  "held_out_split_sha256": "6ad15c4b984353e1b0a590ef79c3d134a1e4cfde44d690b5f60c9bdf1c1557a3",
+  "training_records": 2322,
+  "data_source": "https://earthquake.usgs.gov/fdsnws/event/1/",
+  "data_license": "USGS FDSN factual archive subset with service attribution",
+  "data": "USGS FDSN worldwide archived historical earthquake metadata 2018 to 2023",
+  "catalogue_ids": [
+    "SW-10-01",
+    "SW-07-02"
+  ],
+  "run": "python catalogwire.py inspect verified-run/example.csv --weights verified-run/weights.json",
+  "holdout_scope": "Later-year 2023 archive records; retrospective network metadata only, no earthquake prediction."
+}
