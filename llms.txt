@@ -417,3 +417,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/fleetfueldesk-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/07bc1a3eeb31567c1ab2a64708b7335bb194abd0/releases/fleetfueldesk/StackWeft-fleetfueldesk-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T2135Z.json)
+
+- [GateSpool](releases/gatespool/v0.1.0/README.md)
+- [Model card](models/gatespool-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/33c6d3775023dc026b73abe8f19a5979dce59dce/releases/gatespool/StackWeft-gatespool-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T2205Z.json)

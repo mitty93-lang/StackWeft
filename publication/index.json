@@ -1180,6 +1180,15 @@
       "sha256": "555fba176a640c3bb53d916375bf4437c913460d0e8b0e9fbf086d29b9d9426e",
       "tests": 9,
       "commit": "07bc1a3eeb31567c1ab2a64708b7335bb194abd0"
+    },
+    {
+      "id": "gatespool",
+      "version": "0.1.0",
+      "source": "releases/gatespool/v0.1.0",
+      "zip": "releases/gatespool/StackWeft-gatespool-v0.1.0.zip",
+      "sha256": "e4a1a03228499f55f6d1a2b169444b38a09da608a7ab60a37a35ba4eb5b4186e",
+      "tests": 9,
+      "commit": "33c6d3775023dc026b73abe8f19a5979dce59dce"
     }
   ]
 }

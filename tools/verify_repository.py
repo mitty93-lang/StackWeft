@@ -78,6 +78,17 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("gatespool-"):
+        import tempfile
+        r=weights.parent
+        cmd=[sys.executable,str(release/"gatespool.py")]
+        with tempfile.TemporaryDirectory() as tmp:
+            db=str(Path(tmp)/"gate.sqlite")
+            route=[*cmd,"invoke",db,str(r/"fixture-policy.json"),str(weights),str(r/"fixture-input.json")]
+            for result in ("fixture-first.json","fixture-replay.json"):
+                q=subprocess.check_output(route,cwd=release)
+                require(q==(r/result).read_bytes(),"GateSpool cache/replay differs")
+        return
     if case.startswith("fleetfueldesk-"):
         import tempfile
         r=weights.parent

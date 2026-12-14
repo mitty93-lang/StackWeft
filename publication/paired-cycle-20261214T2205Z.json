@@ -1,0 +1,28 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T16:35:00Z",
+  "base_commit": "1e13b75b27c9e8e759b9d9ff39e2ba50a156db88",
+  "artifact_commit": "33c6d3775023dc026b73abe8f19a5979dce59dce",
+  "release": {
+    "id": "gatespool",
+    "version": "0.1.0",
+    "source": "releases/gatespool/v0.1.0",
+    "zip": "releases/gatespool/StackWeft-gatespool-v0.1.0.zip",
+    "sha256": "e4a1a03228499f55f6d1a2b169444b38a09da608a7ab60a37a35ba4eb5b4186e",
+    "tests": 9,
+    "commit": "33c6d3775023dc026b73abe8f19a5979dce59dce"
+  },
+  "archive_bytes": 13429,
+  "weights_sha256": "07a180bf2db787d4af18a2b2ae1bd951ab75750cbe8c20658d66b634feda3c3c",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/333/forest%2Btype%2Bmapping",
+  "data_sha256": "5859642d8f5b5ad6e423a898eff252171fb9d8559db9a647ea5a203da8537280",
+  "holdout": {
+    "first-nine": 257,
+    "majority": 136,
+    "multi": 259
+  },
+  "new_qualified_objectives": {
+    "SW-09-04": "SWO-0205 local inference route, exact model pin, cache, distinct-call lifetime budget and receipts; not a hosted product"
+  }
+}

@@ -3364,6 +3364,34 @@
       ],
       "run": "python fleetfueldesk.py report fleet.sqlite verified-run/weights.json",
       "holdout_scope": "548 held-out 2012–2014 configuration records with disjoint exact vehicle keys; retrospective certified MPG."
+    },
+    {
+      "id": "gatespool-v0.1.0",
+      "name": "GateSpool",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "33c6d3775023dc026b73abe8f19a5979dce59dce",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/33c6d3775023dc026b73abe8f19a5979dce59dce/releases/gatespool/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "07a180bf2db787d4af18a2b2ae1bd951ab75750cbe8c20658d66b634feda3c3c",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/33c6d3775023dc026b73abe8f19a5979dce59dce/releases/gatespool/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/33c6d3775023dc026b73abe8f19a5979dce59dce/releases/gatespool/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/33c6d3775023dc026b73abe8f19a5979dce59dce/releases/gatespool/StackWeft-gatespool-v0.1.0.zip",
+      "archive_sha256": "e4a1a03228499f55f6d1a2b169444b38a09da608a7ab60a37a35ba4eb5b4186e",
+      "complete_weights": true,
+      "architecture": "Portable forest spectral class centroids with training feature scales",
+      "held_out_records": 325,
+      "held_out_top1": 257,
+      "held_out_split_sha256": "0062da4ef31ca14d1f4448688a0c1e281438fe5945d96500569f3ef302cdff4e",
+      "training_records": 198,
+      "data_source": "https://archive.ics.uci.edu/dataset/333/forest%2Btype%2Bmapping",
+      "data_license": "UCI Forest Type Mapping CC BY 4.0",
+      "data": "UCI Forest Type Mapping genuine archived ASTER classification signatures",
+      "catalogue_ids": [
+        "SW-09-04",
+        "SW-07-02"
+      ],
+      "run": "python gatespool.py invoke gateway.sqlite verified-run/fixture-policy.json verified-run/weights.json verified-run/fixture-input.json",
+      "holdout_scope": "325 official held-out archival ASTER signatures, no exact measured input overlap."
     }
   ]
 }
