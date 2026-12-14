@@ -1,0 +1,29 @@
+{
+  "id": "trialstamp-v0.1.0",
+  "name": "TrialStamp",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "83752e198a53217c213e25b268887b0d64a7f669",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/83752e198a53217c213e25b268887b0d64a7f669/releases/trialstamp/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "799c01d7a6f5b53ad02cadae258226c64715a1125d4e7a9cd587b3e1da037235",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/83752e198a53217c213e25b268887b0d64a7f669/releases/trialstamp/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/83752e198a53217c213e25b268887b0d64a7f669/releases/trialstamp/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/83752e198a53217c213e25b268887b0d64a7f669/releases/trialstamp/StackWeft-trialstamp-v0.1.0.zip",
+  "archive_sha256": "563ab7998d62677666fcb8a869d21c7194de60291c511a294782c4c90bd76f0b",
+  "complete_weights": true,
+  "architecture": "Standardized log-area ridge, training median baseline, and content-addressed experiment receipts",
+  "held_out_records": 134,
+  "held_out_log_mae": 1.200935,
+  "baseline_log_mae": 1.20423749,
+  "held_out_split_sha256": "2fdc85ab2731037bd3b0d78042d094ec2f1eb6e8fd1bd9ebd0e5d96b975cf6b7",
+  "training_records": 369,
+  "data_source": "https://doi.org/10.24432/C5D88D",
+  "data_license": "CC BY 4.0",
+  "data": "Cortez and Morais historic UCI Forest Fires measurements",
+  "catalogue_ids": [
+    "SW-06-03",
+    "SW-07-02"
+  ],
+  "run": "python trialstamp.py compare verified-run/median-receipt.json verified-run/ridge-receipt.json",
+  "holdout_scope": "134 distinct source records in three held-out grid columns, same park and study only."
+}

@@ -78,6 +78,15 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("trialstamp-"):
+        run = weights.parent
+        q = subprocess.check_output([sys.executable, str(release / "benchmark.py"), "predict", str(weights), str(run / "example.json")], cwd=release)
+        require(json.loads(q) == json.loads((run / "example-result.json").read_text(encoding="utf-8")), "TrialStamp model replay changed")
+        q = subprocess.check_output([sys.executable, str(release / "trialstamp.py"), "compare", str(run / "median-receipt.json"), str(run / "ridge-receipt.json")], cwd=release)
+        require(json.loads(q) == json.loads((run / "comparison.json").read_text(encoding="utf-8")), "TrialStamp receipt replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        require((ev["cohort_sha256"],ev["rows"]["test"],ev["outcomes"]["ridge"]["log_area_mae"],ev["outcomes"]["median"]["log_area_mae"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_log_mae"],entry["baseline_log_mae"]), "TrialStamp benchmark changed")
+        return
     if case.startswith("recipebench-"):
         run = weights.parent
         output = subprocess.check_output([sys.executable, str(release / "recipebench.py"), "predict", str(weights), str(run / "example.json")], cwd=release)

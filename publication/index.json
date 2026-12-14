@@ -865,6 +865,15 @@
       "sha256": "8fc2b6f1bcd95e51059b00f01bb31eec980740b49460d9a9877b7aed62c1fb0a",
       "tests": 10,
       "commit": "20133708308843f2f287f4169025b041800d6cdb"
+    },
+    {
+      "id": "trialstamp",
+      "version": "0.1.0",
+      "source": "releases/trialstamp/v0.1.0",
+      "zip": "releases/trialstamp/StackWeft-trialstamp-v0.1.0.zip",
+      "sha256": "563ab7998d62677666fcb8a869d21c7194de60291c511a294782c4c90bd76f0b",
+      "tests": 10,
+      "commit": "83752e198a53217c213e25b268887b0d64a7f669"
     }
   ]
 }

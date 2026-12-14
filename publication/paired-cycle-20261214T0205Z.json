@@ -1,0 +1,38 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T02:05:00Z",
+  "base_commit": "e01592da236cd61e4c028975fe4183d404ab4074",
+  "artifact_commit": "83752e198a53217c213e25b268887b0d64a7f669",
+  "release": {
+    "id": "trialstamp",
+    "version": "0.1.0",
+    "source": "releases/trialstamp/v0.1.0",
+    "zip": "releases/trialstamp/StackWeft-trialstamp-v0.1.0.zip",
+    "sha256": "563ab7998d62677666fcb8a869d21c7194de60291c511a294782c4c90bd76f0b",
+    "tests": 10,
+    "commit": "83752e198a53217c213e25b268887b0d64a7f669"
+  },
+  "archive_bytes": 24523,
+  "weights_sha256": "799c01d7a6f5b53ad02cadae258226c64715a1125d4e7a9cd587b3e1da037235",
+  "data_source": "https://doi.org/10.24432/C5D88D",
+  "data_sha256": "abd40d6142b5e30fea73ff7292f91dcdd8b64bf3b3f36e20f96c37f5d14f06fb",
+  "data_license": "CC BY 4.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_qualified_objectives": {
+    "SW-06-03": "Weight-bound experiment receipts; verify local bytes and compare same-cohort measurements, metrics, units and direction"
+  },
+  "holdout": {
+    "rows": 134,
+    "split_sha256": "2fdc85ab2731037bd3b0d78042d094ec2f1eb6e8fd1bd9ebd0e5d96b975cf6b7",
+    "outcomes": {
+      "median": {
+        "area_mae_ha": 17.8611194,
+        "log_area_mae": 1.20423749
+      },
+      "ridge": {
+        "area_mae_ha": 17.90093516,
+        "log_area_mae": 1.200935
+      }
+    }
+  }
+}
