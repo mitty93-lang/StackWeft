@@ -78,6 +78,16 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("chorustune-"):
+        run = weights.parent
+        q = subprocess.check_output([sys.executable, str(release / "chorustune.py"), "predict", str(weights), str(run / "example.json")], cwd=release)
+        require(json.loads(q) == json.loads((run / "example-result.json").read_text(encoding="utf-8")), "ChorusTune prediction changed")
+        q = subprocess.check_output([sys.executable, str(release / "chorustune.py"), "qualify", str(run / "base-weights.json"), str(weights), str(run / "qualification-example.json")], cwd=release)
+        require(json.loads(q) == json.loads((run / "qualification-result.json").read_text(encoding="utf-8")), "ChorusTune qualification changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        m, b = ev["test"]["adapted"], ev["test"]["base"]
+        require((ev["test_partition_sha256"],m["rows"],m["correct"],b["correct"],m["macro_recall"],b["macro_recall"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_correct"],entry["baseline_correct"],entry["held_out_macro_recall"],entry["baseline_macro_recall"]), "ChorusTune benchmark changed")
+        return
     if case.startswith("lexbridge-"):
         run = weights.parent
         q = subprocess.check_output([sys.executable, str(release / "lexbridge.py"), "review", str(run / "example.json")], cwd=release)

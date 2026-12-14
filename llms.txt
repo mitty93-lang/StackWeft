@@ -252,3 +252,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/lexbridge-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/5ffeafeb266e1166db440b74097badb81ed6bfc6/releases/lexbridge/StackWeft-lexbridge-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T0605Z.json)
+
+- [ChorusTune](releases/chorustune/v0.1.0/README.md)
+- [Model card](models/chorustune-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/bb09a0308e37df547987b5493eb3bed2eed78de3/releases/chorustune/StackWeft-chorustune-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T0235Z.json)

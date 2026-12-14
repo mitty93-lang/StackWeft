@@ -883,6 +883,15 @@
       "sha256": "8aa4b857b41c32547ab035b2103b6c757b3e72005f0e4f3449f2bd607eba40c2",
       "tests": 11,
       "commit": "5ffeafeb266e1166db440b74097badb81ed6bfc6"
+    },
+    {
+      "id": "chorustune",
+      "version": "0.1.0",
+      "source": "releases/chorustune/v0.1.0",
+      "zip": "releases/chorustune/StackWeft-chorustune-v0.1.0.zip",
+      "sha256": "249bebfc938df7cb7cbe3d2faaaefd40efa4df6022d94427cd7439325691b99d",
+      "tests": 10,
+      "commit": "bb09a0308e37df547987b5493eb3bed2eed78de3"
     }
   ]
 }

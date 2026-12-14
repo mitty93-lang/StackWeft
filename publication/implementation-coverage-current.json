@@ -625,6 +625,14 @@
         "source": "releases/lexbridge/v0.1.0/README.md",
         "cycle": "2026-12-14T06:05:00Z"
       }
+    ],
+    "SW-06-05": [
+      {
+        "project": "ChorusTune",
+        "receipt": "publication/paired-cycle-20261214T0235Z.json",
+        "source": "releases/chorustune/v0.1.0/README.md",
+        "cycle": "2026-12-14T02:35:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -657,7 +665,6 @@
     "SW-06-01",
     "SW-06-02",
     "SW-06-04",
-    "SW-06-05",
     "SW-06-06",
     "SW-07-01",
     "SW-07-03",
@@ -773,13 +780,13 @@
       "product": 30,
       "resource": 1,
       "service": 2,
-      "tool": 15
+      "tool": 16
     },
     "without_increment": {
       "product": 58,
       "resource": 9,
       "service": 46,
-      "tool": 20
+      "tool": 19
     }
   },
   "counts_by_domain": {
@@ -840,7 +847,7 @@
       "Model products and access": 2,
       "Personal and workplace productivity": 1,
       "Predictive and decision intelligence": 3,
-      "Research and model development": 1,
+      "Research and model development": 2,
       "Retrieval and enterprise knowledge": 1,
       "Robotics, edge and physical automation": 3,
       "Science, engineering and public services": 3,
@@ -872,7 +879,7 @@
       "Model products and access": 4,
       "Personal and workplace productivity": 5,
       "Predictive and decision intelligence": 3,
-      "Research and model development": 5,
+      "Research and model development": 4,
       "Retrieval and enterprise knowledge": 5,
       "Robotics, edge and physical automation": 3,
       "Science, engineering and public services": 3,
@@ -881,5 +888,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261214T0605Z.json"
+  "last_receipt": "publication/paired-cycle-20261214T0235Z.json"
 }

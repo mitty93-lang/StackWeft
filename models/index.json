@@ -2215,6 +2215,38 @@
       ],
       "run": "python lexbridge.py review verified-run/example.json",
       "holdout_scope": "Eight separate source modules; natural recurring UI labels allowed, exact normalized German reference scoring"
+    },
+    {
+      "id": "chorustune-v0.1.0",
+      "name": "ChorusTune",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "bb09a0308e37df547987b5493eb3bed2eed78de3",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/bb09a0308e37df547987b5493eb3bed2eed78de3/releases/chorustune/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "3ed1c2801f7e4e855f81d704f0896dbfca774aa432a2b54a9f48257eddb0bc28",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/bb09a0308e37df547987b5493eb3bed2eed78de3/releases/chorustune/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/bb09a0308e37df547987b5493eb3bed2eed78de3/releases/chorustune/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/bb09a0308e37df547987b5493eb3bed2eed78de3/releases/chorustune/StackWeft-chorustune-v0.1.0.zip",
+      "archive_sha256": "249bebfc938df7cb7cbe3d2faaaefd40efa4df6022d94427cd7439325691b99d",
+      "complete_weights": true,
+      "architecture": "Whole-recording MFCC summary centroids; independent calibration and same-parent promotion comparison",
+      "held_out_records": 15,
+      "held_out_correct": 9,
+      "baseline_correct": 9,
+      "held_out_macro_recall": 0.3452381,
+      "baseline_macro_recall": 0.55357143,
+      "recommendation": "retain_base",
+      "held_out_split_sha256": "64fedb9305f6b40e6d8c02c35431bfdfb386518a03b99df213872bc88b5e385d",
+      "training_records": 36,
+      "data_source": "https://doi.org/10.24432/C5CC9H",
+      "data_license": "CC BY 4.0",
+      "data": "UCI Anuran Calls (MFCCs), precomputed observed syllable features from 60 whole original recordings",
+      "catalogue_ids": [
+        "SW-06-05",
+        "SW-07-02"
+      ],
+      "run": "python chorustune.py qualify verified-run/base-weights.json verified-run/weights.json verified-run/qualification-example.json",
+      "holdout_scope": "15 disjoint original recordings, all four families represented, rare families one recording each"
     }
   ]
 }

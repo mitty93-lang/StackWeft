@@ -1,0 +1,63 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T02:35:00Z",
+  "base_commit": "eed76ba6420b9e55bb378c5ca3992a222b7a9e07",
+  "artifact_commit": "bb09a0308e37df547987b5493eb3bed2eed78de3",
+  "release": {
+    "id": "chorustune",
+    "version": "0.1.0",
+    "source": "releases/chorustune/v0.1.0",
+    "zip": "releases/chorustune/StackWeft-chorustune-v0.1.0.zip",
+    "sha256": "249bebfc938df7cb7cbe3d2faaaefd40efa4df6022d94427cd7439325691b99d",
+    "tests": 10,
+    "commit": "bb09a0308e37df547987b5493eb3bed2eed78de3"
+  },
+  "archive_bytes": 58141,
+  "weights_sha256": "3ed1c2801f7e4e855f81d704f0896dbfca774aa432a2b54a9f48257eddb0bc28",
+  "data_source": "https://doi.org/10.24432/C5CC9H",
+  "data_sha256": "f440702d581b8d7edf2cd7ed336abe3211fc686792eef3b2665a6f3008bbbc81",
+  "data_license": "CC BY 4.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_qualified_objectives": {
+    "SW-06-05": "Whole-recording calibration, exact model lineage and same-parent promotion comparison with overlap rejection"
+  },
+  "holdout": {
+    "rows": 15,
+    "split_sha256": "64fedb9305f6b40e6d8c02c35431bfdfb386518a03b99df213872bc88b5e385d",
+    "base": {
+      "correct": 9,
+      "macro_recall": 0.55357143,
+      "per_label_correct": {
+        "Bufonidae": 0,
+        "Dendrobatidae": 1,
+        "Hylidae": 5,
+        "Leptodactylidae": 3
+      },
+      "rows": 15,
+      "support": {
+        "Bufonidae": 1,
+        "Dendrobatidae": 1,
+        "Hylidae": 7,
+        "Leptodactylidae": 6
+      }
+    },
+    "candidate": {
+      "correct": 9,
+      "macro_recall": 0.3452381,
+      "per_label_correct": {
+        "Bufonidae": 0,
+        "Dendrobatidae": 0,
+        "Hylidae": 5,
+        "Leptodactylidae": 4
+      },
+      "rows": 15,
+      "support": {
+        "Bufonidae": 1,
+        "Dendrobatidae": 1,
+        "Hylidae": 7,
+        "Leptodactylidae": 6
+      }
+    },
+    "decision": "retain_base"
+  }
+}
