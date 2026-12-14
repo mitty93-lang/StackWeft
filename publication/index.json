@@ -1198,6 +1198,15 @@
       "sha256": "9d7c643e6926ab7c5268dc297d9f0543815ca12d5aa731a3747e02e167eb7bd3",
       "tests": 7,
       "commit": "bded5f64e5967a0e16812b8b379841ab1eaa9bfd"
+    },
+    {
+      "id": "leafintake",
+      "version": "0.1.0",
+      "source": "releases/leafintake/v0.1.0",
+      "zip": "releases/leafintake/StackWeft-leafintake-v0.1.0.zip",
+      "sha256": "46ea0c767ed8c32566a98b742a16694e241f44c82c4e4c7e17636b98a02a93b8",
+      "tests": 7,
+      "commit": "cd95ab32eb8b6247cce5fb3a4d402277505b3610"
     }
   ]
 }

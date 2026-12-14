@@ -1,0 +1,28 @@
+{
+  "id": "leafintake-v0.1.0",
+  "name": "LeafIntake",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "cd95ab32eb8b6247cce5fb3a4d402277505b3610",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/cd95ab32eb8b6247cce5fb3a4d402277505b3610/releases/leafintake/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "edb0b14278c7fc08008863b1a8f2760e9911672817463790e089cdf76b053078",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/cd95ab32eb8b6247cce5fb3a4d402277505b3610/releases/leafintake/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/cd95ab32eb8b6247cce5fb3a4d402277505b3610/releases/leafintake/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/cd95ab32eb8b6247cce5fb3a4d402277505b3610/releases/leafintake/StackWeft-leafintake-v0.1.0.zip",
+  "archive_sha256": "46ea0c767ed8c32566a98b742a16694e241f44c82c4e4c7e17636b98a02a93b8",
+  "complete_weights": true,
+  "architecture": "Train-only standardized nearest centroid with a separate calibrated distance-to-centroid gate",
+  "held_out_records": 60,
+  "held_out_top1": 39,
+  "held_out_split_sha256": "48cab6269f7134b4d2f7f366e35e7eeb63944716804f0d859ea392d63d9aa5af",
+  "training_records": 220,
+  "calibration_records": 60,
+  "data_source": "https://archive.ics.uci.edu/dataset/288/leaf",
+  "data_license": "CC BY 4.0",
+  "data": "UCI Leaf measured specimen geometry and texture features, DOI 10.24432/C53C78",
+  "catalogue_ids": [
+    "SW-04-06"
+  ],
+  "run": "python leafintake.py stage verified-run/example.json verified-run/weights.json stage.json",
+  "holdout_scope": "60 disjoint measured specimens, two per class, in the archived set."
+}

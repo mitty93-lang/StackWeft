@@ -78,6 +78,18 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("leafintake-"):
+        import tempfile
+        r=weights.parent
+        cmd=[sys.executable,str(release/"leafintake.py")]
+        with tempfile.TemporaryDirectory() as tmp:
+            staged=Path(tmp)/"stage.json"
+            output=Path(tmp)/"reviewed.json"
+            subprocess.check_call([*cmd,"stage",str(r/"example.json"),str(weights),str(staged)],cwd=release)
+            require(staged.read_bytes()==(r/"example-stage.json").read_bytes(),"LeafIntake stage differs")
+            subprocess.check_call([*cmd,"publish",str(staged),str(r/"example-review.json"),str(output)],cwd=release)
+            require(output.read_bytes()==(r/"example-result.json").read_bytes(),"LeafIntake reviewed export differs")
+        return
     if case.startswith("interopmint-"):
         r=weights.parent
         cmd=[sys.executable,str(release/"interopmint.py"),"predict",str(release/"data/seeds_dataset.txt"),str(r),str(r/"example.json")]
