@@ -1189,6 +1189,15 @@
       "sha256": "e4a1a03228499f55f6d1a2b169444b38a09da608a7ab60a37a35ba4eb5b4186e",
       "tests": 9,
       "commit": "33c6d3775023dc026b73abe8f19a5979dce59dce"
+    },
+    {
+      "id": "interopmint",
+      "version": "0.1.0",
+      "source": "releases/interopmint/v0.1.0",
+      "zip": "releases/interopmint/StackWeft-interopmint-v0.1.0.zip",
+      "sha256": "9d7c643e6926ab7c5268dc297d9f0543815ca12d5aa731a3747e02e167eb7bd3",
+      "tests": 7,
+      "commit": "bded5f64e5967a0e16812b8b379841ab1eaa9bfd"
     }
   ]
 }

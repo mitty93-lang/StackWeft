@@ -78,6 +78,12 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("interopmint-"):
+        r=weights.parent
+        cmd=[sys.executable,str(release/"interopmint.py"),"predict",str(release/"data/seeds_dataset.txt"),str(r),str(r/"example.json")]
+        q=subprocess.check_output(cmd,cwd=release)
+        require(q==(r/"example-result.json").read_bytes(),"InteropMint ONNX predictions differ")
+        return
     if case.startswith("gatespool-"):
         import tempfile
         r=weights.parent

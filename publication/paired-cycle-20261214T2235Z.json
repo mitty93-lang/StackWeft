@@ -1,0 +1,32 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T22:35:00Z",
+  "execution_kind": "recovery backlog, built after the missed nominal slot",
+  "base_commit": "517dc34c6c564247f5629dc0e3d22815e577ea28",
+  "artifact_commit": "bded5f64e5967a0e16812b8b379841ab1eaa9bfd",
+  "release": {
+    "id": "interopmint",
+    "version": "0.1.0",
+    "source": "releases/interopmint/v0.1.0",
+    "zip": "releases/interopmint/StackWeft-interopmint-v0.1.0.zip",
+    "sha256": "9d7c643e6926ab7c5268dc297d9f0543815ca12d5aa731a3747e02e167eb7bd3",
+    "tests": 7,
+    "commit": "bded5f64e5967a0e16812b8b379841ab1eaa9bfd"
+  },
+  "archive_bytes": 16058,
+  "weights_sha256": "987e22a75487f3f076cf2d488cecf614d6fc25f8e75667f9263607f36d1d1530",
+  "onnx_sha256": "5c61633948f0cd4fc3854de0c6726f8ee47b601e93c1f6b8c6340b76303057fb",
+  "spdx_sha256": "b516974d957da4e357784344f386cf56cb5dba73383519914d23e65a47b98711",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/236/seeds",
+  "data_sha256": "1f3f83c0d8485ae9148061389d19628607e3f5660e3d6f40ec9102fb398bb12f",
+  "holdout": {
+    "area_only": 51,
+    "majority": 20,
+    "top1": 54
+  },
+  "onnx_reference_matches": 60,
+  "new_qualified_objectives": {
+    "SW-29-06": "Native ONNX model interchange with SPDX file inventory, authentic reproducible training and exact verification"
+  }
+}

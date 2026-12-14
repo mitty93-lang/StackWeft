@@ -3392,6 +3392,36 @@
       ],
       "run": "python gatespool.py invoke gateway.sqlite verified-run/fixture-policy.json verified-run/weights.json verified-run/fixture-input.json",
       "holdout_scope": "325 official held-out archival ASTER signatures, no exact measured input overlap."
+    },
+    {
+      "id": "interopmint-v0.1.0",
+      "name": "InteropMint",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "bded5f64e5967a0e16812b8b379841ab1eaa9bfd",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/bded5f64e5967a0e16812b8b379841ab1eaa9bfd/releases/interopmint/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "987e22a75487f3f076cf2d488cecf614d6fc25f8e75667f9263607f36d1d1530",
+      "onnx": "https://github.com/mitty93-lang/StackWeft/blob/bded5f64e5967a0e16812b8b379841ab1eaa9bfd/releases/interopmint/v0.1.0/verified-run/model.onnx",
+      "onnx_sha256": "5c61633948f0cd4fc3854de0c6726f8ee47b601e93c1f6b8c6340b76303057fb",
+      "spdx": "https://github.com/mitty93-lang/StackWeft/blob/bded5f64e5967a0e16812b8b379841ab1eaa9bfd/releases/interopmint/v0.1.0/verified-run/model.spdx.json",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/bded5f64e5967a0e16812b8b379841ab1eaa9bfd/releases/interopmint/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/bded5f64e5967a0e16812b8b379841ab1eaa9bfd/releases/interopmint/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/bded5f64e5967a0e16812b8b379841ab1eaa9bfd/releases/interopmint/StackWeft-interopmint-v0.1.0.zip",
+      "archive_sha256": "9d7c643e6926ab7c5268dc297d9f0543815ca12d5aa731a3747e02e167eb7bd3",
+      "complete_weights": true,
+      "architecture": "Nearest standardized centroid compiled to an affine ONNX model",
+      "held_out_records": 60,
+      "held_out_top1": 54,
+      "held_out_split_sha256": "27b2fd3b1cfaa069fb775e287a2c086e73a3f5aa9e955e90171a6d4177c065d0",
+      "training_records": 150,
+      "data_source": "https://archive.ics.uci.edu/dataset/236/seeds",
+      "data_license": "CC BY 4.0",
+      "data": "UCI Seeds measured wheat-kernel geometry, DOI 10.24432/C5H30K",
+      "catalogue_ids": [
+        "SW-29-06"
+      ],
+      "run": "python interopmint.py predict data/seeds_dataset.txt verified-run verified-run/example.json",
+      "holdout_scope": "60 disjoint kernel feature vectors, 20 per class, from the archived experiment."
     }
   ]
 }

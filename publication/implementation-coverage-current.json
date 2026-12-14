@@ -897,6 +897,14 @@
         "source": "releases/gatespool/v0.1.0/README.md",
         "cycle": "2026-12-14T16:35:00Z"
       }
+    ],
+    "SW-29-06": [
+      {
+        "project": "InteropMint",
+        "receipt": "publication/paired-cycle-20261214T2235Z.json",
+        "source": "releases/interopmint/v0.1.0/README.md",
+        "cycle": "2026-12-14T22:35:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -994,7 +1002,6 @@
     "SW-29-02",
     "SW-29-03",
     "SW-29-05",
-    "SW-29-06",
     "SW-30-01",
     "SW-30-03",
     "SW-30-05",
@@ -1009,13 +1016,13 @@
     },
     "verified_increment": {
       "product": 44,
-      "resource": 6,
+      "resource": 7,
       "service": 10,
       "tool": 22
     },
     "without_increment": {
       "product": 44,
-      "resource": 4,
+      "resource": 3,
       "service": 38,
       "tool": 13
     }
@@ -1058,7 +1065,7 @@
       "Accessibility and inclusion": 4,
       "Agriculture, energy and environment": 5,
       "Cloud and data center infrastructure": 0,
-      "Commercial channels and professional services": 1,
+      "Commercial channels and professional services": 2,
       "Compute and silicon": 0,
       "Consumer devices and embedded products": 2,
       "Creative media and entertainment": 3,
@@ -1090,7 +1097,7 @@
       "Accessibility and inclusion": 2,
       "Agriculture, energy and environment": 1,
       "Cloud and data center infrastructure": 6,
-      "Commercial channels and professional services": 5,
+      "Commercial channels and professional services": 4,
       "Compute and silicon": 6,
       "Consumer devices and embedded products": 4,
       "Creative media and entertainment": 3,
@@ -1119,5 +1126,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261214T2205Z.json"
+  "last_receipt": "publication/paired-cycle-20261214T2235Z.json"
 }
