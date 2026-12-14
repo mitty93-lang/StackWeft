@@ -1,0 +1,52 @@
+{
+  "id": "suitemill-v0.1.0",
+  "name": "SuiteMill",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "eb905896c07c919e145fc0b1bc67a85e5762f0b5",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/eb905896c07c919e145fc0b1bc67a85e5762f0b5/releases/suitemill/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "cb81725d1df7b875d32fbe5239229a37e29ce7f712e2af689da8b794c751c17f",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/eb905896c07c919e145fc0b1bc67a85e5762f0b5/releases/suitemill/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/eb905896c07c919e145fc0b1bc67a85e5762f0b5/releases/suitemill/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/eb905896c07c919e145fc0b1bc67a85e5762f0b5/releases/suitemill/StackWeft-suitemill-v0.1.0.zip",
+  "archive_sha256": "5cbe85bc965e4d17b9d12b96ddb1dd1c1d2efed5f2ca489a2f957759632e47c3",
+  "complete_weights": true,
+  "architecture": "Fitted deterministic ridge density regression, sugar-only and alcohol-only learned baselines",
+  "held_out_records": 763,
+  "held_out_mae": 0.000534816726,
+  "sugar_only_mae": 0.001318754991,
+  "alcohol_only_mae": 0.001383886144,
+  "suite_status": "pass",
+  "suite_groups": {
+    "sugar_above_ten": {
+      "cases": 153,
+      "conditions": [],
+      "mean_absolute_error": 0.000567492333,
+      "passing": 148
+    },
+    "sugar_below_four": {
+      "cases": 320,
+      "conditions": [],
+      "mean_absolute_error": 0.000504144563,
+      "passing": 306
+    },
+    "sugar_four_to_ten": {
+      "cases": 290,
+      "conditions": [],
+      "mean_absolute_error": 0.000551422672,
+      "passing": 277
+    }
+  },
+  "held_out_split_sha256": "8da14cf35e339df7f010b671da0fa289c03f0b7ea198945e493d05f187f13b73",
+  "training_records": 2426,
+  "data_source": "https://archive.ics.uci.edu/dataset/186/wine+quality",
+  "data_license": "CC BY 4.0",
+  "data": "Cortez et al. UCI white-sample laboratory table, actual measured density, DOI 10.24432/C56S3T",
+  "catalogue_ids": [
+    "SW-13-05",
+    "SW-07-02"
+  ],
+  "run": "python suitemill.py predict verified-run/example.json",
+  "frontier_capability_reference": "Google Cloud model evaluation, narrow local numeric manifest test-case subset",
+  "holdout_scope": "763 exact-feature-identity grouped real density samples; no unseen batches or external compliance claim."
+}

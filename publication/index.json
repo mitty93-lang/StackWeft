@@ -1054,6 +1054,15 @@
       "sha256": "da8ff3dbd0a7a97a01b6d285d07f0e70343abe422829dd74f11075d5f421a931",
       "tests": 14,
       "commit": "de1f5e44fb49392afa06895b93d5c6e36507a3ad"
+    },
+    {
+      "id": "suitemill",
+      "version": "0.1.0",
+      "source": "releases/suitemill/v0.1.0",
+      "zip": "releases/suitemill/StackWeft-suitemill-v0.1.0.zip",
+      "sha256": "5cbe85bc965e4d17b9d12b96ddb1dd1c1d2efed5f2ca489a2f957759632e47c3",
+      "tests": 14,
+      "commit": "eb905896c07c919e145fc0b1bc67a85e5762f0b5"
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T15:05:00Z",
+  "base_commit": "821b9711207011565f9b7447475c6953b3a38a4d",
+  "artifact_commit": "eb905896c07c919e145fc0b1bc67a85e5762f0b5",
+  "release": {
+    "id": "suitemill",
+    "version": "0.1.0",
+    "source": "releases/suitemill/v0.1.0",
+    "zip": "releases/suitemill/StackWeft-suitemill-v0.1.0.zip",
+    "sha256": "5cbe85bc965e4d17b9d12b96ddb1dd1c1d2efed5f2ca489a2f957759632e47c3",
+    "tests": 14,
+    "commit": "eb905896c07c919e145fc0b1bc67a85e5762f0b5"
+  },
+  "archive_bytes": 41577,
+  "weights_sha256": "cb81725d1df7b875d32fbe5239229a37e29ce7f712e2af689da8b794c751c17f",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/186/wine+quality",
+  "data_sha256": "3ed56667f4b828242bd732d7d1dd7f2861e54432239d7fa63877014cbb0304d4",
+  "data_license": "CC BY 4.0; named UCI dataset authors and original DOI retained",
+  "holdout": {
+    "alcohol_only": 0.001383886144,
+    "fitted": 0.000534816726,
+    "sugar_only": 0.001318754991
+  },
+  "holdout_sha256": "8da14cf35e339df7f010b671da0fa289c03f0b7ea198945e493d05f187f13b73",
+  "new_qualified_objectives": {
+    "SW-13-05": "Manifest-controlled numeric test suites with exact input fingerprints, per-group required coverage, tolerance gates, deterministic receipts and CI exit status"
+  }
+}

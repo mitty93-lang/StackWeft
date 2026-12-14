@@ -78,6 +78,18 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("suitemill-"):
+        r = weights.parent
+        for mode, args, expected in (
+            ("predict", [str(r / "example.json"), "--weights", str(weights)], "example-predictions.json"),
+            ("run", [str(r / g) for g in ("example-suite.json","example-predictions.json")] + ["--require-pass"], "example-result.json"),
+            ("verify", [str(r / g) for g in ("example-suite.json","example-predictions.json","example-result.json")], "example-verify.json"),
+        ):
+            q = subprocess.check_output([sys.executable, str(release / "suitemill.py"), mode, *args], cwd=release)
+            require(json.loads(q) == json.loads((r / expected).read_text()), "SuiteMill " + mode + " replay differs")
+        ev = json.loads((r / "evaluation.json").read_text()); h = ev["test_mae"]
+        require((ev["heldout_count"],h["fitted"],h["sugar_only"],h["alcohol_only"],ev["suite_status"],ev["suite_groups"],ev["holdout_sha256"]) == tuple(entry[k] for k in ("held_out_records","held_out_mae","sugar_only_mae","alcohol_only_mae","suite_status","suite_groups","held_out_split_sha256")), "SuiteMill evidence differs")
+        return
     if case.startswith("pairverdict-"):
         r = weights.parent
         for mode, args, expected in (

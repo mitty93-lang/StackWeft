@@ -347,3 +347,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/pairverdict-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/de1f5e44fb49392afa06895b93d5c6e36507a3ad/releases/pairverdict/StackWeft-pairverdict-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T1435Z.json)
+
+- [SuiteMill](releases/suitemill/v0.1.0/README.md)
+- [Model card](models/suitemill-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/eb905896c07c919e145fc0b1bc67a85e5762f0b5/releases/suitemill/StackWeft-suitemill-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T1505Z.json)
