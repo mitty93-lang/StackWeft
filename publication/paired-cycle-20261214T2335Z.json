@@ -1,0 +1,28 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T23:35:00Z",
+  "execution_kind": "regular scheduled slot, released after qualification",
+  "base_commit": "8331a60ec1daad58bcf1a1dd6fd8cfbeac0f16b0",
+  "artifact_commit": "b9056e22665f0361413f2ace170afe878ac164ba",
+  "release": {
+    "id": "dotglyph",
+    "version": "0.1.0",
+    "source": "releases/dotglyph/v0.1.0",
+    "zip": "releases/dotglyph/StackWeft-dotglyph-v0.1.0.zip",
+    "sha256": "6e022cd6384a1a7a436dd910f486d267133ab84e1325d2797381ac5ba3696fda",
+    "tests": 7,
+    "commit": "b9056e22665f0361413f2ace170afe878ac164ba"
+  },
+  "archive_bytes": 96992,
+  "weights_sha256": "073d2558973ec3d01f08b34487e045faca13fd762bc87fb169ab222e6be8014c",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/178/semeion%2Bhandwritten%2Bdigit",
+  "data_sha256": "f43228ae3da5ea6a3c95069d53450b86166770e3b719dcc333182128fe08d4b1",
+  "holdout": {
+    "mean_pixel_mse": 0.17132382,
+    "rank6_pixel_mse": 0.10795393
+  },
+  "new_qualified_objectives": {
+    "SW-19-01": "SWO-0049 original learned conditional digit-sprite generation and SVG delivery, not unrestricted text-to-image"
+  }
+}

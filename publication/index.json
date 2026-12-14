@@ -1207,6 +1207,15 @@
       "sha256": "46ea0c767ed8c32566a98b742a16694e241f44c82c4e4c7e17636b98a02a93b8",
       "tests": 7,
       "commit": "cd95ab32eb8b6247cce5fb3a4d402277505b3610"
+    },
+    {
+      "id": "dotglyph",
+      "version": "0.1.0",
+      "source": "releases/dotglyph/v0.1.0",
+      "zip": "releases/dotglyph/StackWeft-dotglyph-v0.1.0.zip",
+      "sha256": "6e022cd6384a1a7a436dd910f486d267133ab84e1325d2797381ac5ba3696fda",
+      "tests": 7,
+      "commit": "b9056e22665f0361413f2ace170afe878ac164ba"
     }
   ]
 }

@@ -432,3 +432,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/leafintake-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cd95ab32eb8b6247cce5fb3a4d402277505b3610/releases/leafintake/StackWeft-leafintake-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T2305Z.json)
+
+- [DotGlyph](releases/dotglyph/v0.1.0/README.md)
+- [Model card](models/dotglyph-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b9056e22665f0361413f2ace170afe878ac164ba/releases/dotglyph/StackWeft-dotglyph-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T2335Z.json)

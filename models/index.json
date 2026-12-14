@@ -3450,6 +3450,34 @@
       ],
       "run": "python leafintake.py stage verified-run/example.json verified-run/weights.json stage.json",
       "holdout_scope": "60 disjoint measured specimens, two per class, in the archived set."
+    },
+    {
+      "id": "dotglyph-v0.1.0",
+      "name": "DotGlyph",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "b9056e22665f0361413f2ace170afe878ac164ba",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/b9056e22665f0361413f2ace170afe878ac164ba/releases/dotglyph/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "073d2558973ec3d01f08b34487e045faca13fd762bc87fb169ab222e6be8014c",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/b9056e22665f0361413f2ace170afe878ac164ba/releases/dotglyph/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/b9056e22665f0361413f2ace170afe878ac164ba/releases/dotglyph/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/b9056e22665f0361413f2ace170afe878ac164ba/releases/dotglyph/StackWeft-dotglyph-v0.1.0.zip",
+      "archive_sha256": "6e022cd6384a1a7a436dd910f486d267133ab84e1325d2797381ac5ba3696fda",
+      "complete_weights": true,
+      "architecture": "Per-class rank-six PCA conditional sprite generator",
+      "held_out_records": 314,
+      "held_out_mean_pixel_mse": 0.17132382,
+      "held_out_rank6_pixel_mse": 0.10795393,
+      "held_out_split_sha256": "28d9318b8947d471531d047d88ae266ca28f563dcadbff3515284de557133db2",
+      "training_records": 1279,
+      "data_source": "https://archive.ics.uci.edu/dataset/178/semeion%2Bhandwritten%2Bdigit",
+      "data_license": "CC BY 4.0",
+      "data": "Semeion genuine handwritten digit scans, UCI DOI 10.24432/C5SC8V",
+      "catalogue_ids": [
+        "SW-19-01"
+      ],
+      "run": "python dotglyph.py render verified-run/weights.json 0427 912 sprites.svg",
+      "holdout_scope": "314 exact-image-disjoint digit scans; writer grouping unavailable."
     }
   ]
 }

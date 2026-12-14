@@ -78,6 +78,15 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("dotglyph-"):
+        import tempfile
+        r=weights.parent
+        cmd=[sys.executable,str(release/"dotglyph.py")]
+        with tempfile.TemporaryDirectory() as tmp:
+            svg=Path(tmp)/"sample.svg"
+            subprocess.check_call([*cmd,"render",str(weights),"0427","912",str(svg)],cwd=release)
+            require(svg.read_bytes()==(r/"sample.svg").read_bytes(),"DotGlyph exact rendered SVG differs")
+        return
     if case.startswith("leafintake-"):
         import tempfile
         r=weights.parent
