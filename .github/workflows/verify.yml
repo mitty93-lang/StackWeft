@@ -16,6 +16,8 @@ jobs:
           persist-credentials: false
       - name: Verify archives, models, links and released tests
         run: |
+          python3 -B -m unittest discover -s tools -p test_verify_receipt_slots.py
+          python3 -B tools/verify_receipt_slots.py publication
           python3 -m venv "$RUNNER_TEMP/stackweft-verify"
           "$RUNNER_TEMP/stackweft-verify/bin/python" -m pip install --only-binary=:all: --no-deps -r releases/garmentcue/v0.1.0/requirements.txt
           "$RUNNER_TEMP/stackweft-verify/bin/python" tools/verify_repository.py --deep

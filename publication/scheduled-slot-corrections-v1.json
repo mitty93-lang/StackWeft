@@ -1,0 +1,83 @@
+{
+  "schema": "stackweft.scheduled-slot-corrections.v1",
+  "scope": "Corrects the nominal scheduled slot based on the existing paired-cycle filename. Does not assert execution or publication time. Historical receipt, coverage and artifact bytes are unchanged.",
+  "corrections": [
+    {
+      "receipt": "paired-cycle-20261214T1705Z.json",
+      "original_sha256": "637eab70dcab3f8549fdd7a877f443a85496e83007e555de7ad82bfdc3178926",
+      "original_scheduled_for": "2026-12-14T16:35:00Z",
+      "corrected_scheduled_for": "2026-12-14T17:05:00Z",
+      "release_id": "labelrelay"
+    },
+    {
+      "receipt": "paired-cycle-20261214T1735Z.json",
+      "original_sha256": "ddb3c0a633845ac43acdcc6d1bacf1c0b2e3c4604009f251ad83ba3c71e80045",
+      "original_scheduled_for": "2026-12-14T16:35:00Z",
+      "corrected_scheduled_for": "2026-12-14T17:35:00Z",
+      "release_id": "intakespool"
+    },
+    {
+      "receipt": "paired-cycle-20261214T1805Z.json",
+      "original_sha256": "4a454c01785d1af19f99ea40ea4d47ba7964b19916f7a80f9aa388c690b06b95",
+      "original_scheduled_for": "2026-12-14T16:35:00Z",
+      "corrected_scheduled_for": "2026-12-14T18:05:00Z",
+      "release_id": "shelfthread"
+    },
+    {
+      "receipt": "paired-cycle-20261214T1835Z.json",
+      "original_sha256": "8361908a8dcbab7b49f28e8161828b46d3401c4c3a563a491c03248975724aa1",
+      "original_scheduled_for": "2026-12-14T16:35:00Z",
+      "corrected_scheduled_for": "2026-12-14T18:35:00Z",
+      "release_id": "benchfold"
+    },
+    {
+      "receipt": "paired-cycle-20261214T1905Z.json",
+      "original_sha256": "1276581311b6ff378ddedd7eaf826fbe0b79b3aae595ec68b0097e181987ba70",
+      "original_scheduled_for": "2026-12-14T16:35:00Z",
+      "corrected_scheduled_for": "2026-12-14T19:05:00Z",
+      "release_id": "catalogwire"
+    },
+    {
+      "receipt": "paired-cycle-20261214T1935Z.json",
+      "original_sha256": "e5e16e8f000856fd4a7a2326a758188c433a0759ba93cdc2625722981e721cde",
+      "original_scheduled_for": "2026-12-14T16:35:00Z",
+      "corrected_scheduled_for": "2026-12-14T19:35:00Z",
+      "release_id": "reportweft"
+    },
+    {
+      "receipt": "paired-cycle-20261214T2005Z.json",
+      "original_sha256": "d5461b8ff3ba40bf2edf71638fd8dd23cc53a89ea1563dde20fa9ee8b43771a7",
+      "original_scheduled_for": "2026-12-14T16:35:00Z",
+      "corrected_scheduled_for": "2026-12-14T20:05:00Z",
+      "release_id": "vectordock"
+    },
+    {
+      "receipt": "paired-cycle-20261214T2035Z.json",
+      "original_sha256": "0b42b03751bb84d23b0420ab4c648f001ca9bc643b9e123f7f2d0cb34ea47754",
+      "original_scheduled_for": "2026-12-14T16:35:00Z",
+      "corrected_scheduled_for": "2026-12-14T20:35:00Z",
+      "release_id": "weightvault"
+    },
+    {
+      "receipt": "paired-cycle-20261214T2105Z.json",
+      "original_sha256": "aeb962b3a418043417da07e377a4cf2d2468ae27c96b049dfde111527a43083c",
+      "original_scheduled_for": "2026-12-14T16:35:00Z",
+      "corrected_scheduled_for": "2026-12-14T21:05:00Z",
+      "release_id": "parallelproof"
+    },
+    {
+      "receipt": "paired-cycle-20261214T2135Z.json",
+      "original_sha256": "f51a30c1fc65af2762212922d76673059c08fe6a6609ed9a6b78cd4be99415d5",
+      "original_scheduled_for": "2026-12-14T16:35:00Z",
+      "corrected_scheduled_for": "2026-12-14T21:35:00Z",
+      "release_id": "fleetfueldesk"
+    },
+    {
+      "receipt": "paired-cycle-20261214T2205Z.json",
+      "original_sha256": "213b22958c239e364b22348bf377f2c44e33da70fceecbcd5afda330d274859f",
+      "original_scheduled_for": "2026-12-14T16:35:00Z",
+      "corrected_scheduled_for": "2026-12-14T22:05:00Z",
+      "release_id": "gatespool"
+    }
+  ]
+}

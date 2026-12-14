@@ -53,3 +53,7 @@ When the user asked me to resume the mirror work, my spoken reply addressed an u
 - **Assistant response:** I said I was not waiting for another response. After the call restarted and the user repeated the instruction to resume work, I asked whether urgent help was needed. I did not give the mirror status in that reply.
 - **What had happened by then:** The three StackWeft pilot mirrors had verified ZIPs. The first attempt to extend the Deed mirror to all eight public tracks returned HTTP 404 and produced no verified rollout receipt.
 - **Follow-up:** The user asked in writing that the exchange be put in the failure ledger. This is an operational call summary, not a full transcript.
+
+## 2026-12-14: repeated scheduled slot in release receipts
+
+I reused a stale scheduled timestamp in eleven release receipts named for slots 17:05 through 22:05 UTC. The affected JSON files recorded 16:35 UTC. The published bundles and receipts remain unchanged. The [append-only correction ledger](publication/scheduled-slot-corrections-v1.json) pins every original receipt hash and records the nominal slot shown by its filename. The corrected field is not a claim about actual start, completion or publication time. Repository verification rejects any other mismatch in versioned release receipts.
