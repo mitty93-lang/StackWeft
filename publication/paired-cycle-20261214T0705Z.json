@@ -1,0 +1,55 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T07:05:00Z",
+  "base_commit": "a6c21d9b1a28535439667c9498f1f83ccc2ed7e8",
+  "artifact_commit": "2cacd202189e838b7b50051d8c57e42c308b7c18",
+  "release": {
+    "id": "fleetwindow",
+    "version": "0.1.0",
+    "source": "releases/fleetwindow/v0.1.0",
+    "zip": "releases/fleetwindow/StackWeft-fleetwindow-v0.1.0.zip",
+    "sha256": "3ca54bd1287b24e2b0bc435e17e81e332a7c345c032ad7c397e1a5e16b2b21f8",
+    "tests": 11,
+    "commit": "2cacd202189e838b7b50051d8c57e42c308b7c18"
+  },
+  "archive_bytes": 16748,
+  "weights_sha256": "4b6065d62049e8e2470d8f652c799d56ace092d2097b7a17dbde42c77b3c564b",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/560/seoul%2Bbike%2Bsharing%2Bdemand",
+  "data_sha256": "139e9908f0a3544bb222386855c9ce107e96467306bb8e4ce936aab59e7baac4",
+  "data_license": "CC BY 4.0",
+  "holdout": {
+    "open_hours": 1937,
+    "hours": 2184,
+    "split_sha256": "edccc6a25877d28f9a935d7c101be8acb67febcf7bfa4abda9526ed719cad01e",
+    "mae": {
+      "calendar": {
+        "open_hours": 1937,
+        "open_mae": 402.94734125
+      },
+      "weather": {
+        "open_hours": 1937,
+        "open_mae": 294.06091895
+      }
+    },
+    "planning": {
+      "calendar": {
+        "observed_objective": 2739182,
+        "planned_objective": 790574,
+        "switch_units": 1132,
+        "uncovered_proxy": 807444,
+        "unit_hours": 4203
+      },
+      "weather": {
+        "observed_objective": 2708974,
+        "planned_objective": 3121882,
+        "switch_units": 830,
+        "uncovered_proxy": 799878,
+        "unit_hours": 4182
+      }
+    }
+  },
+  "new_qualified_objectives": {
+    "SW-08-04": "Offline whole-day forecast replay, per-hour integer capacity optimization and auditable local plan export"
+  }
+}

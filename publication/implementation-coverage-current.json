@@ -641,6 +641,14 @@
         "source": "releases/indicatorgraph/v0.1.0/README.md",
         "cycle": "2026-12-14T06:35:00Z"
       }
+    ],
+    "SW-08-04": [
+      {
+        "project": "FleetWindow",
+        "receipt": "publication/paired-cycle-20261214T0705Z.json",
+        "source": "releases/fleetwindow/v0.1.0/README.md",
+        "cycle": "2026-12-14T07:05:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -679,7 +687,6 @@
     "SW-07-04",
     "SW-07-06",
     "SW-08-02",
-    "SW-08-04",
     "SW-08-06",
     "SW-09-01",
     "SW-09-04",
@@ -784,13 +791,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 31,
+      "product": 32,
       "resource": 1,
       "service": 2,
       "tool": 16
     },
     "without_increment": {
-      "product": 57,
+      "product": 56,
       "resource": 9,
       "service": 46,
       "tool": 19
@@ -853,7 +860,7 @@
       "Marketing, commerce and sales": 2,
       "Model products and access": 2,
       "Personal and workplace productivity": 1,
-      "Predictive and decision intelligence": 3,
+      "Predictive and decision intelligence": 4,
       "Research and model development": 2,
       "Retrieval and enterprise knowledge": 2,
       "Robotics, edge and physical automation": 3,
@@ -885,7 +892,7 @@
       "Marketing, commerce and sales": 4,
       "Model products and access": 4,
       "Personal and workplace productivity": 5,
-      "Predictive and decision intelligence": 3,
+      "Predictive and decision intelligence": 2,
       "Research and model development": 4,
       "Retrieval and enterprise knowledge": 4,
       "Robotics, edge and physical automation": 3,
@@ -895,5 +902,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261214T0635Z.json"
+  "last_receipt": "publication/paired-cycle-20261214T0705Z.json"
 }

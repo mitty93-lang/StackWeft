@@ -78,6 +78,15 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("fleetwindow-"):
+        run = weights.parent
+        q = subprocess.check_output([sys.executable, str(release / "fleetwindow.py"), "compare", str(run / "example.json"), "--weights", str(weights)], cwd=release)
+        expected_files = {"weather": "example-result.json", "calendar": "example-calendar.json"}
+        require(json.loads(q) == {k:json.loads((run / v).read_text(encoding="utf-8")) for k,v in expected_files.items()}, "FleetWindow plan replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        require((ev["test_split_sha256"],ev["held_out"]["weather"]["open_hours"],ev["held_out"]["weather"]["open_mae"],ev["held_out"]["calendar"]["open_mae"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_open_mae"],entry["baseline_open_mae"]), "FleetWindow holdout changed")
+        require((ev["realized_proxy"]["weather"]["observed_objective"],ev["realized_proxy"]["calendar"]["observed_objective"]) == (entry["held_out_policy_objective"],entry["baseline_policy_objective"]), "FleetWindow policy evidence changed")
+        return
     if case.startswith("indicatorgraph-"):
         run = weights.parent
         q = subprocess.check_output([sys.executable, str(release / "indicatorgraph.py"), "review", str(run / "example.json")], cwd=release)

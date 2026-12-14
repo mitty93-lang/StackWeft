@@ -1,0 +1,31 @@
+{
+  "id": "fleetwindow-v0.1.0",
+  "name": "FleetWindow",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "2cacd202189e838b7b50051d8c57e42c308b7c18",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/2cacd202189e838b7b50051d8c57e42c308b7c18/releases/fleetwindow/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "4b6065d62049e8e2470d8f652c799d56ace092d2097b7a17dbde42c77b3c564b",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/2cacd202189e838b7b50051d8c57e42c308b7c18/releases/fleetwindow/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/2cacd202189e838b7b50051d8c57e42c308b7c18/releases/fleetwindow/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/2cacd202189e838b7b50051d8c57e42c308b7c18/releases/fleetwindow/StackWeft-fleetwindow-v0.1.0.zip",
+  "archive_sha256": "3ca54bd1287b24e2b0bc435e17e81e332a7c345c032ad7c397e1a5e16b2b21f8",
+  "complete_weights": true,
+  "architecture": "Calendar median plus 36 learned log-residual stumps; exact constrained capacity optimizer",
+  "held_out_records": 1937,
+  "held_out_open_mae": 294.06091895,
+  "baseline_open_mae": 402.94734125,
+  "held_out_split_sha256": "edccc6a25877d28f9a935d7c101be8acb67febcf7bfa4abda9526ed719cad01e",
+  "held_out_policy_objective": 2708974,
+  "baseline_policy_objective": 2739182,
+  "training_records": 6576,
+  "data_source": "https://archive.ics.uci.edu/dataset/560/seoul%2Bbike%2Bsharing%2Bdemand",
+  "data_license": "CC BY 4.0",
+  "data": "UCI Seoul Bike Sharing Demand (DOI 10.24432/C5F62R), historical hourly citywide observed rentals and weather",
+  "catalogue_ids": [
+    "SW-08-04",
+    "SW-07-02"
+  ],
+  "run": "python fleetwindow.py compare verified-run/example.json",
+  "holdout_scope": "91 untouched autumn dates with 2,184 hours including 1,937 operating hours; uses measured historical weather and declared planning cost proxies."
+}

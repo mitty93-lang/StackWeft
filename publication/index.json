@@ -901,6 +901,15 @@
       "sha256": "83046f55530eba7d7c35dbbe0d006c342af8b7e3881c7fa758dcff88923f854a",
       "tests": 11,
       "commit": "99e76dd854085bbb353f64c3dfc05355349d737a"
+    },
+    {
+      "id": "fleetwindow",
+      "version": "0.1.0",
+      "source": "releases/fleetwindow/v0.1.0",
+      "zip": "releases/fleetwindow/StackWeft-fleetwindow-v0.1.0.zip",
+      "sha256": "3ca54bd1287b24e2b0bc435e17e81e332a7c345c032ad7c397e1a5e16b2b21f8",
+      "tests": 11,
+      "commit": "2cacd202189e838b7b50051d8c57e42c308b7c18"
     }
   ]
 }
