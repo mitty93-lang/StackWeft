@@ -1,0 +1,3 @@
+# Data provenance
+
+UCI [Sales Transactions Dataset Weekly](https://archive.ics.uci.edu/dataset/396/sales%2Btransactions%2Bdataset%2Bweekly), donated by James C. H. Tan, is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Official ZIP](https://archive.ics.uci.edu/static/public/396/sales+transactions+dataset+weekly.zip) SHA-256: dededa20f199af8f2bb96184bb1696befda902849a700bde283fe763afc90ba9. The tool uses only published weekly purchased unit counts on anonymous product rows, not per-customer data or the source normalized columns. The twelve example sales counts are a selected source row; its stock, arrivals and buffer are explicitly illustrative planner inputs, not training data or reported historical inventory.

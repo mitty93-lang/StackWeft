@@ -1,0 +1,1 @@
+{"data_sha256":"dededa20f199af8f2bb96184bb1696befda902849a700bde283fe763afc90ba9","holdout":{"mae":{"previous_four_weeks":6.321003,"ridge":6.045087,"zero":34.279079},"origins":[40,44,48],"windows":2433},"numpy":"2.3.5","products":811,"training_windows":4866}
