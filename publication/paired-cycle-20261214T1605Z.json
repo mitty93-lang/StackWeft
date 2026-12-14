@@ -1,0 +1,31 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T16:05:00Z",
+  "base_commit": "ce6e7c234021013c74cdbd11323361730c1a90a2",
+  "artifact_commit": "d414aba9866b54c948956f7f6b84d54a0c0e2b63",
+  "release": {
+    "id": "reviewmantle",
+    "version": "0.1.0",
+    "source": "releases/reviewmantle/v0.1.0",
+    "zip": "releases/reviewmantle/StackWeft-reviewmantle-v0.1.0.zip",
+    "sha256": "5ffc57b9271d462c00de17163b94fdb3a62cdf1bcf9b3acdded27aeb33e091a6",
+    "tests": 14,
+    "commit": "d414aba9866b54c948956f7f6b84d54a0c0e2b63"
+  },
+  "archive_bytes": 15149,
+  "weights_sha256": "d87ec9e2a99a767d90deaf0b05d71fd7aeb2f9afd8e54daf750882860a9324f7",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt",
+  "data_sha256": "e6d6c73cd73eab0ccc27123035a0adeab1a34584b91a06a8e6b82ad4a6664ec6",
+  "data_license": "NOAA GML qualifying measurement data published for reuse with agency attribution; source notes retained",
+  "holdout": {
+    "fit": 0.3497152538,
+    "persistence": 1.1853645833,
+    "prior_year": 2.2769270833,
+    "recent_growth": 0.35625
+  },
+  "holdout_sha256": "98e0044f053ccc66b1fe9b31f5c369271b6492dcc651633fbe12cf6cc6061da7",
+  "new_qualified_objectives": {
+    "SW-13-04": "Exact model-output dossier plus reason-coded human review and rejection of acceptance when evidence is unresolved"
+  }
+}

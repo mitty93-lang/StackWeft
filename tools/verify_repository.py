@@ -78,6 +78,17 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("reviewmantle-"):
+        r = weights.parent
+        for mode, args, expected in (
+            ("dossier", [str(r / "example.json"), "2006-01", "2007-06", "--weights", str(weights)], "example-dossier.json"),
+            ("adjudicate", [str(r / g) for g in ("example.json","example-dossier.json","example-decisions.json")] + ["--weights", str(weights)], "example-review.json"),
+        ):
+            q = subprocess.check_output([sys.executable, str(release / "reviewmantle.py"), mode, *args], cwd=release)
+            require(json.loads(q) == json.loads((r / expected).read_text()), "ReviewMantle " + mode + " replay differs")
+        ev = json.loads((r / "evaluation.json").read_text());s0=ev["test_mae_ppm"]
+        require((ev["heldout_count"],s0["fit"],s0["recent_growth"],s0["persistence"],s0["prior_year"],ev["test_sha256"]) == tuple(entry[k] for k in ("held_out_records","held_out_mae_ppm","recent_growth_mae_ppm","persistence_mae_ppm","prior_year_mae_ppm","held_out_split_sha256")), "ReviewMantle evidence differs")
+        return
     if case.startswith("routekeep-"):
         r = weights.parent
         for mode, args, expected in (

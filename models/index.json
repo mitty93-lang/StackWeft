@@ -2993,6 +2993,38 @@
       "run": "python routekeep.py forecast verified-run/example.json 2006-12 2008-03",
       "frontier_capability_reference": "Microsoft Foundry model-router selection and fallback trace documented; narrow local function, no service integration",
       "holdout_scope": "216 consecutive historical target months (2007–2024); 212 model, 4 persistence. No future operational forecast."
+    },
+    {
+      "id": "reviewmantle-v0.1.0",
+      "name": "ReviewMantle",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "d414aba9866b54c948956f7f6b84d54a0c0e2b63",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/d414aba9866b54c948956f7f6b84d54a0c0e2b63/releases/reviewmantle/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "d87ec9e2a99a767d90deaf0b05d71fd7aeb2f9afd8e54daf750882860a9324f7",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/d414aba9866b54c948956f7f6b84d54a0c0e2b63/releases/reviewmantle/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/d414aba9866b54c948956f7f6b84d54a0c0e2b63/releases/reviewmantle/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/d414aba9866b54c948956f7f6b84d54a0c0e2b63/releases/reviewmantle/StackWeft-reviewmantle-v0.1.0.zip",
+      "archive_sha256": "5ffc57b9271d462c00de17163b94fdb3a62cdf1bcf9b3acdded27aeb33e091a6",
+      "complete_weights": true,
+      "architecture": "Portable fitted prior-year seasonal CO₂ baseline and ridge recent-growth adjustment",
+      "held_out_records": 192,
+      "held_out_mae_ppm": 0.3497152538,
+      "recent_growth_mae_ppm": 0.35625,
+      "persistence_mae_ppm": 1.1853645833,
+      "prior_year_mae_ppm": 2.2769270833,
+      "held_out_split_sha256": "98e0044f053ccc66b1fe9b31f5c369271b6492dcc651633fbe12cf6cc6061da7",
+      "training_records": 221,
+      "data_source": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt",
+      "data_license": "NOAA GML data published for reuse with citation; only qualified government-recorded measurements used",
+      "data": "NOAA GML Mauna Loa measured monthly atmospheric CO2; eligible months before the 2022 site interruption",
+      "catalogue_ids": [
+        "SW-13-04",
+        "SW-07-02"
+      ],
+      "run": "python reviewmantle.py dossier verified-run/example.json 2006-01 2007-06",
+      "frontier_capability_reference": "Microsoft Foundry documented human evaluation; local exact numerical review subset, no hosted integration",
+      "holdout_scope": "192 chronological qualified months 2006–2021 at one station, no operational forecast or external reviewer signoff."
     }
   ]
 }

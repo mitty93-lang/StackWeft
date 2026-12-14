@@ -1072,6 +1072,15 @@
       "sha256": "975fcd311f5f57b1d9f0671a301a2768ea9cd578b2857415f2a79004a7777fcf",
       "tests": 13,
       "commit": "903f150539adfa465b8b295a896f9a7bd795f290"
+    },
+    {
+      "id": "reviewmantle",
+      "version": "0.1.0",
+      "source": "releases/reviewmantle/v0.1.0",
+      "zip": "releases/reviewmantle/StackWeft-reviewmantle-v0.1.0.zip",
+      "sha256": "5ffc57b9271d462c00de17163b94fdb3a62cdf1bcf9b3acdded27aeb33e091a6",
+      "tests": 14,
+      "commit": "d414aba9866b54c948956f7f6b84d54a0c0e2b63"
     }
   ]
 }

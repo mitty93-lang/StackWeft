@@ -793,6 +793,14 @@
         "source": "releases/routekeep/v0.1.0/README.md",
         "cycle": "2026-12-14T15:35:00Z"
       }
+    ],
+    "SW-13-04": [
+      {
+        "project": "ReviewMantle",
+        "receipt": "publication/paired-cycle-20261214T1605Z.json",
+        "source": "releases/reviewmantle/v0.1.0/README.md",
+        "cycle": "2026-12-14T16:05:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -842,7 +850,6 @@
     "SW-11-06",
     "SW-12-05",
     "SW-12-06",
-    "SW-13-04",
     "SW-14-01",
     "SW-14-02",
     "SW-14-03",
@@ -919,13 +926,13 @@
     "verified_increment": {
       "product": 39,
       "resource": 2,
-      "service": 8,
+      "service": 9,
       "tool": 20
     },
     "without_increment": {
       "product": 49,
       "resource": 8,
-      "service": 40,
+      "service": 39,
       "tool": 15
     }
   },
@@ -976,7 +983,7 @@
       "Defense and emergency response market": 0,
       "Developer platforms and integration": 1,
       "Education and labor development": 4,
-      "Evaluation, verification and assurance": 5,
+      "Evaluation, verification and assurance": 6,
       "Finance, insurance and legal services": 0,
       "Governance, compliance and legal": 1,
       "Health and life sciences": 0,
@@ -1008,7 +1015,7 @@
       "Defense and emergency response market": 6,
       "Developer platforms and integration": 5,
       "Education and labor development": 2,
-      "Evaluation, verification and assurance": 1,
+      "Evaluation, verification and assurance": 0,
       "Finance, insurance and legal services": 6,
       "Governance, compliance and legal": 5,
       "Health and life sciences": 6,
@@ -1028,5 +1035,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261214T1535Z.json"
+  "last_receipt": "publication/paired-cycle-20261214T1605Z.json"
 }

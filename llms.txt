@@ -357,3 +357,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/routekeep-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/903f150539adfa465b8b295a896f9a7bd795f290/releases/routekeep/StackWeft-routekeep-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T1535Z.json)
+
+- [ReviewMantle](releases/reviewmantle/v0.1.0/README.md)
+- [Model card](models/reviewmantle-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d414aba9866b54c948956f7f6b84d54a0c0e2b63/releases/reviewmantle/StackWeft-reviewmantle-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T1605Z.json)
