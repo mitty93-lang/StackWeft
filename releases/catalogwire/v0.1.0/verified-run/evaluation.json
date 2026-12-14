@@ -1,0 +1,22 @@
+{
+  "all_records": 2860,
+  "baseline": 19.00384615,
+  "counts": [
+    1876,
+    446,
+    520
+  ],
+  "development": {
+    "depth": 19.132287,
+    "lat": 19.38116592,
+    "lat_depth": 18.57623318
+  },
+  "holdout": {
+    "depth": 17.95096154,
+    "lat": 18.65576923,
+    "lat_depth": 17.38557692
+  },
+  "holdout_sha256": "6ad15c4b984353e1b0a590ef79c3d134a1e4cfde44d690b5f60c9bdf1c1557a3",
+  "selected": "lat_depth",
+  "source_sha256": "30ec902609bc48b8f2c51d4b6f0b3921b8f26b862a6eaf0e212882ed106ff162"
+}

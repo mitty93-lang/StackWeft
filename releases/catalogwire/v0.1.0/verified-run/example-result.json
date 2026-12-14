@@ -1,0 +1,102 @@
+{
+  "records": [
+    {
+      "id": "us7000j1g5",
+      "observed_gap": 33.0,
+      "reference_gap_deg": 35.0,
+      "reference_support": true
+    },
+    {
+      "id": "us7000j1u6",
+      "observed_gap": 100.0,
+      "reference_gap_deg": 50.0,
+      "reference_support": true
+    },
+    {
+      "id": "us7000j1tt",
+      "observed_gap": 41.0,
+      "reference_gap_deg": 50.5,
+      "reference_support": true
+    },
+    {
+      "id": "us7000j1u9",
+      "observed_gap": 42.0,
+      "reference_gap_deg": 50.5,
+      "reference_support": true
+    },
+    {
+      "id": "us7000j1w3",
+      "observed_gap": 29.0,
+      "reference_gap_deg": 41.0,
+      "reference_support": true
+    },
+    {
+      "id": "us7000j2b9",
+      "observed_gap": 22.0,
+      "reference_gap_deg": 20.0,
+      "reference_support": true
+    },
+    {
+      "id": "us7000j2ig",
+      "observed_gap": 23.0,
+      "reference_gap_deg": 26.5,
+      "reference_support": true
+    },
+    {
+      "id": "us7000j2yw",
+      "observed_gap": 36.0,
+      "reference_gap_deg": 35.0,
+      "reference_support": true
+    },
+    {
+      "id": "us7000j36j",
+      "observed_gap": 21.0,
+      "reference_gap_deg": 23.0,
+      "reference_support": true
+    },
+    {
+      "id": "us7000j3cb",
+      "observed_gap": 27.0,
+      "reference_gap_deg": 23.0,
+      "reference_support": true
+    },
+    {
+      "id": "us7000j3ky",
+      "observed_gap": 18.0,
+      "reference_gap_deg": 35.0,
+      "reference_support": true
+    },
+    {
+      "id": "us7000j3mj",
+      "observed_gap": 80.0,
+      "reference_gap_deg": 48.0,
+      "reference_support": true
+    },
+    {
+      "id": "us7000j3nm",
+      "observed_gap": 43.0,
+      "reference_gap_deg": 50.0,
+      "reference_support": true
+    },
+    {
+      "id": "us7000j3ty",
+      "observed_gap": 69.0,
+      "reference_gap_deg": 35.0,
+      "reference_support": true
+    },
+    {
+      "id": "us7000j3xh",
+      "observed_gap": 23.0,
+      "reference_gap_deg": 26.5,
+      "reference_support": true
+    },
+    {
+      "id": "us7000j4ij",
+      "observed_gap": 25.0,
+      "reference_gap_deg": 35.0,
+      "reference_support": true
+    }
+  ],
+  "scope": "historical catalogue station-coverage metadata, not event/hazard estimation",
+  "weights_sha256": "156261ede857144190e4efd4bc47f69c4c18c5bd65dd18252b8a824b4e9b989c"
+}
