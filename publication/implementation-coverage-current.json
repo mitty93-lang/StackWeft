@@ -815,7 +815,7 @@
         "project": "LabelRelay",
         "receipt": "publication/paired-cycle-20261214T1705Z.json",
         "source": "releases/labelrelay/v0.1.0/README.md",
-        "cycle": "2026-12-14T16:35:00Z"
+        "cycle": "2026-12-14T17:05:00Z"
       }
     ],
     "SW-11-03": [
@@ -823,7 +823,7 @@
         "project": "IntakeSpool",
         "receipt": "publication/paired-cycle-20261214T1735Z.json",
         "source": "releases/intakespool/v0.1.0/README.md",
-        "cycle": "2026-12-14T16:35:00Z"
+        "cycle": "2026-12-14T17:35:00Z"
       }
     ],
     "SW-16-04": [
@@ -831,7 +831,7 @@
         "project": "ShelfThread",
         "receipt": "publication/paired-cycle-20261214T1805Z.json",
         "source": "releases/shelfthread/v0.1.0/README.md",
-        "cycle": "2026-12-14T16:35:00Z"
+        "cycle": "2026-12-14T18:05:00Z"
       }
     ],
     "SW-06-01": [
@@ -839,7 +839,7 @@
         "project": "BenchFold",
         "receipt": "publication/paired-cycle-20261214T1835Z.json",
         "source": "releases/benchfold/v0.1.0/README.md",
-        "cycle": "2026-12-14T16:35:00Z"
+        "cycle": "2026-12-14T18:35:00Z"
       }
     ],
     "SW-10-01": [
@@ -847,7 +847,7 @@
         "project": "CatalogWire",
         "receipt": "publication/paired-cycle-20261214T1905Z.json",
         "source": "releases/catalogwire/v0.1.0/README.md",
-        "cycle": "2026-12-14T16:35:00Z"
+        "cycle": "2026-12-14T19:05:00Z"
       }
     ],
     "SW-16-03": [
@@ -855,7 +855,7 @@
         "project": "ReportWeft",
         "receipt": "publication/paired-cycle-20261214T1935Z.json",
         "source": "releases/reportweft/v0.1.0/README.md",
-        "cycle": "2026-12-14T16:35:00Z"
+        "cycle": "2026-12-14T19:35:00Z"
       }
     ],
     "SW-11-01": [
@@ -863,7 +863,7 @@
         "project": "VectorDock",
         "receipt": "publication/paired-cycle-20261214T2005Z.json",
         "source": "releases/vectordock/v0.1.0/README.md",
-        "cycle": "2026-12-14T16:35:00Z"
+        "cycle": "2026-12-14T20:05:00Z"
       }
     ],
     "SW-07-03": [
@@ -871,7 +871,7 @@
         "project": "WeightVault",
         "receipt": "publication/paired-cycle-20261214T2035Z.json",
         "source": "releases/weightvault/v0.1.0/README.md",
-        "cycle": "2026-12-14T16:35:00Z"
+        "cycle": "2026-12-14T20:35:00Z"
       }
     ],
     "SW-28-06": [
@@ -879,7 +879,7 @@
         "project": "ParallelProof",
         "receipt": "publication/paired-cycle-20261214T2105Z.json",
         "source": "releases/parallelproof/v0.1.0/README.md",
-        "cycle": "2026-12-14T16:35:00Z"
+        "cycle": "2026-12-14T21:05:00Z"
       }
     ],
     "SW-23-04": [
@@ -887,7 +887,7 @@
         "project": "FleetFuelDesk",
         "receipt": "publication/paired-cycle-20261214T2135Z.json",
         "source": "releases/fleetfueldesk/v0.1.0/README.md",
-        "cycle": "2026-12-14T16:35:00Z"
+        "cycle": "2026-12-14T21:35:00Z"
       }
     ],
     "SW-09-04": [
@@ -895,7 +895,7 @@
         "project": "GateSpool",
         "receipt": "publication/paired-cycle-20261214T2205Z.json",
         "source": "releases/gatespool/v0.1.0/README.md",
-        "cycle": "2026-12-14T16:35:00Z"
+        "cycle": "2026-12-14T22:05:00Z"
       }
     ],
     "SW-29-06": [

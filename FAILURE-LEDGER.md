@@ -57,3 +57,5 @@ When the user asked me to resume the mirror work, my spoken reply addressed an u
 ## 2026-12-14: repeated scheduled slot in release receipts
 
 I reused a stale scheduled timestamp in eleven release receipts named for slots 17:05 through 22:05 UTC. The affected JSON files recorded 16:35 UTC. The published bundles and receipts remain unchanged. The [append-only correction ledger](publication/scheduled-slot-corrections-v1.json) pins every original receipt hash and records the nominal slot shown by its filename. The corrected field is not a claim about actual start, completion or publication time. Repository verification rejects any other mismatch in versioned release receipts.
+
+The live implementation coverage index also repeated the stale value for those eleven projects. A later maintenance revision corrected those aggregate references using the ledger. The repository validator now checks the current coverage cycle against each versioned paired receipt’s corrected nominal slot. Historical Git revisions and all release assets remain intact.

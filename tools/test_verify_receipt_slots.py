@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
-from verify_receipt_slots import LEDGER, SCHEMA, validate_receipt_slots
+from verify_receipt_slots import COVERAGE, LEDGER, SCHEMA, validate_receipt_slots
 
 
 class SlotTests(unittest.TestCase):
@@ -15,6 +15,10 @@ class SlotTests(unittest.TestCase):
         self.actual = '2026-12-14T17:05:00Z'
         self.stale = '2026-12-14T16:35:00Z'
         self.ledger([])
+        self.coverage({})
+
+    def coverage(self, evidence):
+        (self.root / COVERAGE).write_text(json.dumps({"qualified_increment_evidence": evidence}))
 
     def ledger(self, rows):
         (self.root / LEDGER).write_text(json.dumps({
@@ -52,3 +56,13 @@ class SlotTests(unittest.TestCase):
         self.receipt.unlink()
         with self.assertRaisesRegex(ValueError, 'missing receipts'):
             validate_receipt_slots(self.root)
+
+    def test_coverage_uses_corrected_occurrence(self):
+        self.pinned()
+        ref = {"receipt": f"publication/{self.receipt.name}", "cycle": self.stale}
+        self.coverage({"SW-test": [ref]})
+        with self.assertRaisesRegex(ValueError, 'coverage cycle must equal'):
+            validate_receipt_slots(self.root)
+        ref["cycle"] = self.actual
+        self.coverage({"SW-test": [ref]})
+        self.assertEqual(validate_receipt_slots(self.root), 1)

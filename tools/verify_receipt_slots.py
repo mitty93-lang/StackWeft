@@ -7,6 +7,7 @@ import re
 
 SCHEMA = 'stackweft.release-receipt.v1'
 LEDGER = 'scheduled-slot-corrections-v1.json'
+COVERAGE = 'implementation-coverage-current.json'
 
 
 def nominal_slot(name):
@@ -27,6 +28,7 @@ def validate_receipt_slots(publication):
             raise ValueError(f'invalid scheduled-slot correction: {name}')
         allow[name] = row
     verified = 0
+    actual_slots = {}
     for receipt in sorted(publication.glob('paired-cycle-*.json')):
         raw = receipt.read_bytes()
         data = json.loads(raw)
@@ -43,9 +45,16 @@ def validate_receipt_slots(publication):
                 raise ValueError(f'corrected receipt bytes or fields differ: {receipt.name}')
         elif observed != expected:
             raise ValueError(f'scheduled_for {observed!r} must equal {expected!r}: {receipt.name}')
+        actual_slots[f"publication/{receipt.name}"] = expected
         verified += 1
     if allow:
         raise ValueError(f'corrections point to missing receipts: {", ".join(sorted(allow))}')
+    coverage = json.loads((publication / COVERAGE).read_bytes())
+    for objective, refs in coverage['qualified_increment_evidence'].items():
+        for ref in refs:
+            path = ref.get('receipt')
+            if path in actual_slots and ref.get('cycle') != actual_slots[path]:
+                raise ValueError(f'coverage cycle must equal {actual_slots[path]!r} for {objective}: {path}')
     return verified
 
 
