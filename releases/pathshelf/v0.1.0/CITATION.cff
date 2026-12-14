@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite PathShelf and credit Wikimedia Clickstream as described in NOTICE."
+title: "StackWeft PathShelf"
+version: 0.1.0
+date-released: 2026-12-14
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+license: MIT
+repository-code: https://github.com/mitty93-lang/StackWeft
