@@ -78,6 +78,17 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("fleetfueldesk-"):
+        import tempfile
+        r=weights.parent
+        cmd=[sys.executable,str(release/"fleetfueldesk.py")]
+        with tempfile.TemporaryDirectory() as tmp:
+            db=str(Path(tmp)/"fleet.sqlite")
+            subprocess.check_call([*cmd,"import",db,str(r/"fixture-specs.json")],cwd=release,stdout=subprocess.DEVNULL)
+            subprocess.check_call([*cmd,"register",db,str(r/"fixture-roster.json")],cwd=release,stdout=subprocess.DEVNULL)
+            q=subprocess.check_output([*cmd,"report",db,str(weights)],cwd=release)
+            require(q==(r/"fixture-report.json").read_bytes(),"FleetFuelDesk full exact fleet workflow differs")
+        return
     if case.startswith("parallelproof-"):
         r=weights.parent
         cmd=[sys.executable,str(release/"parallelproof.py")]

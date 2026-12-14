@@ -1,0 +1,29 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T16:35:00Z",
+  "base_commit": "7098c82e3aca46852af031ab6cba921e1768a4d1",
+  "artifact_commit": "07bc1a3eeb31567c1ab2a64708b7335bb194abd0",
+  "release": {
+    "id": "fleetfueldesk",
+    "version": "0.1.0",
+    "source": "releases/fleetfueldesk/v0.1.0",
+    "zip": "releases/fleetfueldesk/StackWeft-fleetfueldesk-v0.1.0.zip",
+    "sha256": "555fba176a640c3bb53d916375bf4437c913460d0e8b0e9fbf086d29b9d9426e",
+    "tests": 9,
+    "commit": "07bc1a3eeb31567c1ab2a64708b7335bb194abd0"
+  },
+  "archive_bytes": 13357,
+  "weights_sha256": "44b112caa3550e5e2b5cdc5fd7a269c1ea2de9d9ebe6e8f873b0eef2a2f0eb0b",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://www.fueleconomy.gov/feg/download.shtml",
+  "data_sha256": "8b320f1abec423b5d92629c1f1a9790bf76b71880a9b60058b4afe9b2df0a088",
+  "holdout": {
+    "combined": 3.61678832,
+    "engine": 4.27554745,
+    "pooled": 7.89963504,
+    "vehicle": 6.02554745
+  },
+  "new_qualified_objectives": {
+    "SW-23-04": "SWO-0045 historical fuel inventory, certified configuration reconciliation and fuel-efficiency reports; not telematics or driver operations"
+  }
+}

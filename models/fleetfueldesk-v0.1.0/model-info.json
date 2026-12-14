@@ -1,0 +1,28 @@
+{
+  "id": "fleetfueldesk-v0.1.0",
+  "name": "FleetFuelDesk",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "07bc1a3eeb31567c1ab2a64708b7335bb194abd0",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/07bc1a3eeb31567c1ab2a64708b7335bb194abd0/releases/fleetfueldesk/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "44b112caa3550e5e2b5cdc5fd7a269c1ea2de9d9ebe6e8f873b0eef2a2f0eb0b",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/07bc1a3eeb31567c1ab2a64708b7335bb194abd0/releases/fleetfueldesk/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/07bc1a3eeb31567c1ab2a64708b7335bb194abd0/releases/fleetfueldesk/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/07bc1a3eeb31567c1ab2a64708b7335bb194abd0/releases/fleetfueldesk/StackWeft-fleetfueldesk-v0.1.0.zip",
+  "archive_sha256": "555fba176a640c3bb53d916375bf4437c913460d0e8b0e9fbf086d29b9d9426e",
+  "complete_weights": true,
+  "architecture": "Portable fitted configuration MPG class and engine bucket medians",
+  "held_out_records": 548,
+  "held_out_mae_mpg": 3.61678832,
+  "held_out_split_sha256": "40a4038fb907d523a76e78747a23412aaa5dd7165c1cf86a3f393e50b10abc4b",
+  "training_records": 10525,
+  "data_source": "https://www.fueleconomy.gov/feg/download.shtml",
+  "data_license": "Federal EPA/DOE factual configuration ratings",
+  "data": "U.S. DOE/EPA Fuel Economy certified configuration archive, immutable R preservation",
+  "catalogue_ids": [
+    "SW-23-04",
+    "SW-07-02"
+  ],
+  "run": "python fleetfueldesk.py report fleet.sqlite verified-run/weights.json",
+  "holdout_scope": "548 held-out 2012–2014 configuration records with disjoint exact vehicle keys; retrospective certified MPG."
+}

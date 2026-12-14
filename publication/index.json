@@ -1171,6 +1171,15 @@
       "sha256": "c98df0f4abe13c5e904756b9c96b4f38136ea03ad81f39edb0d46b2a25d49310",
       "tests": 8,
       "commit": "da90be345bd5df6a08ea3caacdcdef5f50674e1b"
+    },
+    {
+      "id": "fleetfueldesk",
+      "version": "0.1.0",
+      "source": "releases/fleetfueldesk/v0.1.0",
+      "zip": "releases/fleetfueldesk/StackWeft-fleetfueldesk-v0.1.0.zip",
+      "sha256": "555fba176a640c3bb53d916375bf4437c913460d0e8b0e9fbf086d29b9d9426e",
+      "tests": 9,
+      "commit": "07bc1a3eeb31567c1ab2a64708b7335bb194abd0"
     }
   ]
 }
