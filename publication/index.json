@@ -1117,6 +1117,15 @@
       "sha256": "832d28286a2f61e1aa9cb97a62abc3063547d9c9e571a450d4af7a1b9c096a64",
       "tests": 13,
       "commit": "9cbfc4c86d49b714bae1bc116901f6a2eff0ff64"
+    },
+    {
+      "id": "benchfold",
+      "version": "0.1.0",
+      "source": "releases/benchfold/v0.1.0",
+      "zip": "releases/benchfold/StackWeft-benchfold-v0.1.0.zip",
+      "sha256": "059d3b4bca590e1a2819c6a4ec43e7c435ef6649d17ef2b98566395aa7019c75",
+      "tests": 6,
+      "commit": "1f68745f88c7a00e768bddec4f85db25815d5cf6"
     }
   ]
 }

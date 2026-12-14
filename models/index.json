@@ -3168,6 +3168,34 @@
       "run": "python shelfthread.py suggest --batch verified-run/example.json",
       "frontier_capability_reference": "Microsoft OneNote tag search functional target, local-only note vault",
       "holdout_scope": "4283 records from disjoint normalized title and author-name components; limited to six classes, no real-world author dedup guarantee."
+    },
+    {
+      "id": "benchfold-v0.1.0",
+      "name": "BenchFold",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "1f68745f88c7a00e768bddec4f85db25815d5cf6",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/1f68745f88c7a00e768bddec4f85db25815d5cf6/releases/benchfold/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "889f53d5444f21aebea9b9d313e0b05634ce3a601e36677ca5926962b407f6b6",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/1f68745f88c7a00e768bddec4f85db25815d5cf6/releases/benchfold/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/1f68745f88c7a00e768bddec4f85db25815d5cf6/releases/benchfold/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/1f68745f88c7a00e768bddec4f85db25815d5cf6/releases/benchfold/StackWeft-benchfold-v0.1.0.zip",
+      "archive_sha256": "059d3b4bca590e1a2819c6a4ec43e7c435ef6649d17ef2b98566395aa7019c75",
+      "complete_weights": true,
+      "architecture": "Three full standardized centroid classifiers",
+      "held_out_records": 119,
+      "held_out_top1": 115,
+      "held_out_split_sha256": "aa6a8558901ce9b87d61ed59051e3436c9c5dd3de26a5b51661f4e3e3c988b59",
+      "training_records": 223,
+      "data_source": "https://allisonhorst.github.io/palmerpenguins/",
+      "data_license": "CC0",
+      "data": "Palmer Penguins measured morphology, Horst, Hill and Gorman",
+      "catalogue_ids": [
+        "SW-06-01",
+        "SW-07-02"
+      ],
+      "run": "python benchfold.py predict verified-run/weights.json verified-run/example.json",
+      "holdout_scope": "2009 later-year records; identity disjointness not established."
     }
   ]
 }

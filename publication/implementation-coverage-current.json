@@ -833,6 +833,14 @@
         "source": "releases/shelfthread/v0.1.0/README.md",
         "cycle": "2026-12-14T16:35:00Z"
       }
+    ],
+    "SW-06-01": [
+      {
+        "project": "BenchFold",
+        "receipt": "publication/paired-cycle-20261214T1835Z.json",
+        "source": "releases/benchfold/v0.1.0/README.md",
+        "cycle": "2026-12-14T16:35:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -858,7 +866,6 @@
     "SW-05-04",
     "SW-05-05",
     "SW-05-06",
-    "SW-06-01",
     "SW-06-02",
     "SW-06-04",
     "SW-06-06",
@@ -953,13 +960,13 @@
     },
     "verified_increment": {
       "product": 40,
-      "resource": 3,
+      "resource": 4,
       "service": 10,
       "tool": 21
     },
     "without_increment": {
       "product": 48,
-      "resource": 7,
+      "resource": 6,
       "service": 38,
       "tool": 14
     }
@@ -1022,7 +1029,7 @@
       "Model products and access": 3,
       "Personal and workplace productivity": 2,
       "Predictive and decision intelligence": 5,
-      "Research and model development": 2,
+      "Research and model development": 3,
       "Retrieval and enterprise knowledge": 3,
       "Robotics, edge and physical automation": 4,
       "Science, engineering and public services": 5,
@@ -1054,7 +1061,7 @@
       "Model products and access": 3,
       "Personal and workplace productivity": 4,
       "Predictive and decision intelligence": 1,
-      "Research and model development": 4,
+      "Research and model development": 3,
       "Retrieval and enterprise knowledge": 3,
       "Robotics, edge and physical automation": 2,
       "Science, engineering and public services": 1,
@@ -1063,5 +1070,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261214T1805Z.json"
+  "last_receipt": "publication/paired-cycle-20261214T1835Z.json"
 }

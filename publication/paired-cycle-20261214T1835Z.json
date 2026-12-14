@@ -1,0 +1,28 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T16:35:00Z",
+  "base_commit": "3f29a349df483e46511442636af61c25b435865d",
+  "artifact_commit": "1f68745f88c7a00e768bddec4f85db25815d5cf6",
+  "release": {
+    "id": "benchfold",
+    "version": "0.1.0",
+    "source": "releases/benchfold/v0.1.0",
+    "zip": "releases/benchfold/StackWeft-benchfold-v0.1.0.zip",
+    "sha256": "059d3b4bca590e1a2819c6a4ec43e7c435ef6649d17ef2b98566395aa7019c75",
+    "tests": 6,
+    "commit": "1f68745f88c7a00e768bddec4f85db25815d5cf6"
+  },
+  "archive_bytes": 10357,
+  "weights_sha256": "889f53d5444f21aebea9b9d313e0b05634ce3a601e36677ca5926962b407f6b6",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://allisonhorst.github.io/palmerpenguins/",
+  "data_sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93",
+  "holdout": {
+    "all": 115,
+    "bill": 107,
+    "size": 88
+  },
+  "new_qualified_objectives": {
+    "SW-06-01": "Chronological authentic-data research benchmark, complete trained classifiers and frozen comparator evidence"
+  }
+}
