@@ -1,0 +1,23 @@
+{
+  "development_mae": {
+    "combined": 1.94091416,
+    "engine": 2.35005574,
+    "pooled": 3.99944259,
+    "vehicle": 2.63322185
+  },
+  "development_rows": 1794,
+  "fit_rows": 8731,
+  "heldout_groups": 313,
+  "heldout_rows": 548,
+  "heldout_sha256": "40a4038fb907d523a76e78747a23412aaa5dd7165c1cf86a3f393e50b10abc4b",
+  "holdout_mae": {
+    "combined": 3.61678832,
+    "engine": 4.27554745,
+    "pooled": 7.89963504,
+    "vehicle": 6.02554745
+  },
+  "member_sha256": "8b320f1abec423b5d92629c1f1a9790bf76b71880a9b60058b4afe9b2df0a088",
+  "refit_rows": 10525,
+  "selected": "combined",
+  "source_sha256": "8b320f1abec423b5d92629c1f1a9790bf76b71880a9b60058b4afe9b2df0a088"
+}

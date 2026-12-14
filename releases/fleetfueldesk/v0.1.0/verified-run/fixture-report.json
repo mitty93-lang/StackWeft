@@ -1,0 +1,150 @@
+{
+  "scope": "historical certified configurations, not actual fleet consumption",
+  "vehicles": [
+    {
+      "archival_reference_mpg": 23.0,
+      "asset": "epa-31174",
+      "certified_combined_mpg": 25,
+      "certified_id": 31174,
+      "certified_us_gallons_per_100_miles": 4.0,
+      "model_year": 2012,
+      "name": "Volkswagen Beetle"
+    },
+    {
+      "archival_reference_mpg": 24,
+      "asset": "epa-31182",
+      "certified_combined_mpg": 31,
+      "certified_id": 31182,
+      "certified_us_gallons_per_100_miles": 3.225806,
+      "model_year": 2012,
+      "name": "Ford Focus FWD"
+    },
+    {
+      "archival_reference_mpg": 24,
+      "asset": "epa-31183",
+      "certified_combined_mpg": 31,
+      "certified_id": 31183,
+      "certified_us_gallons_per_100_miles": 3.225806,
+      "model_year": 2012,
+      "name": "Ford Focus FWD"
+    },
+    {
+      "archival_reference_mpg": 24,
+      "asset": "epa-31185",
+      "certified_combined_mpg": 33,
+      "certified_id": 31185,
+      "certified_us_gallons_per_100_miles": 3.030303,
+      "model_year": 2012,
+      "name": "Ford Focus SFE FWD"
+    },
+    {
+      "archival_reference_mpg": 27.0,
+      "asset": "epa-31189",
+      "certified_combined_mpg": 33,
+      "certified_id": 31189,
+      "certified_us_gallons_per_100_miles": 3.030303,
+      "model_year": 2012,
+      "name": "Honda Civic HF"
+    },
+    {
+      "archival_reference_mpg": 27.0,
+      "asset": "epa-31190",
+      "certified_combined_mpg": 44,
+      "certified_id": 31190,
+      "certified_us_gallons_per_100_miles": 2.272727,
+      "model_year": 2012,
+      "name": "Honda Civic Hybrid"
+    },
+    {
+      "archival_reference_mpg": 27.0,
+      "asset": "epa-31191",
+      "certified_combined_mpg": 31,
+      "certified_id": 31191,
+      "certified_us_gallons_per_100_miles": 3.225806,
+      "model_year": 2012,
+      "name": "Hyundai Accent"
+    },
+    {
+      "archival_reference_mpg": 27.0,
+      "asset": "epa-31192",
+      "certified_combined_mpg": 32,
+      "certified_id": 31192,
+      "certified_us_gallons_per_100_miles": 3.125,
+      "model_year": 2012,
+      "name": "Hyundai Accent"
+    },
+    {
+      "archival_reference_mpg": 20,
+      "asset": "epa-31239",
+      "certified_combined_mpg": 22,
+      "certified_id": 31239,
+      "certified_us_gallons_per_100_miles": 4.545455,
+      "model_year": 2012,
+      "name": "Hyundai Genesis"
+    },
+    {
+      "archival_reference_mpg": 20.0,
+      "asset": "epa-31284",
+      "certified_combined_mpg": 24,
+      "certified_id": 31284,
+      "certified_us_gallons_per_100_miles": 4.166667,
+      "model_year": 2012,
+      "name": "Mazda 5"
+    },
+    {
+      "archival_reference_mpg": 20.0,
+      "asset": "epa-31285",
+      "certified_combined_mpg": 24,
+      "certified_id": 31285,
+      "certified_us_gallons_per_100_miles": 4.166667,
+      "model_year": 2012,
+      "name": "Mazda 5"
+    },
+    {
+      "archival_reference_mpg": 29,
+      "asset": "epa-31315",
+      "certified_combined_mpg": 31,
+      "certified_id": 31315,
+      "certified_us_gallons_per_100_miles": 3.225806,
+      "model_year": 2012,
+      "name": "Chevrolet Cruze Eco"
+    },
+    {
+      "archival_reference_mpg": 24.0,
+      "asset": "epa-31363",
+      "certified_combined_mpg": 29,
+      "certified_id": 31363,
+      "certified_us_gallons_per_100_miles": 3.448276,
+      "model_year": 2012,
+      "name": "Buick Regal eAssist"
+    },
+    {
+      "archival_reference_mpg": 24.0,
+      "asset": "epa-31364",
+      "certified_combined_mpg": 29,
+      "certified_id": 31364,
+      "certified_us_gallons_per_100_miles": 3.448276,
+      "model_year": 2012,
+      "name": "Buick LaCrosse eAssist"
+    },
+    {
+      "archival_reference_mpg": 29,
+      "asset": "epa-31371",
+      "certified_combined_mpg": 27,
+      "certified_id": 31371,
+      "certified_us_gallons_per_100_miles": 3.703704,
+      "model_year": 2012,
+      "name": "Chevrolet Cruze"
+    },
+    {
+      "archival_reference_mpg": 29,
+      "asset": "epa-31372",
+      "certified_combined_mpg": 30,
+      "certified_id": 31372,
+      "certified_us_gallons_per_100_miles": 3.333333,
+      "model_year": 2012,
+      "name": "Chevrolet Cruze"
+    }
+  ],
+  "weights_sha256": "44b112caa3550e5e2b5cdc5fd7a269c1ea2de9d9ebe6e8f873b0eef2a2f0eb0b"
+}
