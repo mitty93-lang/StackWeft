@@ -337,3 +337,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/specimenchain-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/67afa9feda9d56e432934850ce7aa7ecdbcfacbd/releases/specimenchain/StackWeft-specimenchain-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T1335Z.json)
+
+- [TraceSpindle](releases/tracespindle/v0.1.0/README.md)
+- [Model card](models/tracespindle-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/28eb884860166500b6c356528710bc5b6430be9f/releases/tracespindle/StackWeft-tracespindle-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T1405Z.json)

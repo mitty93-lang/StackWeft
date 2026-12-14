@@ -1036,6 +1036,15 @@
       "sha256": "8bf8139637abb8ae8d6ce446bf6710322c2bcb57e370c90eef33b60082603ee7",
       "tests": 14,
       "commit": "67afa9feda9d56e432934850ce7aa7ecdbcfacbd"
+    },
+    {
+      "id": "tracespindle",
+      "version": "0.1.0",
+      "source": "releases/tracespindle/v0.1.0",
+      "zip": "releases/tracespindle/StackWeft-tracespindle-v0.1.0.zip",
+      "sha256": "2408ae9349bbf6acbb3ca9d77f38107665009914411459015b6a054560d2b0ee",
+      "tests": 13,
+      "commit": "28eb884860166500b6c356528710bc5b6430be9f"
     }
   ]
 }

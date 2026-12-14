@@ -1,0 +1,118 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T14:05:00Z",
+  "base_commit": "c6c682078c777fecfe47b363a5780ebb709cad56",
+  "artifact_commit": "28eb884860166500b6c356528710bc5b6430be9f",
+  "release": {
+    "id": "tracespindle",
+    "version": "0.1.0",
+    "source": "releases/tracespindle/v0.1.0",
+    "zip": "releases/tracespindle/StackWeft-tracespindle-v0.1.0.zip",
+    "sha256": "2408ae9349bbf6acbb3ca9d77f38107665009914411459015b6a054560d2b0ee",
+    "tests": 13,
+    "commit": "28eb884860166500b6c356528710bc5b6430be9f"
+  },
+  "archive_bytes": 14118,
+  "weights_sha256": "d796af363aeda1dae5184f9741795ee196e48cd99da286999042925e2f1d2a12",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/357/occupancy+detection",
+  "data_sha256": "4ae3f46aa98eedff564a9f6924d1635173e2fd2c816004342a9be93076d3a81a",
+  "data_license": "CC BY 4.0; named UCI dataset authors and original DOI retained",
+  "holdout": {
+    "datatest.txt": {
+      "excluded_overlap": 6,
+      "heldout_sha256": "33ebd1ca7c5fc96cd44bf11cc1cd328cfad7b4994313ab53819f157636670365",
+      "light": {
+        "balanced_accuracy": 0.982452048,
+        "correct": 2602,
+        "count": 2659,
+        "counts": [
+          1687,
+          972
+        ],
+        "hits_by_label": [
+          1633,
+          969
+        ]
+      },
+      "majority": {
+        "balanced_accuracy": 0.5,
+        "correct": 1687,
+        "count": 2659,
+        "counts": [
+          1687,
+          972
+        ],
+        "hits_by_label": [
+          1687,
+          0
+        ]
+      },
+      "model": {
+        "balanced_accuracy": 0.9660725568,
+        "correct": 2546,
+        "count": 2659,
+        "counts": [
+          1687,
+          972
+        ],
+        "hits_by_label": [
+          1576,
+          970
+        ]
+      },
+      "source_count": 2665
+    },
+    "datatest2.txt": {
+      "excluded_overlap": 0,
+      "heldout_sha256": "d637340986d43cdf96fa86f0e96d641cea01653af829cc09a69f65df2d27dc5e",
+      "light": {
+        "balanced_accuracy": 0.993696434,
+        "correct": 9688,
+        "count": 9752,
+        "counts": [
+          7703,
+          2049
+        ],
+        "hits_by_label": [
+          7651,
+          2037
+        ]
+      },
+      "majority": {
+        "balanced_accuracy": 0.5,
+        "correct": 7703,
+        "count": 9752,
+        "counts": [
+          7703,
+          2049
+        ],
+        "hits_by_label": [
+          7703,
+          0
+        ]
+      },
+      "model": {
+        "balanced_accuracy": 0.9188915767,
+        "correct": 8519,
+        "count": 9752,
+        "counts": [
+          7703,
+          2049
+        ],
+        "hits_by_label": [
+          6476,
+          2043
+        ]
+      },
+      "source_count": 9752
+    }
+  },
+  "holdout_sha256": {
+    "datatest.txt": "33ebd1ca7c5fc96cd44bf11cc1cd328cfad7b4994313ab53819f157636670365",
+    "datatest2.txt": "d637340986d43cdf96fa86f0e96d641cea01653af829cc09a69f65df2d27dc5e"
+  },
+  "new_qualified_objectives": {
+    "SW-12-02": "Local archived inference tracing, input checks, gap/reference disagreement and exact replay"
+  }
+}

@@ -78,6 +78,17 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("tracespindle-"):
+        r = weights.parent
+        for mode, extra, expected in (
+            ("trace", [], "example-trace.json"),
+            ("audit", [str(r / "example-trace.json")], "example-audit.json"),
+        ):
+            q = subprocess.check_output([sys.executable, str(release / "tracespindle.py"), mode, str(r / "example.json"), *extra, "--weights", str(weights)], cwd=release)
+            require(json.loads(q) == json.loads((r / expected).read_text()), "TraceSpindle " + mode + " replay differs")
+        ev = json.loads((r / "evaluation.json").read_text())
+        require(ev["test"] == entry["held_out_by_file"] and sum(x["model"]["count"] for x in ev["test"].values()) == entry["held_out_records"], "TraceSpindle benchmark differs")
+        return
     if case.startswith("specimenchain-"):
         r = weights.parent
         q = subprocess.check_output([sys.executable, str(release / "specimenchain.py"), "retrieve", str(r / "example.json"), "--weights", str(weights)], cwd=release)
