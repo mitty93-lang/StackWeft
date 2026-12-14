@@ -919,6 +919,15 @@
       "sha256": "deeab0e64b3fdd0862dfab867558ac4dee058078bb8748563fa7adb8aa83adf0",
       "tests": 10,
       "commit": "7ae6f546e14cdd61d991df5216960d642addd538"
+    },
+    {
+      "id": "roomload",
+      "version": "0.1.0",
+      "source": "releases/roomload/v0.1.0",
+      "zip": "releases/roomload/StackWeft-roomload-v0.1.0.zip",
+      "sha256": "3897f18b0b3cc55f3fb8e1158be5840f4f37be27e470f56f40b25b6c1a6e84ff",
+      "tests": 11,
+      "commit": "7a3af20e5ad1a8035ebf2144cdf6df911504eee4"
     }
   ]
 }

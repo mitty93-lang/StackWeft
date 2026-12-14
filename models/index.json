@@ -2342,6 +2342,37 @@
       ],
       "run": "python pathshelf.py compare verified-run/example.json",
       "holdout_scope": "March 2025 published counts for 297 of 300 origins fixed by January eligibility; transition-weighted hits."
+    },
+    {
+      "id": "roomload-v0.1.0",
+      "name": "RoomLoad",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "7a3af20e5ad1a8035ebf2144cdf6df911504eee4",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/7a3af20e5ad1a8035ebf2144cdf6df911504eee4/releases/roomload/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "7c2d133ec36d17fc9b2c55cccc3ca61f2a67713a293c40765462b67180868e3d",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/7a3af20e5ad1a8035ebf2144cdf6df911504eee4/releases/roomload/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/7a3af20e5ad1a8035ebf2144cdf6df911504eee4/releases/roomload/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/7a3af20e5ad1a8035ebf2144cdf6df911504eee4/releases/roomload/StackWeft-roomload-v0.1.0.zip",
+      "archive_sha256": "3897f18b0b3cc55f3fb8e1158be5840f4f37be27e470f56f40b25b6c1a6e84ff",
+      "complete_weights": true,
+      "architecture": "Residual band and time-segment median tables with clock fallback and a physical bound",
+      "held_out_records": 7608,
+      "held_out_mae_wh": 125.95715037,
+      "baseline_clock_mae_wh": 268.5090694,
+      "baseline_residual_mae_wh": 137.3568612,
+      "baseline_unallocated_mae_wh": 500.36908517,
+      "held_out_split_sha256": "114310ac0f87c8bc7c6cd6eff6b5f7c96ba0c5b97e7632fef663cbcadfb5a7e3",
+      "training_records": 26477,
+      "data_source": "https://archive.ics.uci.edu/dataset/235/individual%2Bhousehold%2Belectric%2Bpower%2Bconsumption",
+      "data_license": "CC BY 4.0",
+      "data": "UCI Individual Household Electric Power Consumption, DOI 10.24432/C58K54; measured appliance circuits aggregated by clock-hour",
+      "catalogue_ids": [
+        "SW-30-04",
+        "SW-07-02"
+      ],
+      "run": "python roomload.py audit verified-run/example.csv",
+      "holdout_scope": "7,608 eligible complete clock-hours from the same home in 2010, combined thermal measurement withheld from inference"
     }
   ]
 }

@@ -78,6 +78,14 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("roomload-"):
+        run = weights.parent
+        q = subprocess.check_output([sys.executable, str(release / "roomload.py"), "audit", str(run / "example.csv"), "--weights", str(weights)], cwd=release)
+        require(json.loads(q) == json.loads((run / "example-result.json").read_text(encoding="utf-8")), "RoomLoad meter audit changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        t=ev["test"]
+        require((ev["holdout_sha256"],ev["eligible_holdout_hours"],t[ev["selected_on_dev"]]["mae_wh"],t["clock"]["mae_wh"],t["residual"]["mae_wh"],t["all_residual"]["mae_wh"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_mae_wh"],entry["baseline_clock_mae_wh"],entry["baseline_residual_mae_wh"],entry["baseline_unallocated_mae_wh"]), "RoomLoad holdout evidence changed")
+        return
     if case.startswith("pathshelf-"):
         run = weights.parent
         q = subprocess.check_output([sys.executable, str(release / "pathshelf.py"), "compare", str(run / "example.json")], cwd=release)

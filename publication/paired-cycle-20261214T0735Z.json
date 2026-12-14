@@ -1,0 +1,43 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T07:35:00Z",
+  "base_commit": "6ae30d4ff9af1cbb5e87d2c3ae64164be906ddd5",
+  "artifact_commit": "7a3af20e5ad1a8035ebf2144cdf6df911504eee4",
+  "release": {
+    "id": "roomload",
+    "version": "0.1.0",
+    "source": "releases/roomload/v0.1.0",
+    "zip": "releases/roomload/StackWeft-roomload-v0.1.0.zip",
+    "sha256": "3897f18b0b3cc55f3fb8e1158be5840f4f37be27e470f56f40b25b6c1a6e84ff",
+    "tests": 11,
+    "commit": "7a3af20e5ad1a8035ebf2144cdf6df911504eee4"
+  },
+  "archive_bytes": 13833,
+  "weights_sha256": "7c2d133ec36d17fc9b2c55cccc3ca61f2a67713a293c40765462b67180868e3d",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/235/individual%2Bhousehold%2Belectric%2Bpower%2Bconsumption",
+  "data_sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+  "data_license": "CC BY 4.0",
+  "holdout": {
+    "all_residual": {
+      "eligible_hours": 7608,
+      "mae_wh": 500.36908517
+    },
+    "clock": {
+      "eligible_hours": 7608,
+      "mae_wh": 268.5090694
+    },
+    "joint": {
+      "eligible_hours": 7608,
+      "mae_wh": 125.95715037
+    },
+    "residual": {
+      "eligible_hours": 7608,
+      "mae_wh": 137.3568612
+    }
+  },
+  "holdout_sha256": "114310ac0f87c8bc7c6cd6eff6b5f7c96ba0c5b97e7632fef663cbcadfb5a7e3",
+  "new_qualified_objectives": {
+    "SW-30-04": "Offline appliance-meter completeness and balance audit with bounded missing thermal-circuit estimates and receipt export"
+  }
+}
