@@ -892,6 +892,15 @@
       "sha256": "249bebfc938df7cb7cbe3d2faaaefd40efa4df6022d94427cd7439325691b99d",
       "tests": 10,
       "commit": "bb09a0308e37df547987b5493eb3bed2eed78de3"
+    },
+    {
+      "id": "indicatorgraph",
+      "version": "0.1.0",
+      "source": "releases/indicatorgraph/v0.1.0",
+      "zip": "releases/indicatorgraph/StackWeft-indicatorgraph-v0.1.0.zip",
+      "sha256": "83046f55530eba7d7c35dbbe0d006c342af8b7e3881c7fa758dcff88923f854a",
+      "tests": 11,
+      "commit": "99e76dd854085bbb353f64c3dfc05355349d737a"
     }
   ]
 }

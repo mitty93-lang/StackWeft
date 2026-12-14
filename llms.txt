@@ -257,3 +257,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/chorustune-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/bb09a0308e37df547987b5493eb3bed2eed78de3/releases/chorustune/StackWeft-chorustune-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T0235Z.json)
+
+- [IndicatorGraph](releases/indicatorgraph/v0.1.0/README.md)
+- [Model card](models/indicatorgraph-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/99e76dd854085bbb353f64c3dfc05355349d737a/releases/indicatorgraph/StackWeft-indicatorgraph-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T0635Z.json)

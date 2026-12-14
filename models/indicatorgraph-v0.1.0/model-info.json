@@ -1,0 +1,31 @@
+{
+  "id": "indicatorgraph-v0.1.0",
+  "name": "IndicatorGraph",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "99e76dd854085bbb353f64c3dfc05355349d737a",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/99e76dd854085bbb353f64c3dfc05355349d737a/releases/indicatorgraph/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "782b3a68f68bd90cf781f398f8c1ad1eb8e9452047cc763a89e7fca730709e42",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/99e76dd854085bbb353f64c3dfc05355349d737a/releases/indicatorgraph/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/99e76dd854085bbb353f64c3dfc05355349d737a/releases/indicatorgraph/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/99e76dd854085bbb353f64c3dfc05355349d737a/releases/indicatorgraph/StackWeft-indicatorgraph-v0.1.0.zip",
+  "archive_sha256": "83046f55530eba7d7c35dbbe0d006c342af8b7e3881c7fa758dcff88923f854a",
+  "complete_weights": true,
+  "architecture": "Official graph navigation plus TF–IDF topic profiles and manual curation overlay",
+  "held_out_records": 351,
+  "held_out_top3_matches": 252,
+  "baseline_top3_matches": 181,
+  "held_out_first_match": 183,
+  "baseline_first_match": 90,
+  "held_out_split_sha256": "98f1123c1492f09c6a5a8faf963531529288557613487cdbe39b1b1ebb446e6e",
+  "training_records": 1013,
+  "data_source": "https://datacatalog.worldbank.org/infrastructure-data/search/dataset/0037712/world-development-indicators",
+  "data_license": "CC BY 4.0 under World Bank Data Catalog terms",
+  "data": "World Bank WDI indicator/code/topic metadata; no underlying economic statistics",
+  "catalogue_ids": [
+    "SW-11-05",
+    "SW-07-02"
+  ],
+  "run": "python indicatorgraph.py review verified-run/example.json",
+  "holdout_scope": "351 labelled titles from 47 code-prefix families; top-three includes any official topic."
+}

@@ -78,6 +78,14 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("indicatorgraph-"):
+        run = weights.parent
+        q = subprocess.check_output([sys.executable, str(release / "indicatorgraph.py"), "review", str(run / "example.json")], cwd=release)
+        require(json.loads(q) == json.loads((run / "example-result.json").read_text(encoding="utf-8")), "IndicatorGraph review replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        m, b = ev["holdout"]["model"], ev["holdout"]["keyword"]
+        require((ev["test_sha256"],m["rows"],m["top3_hit"],b["top3_hit"],m["top1_hit"],b["top1_hit"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_top3_matches"],entry["baseline_top3_matches"],entry["held_out_first_match"],entry["baseline_first_match"]), "IndicatorGraph benchmark changed")
+        return
     if case.startswith("chorustune-"):
         run = weights.parent
         q = subprocess.check_output([sys.executable, str(release / "chorustune.py"), "predict", str(weights), str(run / "example.json")], cwd=release)

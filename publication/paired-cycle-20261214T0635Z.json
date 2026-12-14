@@ -1,0 +1,46 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T06:35:00Z",
+  "base_commit": "8cd8c885b428b03fa1fbe972fde434090ae7a4dd",
+  "artifact_commit": "99e76dd854085bbb353f64c3dfc05355349d737a",
+  "release": {
+    "id": "indicatorgraph",
+    "version": "0.1.0",
+    "source": "releases/indicatorgraph/v0.1.0",
+    "zip": "releases/indicatorgraph/StackWeft-indicatorgraph-v0.1.0.zip",
+    "sha256": "83046f55530eba7d7c35dbbe0d006c342af8b7e3881c7fa758dcff88923f854a",
+    "tests": 11,
+    "commit": "99e76dd854085bbb353f64c3dfc05355349d737a"
+  },
+  "archive_bytes": 53582,
+  "weights_sha256": "782b3a68f68bd90cf781f398f8c1ad1eb8e9452047cc763a89e7fca730709e42",
+  "data_source": "https://datacatalog.worldbank.org/infrastructure-data/search/dataset/0037712/world-development-indicators",
+  "data_sha256": "2db6b53315e0f405ae8f8f162fb5225f82ca83559a5b08da5e290cbe1f70b759",
+  "data_license": "CC BY 4.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_qualified_objectives": {
+    "SW-11-05": "Verified official topic graph browse, explain and search; provisional ranking plus explicit local curation export"
+  },
+  "holdout": {
+    "rows": 351,
+    "split_sha256": "98f1123c1492f09c6a5a8faf963531529288557613487cdbe39b1b1ebb446e6e",
+    "model": {
+      "rows": 351,
+      "rows_suggested": 342,
+      "top1_hit": 183,
+      "top3_hit": 252
+    },
+    "keyword": {
+      "rows": 351,
+      "rows_suggested": 351,
+      "top1_hit": 90,
+      "top3_hit": 181
+    },
+    "popular": {
+      "rows": 351,
+      "rows_suggested": 351,
+      "top1_hit": 17,
+      "top3_hit": 135
+    }
+  }
+}
