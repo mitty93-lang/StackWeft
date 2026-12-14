@@ -1,0 +1,7 @@
+{
+  "dimension": 27,
+  "max_new_calls": 16,
+  "route": "forest-archive",
+  "schema": "gatespool.policy.v1",
+  "weights_sha256": "07a180bf2db787d4af18a2b2ae1bd951ab75750cbe8c20658d66b634feda3c3c"
+}

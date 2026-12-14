@@ -1,0 +1,24 @@
+{
+  "development": {
+    "first-nine": 39,
+    "majority": 15,
+    "multi": 38
+  },
+  "development_rows": 40,
+  "dropped_overlap": 0,
+  "fit_rows": 158,
+  "heldout_rows": 325,
+  "heldout_sha256": "0062da4ef31ca14d1f4448688a0c1e281438fe5945d96500569f3ef302cdff4e",
+  "holdout": {
+    "first-nine": 257,
+    "majority": 136,
+    "multi": 259
+  },
+  "member_sha256": {
+    "testing": "90e7538988ca5b9c5f25be940b6fbb571e6d921d0d4fe11ae5e7647ac1749894",
+    "training": "af7b3eedba6602c1e9b9036b1bc35b7d8991e59207e8a0e6efef9ee39b6d857c"
+  },
+  "refit_rows": 198,
+  "selected": "first-nine",
+  "source_sha256": "5859642d8f5b5ad6e423a898eff252171fb9d8559db9a647ea5a203da8537280"
+}
