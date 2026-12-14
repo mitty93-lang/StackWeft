@@ -1,0 +1,49 @@
+{
+  "doi": "https://doi.org/10.7289/V5M32STR",
+  "end": "2024-03",
+  "rows": [
+    {
+      "difference_f": 1.1002471,
+      "month": "2023-10",
+      "observed_f": 56.03,
+      "reference_f": 54.9297529
+    },
+    {
+      "difference_f": 1.51850797,
+      "month": "2023-11",
+      "observed_f": 44.22,
+      "reference_f": 42.70149203
+    },
+    {
+      "difference_f": 6.13798623,
+      "month": "2023-12",
+      "observed_f": 39.76,
+      "reference_f": 33.62201377
+    },
+    {
+      "difference_f": 0.65780967,
+      "month": "2024-01",
+      "observed_f": 31.86,
+      "reference_f": 31.20219033
+    },
+    {
+      "difference_f": 6.1401575,
+      "month": "2024-02",
+      "observed_f": 40.78,
+      "reference_f": 34.6398425
+    },
+    {
+      "difference_f": 2.53207054,
+      "month": "2024-03",
+      "observed_f": 44.94,
+      "reference_f": 42.40792946
+    }
+  ],
+  "rows_sha256": "8cae8190c86cdb8129f4695d5f349a3bbeb3d2de994229c4eff9f5b5bdf314bb",
+  "schema": "climateindex.slice.v1",
+  "series": "NOAA NCEI Climate at a Glance monthly average temperature, contiguous US",
+  "source_sha256": "04b45e47780a71d53d84e67aa1f6bb7629a4bbb5344972236bbba519f5578bf2",
+  "start": "2023-10",
+  "unit": "degF",
+  "weights_sha256": "737e51917e09776667e769853ba016f342d1015a75727bc02aa1825f1edda495"
+}
