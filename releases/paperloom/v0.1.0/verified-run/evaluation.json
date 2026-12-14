@@ -1,0 +1,67 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "cohorts": {
+    "development_eligible": 70,
+    "development_raw": 72,
+    "fit": 234,
+    "test_eligible": 86,
+    "test_raw": 90
+  },
+  "development": {
+    "combined": {
+      "rows": 70,
+      "supported_true_labels": 110,
+      "top1": 47,
+      "true_labels_in_top3": 80
+    },
+    "title": {
+      "rows": 70,
+      "supported_true_labels": 110,
+      "top1": 25,
+      "true_labels_in_top3": 48
+    },
+    "unigrams": {
+      "rows": 70,
+      "supported_true_labels": 110,
+      "top1": 46,
+      "true_labels_in_top3": 81
+    }
+  },
+  "duplicate_title_rows_removed": 0,
+  "heldout_sha256": "226435dc4ab73ea492653817319c3b38d1f265419622390076dfd8dbd3a11984",
+  "original_csv_rows": 398,
+  "selected": "unigrams",
+  "source_sha256": "7410ed35e85b092dd7eed549f3f63bb19959f7bf0449c4d6cc7fdc693517083b",
+  "supported_tags": 14,
+  "test": {
+    "combined": {
+      "rows": 86,
+      "supported_true_labels": 154,
+      "top1": 52,
+      "true_labels_in_top3": 94
+    },
+    "popularity": {
+      "rows": 86,
+      "supported_true_labels": 154,
+      "top1": 24,
+      "true_labels_in_top3": 42
+    },
+    "title": {
+      "rows": 86,
+      "supported_true_labels": 154,
+      "top1": 32,
+      "true_labels_in_top3": 69
+    },
+    "unigrams": {
+      "rows": 86,
+      "supported_true_labels": 154,
+      "top1": 48,
+      "true_labels_in_top3": 96
+    }
+  },
+  "test_gate": {
+    "manual": 0,
+    "surfaced": 86,
+    "top1": 48
+  }
+}

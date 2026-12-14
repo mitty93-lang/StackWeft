@@ -1,0 +1,71 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "input_sha256": "b7c56dbdfdea8c93807a152c36d02d5f2b664e1c278e113ed557143f26e6f2ee",
+  "records": [
+    {
+      "id": "sample-1",
+      "shortlist": [
+        {
+          "label": "Knowledge Representation and Reasoning",
+          "score": 1.02211987,
+          "tag": "KRR"
+        },
+        {
+          "label": "Heuristic Search and Optimization",
+          "score": 0.42755009,
+          "tag": "HSO"
+        },
+        {
+          "label": "Novel Machine Learning Algorithms",
+          "score": 0.37098129,
+          "tag": "NMLA"
+        }
+      ],
+      "status": "shortlist"
+    },
+    {
+      "id": "sample-2",
+      "shortlist": [
+        {
+          "label": "Planning and Scheduling",
+          "score": 1.28850519,
+          "tag": "PS"
+        },
+        {
+          "label": "Heuristic Search and Optimization",
+          "score": 1.18881979,
+          "tag": "HSO"
+        },
+        {
+          "label": "Search and Constraint Satisfaction",
+          "score": 0.87205911,
+          "tag": "SCS"
+        }
+      ],
+      "status": "shortlist"
+    },
+    {
+      "id": "sample-3",
+      "shortlist": [
+        {
+          "label": "Heuristic Search and Optimization",
+          "score": 0.81955534,
+          "tag": "HSO"
+        },
+        {
+          "label": "Planning and Scheduling",
+          "score": 0.68766167,
+          "tag": "PS"
+        },
+        {
+          "label": "Reasoning under Uncertainty",
+          "score": 0.64279825,
+          "tag": "RU"
+        }
+      ],
+      "status": "shortlist"
+    }
+  ],
+  "schema": "paperloom.review.v1",
+  "weights_sha256": "76f2d3cb6a78c3d7cecc17b7b6444c69def5001992cf3c0b1b541467e953167c"
+}

@@ -1,0 +1,17 @@
+{
+  "choices": {
+    "sample-1": [
+      "NMLA"
+    ],
+    "sample-2": [
+      "HSO",
+      "PS"
+    ],
+    "sample-3": [
+      "GTEP",
+      "PS",
+      "RU"
+    ]
+  },
+  "review_sha256": "aff21fb998b0b314c6d6c7569ac7c1a1ee23625266e416db6da9c66b6f6dca53"
+}
