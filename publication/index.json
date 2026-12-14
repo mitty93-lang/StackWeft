@@ -1216,6 +1216,15 @@
       "sha256": "6e022cd6384a1a7a436dd910f486d267133ab84e1325d2797381ac5ba3696fda",
       "tests": 7,
       "commit": "b9056e22665f0361413f2ace170afe878ac164ba"
+    },
+    {
+      "id": "foliomeasure",
+      "version": "0.1.0",
+      "source": "releases/foliomeasure/v0.1.0",
+      "zip": "releases/foliomeasure/StackWeft-foliomeasure-v0.1.0.zip",
+      "sha256": "401f9cb8bbfb3d1bfa262b61b204169c5bc396c855fd3c38e531747118b1ccb1",
+      "tests": 7,
+      "commit": "477c94c803b33a56eaa025c08398ec21bd2d2030"
     }
   ]
 }

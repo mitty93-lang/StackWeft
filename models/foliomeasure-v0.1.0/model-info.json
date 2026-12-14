@@ -1,0 +1,24 @@
+{
+  "id": "foliomeasure-v0.1.0",
+  "name": "FolioMeasure",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "477c94c803b33a56eaa025c08398ec21bd2d2030",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/477c94c803b33a56eaa025c08398ec21bd2d2030/releases/foliomeasure/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "68610ae593404d1879747be9c02f9b35d026d7a4a480b48bbdcba543d9e38252",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/477c94c803b33a56eaa025c08398ec21bd2d2030/releases/foliomeasure/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/477c94c803b33a56eaa025c08398ec21bd2d2030/releases/foliomeasure/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/477c94c803b33a56eaa025c08398ec21bd2d2030/releases/foliomeasure/StackWeft-foliomeasure-v0.1.0.zip",
+  "archive_sha256": "401f9cb8bbfb3d1bfa262b61b204169c5bc396c855fd3c38e531747118b1ccb1",
+  "complete_weights": true,
+  "architecture": "Depth-nine decision tree on ten Avila layout features",
+  "held_out_records": 10437,
+  "held_out_correct": 7991,
+  "training_records": 10430,
+  "data_source": "https://archive.ics.uci.edu/dataset/459/avila",
+  "data_license": "CC BY 4.0",
+  "catalogue_ids": [
+    "SW-03-01"
+  ],
+  "run": "python foliomeasure.py predict verified-run/weights.json verified-run/example.csv"
+}

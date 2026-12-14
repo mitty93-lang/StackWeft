@@ -1,0 +1,81 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T03:35:00Z",
+  "execution_kind": "late recovery of previously missing original slot",
+  "base_commit": "c4adf1d4d9fd965c9db6ccf9cb041578b827009c",
+  "artifact_commit": "477c94c803b33a56eaa025c08398ec21bd2d2030",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/459/avila",
+  "data_license": "CC BY 4.0",
+  "data_sha256": "6a7e552eb45f8766a4207a6407fcff98d25ac5482759f2ca84a871dd9f5ca202",
+  "archive_bytes": 10105,
+  "weights_sha256": "68610ae593404d1879747be9c02f9b35d026d7a4a480b48bbdcba543d9e38252",
+  "new_qualified_objectives": {
+    "SW-03-01": "Licensed source intake with exact source pin and offline inspection"
+  },
+  "holdout": {
+    "correct": 7991,
+    "exact_training_overlap_rows_removed": 0,
+    "majority_correct": 4286,
+    "per_label": {
+      "A": {
+        "correct": 3728,
+        "rows": 4286
+      },
+      "B": {
+        "correct": 0,
+        "rows": 5
+      },
+      "C": {
+        "correct": 10,
+        "rows": 103
+      },
+      "D": {
+        "correct": 241,
+        "rows": 353
+      },
+      "E": {
+        "correct": 790,
+        "rows": 1095
+      },
+      "F": {
+        "correct": 1214,
+        "rows": 1962
+      },
+      "G": {
+        "correct": 240,
+        "rows": 447
+      },
+      "H": {
+        "correct": 340,
+        "rows": 520
+      },
+      "I": {
+        "correct": 769,
+        "rows": 832
+      },
+      "W": {
+        "correct": 27,
+        "rows": 45
+      },
+      "X": {
+        "correct": 410,
+        "rows": 522
+      },
+      "Y": {
+        "correct": 222,
+        "rows": 267
+      }
+    },
+    "rows": 10437
+  },
+  "release": {
+    "id": "foliomeasure",
+    "version": "0.1.0",
+    "source": "releases/foliomeasure/v0.1.0",
+    "zip": "releases/foliomeasure/StackWeft-foliomeasure-v0.1.0.zip",
+    "sha256": "401f9cb8bbfb3d1bfa262b61b204169c5bc396c855fd3c38e531747118b1ccb1",
+    "tests": 7,
+    "commit": "477c94c803b33a56eaa025c08398ec21bd2d2030"
+  }
+}

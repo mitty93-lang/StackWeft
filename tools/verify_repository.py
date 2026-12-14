@@ -78,6 +78,11 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("foliomeasure-"):
+        result=subprocess.check_output([sys.executable,str(release/"foliomeasure.py"),
+            "predict",str(weights),str(weights.parent/"example.csv")],cwd=release)
+        require(json.loads(result)=={"row":1,"label":"W"},"FolioMeasure replay changed")
+        return
     if case.startswith("dotglyph-"):
         import tempfile
         r=weights.parent
