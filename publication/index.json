@@ -1099,6 +1099,15 @@
       "sha256": "c5c44c7ab97e5b25e0d728d0e56a0f431972b81a3c7269cc82daacd55209032c",
       "tests": 13,
       "commit": "d246df0fbfdb695d174a98e614e81d0e16fba13e"
+    },
+    {
+      "id": "intakespool",
+      "version": "0.1.0",
+      "source": "releases/intakespool/v0.1.0",
+      "zip": "releases/intakespool/StackWeft-intakespool-v0.1.0.zip",
+      "sha256": "da79ddc9ef4d56965d24a57922aead152a7a17072a6ef523aff8a4144bdabb85",
+      "tests": 13,
+      "commit": "cf6ce8944f1da85c7f2f41d6f280e29b393659e8"
     }
   ]
 }

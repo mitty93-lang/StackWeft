@@ -372,3 +372,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/labelrelay-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d246df0fbfdb695d174a98e614e81d0e16fba13e/releases/labelrelay/StackWeft-labelrelay-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T1705Z.json)
+
+- [IntakeSpool](releases/intakespool/v0.1.0/README.md)
+- [Model card](models/intakespool-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cf6ce8944f1da85c7f2f41d6f280e29b393659e8/releases/intakespool/StackWeft-intakespool-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T1735Z.json)

@@ -1,0 +1,37 @@
+{
+  "id": "intakespool-v0.1.0",
+  "name": "IntakeSpool",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "cf6ce8944f1da85c7f2f41d6f280e29b393659e8",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/cf6ce8944f1da85c7f2f41d6f280e29b393659e8/releases/intakespool/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "1ef7816bdbcd0cea98eae31ec716d161cd0b6fd2f07bb6bbf94e37a5fdad69d0",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/cf6ce8944f1da85c7f2f41d6f280e29b393659e8/releases/intakespool/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/cf6ce8944f1da85c7f2f41d6f280e29b393659e8/releases/intakespool/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/cf6ce8944f1da85c7f2f41d6f280e29b393659e8/releases/intakespool/StackWeft-intakespool-v0.1.0.zip",
+  "archive_sha256": "da79ddc9ef4d56965d24a57922aead152a7a17072a6ef523aff8a4144bdabb85",
+  "complete_weights": true,
+  "architecture": "Historical linear ridge reference plus authentic-data quadratic and ambient-only comparators",
+  "held_out_records": 7384,
+  "held_out_mae_mg_m3": 7.73394601,
+  "held_out_split_sha256": "1e54a86b875890e40ef2e41cfecb1b8faf3c75f31b128d490c141cdb75fee9e6",
+  "baselines_mae_mg_m3": {
+    "at": 9.4089907,
+    "interactions": 8.02374215,
+    "linear": 7.73394601,
+    "median": 10.21624242,
+    "square": 9.23183407
+  },
+  "training_records": 22191,
+  "refit_records": 29349,
+  "data_source": "https://doi.org/10.24432/C5WC95",
+  "data_license": "CC BY 4.0, upstream source attribution retained",
+  "data": "UCI Gas Turbine CO and NOx Emission Data Set, historical 2011–2015 measurements, DOI 10.24432/C5WC95",
+  "catalogue_ids": [
+    "SW-11-03",
+    "SW-07-02"
+  ],
+  "run": "python intakespool.py audit sample.db 2015",
+  "frontier_capability_reference": "Azure Data Factory incremental ingestion watermark mechanism; fixed local workflow",
+  "holdout_scope": "7384 measured records from single facility in 2015, no live operations or compliance claim."
+}

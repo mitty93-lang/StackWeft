@@ -1,0 +1,33 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T16:35:00Z",
+  "base_commit": "72a5004d772e02c1cddd9b564575d820936749b4",
+  "artifact_commit": "cf6ce8944f1da85c7f2f41d6f280e29b393659e8",
+  "release": {
+    "id": "intakespool",
+    "version": "0.1.0",
+    "source": "releases/intakespool/v0.1.0",
+    "zip": "releases/intakespool/StackWeft-intakespool-v0.1.0.zip",
+    "sha256": "da79ddc9ef4d56965d24a57922aead152a7a17072a6ef523aff8a4144bdabb85",
+    "tests": 13,
+    "commit": "cf6ce8944f1da85c7f2f41d6f280e29b393659e8"
+  },
+  "archive_bytes": 15094,
+  "weights_sha256": "1ef7816bdbcd0cea98eae31ec716d161cd0b6fd2f07bb6bbf94e37a5fdad69d0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://doi.org/10.24432/C5WC95",
+  "data_sha256": "55fdb1acc25f05bd9c77aac285c424e9154ffb0dbf1bbadb56b69a1142231295",
+  "data_license": "CC BY 4.0, UCI record 551",
+  "holdout": {
+    "at": 9.4089907,
+    "interactions": 8.02374215,
+    "linear": 7.73394601,
+    "median": 10.21624242,
+    "square": 9.23183407
+  },
+  "model_selection": "linear",
+  "holdout_sha256": "1e54a86b875890e40ef2e41cfecb1b8faf3c75f31b128d490c141cdb75fee9e6",
+  "new_qualified_objectives": {
+    "SW-11-03": "Transactional local archived batch ingestion with explicit checkpoint, digest idempotency and integrity-verified source/model receipts"
+  }
+}

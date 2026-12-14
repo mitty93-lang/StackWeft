@@ -78,6 +78,24 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("intakespool-"):
+        import tempfile
+        r=weights.parent
+        script=release/"intakespool.py"
+        fixture=r/"example.csv"
+        expected=json.loads((r/"example-load.json").read_text())
+        with tempfile.TemporaryDirectory() as tmp:
+            db=str(Path(tmp)/"spool.sqlite")
+            cmd=[sys.executable,str(script),"load",db,"2015",str(fixture),expected["source_sha256"]]
+            q=subprocess.check_output(cmd,cwd=release)
+            require(json.loads(q)==expected,"IntakeSpool frozen load differs")
+            q=subprocess.check_output(cmd,cwd=release)
+            require(json.loads(q)["status"]=="replayed","IntakeSpool retry differs")
+            q=subprocess.check_output([sys.executable,str(script),"audit",db,"2015","--weights",str(weights)],cwd=release)
+            require(json.loads(q)==json.loads((r/"example-audit.json").read_text()),"IntakeSpool audit differs")
+        ev=json.loads((r/"evaluation.json").read_text());h=ev["holdout_mae_mg_m3"]
+        require((ev["heldout_rows"],ev["heldout_sha256"],h,h[ev["selected"]])==tuple(entry[k] for k in ("held_out_records","held_out_split_sha256","baselines_mae_mg_m3","held_out_mae_mg_m3")), "IntakeSpool holdout differs")
+        return
     if case.startswith("labelrelay-"):
         r = weights.parent
         script = release / "labelrelay.py"
