@@ -1,0 +1,33 @@
+{
+  "id": "pathshelf-v0.1.0",
+  "name": "PathShelf",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "7ae6f546e14cdd61d991df5216960d642addd538",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/7ae6f546e14cdd61d991df5216960d642addd538/releases/pathshelf/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "369e5f23ce36baf1f35396392921a743d508efdaa8d958038ef843ef54df4f8f",
+  "recent_weights": "https://github.com/mitty93-lang/StackWeft/blob/7ae6f546e14cdd61d991df5216960d642addd538/releases/pathshelf/v0.1.0/verified-run/recent-weights.json",
+  "recent_weights_sha256": "6d4b70376112efeac9ef1d417cbe91152b6712bd6636dc06223fa9f4db21dc64",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/7ae6f546e14cdd61d991df5216960d642addd538/releases/pathshelf/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/7ae6f546e14cdd61d991df5216960d642addd538/releases/pathshelf/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/7ae6f546e14cdd61d991df5216960d642addd538/releases/pathshelf/StackWeft-pathshelf-v0.1.0.zip",
+  "archive_sha256": "deeab0e64b3fdd0862dfab867558ac4dee058078bb8748563fa7adb8aa83adf0",
+  "complete_weights": true,
+  "architecture": "Two complete count-based conditioned ranker profiles (January-February pool, February only)",
+  "held_out_records": 282415,
+  "held_out_origins": 297,
+  "held_out_top5": 161438,
+  "baseline_recent_top5": 162234,
+  "baseline_generic_top5": 2511,
+  "held_out_split_sha256": "057cf43d75aeebdf892e897c10e2e6f9b046ab356ab0f15847ecfcdc3f7c2676",
+  "training_source_rows": 317360,
+  "data_source": "https://dumps.wikimedia.org/other/clickstream/readme.html",
+  "data_license": "CC0 1.0",
+  "data": "Wikimedia Clickstream aggregate Malay Wikipedia link forecasts, January-March 2025",
+  "catalogue_ids": [
+    "SW-08-02",
+    "SW-07-02"
+  ],
+  "run": "python pathshelf.py compare verified-run/example.json",
+  "holdout_scope": "March 2025 published counts for 297 of 300 origins fixed by January eligibility; transition-weighted hits."
+}

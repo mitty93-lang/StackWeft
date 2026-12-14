@@ -910,6 +910,15 @@
       "sha256": "3ca54bd1287b24e2b0bc435e17e81e332a7c345c032ad7c397e1a5e16b2b21f8",
       "tests": 11,
       "commit": "2cacd202189e838b7b50051d8c57e42c308b7c18"
+    },
+    {
+      "id": "pathshelf",
+      "version": "0.1.0",
+      "source": "releases/pathshelf/v0.1.0",
+      "zip": "releases/pathshelf/StackWeft-pathshelf-v0.1.0.zip",
+      "sha256": "deeab0e64b3fdd0862dfab867558ac4dee058078bb8748563fa7adb8aa83adf0",
+      "tests": 10,
+      "commit": "7ae6f546e14cdd61d991df5216960d642addd538"
     }
   ]
 }

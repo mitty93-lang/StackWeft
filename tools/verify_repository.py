@@ -78,6 +78,16 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("pathshelf-"):
+        run = weights.parent
+        q = subprocess.check_output([sys.executable, str(release / "pathshelf.py"), "compare", str(run / "example.json")], cwd=release)
+        expected_files = {"pooled": "example-result.json", "recent": "recent-result.json"}
+        require(json.loads(q) == {k:json.loads((run / v).read_text(encoding="utf-8")) for k,v in expected_files.items()}, "PathShelf two-profile ranking changed")
+        require(__import__("hashlib").sha256((run/"recent-weights.json").read_bytes()).hexdigest() == entry["recent_weights_sha256"], "PathShelf recent profile hash mismatch")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        m=ev["test"]["model"]; h=ev["test"]
+        require((ev["holdout_sha256"],m["recorded_transitions"],m["origins"],m["top5_weighted_hits"],h["february_only"]["top5_weighted_hits"],h["popular"]["top5_weighted_hits"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_origins"],entry["held_out_top5"],entry["baseline_recent_top5"],entry["baseline_generic_top5"]), "PathShelf benchmark changed")
+        return
     if case.startswith("fleetwindow-"):
         run = weights.parent
         q = subprocess.check_output([sys.executable, str(release / "fleetwindow.py"), "compare", str(run / "example.json"), "--weights", str(weights)], cwd=release)
