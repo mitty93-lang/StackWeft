@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: Cite the software and its original dataset.
+title: "SteadyRun: bounded affine CPU inference and reproducible receipts"
+version: 0.1.0
+authors:
+  - given-names: Adam Joseph
+    family-names: Rivers
+    affiliation: Synthicsoft Labs LLC
+license: MIT
+repository-code: https://github.com/mitty93-lang/StackWeft
+abstract: "Creator: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. Tooling MIT; historical input and model derivatives CC BY 4.0 attributed to Schlimmer and UCI, DOI 10.24432/C5B01C."

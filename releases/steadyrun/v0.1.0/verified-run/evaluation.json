@@ -1,0 +1,312 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "development": {
+    "centroid": {
+      "by_class": {
+        "convertible": [
+          0,
+          0
+        ],
+        "hardtop": [
+          0,
+          0
+        ],
+        "hatchback": [
+          14,
+          21
+        ],
+        "sedan": [
+          5,
+          18
+        ],
+        "wagon": [
+          3,
+          4
+        ]
+      },
+      "hits": 22,
+      "macro_recall": 0.564814815,
+      "rows": 43
+    },
+    "ridge-1": {
+      "by_class": {
+        "convertible": [
+          0,
+          0
+        ],
+        "hardtop": [
+          0,
+          0
+        ],
+        "hatchback": [
+          18,
+          21
+        ],
+        "sedan": [
+          8,
+          18
+        ],
+        "wagon": [
+          0,
+          4
+        ]
+      },
+      "hits": 26,
+      "macro_recall": 0.433862434,
+      "rows": 43
+    },
+    "ridge-20": {
+      "by_class": {
+        "convertible": [
+          0,
+          0
+        ],
+        "hardtop": [
+          0,
+          0
+        ],
+        "hatchback": [
+          17,
+          21
+        ],
+        "sedan": [
+          12,
+          18
+        ],
+        "wagon": [
+          0,
+          4
+        ]
+      },
+      "hits": 29,
+      "macro_recall": 0.492063492,
+      "rows": 43
+    },
+    "ridge-5": {
+      "by_class": {
+        "convertible": [
+          0,
+          0
+        ],
+        "hardtop": [
+          0,
+          0
+        ],
+        "hatchback": [
+          18,
+          21
+        ],
+        "sedan": [
+          9,
+          18
+        ],
+        "wagon": [
+          0,
+          4
+        ]
+      },
+      "hits": 27,
+      "macro_recall": 0.452380952,
+      "rows": 43
+    }
+  },
+  "development_makes": [
+    "audi",
+    "dodge",
+    "honda",
+    "mercury",
+    "plymouth",
+    "saab"
+  ],
+  "excluded_missing": 0,
+  "fit_makes": [
+    "alfa-romero",
+    "chevrolet",
+    "mazda",
+    "mercedes-benz",
+    "nissan",
+    "porsche",
+    "renault",
+    "subaru",
+    "toyota"
+  ],
+  "fit_rows": 100,
+  "holdout_sha256": "3cb7a116bef61419852464c31b5186701dbcad8a1f882546f89a83d6b67ba5ba",
+  "original_rows": 205,
+  "selected": "centroid",
+  "source_sha256": "0360d2379d2d505540f0c43bfe0ada96244ad2662faf9dada1629824948294ec",
+  "test": {
+    "centroid": {
+      "by_class": {
+        "convertible": [
+          0,
+          1
+        ],
+        "hardtop": [
+          0,
+          0
+        ],
+        "hatchback": [
+          8,
+          11
+        ],
+        "sedan": [
+          6,
+          42
+        ],
+        "wagon": [
+          7,
+          8
+        ]
+      },
+      "hits": 21,
+      "macro_recall": 0.436282468,
+      "rows": 62
+    },
+    "length_only": {
+      "by_class": {
+        "convertible": [
+          0,
+          1
+        ],
+        "hardtop": [
+          0,
+          0
+        ],
+        "hatchback": [
+          5,
+          11
+        ],
+        "sedan": [
+          0,
+          42
+        ],
+        "wagon": [
+          0,
+          8
+        ]
+      },
+      "hits": 5,
+      "macro_recall": 0.113636364,
+      "rows": 62
+    },
+    "majority": {
+      "by_class": {
+        "convertible": [
+          0,
+          1
+        ],
+        "hardtop": [
+          0,
+          0
+        ],
+        "hatchback": [
+          11,
+          11
+        ],
+        "sedan": [
+          0,
+          42
+        ],
+        "wagon": [
+          0,
+          8
+        ]
+      },
+      "hits": 11,
+      "macro_recall": 0.25,
+      "rows": 62
+    },
+    "ridge-1": {
+      "by_class": {
+        "convertible": [
+          0,
+          1
+        ],
+        "hardtop": [
+          0,
+          0
+        ],
+        "hatchback": [
+          11,
+          11
+        ],
+        "sedan": [
+          31,
+          42
+        ],
+        "wagon": [
+          3,
+          8
+        ]
+      },
+      "hits": 45,
+      "macro_recall": 0.52827381,
+      "rows": 62
+    },
+    "ridge-20": {
+      "by_class": {
+        "convertible": [
+          0,
+          1
+        ],
+        "hardtop": [
+          0,
+          0
+        ],
+        "hatchback": [
+          11,
+          11
+        ],
+        "sedan": [
+          35,
+          42
+        ],
+        "wagon": [
+          0,
+          8
+        ]
+      },
+      "hits": 46,
+      "macro_recall": 0.458333333,
+      "rows": 62
+    },
+    "ridge-5": {
+      "by_class": {
+        "convertible": [
+          0,
+          1
+        ],
+        "hardtop": [
+          0,
+          0
+        ],
+        "hatchback": [
+          11,
+          11
+        ],
+        "sedan": [
+          34,
+          42
+        ],
+        "wagon": [
+          1,
+          8
+        ]
+      },
+      "hits": 46,
+      "macro_recall": 0.483630952,
+      "rows": 62
+    }
+  },
+  "test_available": 62,
+  "test_makes": [
+    "bmw",
+    "isuzu",
+    "jaguar",
+    "mitsubishi",
+    "peugot",
+    "volkswagen",
+    "volvo"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "dot_products": {
+    "budget": 1000,
+    "terms": 180
+  },
+  "input_sha256": "5595b32428cd9f7416118067550b5c3b411ff4e411b9430f20e67a42af422076",
+  "model_attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "predictions": [
+    {
+      "class": "sedan",
+      "id": "row-11",
+      "margin": 0.5999553189,
+      "scores": {
+        "convertible": -7.5187854521,
+        "hardtop": -3.2037319702,
+        "hatchback": -1.255599071,
+        "sedan": 0.6211749171,
+        "wagon": 0.0212195982
+      }
+    },
+    {
+      "class": "sedan",
+      "id": "row-12",
+      "margin": 0.5999553189,
+      "scores": {
+        "convertible": -7.5187854521,
+        "hardtop": -3.2037319702,
+        "hatchback": -1.255599071,
+        "sedan": 0.6211749171,
+        "wagon": 0.0212195982
+      }
+    },
+    {
+      "class": "sedan",
+      "id": "row-13",
+      "margin": 0.2231343404,
+      "scores": {
+        "convertible": -4.3985684327,
+        "hardtop": 0.2002954207,
+        "hatchback": -2.1528678335,
+        "sedan": 0.4234297611,
+        "wagon": -0.1032623737
+      }
+    },
+    {
+      "class": "sedan",
+      "id": "row-14",
+      "margin": 0.0756394763,
+      "scores": {
+        "convertible": -4.2289270431,
+        "hardtop": 0.3280007583,
+        "hatchback": -2.2028079289,
+        "sedan": 0.4036402346,
+        "wagon": -0.0463164561
+      }
+    },
+    {
+      "class": "hardtop",
+      "id": "row-15",
+      "margin": 0.3487578263,
+      "scores": {
+        "convertible": -5.7051350722,
+        "hardtop": 2.5960133635,
+        "hatchback": -4.5101003375,
+        "sedan": 1.7119073156,
+        "wagon": 2.2472555372
+      }
+    },
+    {
+      "class": "hardtop",
+      "id": "row-16",
+      "margin": 3.083656596,
+      "scores": {
+        "convertible": -3.4387857073,
+        "hardtop": 5.1499928898,
+        "hatchback": -5.1601822433,
+        "sedan": 1.5811150809,
+        "wagon": 2.0663362938
+      }
+    }
+  ],
+  "schema": "steadyrun.receipt.v1",
+  "weights_sha256": "4d820ac4ae11b85ac0ae631d31bfdd051aad62b7d72edca5c6a2e139bce9a45c"
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "features": {
+      "curb_weight_lb": 2395.0,
+      "engine_size_cuin": 108.0,
+      "height_in": 54.3,
+      "length_in": 176.8,
+      "wheelbase_in": 101.2,
+      "width_in": 64.8
+    },
+    "id": "row-11"
+  },
+  {
+    "features": {
+      "curb_weight_lb": 2395.0,
+      "engine_size_cuin": 108.0,
+      "height_in": 54.3,
+      "length_in": 176.8,
+      "wheelbase_in": 101.2,
+      "width_in": 64.8
+    },
+    "id": "row-12"
+  },
+  {
+    "features": {
+      "curb_weight_lb": 2710.0,
+      "engine_size_cuin": 164.0,
+      "height_in": 54.3,
+      "length_in": 176.8,
+      "wheelbase_in": 101.2,
+      "width_in": 64.8
+    },
+    "id": "row-13"
+  },
+  {
+    "features": {
+      "curb_weight_lb": 2765.0,
+      "engine_size_cuin": 164.0,
+      "height_in": 54.3,
+      "length_in": 176.8,
+      "wheelbase_in": 101.2,
+      "width_in": 64.8
+    },
+    "id": "row-14"
+  },
+  {
+    "features": {
+      "curb_weight_lb": 3055.0,
+      "engine_size_cuin": 164.0,
+      "height_in": 55.7,
+      "length_in": 189.0,
+      "wheelbase_in": 103.5,
+      "width_in": 66.9
+    },
+    "id": "row-15"
+  },
+  {
+    "features": {
+      "curb_weight_lb": 3230.0,
+      "engine_size_cuin": 209.0,
+      "height_in": 55.7,
+      "length_in": 189.0,
+      "wheelbase_in": 103.5,
+      "width_in": 66.9
+    },
+    "id": "row-16"
+  }
+]
