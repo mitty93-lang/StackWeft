@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: Cite TraceSpindle and the original UCI data.
+title: "TraceSpindle: offline inference traces and exact retrospective audit"
+version: 0.1.0
+authors:
+  - given-names: Adam Joseph
+    family-names: Rivers
+    affiliation: Synthicsoft Labs LLC
+license: MIT
+repository-code: https://github.com/mitty93-lang/StackWeft
+abstract: "Creator: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. UCI data and derived weights CC BY 4.0, Luis Candanedo, 10.24432/C5X01N."

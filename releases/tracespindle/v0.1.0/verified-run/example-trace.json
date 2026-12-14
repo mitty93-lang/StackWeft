@@ -1,0 +1,314 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "events": [
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 3.407437,
+      "offset_seconds": 0,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 3.415291,
+      "offset_seconds": 59,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 3.422296,
+      "offset_seconds": 120,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 2.778585,
+      "offset_seconds": 180,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 2.757439,
+      "offset_seconds": 240,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 3.508216,
+      "offset_seconds": 299,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 3.279631,
+      "offset_seconds": 360,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 3.038522,
+      "offset_seconds": 419,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 2.791812,
+      "offset_seconds": 479,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 3.117887,
+      "offset_seconds": 540,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 2.909798,
+      "offset_seconds": 600,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 2.964417,
+      "offset_seconds": 660,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 2.955512,
+      "offset_seconds": 720,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 2.980076,
+      "offset_seconds": 779,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 2.978264,
+      "offset_seconds": 839,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 3.027747,
+      "offset_seconds": 900,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 3.063004,
+      "offset_seconds": 960,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 3.125457,
+      "offset_seconds": 1020,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 3.196299,
+      "offset_seconds": 1080,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 3.263422,
+      "offset_seconds": 1140,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 3.389764,
+      "offset_seconds": 1199,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 3.368166,
+      "offset_seconds": 1259,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 3.704764,
+      "offset_seconds": 1320,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    },
+    {
+      "light_reference_class": 1,
+      "model_class": 1,
+      "model_margin": 4.001493,
+      "offset_seconds": 1380,
+      "out_of_fit_features": [
+        "temperature_c"
+      ],
+      "review_flags": [
+        "outside_fit_feature_range"
+      ]
+    }
+  ],
+  "input_sha256": "31459fc619f29c8884f7a2b4166394b1c61f54e2c7e1d89afccad675f1f1b7fe",
+  "schema": "tracespindle.trace.v1",
+  "stages": [
+    {
+      "name": "numeric_validation",
+      "reads": 24
+    },
+    {
+      "model_class_counts": {
+        "1": 24
+      },
+      "name": "inference_and_reference"
+    },
+    {
+      "condition_counts": {
+        "outside_fit_feature_range": 24
+      },
+      "name": "offline_review"
+    }
+  ],
+  "weights_sha256": "d796af363aeda1dae5184f9741795ee196e48cd99da286999042925e2f1d2a12"
+}

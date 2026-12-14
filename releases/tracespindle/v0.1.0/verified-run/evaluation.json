@@ -1,0 +1,98 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "development_count": 2014,
+  "first_development_day": "2015-02-09",
+  "fit_count": 6129,
+  "selected_penalty": 0.02,
+  "source_sha256": "4ae3f46aa98eedff564a9f6924d1635173e2fd2c816004342a9be93076d3a81a",
+  "test": {
+    "datatest.txt": {
+      "excluded_overlap": 6,
+      "heldout_sha256": "33ebd1ca7c5fc96cd44bf11cc1cd328cfad7b4994313ab53819f157636670365",
+      "light": {
+        "balanced_accuracy": 0.982452048,
+        "correct": 2602,
+        "count": 2659,
+        "counts": [
+          1687,
+          972
+        ],
+        "hits_by_label": [
+          1633,
+          969
+        ]
+      },
+      "majority": {
+        "balanced_accuracy": 0.5,
+        "correct": 1687,
+        "count": 2659,
+        "counts": [
+          1687,
+          972
+        ],
+        "hits_by_label": [
+          1687,
+          0
+        ]
+      },
+      "model": {
+        "balanced_accuracy": 0.9660725568,
+        "correct": 2546,
+        "count": 2659,
+        "counts": [
+          1687,
+          972
+        ],
+        "hits_by_label": [
+          1576,
+          970
+        ]
+      },
+      "source_count": 2665
+    },
+    "datatest2.txt": {
+      "excluded_overlap": 0,
+      "heldout_sha256": "d637340986d43cdf96fa86f0e96d641cea01653af829cc09a69f65df2d27dc5e",
+      "light": {
+        "balanced_accuracy": 0.993696434,
+        "correct": 9688,
+        "count": 9752,
+        "counts": [
+          7703,
+          2049
+        ],
+        "hits_by_label": [
+          7651,
+          2037
+        ]
+      },
+      "majority": {
+        "balanced_accuracy": 0.5,
+        "correct": 7703,
+        "count": 9752,
+        "counts": [
+          7703,
+          2049
+        ],
+        "hits_by_label": [
+          7703,
+          0
+        ]
+      },
+      "model": {
+        "balanced_accuracy": 0.9188915767,
+        "correct": 8519,
+        "count": 9752,
+        "counts": [
+          7703,
+          2049
+        ],
+        "hits_by_label": [
+          6476,
+          2043
+        ]
+      },
+      "source_count": 9752
+    }
+  }
+}
