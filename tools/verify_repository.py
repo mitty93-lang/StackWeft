@@ -78,6 +78,14 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("postscope-"):
+        r = weights.parent
+        output = subprocess.check_output([sys.executable, str(release / "postscope.py"), "review", str(r / "example.json"), "--weights", str(weights)], cwd=release)
+        require(json.loads(output) == json.loads((r / "example-result.json").read_text()), "PostScope draft replay differs")
+        e = json.loads((r / "evaluation.json").read_text())
+        t = e["held_out_mae"]
+        require((e["holdout_sha256"], e["eligible_holdout"], t[e["winner"]], t["overall"], t["format"]) == (entry["held_out_split_sha256"], entry["held_out_records"], entry["held_out_candidate_mae"], entry["held_out_median_mae"], entry["held_out_format_mae"]), "PostScope benchmark differs")
+        return
     if case.startswith("tracebench-"):
         r = weights.parent
         output = subprocess.check_output([sys.executable, str(release / "tracebench.py"), "review", str(r / "example.json"), "--weights", str(weights)], cwd=release)

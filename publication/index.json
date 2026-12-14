@@ -937,6 +937,15 @@
       "sha256": "22b606c3f000237a7ee744a0c2730239f68a58d9ecb84629320665f2c54d8c57",
       "tests": 11,
       "commit": "f090b381572fb19d3f6930794ab2c4cf8218eb7b"
+    },
+    {
+      "id": "postscope",
+      "version": "0.1.0",
+      "source": "releases/postscope/v0.1.0",
+      "zip": "releases/postscope/StackWeft-postscope-v0.1.0.zip",
+      "sha256": "d044c0af1aeae97472c521e74805deb8bce71f6ff5caa09d31a08c6a3bf9e881",
+      "tests": 11,
+      "commit": "b386355472953a25911d16ce926000c912f39288"
     }
   ]
 }

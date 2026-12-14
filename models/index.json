@@ -2405,6 +2405,36 @@
       ],
       "run": "python tracebench.py review verified-run/example.json",
       "holdout_scope": "109 disjoint archived trace windows. Robot/session IDs are unavailable; no physical deployment or transfer claim."
+    },
+    {
+      "id": "postscope-v0.1.0",
+      "name": "PostScope",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "b386355472953a25911d16ce926000c912f39288",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/b386355472953a25911d16ce926000c912f39288/releases/postscope/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "a01cdf8bada729789f0443ea19f0bfd9af0434e3a709ed5d75a538f76ec7a450",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/b386355472953a25911d16ce926000c912f39288/releases/postscope/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/b386355472953a25911d16ce926000c912f39288/releases/postscope/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/b386355472953a25911d16ce926000c912f39288/releases/postscope/StackWeft-postscope-v0.1.0.zip",
+      "archive_sha256": "d044c0af1aeae97472c521e74805deb8bce71f6ff5caa09d31a08c6a3bf9e881",
+      "complete_weights": true,
+      "architecture": "Log-ridge categorical profile with complete trained coefficients, group coverage and independent historical median",
+      "held_out_records": 87,
+      "held_out_candidate_mae": 122.88505747,
+      "held_out_median_mae": 120.73563218,
+      "held_out_format_mae": 120.36781609,
+      "held_out_split_sha256": "cde0719d50c4213c909a1209d991750f9de7298e4e4a6af1dcfcb3bbd2c7c802",
+      "training_records": 309,
+      "data_source": "https://archive.ics.uci.edu/dataset/368/facebook%2Bmetrics",
+      "data_license": "CC BY 4.0",
+      "data": "UCI Facebook Metrics, DOI 10.24432/C5QK55, real anonymous historic aggregate post measurements",
+      "catalogue_ids": [
+        "SW-18-06",
+        "SW-07-02"
+      ],
+      "run": "python postscope.py review verified-run/example.json",
+      "holdout_scope": "87 support-eligible posts from 95 held out across November and December 2014. Median baseline slightly better; no current forecast or promotion effect claim."
     }
   ]
 }

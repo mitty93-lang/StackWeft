@@ -673,6 +673,14 @@
         "source": "releases/tracebench/v0.1.0/README.md",
         "cycle": "2026-12-14T08:05:00Z"
       }
+    ],
+    "SW-18-06": [
+      {
+        "project": "PostScope",
+        "receipt": "publication/paired-cycle-20261214T0835Z.json",
+        "source": "releases/postscope/v0.1.0/README.md",
+        "cycle": "2026-12-14T08:35:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -756,7 +764,6 @@
     "SW-18-01",
     "SW-18-02",
     "SW-18-05",
-    "SW-18-06",
     "SW-19-01",
     "SW-19-03",
     "SW-19-06",
@@ -814,13 +821,13 @@
     "verified_increment": {
       "product": 34,
       "resource": 1,
-      "service": 3,
+      "service": 4,
       "tool": 16
     },
     "without_increment": {
       "product": 54,
       "resource": 9,
-      "service": 45,
+      "service": 44,
       "tool": 19
     }
   },
@@ -878,7 +885,7 @@
       "Industrial, logistics and mobility": 3,
       "Inference and performance": 3,
       "Labeling and synthetic data": 0,
-      "Marketing, commerce and sales": 2,
+      "Marketing, commerce and sales": 3,
       "Model products and access": 2,
       "Personal and workplace productivity": 1,
       "Predictive and decision intelligence": 5,
@@ -910,7 +917,7 @@
       "Industrial, logistics and mobility": 3,
       "Inference and performance": 4,
       "Labeling and synthetic data": 6,
-      "Marketing, commerce and sales": 4,
+      "Marketing, commerce and sales": 3,
       "Model products and access": 4,
       "Personal and workplace productivity": 5,
       "Predictive and decision intelligence": 1,
@@ -923,5 +930,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261214T0805Z.json"
+  "last_receipt": "publication/paired-cycle-20261214T0835Z.json"
 }

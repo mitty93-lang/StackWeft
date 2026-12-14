@@ -1,0 +1,34 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T08:35:00Z",
+  "base_commit": "d5f9afd27e4a7fccd84a253719187d1c66197f8f",
+  "artifact_commit": "b386355472953a25911d16ce926000c912f39288",
+  "release": {
+    "id": "postscope",
+    "version": "0.1.0",
+    "source": "releases/postscope/v0.1.0",
+    "zip": "releases/postscope/StackWeft-postscope-v0.1.0.zip",
+    "sha256": "d044c0af1aeae97472c521e74805deb8bce71f6ff5caa09d31a08c6a3bf9e881",
+    "tests": 11,
+    "commit": "b386355472953a25911d16ce926000c912f39288"
+  },
+  "archive_bytes": 14556,
+  "weights_sha256": "a01cdf8bada729789f0443ea19f0bfd9af0434e3a709ed5d75a538f76ec7a450",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/368/facebook%2Bmetrics",
+  "data_sha256": "48e4739b4acbbcca8f03cbcfe145d82c2e665cdd5bb9e20618690d454ce93fd3",
+  "data_license": "CC BY 4.0",
+  "holdout": {
+    "categorical": 121.02298851,
+    "format": 120.36781609,
+    "logridge-16": 122.29885057,
+    "logridge-4": 122.88505747,
+    "logridge-64": 121.2183908,
+    "overall": 120.73563218
+  },
+  "holdout_sha256": "cde0719d50c4213c909a1209d991750f9de7298e4e4a6af1dcfcb3bbd2c7c802",
+  "holdout_supported": 87,
+  "new_qualified_objectives": {
+    "SW-18-06": "Offline campaign plan audit with paired historical estimator and median, coverage reporting and exact observed-outcome reconciliation"
+  }
+}
