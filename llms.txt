@@ -302,3 +302,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/galleryroute-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e30a4e6b5a046ab9f99217bfd9e783006750ce45/releases/galleryroute/StackWeft-galleryroute-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T1005Z.json)
+
+- [QueueWeave](releases/queueweave/v0.1.0/README.md)
+- [Model card](models/queueweave-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/ad42d76211969ff4599b3f36c3d5a97df233b18c/releases/queueweave/StackWeft-queueweave-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T1035Z.json)

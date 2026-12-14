@@ -2528,6 +2528,37 @@
       ],
       "run": "python galleryroute.py review verified-run/example.json",
       "holdout_scope": "33 whole archived files from six sections, after exact normalized duplicate titles removed. No out-of-repository claim."
+    },
+    {
+      "id": "queueweave-v0.1.0",
+      "name": "QueueWeave",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "ad42d76211969ff4599b3f36c3d5a97df233b18c",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/ad42d76211969ff4599b3f36c3d5a97df233b18c/releases/queueweave/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "3ac214a0c3b44b9ed9c7a5c7919311400a9e5b32d962759727cfd6c623e66436",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/ad42d76211969ff4599b3f36c3d5a97df233b18c/releases/queueweave/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/ad42d76211969ff4599b3f36c3d5a97df233b18c/releases/queueweave/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/ad42d76211969ff4599b3f36c3d5a97df233b18c/releases/queueweave/StackWeft-queueweave-v0.1.0.zip",
+      "archive_sha256": "2888ebebb96e22fd3ac1d7c215dc8918ae393edd26f2a603623c6392358b23ce",
+      "complete_weights": true,
+      "architecture": "Fitted numeric hashed category profiles over 16 support intents with development-selected review threshold",
+      "held_out_records": 577,
+      "held_out_top1": 518,
+      "held_out_top3": 566,
+      "word_baseline_top1": 513,
+      "word_baseline_top3": 569,
+      "held_out_split_sha256": "c48d668236491c8c184e0567bc57283727fed6de28268cee0e2a3e2e064ab484",
+      "training_records": 1350,
+      "data_source": "https://github.com/PolyAI-LDN/task-specific-datasets/tree/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data",
+      "data_license": "CC BY 4.0",
+      "data": "Genuine publicly published BANKING77 online banking customer-service queries, 16 supported queue categories, no raw text shipped",
+      "catalogue_ids": [
+        "SW-18-05",
+        "SW-07-02"
+      ],
+      "run": "python queueweave.py review verified-run/example.json",
+      "holdout_scope": "577 official-test distinct records after normalized train overlap excluded. Archive intent agreement only."
     }
   ]
 }

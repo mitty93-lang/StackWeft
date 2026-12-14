@@ -1,0 +1,53 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T10:35:00Z",
+  "base_commit": "609b3add55f7510479bcc9f0884620fd9f2eb9a0",
+  "artifact_commit": "ad42d76211969ff4599b3f36c3d5a97df233b18c",
+  "release": {
+    "id": "queueweave",
+    "version": "0.1.0",
+    "source": "releases/queueweave/v0.1.0",
+    "zip": "releases/queueweave/StackWeft-queueweave-v0.1.0.zip",
+    "sha256": "2888ebebb96e22fd3ac1d7c215dc8918ae393edd26f2a603623c6392358b23ce",
+    "tests": 11,
+    "commit": "ad42d76211969ff4599b3f36c3d5a97df233b18c"
+  },
+  "archive_bytes": 62642,
+  "weights_sha256": "3ac214a0c3b44b9ed9c7a5c7919311400a9e5b32d962759727cfd6c623e66436",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://github.com/PolyAI-LDN/task-specific-datasets/tree/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data",
+  "data_sha256": {
+    "test": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+    "train": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b"
+  },
+  "data_license": "CC BY 4.0; original PolyAI credit and license retained",
+  "holdout": {
+    "expanded": {
+      "count": 577,
+      "top1": 518,
+      "top3": 566
+    },
+    "gate": {
+      "count": 422,
+      "top1": 415
+    },
+    "majority": {
+      "count": 577,
+      "top1": 40
+    },
+    "selected": {
+      "count": 577,
+      "top1": 518,
+      "top3": 566
+    },
+    "word": {
+      "count": 577,
+      "top1": 513,
+      "top3": 569
+    }
+  },
+  "holdout_sha256": "c48d668236491c8c184e0567bc57283727fed6de28268cee0e2a3e2e064ab484",
+  "new_qualified_objectives": {
+    "SW-18-05": "Offline automated customer-service queue suggestions and explicit hash-bound reviewer assignment export"
+  }
+}

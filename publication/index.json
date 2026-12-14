@@ -973,6 +973,15 @@
       "sha256": "14fa427167855a9a4b1011f5baaec65c6d6de25d4d8f2ded5b169e362d2ef427",
       "tests": 11,
       "commit": "e30a4e6b5a046ab9f99217bfd9e783006750ce45"
+    },
+    {
+      "id": "queueweave",
+      "version": "0.1.0",
+      "source": "releases/queueweave/v0.1.0",
+      "zip": "releases/queueweave/StackWeft-queueweave-v0.1.0.zip",
+      "sha256": "2888ebebb96e22fd3ac1d7c215dc8918ae393edd26f2a603623c6392358b23ce",
+      "tests": 11,
+      "commit": "ad42d76211969ff4599b3f36c3d5a97df233b18c"
     }
   ]
 }
