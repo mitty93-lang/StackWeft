@@ -1,0 +1,29 @@
+{
+  "id": "quartetdraft-v0.1.0",
+  "name": "QuartetDraft",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "b1ca23accc1240b47f1544a6ff988f354e1d3ec1",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/b1ca23accc1240b47f1544a6ff988f354e1d3ec1/releases/quartetdraft/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "b24eee37a3599eb0f977f0371fbe9a032be54fcb64b335708ba1ca246b9d96d7",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/b1ca23accc1240b47f1544a6ff988f354e1d3ec1/releases/quartetdraft/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/b1ca23accc1240b47f1544a6ff988f354e1d3ec1/releases/quartetdraft/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/b1ca23accc1240b47f1544a6ff988f354e1d3ec1/releases/quartetdraft/StackWeft-quartetdraft-v0.1.0.zip",
+  "archive_sha256": "1ea8ce6984edc26756838a55c742073aff5e018b9f80494c15f90f87cf1f863b",
+  "complete_weights": true,
+  "architecture": "Smoothed two-interval count model",
+  "held_out_records": 24867,
+  "held_out_correct": 7043,
+  "baseline_correct": 3904,
+  "held_out_bits_per_interval": 3.4996304,
+  "held_out_split_sha256": "21204e6a252ee86a1b13f6f4bdbdf44cec6560d0306a0e68a34306295f5ffd9f",
+  "training_records": 52941,
+  "data_source": "https://github.com/OpenScore/StringQuartets/tree/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f",
+  "data_license": "CC0-1.0",
+  "data": "OpenScore String Quartets",
+  "catalogue_ids": [
+    "SW-19-02",
+    "SW-07-02"
+  ],
+  "run": "python quartetdraft.py render verified-run/example.json draft.mid"
+}

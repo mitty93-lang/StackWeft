@@ -222,3 +222,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [GlassFold model card](models/glassfold-v0.1.0/MODEL-CARD.md)
 - [GlassFold immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0404ea4bb915346726bdb7a53f5d25f091dbff8f/releases/glassfold/StackWeft-glassfold-v0.1.0.zip)
 - [GlassFold release receipt](publication/paired-cycle-20261214T0005Z.json)
+
+- [QuartetDraft](releases/quartetdraft/v0.1.0/README.md)
+- [Model card](models/quartetdraft-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b1ca23accc1240b47f1544a6ff988f354e1d3ec1/releases/quartetdraft/StackWeft-quartetdraft-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T0035Z.json)

@@ -829,6 +829,15 @@
       "sha256": "e02e084b902e04cc2f007c7859838b7e18a05774b997007be934c6c1372234b6",
       "tests": 11,
       "commit": "0404ea4bb915346726bdb7a53f5d25f091dbff8f"
+    },
+    {
+      "id": "quartetdraft",
+      "version": "0.1.0",
+      "source": "releases/quartetdraft/v0.1.0",
+      "zip": "releases/quartetdraft/StackWeft-quartetdraft-v0.1.0.zip",
+      "sha256": "1ea8ce6984edc26756838a55c742073aff5e018b9f80494c15f90f87cf1f863b",
+      "tests": 10,
+      "commit": "b1ca23accc1240b47f1544a6ff988f354e1d3ec1"
     }
   ]
 }

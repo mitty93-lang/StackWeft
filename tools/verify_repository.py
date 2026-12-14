@@ -78,6 +78,19 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("quartetdraft-"):
+        module = import_local("stackweft_quartetdraft", release / "quartetdraft.py")
+        run = weights.parent
+        model = module.validate(json.loads(weights.read_text(encoding="utf-8")))
+        ex = json.loads((run / "example.json").read_text(encoding="utf-8"))
+        actual = module.predict(model, ex["seed_pitches"])
+        seq = module.melody(model, ex["seed_pitches"], ex["notes"], ex["random_seed"])
+        actual["draft_midi_sha256"] = module.hashb(module.midi(seq, ex["bpm"]))
+        require(actual == json.loads((run / "example-result.json").read_text(encoding="utf-8")), "QuartetDraft replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        m = ev["test"]["backoff_order2"]
+        require((ev["test_split_sha256"],m["targets"],m["top1_correct"],m["bits_per_interval"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_correct"],entry["held_out_bits_per_interval"]), "QuartetDraft benchmark changed")
+        return
     if case.startswith("glassfold-"):
         module = import_local("stackweft_glassfold", release / "glassfold.py")
         run = weights.parent
