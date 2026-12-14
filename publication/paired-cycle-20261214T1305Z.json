@@ -1,0 +1,31 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T13:05:00Z",
+  "base_commit": "373984d3b02e61e25af9f07e99a5b97e263b8b55",
+  "artifact_commit": "4ab7902f53af0c0f5438e873d1e9de87b4d5b7a8",
+  "release": {
+    "id": "cellveil",
+    "version": "0.1.0",
+    "source": "releases/cellveil/v0.1.0",
+    "zip": "releases/cellveil/StackWeft-cellveil-v0.1.0.zip",
+    "sha256": "2b43d4454531fc7b919a0ef64dfde1ca793b4d1daac49c235da492397e5f40a2",
+    "tests": 13,
+    "commit": "4ab7902f53af0c0f5438e873d1e9de87b4d5b7a8"
+  },
+  "archive_bytes": 15608,
+  "weights_sha256": "5d4885599960b803a92d6be2edc4320c5b08dd1fcbcc390c62dac2a04370734a",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/482/parking+birmingham",
+  "data_sha256": "af7d1b1b5bb85aa6cbf0e5212d06e76470a7fbe6c42c86ea01bf4c36d3a56ad8",
+  "data_license": "CC BY 4.0; named UCI dataset authors and original DOI retained",
+  "holdout": {
+    "test_count": 234,
+    "heldout_model_mae": 0.0082847228,
+    "heldout_persistence_mae": 0.0352233695,
+    "heldout_drift_mae": 0.0109876942
+  },
+  "holdout_sha256": "56ef006d6acd4abf38bf94ca93cb16562ac0200815e83d5866a34b72d28103c0",
+  "new_qualified_objectives": {
+    "SW-04-03": "Local data minimization by fixed weekly aggregation, bounded facility contributions, suppression, rounding and separate verification"
+  }
+}

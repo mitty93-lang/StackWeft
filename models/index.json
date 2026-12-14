@@ -2688,6 +2688,37 @@
       "run": "python lessonweave.py plan verified-run/example.json",
       "frontier_capability_reference": "Google Gemini Guided Learning documented adaptive study assistance; curriculum review subset only, not a tutor and no parity claim.",
       "holdout_scope": "145 authentic official held-out records; exact normalized feature tuples with training overlap excluded. No class-level efficacy claim."
+    },
+    {
+      "id": "cellveil-v0.1.0",
+      "name": "CellVeil",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "4ab7902f53af0c0f5438e873d1e9de87b4d5b7a8",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/4ab7902f53af0c0f5438e873d1e9de87b4d5b7a8/releases/cellveil/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "5d4885599960b803a92d6be2edc4320c5b08dd1fcbcc390c62dac2a04370734a",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/4ab7902f53af0c0f5438e873d1e9de87b4d5b7a8/releases/cellveil/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/4ab7902f53af0c0f5438e873d1e9de87b4d5b7a8/releases/cellveil/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/4ab7902f53af0c0f5438e873d1e9de87b4d5b7a8/releases/cellveil/StackWeft-cellveil-v0.1.0.zip",
+      "archive_sha256": "2b43d4454531fc7b919a0ef64dfde1ca793b4d1daac49c235da492397e5f40a2",
+      "complete_weights": true,
+      "architecture": "Fixed small ridge fit on prior/current mean ratio and source time, predicts next snapshot aggregate change",
+      "held_out_records": 234,
+      "held_out_mae": 0.0082847228,
+      "persistence_mae": 0.0352233695,
+      "drift_mae": 0.0109876942,
+      "held_out_split_sha256": "56ef006d6acd4abf38bf94ca93cb16562ac0200815e83d5866a34b72d28103c0",
+      "training_records": 685,
+      "data_source": "https://archive.ics.uci.edu/dataset/482/parking+birmingham",
+      "data_license": "CC BY 4.0",
+      "data": "Daniel H. Stolfi, UCI Parking Birmingham 2016 historical observations (DOI 10.24432/C51K5Z)",
+      "catalogue_ids": [
+        "SW-04-03",
+        "SW-07-02"
+      ],
+      "run": "python cellveil.py report verified-run/example.csv",
+      "frontier_capability_reference": "Google Research local-data aggregate output in federated analytics; this is a local transformation, not federated analytics or formal privacy.",
+      "holdout_scope": "234 later same-contributor-case windows from one city archive; no new deployment or privacy claim."
     }
   ]
 }

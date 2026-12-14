@@ -78,6 +78,17 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("cellveil-"):
+        r = weights.parent
+        for mode, extra, expected in (
+            ("report", [], "example-public.json"),
+            ("verify", [str(r / "example-public.json")], "example-local-receipt.json"),
+        ):
+            q = subprocess.check_output([sys.executable, str(release / "cellveil.py"), mode, str(r / "example.csv"), *extra, "--weights", str(weights)], cwd=release)
+            require(json.loads(q) == json.loads((r / expected).read_text()), "CellVeil " + mode + " replay differs")
+        ev = json.loads((r / "evaluation.json").read_text())
+        require(tuple(ev[k] for k in ("test_sha256","test_count","heldout_model_mae","heldout_persistence_mae","heldout_drift_mae")) == tuple(entry[k] for k in ("held_out_split_sha256","held_out_records","held_out_mae","persistence_mae","drift_mae")), "CellVeil benchmark differs")
+        return
     if case.startswith("lessonweave-"):
         r = weights.parent
         for mode, extra, expected in (

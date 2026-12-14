@@ -1018,6 +1018,15 @@
       "sha256": "8754696dcf71c2970de3f454e6dad605ed19587f31327b551a3e925613be0537",
       "tests": 12,
       "commit": "729ab92315b4efeac2f7de3eda14174dcbcd9ec9"
+    },
+    {
+      "id": "cellveil",
+      "version": "0.1.0",
+      "source": "releases/cellveil/v0.1.0",
+      "zip": "releases/cellveil/StackWeft-cellveil-v0.1.0.zip",
+      "sha256": "2b43d4454531fc7b919a0ef64dfde1ca793b4d1daac49c235da492397e5f40a2",
+      "tests": 13,
+      "commit": "4ab7902f53af0c0f5438e873d1e9de87b4d5b7a8"
     }
   ]
 }
