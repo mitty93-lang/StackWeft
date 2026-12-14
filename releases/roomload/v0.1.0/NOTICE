@@ -1,0 +1,2 @@
+RoomLoad v0.1.0 was created by Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. Software: MIT.
+Training data and adapted eight-hour example originate in Individual Household Electric Power Consumption by Georges Hebrail and Alice Berard (UCI; DOI 10.24432/C58K54), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adaptations include integer Wh hourly aggregation, field renaming, and withholding selected thermal observations for demonstration. See PROVENANCE.md.
