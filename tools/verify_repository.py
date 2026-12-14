@@ -78,6 +78,14 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("meterintake-"):
+        run = weights.parent
+        script = release / "forecast.py"
+        output = subprocess.check_output([sys.executable, str(script), "predict", str(run / "example.json"), "--method", "ridge"], cwd=release)
+        require(json.loads(output) == json.loads((run / "example-result.json").read_text(encoding="utf-8")), "MeterIntake model replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        require((ev["test_split_sha256"],ev["split_bounds"][-1]["rows"],ev["mae_kwh"]["ridge"],ev["mae_kwh"]["last_interval"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_mae_kwh"],entry["baseline_mae_kwh"]), "MeterIntake benchmark changed")
+        return
     if case.startswith("quartetdraft-"):
         module = import_local("stackweft_quartetdraft", release / "quartetdraft.py")
         run = weights.parent

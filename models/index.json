@@ -2069,6 +2069,34 @@
         "SW-07-02"
       ],
       "run": "python quartetdraft.py render verified-run/example.json draft.mid"
+    },
+    {
+      "id": "meterintake-v0.1.0",
+      "name": "MeterIntake",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "2003115c07996673261181d2a738d665052ed68b",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/2003115c07996673261181d2a738d665052ed68b/releases/meterintake/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "d62a031a829f1a63390dc14c77f0f413eae3f5b8bf549a413ad373e804a367d8",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/2003115c07996673261181d2a738d665052ed68b/releases/meterintake/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/2003115c07996673261181d2a738d665052ed68b/releases/meterintake/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/2003115c07996673261181d2a738d665052ed68b/releases/meterintake/StackWeft-meterintake-v0.1.0.zip",
+      "archive_sha256": "ce39200161beec039ae0f7ac72e48a0ec5631e712bda0b2986c76601e0a5ea69",
+      "complete_weights": true,
+      "architecture": "Time-of-day and observed-lag ridge; persistence default",
+      "held_out_records": 5857,
+      "held_out_mae_kwh": 6.10508492,
+      "baseline_mae_kwh": 5.1564504,
+      "held_out_split_sha256": "686484052e6e7639267749a052fa1a8ab2fb06d7cfb89ada9faf7ab1e68bcec5",
+      "training_records": 28511,
+      "data_source": "https://archive.ics.uci.edu/dataset/851/steel+industry+energy+consumption",
+      "data_license": "CC BY 4.0",
+      "data": "Historical measured UCI Steel Industry Energy Consumption",
+      "catalogue_ids": [
+        "SW-04-01",
+        "SW-07-02"
+      ],
+      "run": "python forecast.py predict verified-run/example.json --method ridge"
     }
   ]
 }

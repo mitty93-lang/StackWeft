@@ -1,0 +1,35 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T01:05:00Z",
+  "base_commit": "49fd5b81523d5ac0e727dc5f48242a557ca5f3f5",
+  "artifact_commit": "2003115c07996673261181d2a738d665052ed68b",
+  "release": {
+    "id": "meterintake",
+    "version": "0.1.0",
+    "source": "releases/meterintake/v0.1.0",
+    "zip": "releases/meterintake/StackWeft-meterintake-v0.1.0.zip",
+    "sha256": "ce39200161beec039ae0f7ac72e48a0ec5631e712bda0b2986c76601e0a5ea69",
+    "tests": 10,
+    "commit": "2003115c07996673261181d2a738d665052ed68b"
+  },
+  "archive_bytes": 19904,
+  "weights_sha256": "d62a031a829f1a63390dc14c77f0f413eae3f5b8bf549a413ad373e804a367d8",
+  "data_source": "https://archive.ics.uci.edu/dataset/851/steel+industry+energy+consumption",
+  "data_sha256": "d82d28b33780ff1582507fcf08ae764ff648af459d58234370c551e62aadeaef",
+  "data_license": "CC BY 4.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_qualified_objectives": {
+    "SW-04-01": "Quarter-hour meter export validation, explicit midnight normalization, ordered records and gap marking"
+  },
+  "holdout": {
+    "rows": 5857,
+    "split_sha256": "686484052e6e7639267749a052fa1a8ab2fb06d7cfb89ada9faf7ab1e68bcec5",
+    "mae_kwh": {
+      "last_interval": 5.1564504,
+      "previous_week": 12.72096637,
+      "ridge": 6.10508492,
+      "training_median": 21.29234591
+    }
+  },
+  "forecast_default": "last_interval"
+}

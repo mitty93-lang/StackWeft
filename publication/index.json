@@ -838,6 +838,15 @@
       "sha256": "1ea8ce6984edc26756838a55c742073aff5e018b9f80494c15f90f87cf1f863b",
       "tests": 10,
       "commit": "b1ca23accc1240b47f1544a6ff988f354e1d3ec1"
+    },
+    {
+      "id": "meterintake",
+      "version": "0.1.0",
+      "source": "releases/meterintake/v0.1.0",
+      "zip": "releases/meterintake/StackWeft-meterintake-v0.1.0.zip",
+      "sha256": "ce39200161beec039ae0f7ac72e48a0ec5631e712bda0b2986c76601e0a5ea69",
+      "tests": 10,
+      "commit": "2003115c07996673261181d2a738d665052ed68b"
     }
   ]
 }
