@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: Cite CellVeil and the underlying parking data.
+title: "CellVeil: local coarse aggregate release and occupancy trend audit"
+version: 0.1.0
+authors:
+  - given-names: Adam Joseph
+    family-names: Rivers
+    affiliation: Synthicsoft Labs LLC
+repository-code: https://github.com/mitty93-lang/StackWeft
+license: MIT
+abstract: "Creator: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. Underlying dataset: Stolfi, DOI 10.24432/C51K5Z. Reformatted real examples and derived weights retain CC BY 4.0 credit."

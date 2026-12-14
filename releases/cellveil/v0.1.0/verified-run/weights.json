@@ -1,0 +1,11 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "coefficients": [
+    0.003245978847,
+    0.599489230006,
+    -0.018978171583,
+    -0.028579174698
+  ],
+  "form": "profile",
+  "schema": "cellveil.trend.v1"
+}

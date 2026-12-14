@@ -1,0 +1,36 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "cells": [
+    {
+      "daypart": "afternoon",
+      "next_snapshot_model_band": null,
+      "next_snapshot_persistence_band": null,
+      "occupancy_band": 0.75,
+      "status": "coarse",
+      "week": "2016-W49"
+    },
+    {
+      "daypart": "midday",
+      "next_snapshot_model_band": 0.7,
+      "next_snapshot_persistence_band": 0.7,
+      "occupancy_band": 0.7,
+      "status": "coarse",
+      "week": "2016-W49"
+    },
+    {
+      "daypart": "morning",
+      "next_snapshot_model_band": 0.5,
+      "next_snapshot_persistence_band": 0.45,
+      "occupancy_band": 0.4,
+      "status": "coarse",
+      "week": "2016-W49"
+    }
+  ],
+  "policy": {
+    "band_step": 0.05,
+    "grid": "ISO week \u00d7 fixed source-clock hour bands",
+    "minimum_facilities": 5,
+    "minimum_forecast_snapshots": 8
+  },
+  "schema": "cellveil.public-coarse.v1"
+}
