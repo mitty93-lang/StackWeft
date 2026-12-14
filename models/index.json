@@ -2872,6 +2872,43 @@
       "run": "python tracespindle.py trace verified-run/example.json",
       "frontier_capability_reference": "OpenTelemetry named-stage events and Google Cloud Model Monitoring evidence review; offline only",
       "holdout_scope": "Both official test files, excluding exact score-feature or timestamp overlap; same known room."
+    },
+    {
+      "id": "pairverdict-v0.1.0",
+      "name": "PairVerdict",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "de1f5e44fb49392afa06895b93d5c6e36507a3ad",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/de1f5e44fb49392afa06895b93d5c6e36507a3ad/releases/pairverdict/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "6c078a1f2344e69a2398574f524e0c49ac55770c6a23f004b4a1b3d3a2cfd2b4",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/de1f5e44fb49392afa06895b93d5c6e36507a3ad/releases/pairverdict/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/de1f5e44fb49392afa06895b93d5c6e36507a3ad/releases/pairverdict/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/de1f5e44fb49392afa06895b93d5c6e36507a3ad/releases/pairverdict/StackWeft-pairverdict-v0.1.0.zip",
+      "archive_sha256": "da8ff3dbd0a7a97a01b6d285d07f0e70343abe422829dd74f11075d5f421a931",
+      "complete_weights": true,
+      "architecture": "Portable fixed measured binary KNN reference set and development-selected distance model",
+      "held_out_records": 323,
+      "held_out_correct": 286,
+      "raw_baseline_correct": 281,
+      "fit_majority_correct": 33,
+      "paired_outcomes": {
+        "both_correct": 276,
+        "candidate_only": 10,
+        "neither_correct": 32,
+        "raw_only": 5
+      },
+      "held_out_split_sha256": "26ce74099345656da203521b51be2c1fc1c159ddb8c536a4ef50553ae3fa8dff",
+      "training_records": 951,
+      "data_source": "https://archive.ics.uci.edu/dataset/178/semeion+handwritten+digit",
+      "data_license": "CC BY 4.0",
+      "data": "Semeion Handwritten Digit (DOI 10.24432/C5SC8V), original measured public scans, Tactile Srl and Semeion",
+      "catalogue_ids": [
+        "SW-13-03",
+        "SW-07-02"
+      ],
+      "run": "python pairverdict.py predict verified-run/example.json",
+      "frontier_capability_reference": "Google Cloud model comparison, local paired measured-label audit only",
+      "holdout_scope": "323 exact-bitmap-group-held-out sketches from the same collection; writer identities unavailable."
     }
   ]
 }

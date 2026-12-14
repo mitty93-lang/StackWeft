@@ -78,6 +78,18 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("pairverdict-"):
+        r = weights.parent
+        for mode, args, expected in (
+            ("predict", [str(r / "example.json"), "--weights", str(weights)], "example-predictions.json"),
+            ("audit", [str(r / g) for g in ("example-truth.json","example-predictions.json","example-policy.json")], "example-audit.json"),
+            ("verify", [str(r / g) for g in ("example-truth.json","example-predictions.json","example-policy.json","example-audit.json")], "example-verify.json"),
+        ):
+            q = subprocess.check_output([sys.executable, str(release / "pairverdict.py"), mode, *args], cwd=release)
+            require(json.loads(q) == json.loads((r / expected).read_text()), "PairVerdict " + mode + " replay differs")
+        ev = json.loads((r / "evaluation.json").read_text()); h = ev["test"]
+        require((h["count"],h["correct"]["candidate"],h["correct"]["raw"],h["correct"]["majority"],h["paired"],ev["holdout_sha256"]) == tuple(entry[k] for k in ("held_out_records","held_out_correct","raw_baseline_correct","fit_majority_correct","paired_outcomes","held_out_split_sha256")), "PairVerdict comparison differs")
+        return
     if case.startswith("tracespindle-"):
         r = weights.parent
         for mode, extra, expected in (

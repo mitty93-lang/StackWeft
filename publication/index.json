@@ -1045,6 +1045,15 @@
       "sha256": "2408ae9349bbf6acbb3ca9d77f38107665009914411459015b6a054560d2b0ee",
       "tests": 13,
       "commit": "28eb884860166500b6c356528710bc5b6430be9f"
+    },
+    {
+      "id": "pairverdict",
+      "version": "0.1.0",
+      "source": "releases/pairverdict/v0.1.0",
+      "zip": "releases/pairverdict/StackWeft-pairverdict-v0.1.0.zip",
+      "sha256": "da8ff3dbd0a7a97a01b6d285d07f0e70343abe422829dd74f11075d5f421a931",
+      "tests": 14,
+      "commit": "de1f5e44fb49392afa06895b93d5c6e36507a3ad"
     }
   ]
 }
