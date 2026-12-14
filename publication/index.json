@@ -1108,6 +1108,15 @@
       "sha256": "da79ddc9ef4d56965d24a57922aead152a7a17072a6ef523aff8a4144bdabb85",
       "tests": 13,
       "commit": "cf6ce8944f1da85c7f2f41d6f280e29b393659e8"
+    },
+    {
+      "id": "shelfthread",
+      "version": "0.1.0",
+      "source": "releases/shelfthread/v0.1.0",
+      "zip": "releases/shelfthread/StackWeft-shelfthread-v0.1.0.zip",
+      "sha256": "832d28286a2f61e1aa9cb97a62abc3063547d9c9e571a450d4af7a1b9c096a64",
+      "tests": 13,
+      "commit": "9cbfc4c86d49b714bae1bc116901f6a2eff0ff64"
     }
   ]
 }

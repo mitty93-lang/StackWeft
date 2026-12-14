@@ -78,6 +78,13 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("shelfthread-"):
+        r=weights.parent
+        q=subprocess.check_output([sys.executable,str(release/"shelfthread.py"),"suggest","--batch",str(r/"example.json"),"--weights",str(weights)],cwd=release)
+        require(json.loads(q)==json.loads((r/"example-suggestions.json").read_text()),"ShelfThread exact CLI replay differs")
+        ev=json.loads((r/"evaluation.json").read_text());h=ev["heldout"]
+        require((h["rows"],h["top1"],h["top3"],ev["heldout_macro_top1"],ev["heldout_ids_sha256"])==tuple(entry[k] for k in ("held_out_records","held_out_top1","held_out_top3","held_out_macro_top1","held_out_split_sha256")), "ShelfThread holdout differs")
+        return
     if case.startswith("intakespool-"):
         import tempfile
         r=weights.parent

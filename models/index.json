@@ -3133,6 +3133,41 @@
       "run": "python intakespool.py audit sample.db 2015",
       "frontier_capability_reference": "Azure Data Factory incremental ingestion watermark mechanism; fixed local workflow",
       "holdout_scope": "7384 measured records from single facility in 2015, no live operations or compliance claim."
+    },
+    {
+      "id": "shelfthread-v0.1.0",
+      "name": "ShelfThread",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "9cbfc4c86d49b714bae1bc116901f6a2eff0ff64",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/9cbfc4c86d49b714bae1bc116901f6a2eff0ff64/releases/shelfthread/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "4b03a46bfd0f799dc82809e104c1828511e9de178866f79ac2180a63499aea8b",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/9cbfc4c86d49b714bae1bc116901f6a2eff0ff64/releases/shelfthread/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/9cbfc4c86d49b714bae1bc116901f6a2eff0ff64/releases/shelfthread/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/9cbfc4c86d49b714bae1bc116901f6a2eff0ff64/releases/shelfthread/StackWeft-shelfthread-v0.1.0.zip",
+      "archive_sha256": "832d28286a2f61e1aa9cb97a62abc3063547d9c9e571a450d4af7a1b9c096a64",
+      "complete_weights": true,
+      "architecture": "Portable multinomial model complete sparse feature counts for words and title bigrams",
+      "held_out_records": 4283,
+      "held_out_top1": 3030,
+      "held_out_top3": 3885,
+      "held_out_split_sha256": "e04c2b886ee67e92ee196ffd0312c5b596472423b881e4302d56c2db6d09c042",
+      "held_out_macro_top1": 0.55858858,
+      "unigram_macro_top1": 0.5136265,
+      "unigram_top1": 2971,
+      "majority_top1": 2185,
+      "training_records": 37324,
+      "refit_records": 39617,
+      "data_source": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+      "data_license": "Project Gutenberg factual catalogue metadata, CC0 marker, no ebook contents",
+      "data": "Project Gutenberg official catalogue snapshot 2026-12-14, normalized metadata for English titles and Library of Congress coarse classes",
+      "catalogue_ids": [
+        "SW-16-04",
+        "SW-07-02"
+      ],
+      "run": "python shelfthread.py suggest --batch verified-run/example.json",
+      "frontier_capability_reference": "Microsoft OneNote tag search functional target, local-only note vault",
+      "holdout_scope": "4283 records from disjoint normalized title and author-name components; limited to six classes, no real-world author dedup guarantee."
     }
   ]
 }

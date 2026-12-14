@@ -1,0 +1,73 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T16:35:00Z",
+  "base_commit": "87333551a753b808ef5b144f7edc0cfe59c832f2",
+  "artifact_commit": "9cbfc4c86d49b714bae1bc116901f6a2eff0ff64",
+  "release": {
+    "id": "shelfthread",
+    "version": "0.1.0",
+    "source": "releases/shelfthread/v0.1.0",
+    "zip": "releases/shelfthread/StackWeft-shelfthread-v0.1.0.zip",
+    "sha256": "832d28286a2f61e1aa9cb97a62abc3063547d9c9e571a450d4af7a1b9c096a64",
+    "tests": 13,
+    "commit": "9cbfc4c86d49b714bae1bc116901f6a2eff0ff64"
+  },
+  "archive_bytes": 63461,
+  "weights_sha256": "4b03a46bfd0f799dc82809e104c1828511e9de178866f79ac2180a63499aea8b",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+  "data_sha256": "8c06ec1c46751dc184b640b8a8ed5842c873ae3b621d575f8e76837f12f33eb6",
+  "data_license": "Project Gutenberg bibliographic metadata, factual subset, CC0 marker; no ebooks",
+  "holdout": {
+    "correct_top1_by_class": {
+      "B": 303,
+      "D": 523,
+      "H": 75,
+      "P": 1876,
+      "Q": 154,
+      "T": 99
+    },
+    "covered": 4218,
+    "holdout_majority_count": 2185,
+    "rows": 4283,
+    "rows_by_class": {
+      "B": 539,
+      "D": 803,
+      "H": 232,
+      "P": 2185,
+      "Q": 303,
+      "T": 221
+    },
+    "top1": 3030,
+    "top3": 3885
+  },
+  "model_selection": {
+    "correct_top1_by_class": {
+      "B": 150,
+      "D": 253,
+      "H": 40,
+      "P": 1037,
+      "Q": 119,
+      "T": 54
+    },
+    "covered": 2265,
+    "holdout_majority_count": 1161,
+    "method": "pairs",
+    "rows": 2293,
+    "rows_by_class": {
+      "B": 297,
+      "D": 368,
+      "H": 118,
+      "P": 1161,
+      "Q": 241,
+      "T": 108
+    },
+    "terms_limit": 5500,
+    "top1": 1653,
+    "top3": 2092
+  },
+  "holdout_sha256": "e04c2b886ee67e92ee196ffd0312c5b596472423b881e4302d56c2db6d09c042",
+  "new_qualified_objectives": {
+    "SW-16-04": "Offline personal reading-note vault with editable confirmed tags, revision checking and filtered recall, plus a trained title-shelf suggestion model"
+  }
+}
