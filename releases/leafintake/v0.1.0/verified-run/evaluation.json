@@ -1,0 +1,12 @@
+{
+  "calibration_records": 60,
+  "heldout_records": 60,
+  "heldout_sha256": "48cab6269f7134b4d2f7f366e35e7eeb63944716804f0d859ea392d63d9aa5af",
+  "holdout": {
+    "correct": 39,
+    "distance_held": 8,
+    "shape_only": 30
+  },
+  "source_sha256": "9d372307705b6be3cb6d7d99045a65517d7d89124e620197656d97c08a41537e",
+  "train_records": 220
+}

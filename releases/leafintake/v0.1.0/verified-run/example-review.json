@@ -1,0 +1,23 @@
+{
+  "decisions": {
+    "01-03": {
+      "decision": "accept"
+    },
+    "01-06": {
+      "decision": "accept"
+    },
+    "02-08": {
+      "decision": "accept"
+    },
+    "03-04": {
+      "decision": "exclude",
+      "note": "Hold for independent reinspection of original specimen."
+    },
+    "04-01": {
+      "decision": "exclude",
+      "note": "Hold for independent reinspection of original specimen."
+    }
+  },
+  "reviewer": "Documentation example only",
+  "stage_sha256": "3a63b1fd10468cc6fb74dcf7e18cf6b3ca52c136e6dd64b04508f875814729fc"
+}

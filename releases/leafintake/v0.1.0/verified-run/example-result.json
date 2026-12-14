@@ -1,0 +1,92 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "batch": "uci-leaf-original-labels",
+  "excluded_ids": [
+    "03-04",
+    "04-01"
+  ],
+  "feature_order": [
+    "eccentricity",
+    "aspect_ratio",
+    "elongation",
+    "solidity",
+    "stochastic_convexity",
+    "isoperimetric_factor",
+    "max_indentation",
+    "lobedness",
+    "average_intensity",
+    "average_contrast",
+    "smoothness",
+    "third_moment",
+    "uniformity",
+    "entropy"
+  ],
+  "license": "CC-BY-4.0",
+  "records": [
+    {
+      "declared_class": 1,
+      "features": [
+        0.76722,
+        1.5725,
+        0.38998,
+        0.97755,
+        1.0,
+        0.80812,
+        0.0074573,
+        0.010121,
+        0.011897,
+        0.057445,
+        0.0032891,
+        0.00092068,
+        3.7886e-05,
+        0.44348
+      ],
+      "id": "01-03"
+    },
+    {
+      "declared_class": 1,
+      "features": [
+        0.72997,
+        1.4892,
+        0.34284,
+        0.98755,
+        1.0,
+        0.84482,
+        0.0049451,
+        0.0044506,
+        0.010487,
+        0.058528,
+        0.0034138,
+        0.0011248,
+        2.4798e-05,
+        0.34068
+      ],
+      "id": "01-06"
+    },
+    {
+      "declared_class": 2,
+      "features": [
+        0.89084,
+        2.2979,
+        0.57815,
+        0.97389,
+        1.0,
+        0.64598,
+        0.015271,
+        0.042443,
+        0.028461,
+        0.086477,
+        0.0074228,
+        0.0018832,
+        0.00024345,
+        0.91307
+      ],
+      "id": "02-08"
+    }
+  ],
+  "reviewer_declaration_sha256": "b083c3b8bfc4c4997e038003ff2acc214ce2c0a398be7886f8f7e474aba639cf",
+  "schema": "stackweft.leafintake.publication.v1",
+  "source": "https://archive.ics.uci.edu/dataset/288/leaf",
+  "source_sha256": "9d372307705b6be3cb6d7d99045a65517d7d89124e620197656d97c08a41537e",
+  "source_stage_sha256": "3a63b1fd10468cc6fb74dcf7e18cf6b3ca52c136e6dd64b04508f875814729fc"
+}
