@@ -1,0 +1,38 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T04:05:00Z",
+  "execution_kind": "late recovery of previously missing original slot",
+  "base_commit": "d7c03e0ddeda2fa438cd31fb39e90cb6143a7287",
+  "artifact_commit": "cca18dfd2661ce30c3bf72294eb2625255801764",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/396/sales%2Btransactions%2Bdataset%2Bweekly",
+  "data_license": "CC BY 4.0",
+  "data_sha256": "dededa20f199af8f2bb96184bb1696befda902849a700bde283fe763afc90ba9",
+  "archive_bytes": 7510,
+  "weights_sha256": "3357ac606a35f1a7805f842e144617b80203bf3be9331f883dc8e689690ff3d4",
+  "new_qualified_objectives": {
+    "SW-08-06": "Offline inventory decision implementation with historical forecasting and a user-entered buffer"
+  },
+  "holdout": {
+    "mae": {
+      "previous_four_weeks": 6.321003,
+      "ridge": 6.045087,
+      "zero": 34.279079
+    },
+    "origins": [
+      40,
+      44,
+      48
+    ],
+    "windows": 2433
+  },
+  "release": {
+    "id": "stockwindow",
+    "version": "0.1.0",
+    "source": "releases/stockwindow/v0.1.0",
+    "zip": "releases/stockwindow/StackWeft-stockwindow-v0.1.0.zip",
+    "sha256": "4210448b911ac31cfd34a764869a7ea3db9cbd313372a493962788bcf6286d2d",
+    "tests": 7,
+    "commit": "cca18dfd2661ce30c3bf72294eb2625255801764"
+  }
+}

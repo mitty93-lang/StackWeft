@@ -3502,6 +3502,30 @@
         "SW-03-01"
       ],
       "run": "python foliomeasure.py predict verified-run/weights.json verified-run/example.csv"
+    },
+    {
+      "id": "stockwindow-v0.1.0",
+      "name": "StockWindow",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "cca18dfd2661ce30c3bf72294eb2625255801764",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/cca18dfd2661ce30c3bf72294eb2625255801764/releases/stockwindow/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "3357ac606a35f1a7805f842e144617b80203bf3be9331f883dc8e689690ff3d4",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/cca18dfd2661ce30c3bf72294eb2625255801764/releases/stockwindow/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/cca18dfd2661ce30c3bf72294eb2625255801764/releases/stockwindow/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/cca18dfd2661ce30c3bf72294eb2625255801764/releases/stockwindow/StackWeft-stockwindow-v0.1.0.zip",
+      "archive_sha256": "4210448b911ac31cfd34a764869a7ea3db9cbd313372a493962788bcf6286d2d",
+      "complete_weights": true,
+      "architecture": "Six-coefficient ridge regression on twelve historical weeks",
+      "held_out_records": 2433,
+      "held_out_mae": 6.045087,
+      "training_records": 4866,
+      "data_source": "https://archive.ics.uci.edu/dataset/396/sales%2Btransactions%2Bdataset%2Bweekly",
+      "data_license": "CC BY 4.0",
+      "catalogue_ids": [
+        "SW-08-06"
+      ],
+      "run": "python stockwindow.py review verified-run/weights.json verified-run/example.json"
     }
   ]
 }
