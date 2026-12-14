@@ -367,3 +367,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/climateindex-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2c2f6fea239b13715622b3cb8f7828d740689f20/releases/climateindex/StackWeft-climateindex-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T1635Z.json)
+
+- [LabelRelay](releases/labelrelay/v0.1.0/README.md)
+- [Model card](models/labelrelay-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d246df0fbfdb695d174a98e614e81d0e16fba13e/releases/labelrelay/StackWeft-labelrelay-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T1705Z.json)

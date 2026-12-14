@@ -1,0 +1,156 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T16:35:00Z",
+  "base_commit": "52bd8037b806cf1e44e5c04203a4ef41a363d578",
+  "artifact_commit": "d246df0fbfdb695d174a98e614e81d0e16fba13e",
+  "release": {
+    "id": "labelrelay",
+    "version": "0.1.0",
+    "source": "releases/labelrelay/v0.1.0",
+    "zip": "releases/labelrelay/StackWeft-labelrelay-v0.1.0.zip",
+    "sha256": "c5c44c7ab97e5b25e0d728d0e56a0f431972b81a3c7269cc82daacd55209032c",
+    "tests": 13,
+    "commit": "d246df0fbfdb695d174a98e614e81d0e16fba13e"
+  },
+  "archive_bytes": 25234,
+  "weights_sha256": "9172310a016ba90de0bf896a2d9e1cc4bf5943e92905964777effb2d17bdadc3",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/static/public/81/pen%2Bbased%2Brecognition%2Bof%2Bhandwritten%2Bdigits.zip",
+  "data_sha256": "1e02bea023613c2b11c9492f6f34caf975420455934f3527d270cee9a1f03b64",
+  "data_license": "CC BY 4.0 (Alpaydin and Alimoglu, UCI repository, DOI 10.24432/C5MG6K)",
+  "holdout": {
+    "confusion": [
+      [
+        340,
+        1,
+        0,
+        0,
+        0,
+        0,
+        22,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        311,
+        38,
+        3,
+        1,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        359,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        331,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        350,
+        11,
+        1,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        6,
+        0,
+        313,
+        14,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        333,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        5,
+        4,
+        0,
+        0,
+        2,
+        351,
+        1,
+        0
+      ],
+      [
+        4,
+        2,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        322,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        27,
+        3,
+        18,
+        0,
+        4,
+        1,
+        283
+      ]
+    ],
+    "high_margin": 2947,
+    "high_margin_correct": 2909,
+    "review_margin_threshold": 0.4,
+    "rows": 3498,
+    "top1": 3293,
+    "top3": 3459
+  },
+  "model_selection": "eight",
+  "holdout_sha256": "3cc6169c094de0b6290eb4ff518ef93286c7240baa4e9431f3f55f5893941603",
+  "new_qualified_objectives": {
+    "SW-05-02": "Local model-assisted annotation queue with explicit human decision, immutable case/model replay and completeness gate"
+  }
+}

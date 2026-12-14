@@ -1090,6 +1090,15 @@
       "sha256": "6c21d1074219476ce59554de64a939df526b4567b582c6c3be49161858680320",
       "tests": 13,
       "commit": "2c2f6fea239b13715622b3cb8f7828d740689f20"
+    },
+    {
+      "id": "labelrelay",
+      "version": "0.1.0",
+      "source": "releases/labelrelay/v0.1.0",
+      "zip": "releases/labelrelay/StackWeft-labelrelay-v0.1.0.zip",
+      "sha256": "c5c44c7ab97e5b25e0d728d0e56a0f431972b81a3c7269cc82daacd55209032c",
+      "tests": 13,
+      "commit": "d246df0fbfdb695d174a98e614e81d0e16fba13e"
     }
   ]
 }

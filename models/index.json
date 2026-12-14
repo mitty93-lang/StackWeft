@@ -3063,6 +3063,39 @@
       "run": "python climateindex.py slice 2023-10 2024-03 --reference",
       "frontier_capability_reference": "Azure Open Datasets curated public-data capability; offline single verified collection",
       "holdout_scope": "180 chronological national aggregate months in 2010–2024; historical reference only, no live forecast."
+    },
+    {
+      "id": "labelrelay-v0.1.0",
+      "name": "LabelRelay",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "d246df0fbfdb695d174a98e614e81d0e16fba13e",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/d246df0fbfdb695d174a98e614e81d0e16fba13e/releases/labelrelay/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "9172310a016ba90de0bf896a2d9e1cc4bf5943e92905964777effb2d17bdadc3",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/d246df0fbfdb695d174a98e614e81d0e16fba13e/releases/labelrelay/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/d246df0fbfdb695d174a98e614e81d0e16fba13e/releases/labelrelay/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/d246df0fbfdb695d174a98e614e81d0e16fba13e/releases/labelrelay/StackWeft-labelrelay-v0.1.0.zip",
+      "archive_sha256": "c5c44c7ab97e5b25e0d728d0e56a0f431972b81a3c7269cc82daacd55209032c",
+      "complete_weights": true,
+      "architecture": "Portable ten-class eight-prototype nearest-cluster digit suggestion model, with full one- and four-prototype comparators",
+      "held_out_records": 3498,
+      "held_out_top1": 3293,
+      "held_out_top3": 3459,
+      "held_out_split_sha256": "3cc6169c094de0b6290eb4ff518ef93286c7240baa4e9431f3f55f5893941603",
+      "one_centroid_top1": 2720,
+      "four_prototype_top1": 3187,
+      "majority_top1": 363,
+      "training_records": 7494,
+      "data_source": "https://archive.ics.uci.edu/static/public/81/pen%2Bbased%2Brecognition%2Bof%2Bhandwritten%2Bdigits.zip",
+      "data_license": "CC BY 4.0, upstream source attribution retained",
+      "data": "UCI Pen-Based Recognition of Handwritten Digits, Ethem Alpaydin and Fevzi Alimoglu, DOI 10.24432/C5MG6K",
+      "catalogue_ids": [
+        "SW-05-02",
+        "SW-07-02"
+      ],
+      "run": "python labelrelay.py queue verified-run/example.json",
+      "frontier_capability_reference": "Amazon SageMaker Ground Truth score-prioritized annotation, local queue and explicit review only",
+      "holdout_scope": "3498 official pre-extracted pen trajectory records, 14 test writers disjoint from UCI training writers, no claim for other devices or writers."
     }
   ]
 }

@@ -78,6 +78,18 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("labelrelay-"):
+        r = weights.parent
+        script = release / "labelrelay.py"
+        for mode, args, expected in (
+            ("queue", ["example.json"], "example-queue.json"),
+            ("finalize", ["example.json","example-queue.json","example-decisions.json"], "example-labels.json"),
+        ):
+            q = subprocess.check_output([sys.executable, str(script), mode, *[str(r/a) for a in args],"--weights",str(weights)],cwd=release)
+            require(json.loads(q)==json.loads((r/expected).read_text()), "LabelRelay exact CLI replay differs")
+        ev=json.loads((r/"evaluation.json").read_text());h=ev["heldout_scores"][ev["selected"]]
+        require((h["rows"],h["top1"],h["top3"],ev["heldout_digest"])==tuple(entry[k] for k in ("held_out_records","held_out_top1","held_out_top3","held_out_split_sha256")), "LabelRelay holdout differs")
+        return
     if case.startswith("climateindex-"):
         r = weights.parent
         script = release / "climateindex.py"
