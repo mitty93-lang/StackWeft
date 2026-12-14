@@ -1144,6 +1144,15 @@
       "sha256": "a3bb69614a04283f06ae937ee3f047cfe983e0df1b07d70388c63a29acde54cb",
       "tests": 7,
       "commit": "5f0a2796e9b0186ba7d432ab5b497c87cc2b4eb8"
+    },
+    {
+      "id": "vectordock",
+      "version": "0.1.0",
+      "source": "releases/vectordock/v0.1.0",
+      "zip": "releases/vectordock/StackWeft-vectordock-v0.1.0.zip",
+      "sha256": "2816ba8b488a0faa7b91db225cc80f493c7f10ced4d28a39cbf175583d61d561",
+      "tests": 12,
+      "commit": "a0f12cea2bdda1342c7825a92d8031c7b341f8c1"
     }
   ]
 }

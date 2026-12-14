@@ -78,6 +78,22 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("vectordock-"):
+        import tempfile
+        r=weights.parent
+        w=json.loads(weights.read_text())
+        with tempfile.TemporaryDirectory() as tmp:
+            db=str(Path(tmp)/"vectors.db")
+            cmd=[sys.executable,str(release/"vectordock.py")]
+            subprocess.check_call([*cmd,"create",db,"ozone-archive",str(len(w["scales"])),w["selected"]],cwd=release,stdout=subprocess.DEVNULL)
+            full=json.loads(subprocess.check_output([*cmd,"import-model",db,"ozone-archive",str(weights)],cwd=release))
+            require(full["upserted"]==328,"VectorDock full model size differs")
+            subprocess.check_call([*cmd,"create",db,"fixture",str(len(w["scales"])),w["selected"]],cwd=release,stdout=subprocess.DEVNULL)
+            subprocess.check_call([*cmd,"upsert",db,"fixture",str(r/"fixture-batch.json")],cwd=release,stdout=subprocess.DEVNULL)
+            q=json.loads(subprocess.check_output([*cmd,"query",db,"fixture",str(r/"fixture-query.json"),"--where",'{"year":1998}'],cwd=release))
+            q["collection"]="ozone-archive"
+            require(q==json.loads((r/"fixture-result.json").read_text()),"VectorDock exact persisted search differs")
+        return
     if case.startswith("reportweft-"):
         r=weights.parent
         q=subprocess.check_output([sys.executable,str(release/"reportweft.py"),"example",str(r/"example.json"),str(weights)],cwd=release)

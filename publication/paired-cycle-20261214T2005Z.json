@@ -1,0 +1,39 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T16:35:00Z",
+  "base_commit": "bdea412061a8d1c60c2b9378661a6f35fe782c05",
+  "artifact_commit": "a0f12cea2bdda1342c7825a92d8031c7b341f8c1",
+  "release": {
+    "id": "vectordock",
+    "version": "0.1.0",
+    "source": "releases/vectordock/v0.1.0",
+    "zip": "releases/vectordock/StackWeft-vectordock-v0.1.0.zip",
+    "sha256": "2816ba8b488a0faa7b91db225cc80f493c7f10ced4d28a39cbf175583d61d561",
+    "tests": 12,
+    "commit": "a0f12cea2bdda1342c7825a92d8031c7b341f8c1"
+  },
+  "archive_bytes": 124768,
+  "weights_sha256": "a3deb63228126b0dc9fcf4707240368d715ced9f73af187a01c523d04d8b1a90",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://doi.org/10.24432/C5NG6W",
+  "data_sha256": "b0ff07fc723325743441dac8239ed1de6c9e1410afc40cb50cc273bd4b359325",
+  "holdout": {
+    "cosine": {
+      "correct": 308,
+      "false_positive": 57,
+      "positive": 11,
+      "rows": 366,
+      "true_positive": 10
+    },
+    "l2": {
+      "correct": 308,
+      "false_positive": 53,
+      "positive": 11,
+      "rows": 366,
+      "true_positive": 6
+    }
+  },
+  "new_qualified_objectives": {
+    "SW-11-01": "pgvector SWO-0177 exact local L2, cosine and inner-product search with transactional upsert and type-exact metadata filters; excludes ANN, PostgreSQL and hosted variants"
+  }
+}

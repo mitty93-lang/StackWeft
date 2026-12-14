@@ -857,6 +857,14 @@
         "source": "releases/reportweft/v0.1.0/README.md",
         "cycle": "2026-12-14T16:35:00Z"
       }
+    ],
+    "SW-11-01": [
+      {
+        "project": "VectorDock",
+        "receipt": "publication/paired-cycle-20261214T2005Z.json",
+        "source": "releases/vectordock/v0.1.0/README.md",
+        "cycle": "2026-12-14T16:35:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -896,7 +904,6 @@
     "SW-10-04",
     "SW-10-05",
     "SW-10-06",
-    "SW-11-01",
     "SW-11-04",
     "SW-11-06",
     "SW-12-05",
@@ -973,13 +980,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 41,
+      "product": 42,
       "resource": 4,
       "service": 10,
       "tool": 22
     },
     "without_increment": {
-      "product": 47,
+      "product": 46,
       "resource": 6,
       "service": 38,
       "tool": 13
@@ -1044,7 +1051,7 @@
       "Personal and workplace productivity": 3,
       "Predictive and decision intelligence": 5,
       "Research and model development": 3,
-      "Retrieval and enterprise knowledge": 3,
+      "Retrieval and enterprise knowledge": 4,
       "Robotics, edge and physical automation": 4,
       "Science, engineering and public services": 5,
       "Security, safety and privacy": 0,
@@ -1076,7 +1083,7 @@
       "Personal and workplace productivity": 3,
       "Predictive and decision intelligence": 1,
       "Research and model development": 3,
-      "Retrieval and enterprise knowledge": 3,
+      "Retrieval and enterprise knowledge": 2,
       "Robotics, edge and physical automation": 2,
       "Science, engineering and public services": 1,
       "Security, safety and privacy": 6,
@@ -1084,5 +1091,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261214T1935Z.json"
+  "last_receipt": "publication/paired-cycle-20261214T2005Z.json"
 }

@@ -1,0 +1,28 @@
+{
+  "id": "vectordock-v0.1.0",
+  "name": "VectorDock",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "a0f12cea2bdda1342c7825a92d8031c7b341f8c1",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/a0f12cea2bdda1342c7825a92d8031c7b341f8c1/releases/vectordock/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "a3deb63228126b0dc9fcf4707240368d715ced9f73af187a01c523d04d8b1a90",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/a0f12cea2bdda1342c7825a92d8031c7b341f8c1/releases/vectordock/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/a0f12cea2bdda1342c7825a92d8031c7b341f8c1/releases/vectordock/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/a0f12cea2bdda1342c7825a92d8031c7b341f8c1/releases/vectordock/StackWeft-vectordock-v0.1.0.zip",
+  "archive_sha256": "2816ba8b488a0faa7b91db225cc80f493c7f10ced4d28a39cbf175583d61d561",
+  "complete_weights": true,
+  "architecture": "72-dimensional fitted normalization and 328-instance exact-neighbor reference",
+  "held_out_records": 366,
+  "held_out_top1": 308,
+  "held_out_split_sha256": "249eb70a3d2891ae5330cb211363b87b21d3c5f8ebc4a2b474c484f865f0e8e7",
+  "training_records": 2168,
+  "data_source": "https://doi.org/10.24432/C5NG6W",
+  "data_license": "CC BY 4.0 UCI Ozone Level Detection observations",
+  "data": "Zhang, Fan and Yuan UCI Ozone Level Detection 8-hour NOAA archival inputs, DOI 10.24432/C5NG6W",
+  "catalogue_ids": [
+    "SW-11-01",
+    "SW-07-02"
+  ],
+  "run": "python vectordock.py import-model observations.sqlite ozone-archive verified-run/weights.json",
+  "holdout_scope": "Whole 2004 held out; archived labels and no air-quality use."
+}
