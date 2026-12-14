@@ -1,0 +1,39 @@
+{
+  "development_mae_mg_m3": {
+    "interactions:25": 8.92944938,
+    "interactions:500": 9.34943769,
+    "linear:25": 8.04755824,
+    "linear:500": 9.29833128,
+    "square:25": 10.74971772,
+    "square:500": 10.54815961
+  },
+  "development_rows": 7158,
+  "fit_rows": 22191,
+  "heldout_rows": 7384,
+  "heldout_sha256": "1e54a86b875890e40ef2e41cfecb1b8faf3c75f31b128d490c141cdb75fee9e6",
+  "holdout_mae_mg_m3": {
+    "at": 9.4089907,
+    "interactions": 8.02374215,
+    "linear": 7.73394601,
+    "median": 10.21624242,
+    "square": 9.23183407
+  },
+  "refit_rows": 29349,
+  "schema": "intakespool.evaluation.v1",
+  "selected": "linear",
+  "source_sha256": "55fdb1acc25f05bd9c77aac285c424e9154ffb0dbf1bbadb56b69a1142231295",
+  "source_year_sha256": {
+    "2011": "d87ceef9aa59533cc7d924d10de241b1b06ecd11f9b26bab59191ea0f8a76b9a",
+    "2012": "be54b9d0e1a7de40c55d32fa489e75de892b000c066b5a09f09a19124ee29100",
+    "2013": "13c437bb440ec2045bd12057e6654c41dd4107a661eac16ba2e878e897a08f9e",
+    "2014": "c2a03c92c9c3207aad0c6be7de8d9b5b4bfa4720ad0efb2c1f21b6cec4d3f3fa",
+    "2015": "9b08f35fde0d4b138232a605db4093c2b8bf9d6757e6f1fbd9534ad616c13591"
+  },
+  "years": {
+    "2011": 7411,
+    "2012": 7628,
+    "2013": 7152,
+    "2014": 7158,
+    "2015": 7384
+  }
+}

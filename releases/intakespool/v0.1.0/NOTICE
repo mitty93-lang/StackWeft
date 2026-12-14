@@ -1,0 +1,4 @@
+IntakeSpool v0.1.0 by Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+Original tools and weights: MIT. Source measurements: Gas Turbine CO and NOx
+Emission Data Set (2019), UCI Machine Learning Repository, DOI 10.24432/C5WC95,
+CC BY 4.0. Example adapted as a reserialized 16-row 2015 subset.

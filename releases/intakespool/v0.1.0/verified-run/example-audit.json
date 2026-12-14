@@ -1,0 +1,124 @@
+{
+  "mean_absolute_difference_mg_m3": 4.85978924,
+  "retrospective_only": true,
+  "row_count": 16,
+  "rows": [
+    {
+      "difference_mg_m3": 28.96338977,
+      "feature_range_review": false,
+      "observed_nox_mg_m3": 113.25,
+      "ordinal": 1,
+      "reference_nox_mg_m3": 84.28661023
+    },
+    {
+      "difference_mg_m3": 23.85922887,
+      "feature_range_review": false,
+      "observed_nox_mg_m3": 112.02,
+      "ordinal": 2,
+      "reference_nox_mg_m3": 88.16077113
+    },
+    {
+      "difference_mg_m3": 0.46158498,
+      "feature_range_review": false,
+      "observed_nox_mg_m3": 88.147,
+      "ordinal": 3,
+      "reference_nox_mg_m3": 87.68541502
+    },
+    {
+      "difference_mg_m3": 1.28503294,
+      "feature_range_review": false,
+      "observed_nox_mg_m3": 87.078,
+      "ordinal": 4,
+      "reference_nox_mg_m3": 85.79296706
+    },
+    {
+      "difference_mg_m3": -1.92713632,
+      "feature_range_review": false,
+      "observed_nox_mg_m3": 82.515,
+      "ordinal": 5,
+      "reference_nox_mg_m3": 84.44213632
+    },
+    {
+      "difference_mg_m3": -2.46564061,
+      "feature_range_review": false,
+      "observed_nox_mg_m3": 81.193,
+      "ordinal": 6,
+      "reference_nox_mg_m3": 83.65864061
+    },
+    {
+      "difference_mg_m3": -0.47231968,
+      "feature_range_review": false,
+      "observed_nox_mg_m3": 83.171,
+      "ordinal": 7,
+      "reference_nox_mg_m3": 83.64331968
+    },
+    {
+      "difference_mg_m3": 1.62171957,
+      "feature_range_review": false,
+      "observed_nox_mg_m3": 85.749,
+      "ordinal": 8,
+      "reference_nox_mg_m3": 84.12728043
+    },
+    {
+      "difference_mg_m3": 2.46520585,
+      "feature_range_review": false,
+      "observed_nox_mg_m3": 86.491,
+      "ordinal": 9,
+      "reference_nox_mg_m3": 84.02579415
+    },
+    {
+      "difference_mg_m3": 2.26284766,
+      "feature_range_review": false,
+      "observed_nox_mg_m3": 86.328,
+      "ordinal": 10,
+      "reference_nox_mg_m3": 84.06515234
+    },
+    {
+      "difference_mg_m3": 0.16568745,
+      "feature_range_review": false,
+      "observed_nox_mg_m3": 84.117,
+      "ordinal": 11,
+      "reference_nox_mg_m3": 83.95131255
+    },
+    {
+      "difference_mg_m3": 0.32774428,
+      "feature_range_review": false,
+      "observed_nox_mg_m3": 85.317,
+      "ordinal": 12,
+      "reference_nox_mg_m3": 84.98925572
+    },
+    {
+      "difference_mg_m3": -0.36281071,
+      "feature_range_review": false,
+      "observed_nox_mg_m3": 86.431,
+      "ordinal": 13,
+      "reference_nox_mg_m3": 86.79381071
+    },
+    {
+      "difference_mg_m3": -2.82465412,
+      "feature_range_review": false,
+      "observed_nox_mg_m3": 84.708,
+      "ordinal": 14,
+      "reference_nox_mg_m3": 87.53265412
+    },
+    {
+      "difference_mg_m3": -3.8719084,
+      "feature_range_review": false,
+      "observed_nox_mg_m3": 84.104,
+      "ordinal": 15,
+      "reference_nox_mg_m3": 87.9759084
+    },
+    {
+      "difference_mg_m3": -4.4197166,
+      "feature_range_review": false,
+      "observed_nox_mg_m3": 83.869,
+      "ordinal": 16,
+      "reference_nox_mg_m3": 88.2887166
+    }
+  ],
+  "rows_sha256": "fd04eae0f4a0087d0a50a8abfb9e912528dd3a3e4528aba1ef9973f3c585ff73",
+  "schema": "intakespool.audit.v1",
+  "source_sha256": "0d4a22974da7147f5aad8167ad8de36ddadcfb44c53a78285aa632a70d2a52b9",
+  "weights_sha256": "1ef7816bdbcd0cea98eae31ec716d161cd0b6fd2f07bb6bbf94e37a5fdad69d0",
+  "year": 2015
+}
