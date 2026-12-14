@@ -1,0 +1,61 @@
+{
+  "locales": [
+    "bos_Latn",
+    "ces_Latn",
+    "hrv_Latn",
+    "pol_Latn",
+    "slk_Latn",
+    "slv_Latn"
+  ],
+  "rows": {
+    "1": {
+      "bos_Latn": "f8147c2207443b57aabead9e86e1f1e8f94ffbbcfd585d8adc2b45eb02eb4e7c",
+      "ces_Latn": "25300462576d46895f6273430e2b2888fad5f0a4cf51ab8131eee76388e19cef",
+      "hrv_Latn": "9a2030e7678bf4885cca680ff7b4950e4e4171841476cd29bfaea8fe1dd41988",
+      "pol_Latn": "4fa541d039dbfe03087209725ce69d00f7291c537d4af400d6e4c15744128300",
+      "slk_Latn": "597c5aff37eb0c83b1b36fbcc66cbf7639bebffa4d71dbf70176c2212716b191",
+      "slv_Latn": "bcc740e2261c2c1e4319504d005c77bf8d77a99643f929597f1bbc9c1f8c6742"
+    },
+    "2": {
+      "bos_Latn": "6cfe7ebb808ad069377e5805f3b0c187d08017e410121b8bb6b3acf24a30e858",
+      "ces_Latn": "e9f3fbf2b7f83a4d698f6b3688d2e215d39ada068e999b1eb8e4cf6b6d606570",
+      "hrv_Latn": "49556deec89e6cf448a24fa1f30179bbb045216d15f6e6f0a04aa6fccc53f64c",
+      "pol_Latn": "fa7f4bfaa25923f29c75ddcb7802e09ad6f8a1f046d5e5b3b5d734e6008788b7",
+      "slk_Latn": "6f5c80a71f5472cce9364830989f537f816678047b8b8d4fc37481870e9fa80b",
+      "slv_Latn": "ddc38b079b28c72164abe46aa68867487ee7995737eb0aa9a2c798360f629749"
+    },
+    "3": {
+      "bos_Latn": "a189b30474c2484b1774f654c42fd56f9eea8bf5f89626a656c03603a1781f1d",
+      "ces_Latn": "f3854531f605c6d510202698106934bb67edfbda7e557b262594c125583e0864",
+      "hrv_Latn": "7e45bf1b89cc7d9762f7df0244a8db0e8872d6928648548bff897ba0e0c1a387",
+      "pol_Latn": "56f3dd34b4001222833c81aed4fbbc8618a8f90de7114709f2f6ce5af132fc9d",
+      "slk_Latn": "2de527188cae2a9d07a59f0019a8b00831d81458b7875be58e8e440a421bd2b4",
+      "slv_Latn": "128ecf68530be59cca51010ba2350fd4f4f68d8f31f0c52307e6cf338989ead6"
+    },
+    "4": {
+      "bos_Latn": "9925599132f291942e33be9f7eefc8798c599b304a1985da77c19306efceeac6",
+      "ces_Latn": "1e553998d2e063723e2202f80933d355ebba1b00cdc96b1487bd8c124574b19a",
+      "hrv_Latn": "b81c64fefb6ea708a7c955e2b5a13da194aabb848b44c77fb737f1a505afe4a8",
+      "pol_Latn": "6a93df24ac460cf46e631a1612e8c166e9f5f6f9732c8ef993bbdf6a995aa3fa",
+      "slk_Latn": "ac8b1c371a83ad0addc724999ed895de7a5b777f53b758ba3f4036fa1fda5839",
+      "slv_Latn": "3dc61dda3608c0ffee718bb18fcc5830c55ec4b381ac6c2d89c2de76a28cd7e0"
+    },
+    "5": {
+      "bos_Latn": "c5effbc8d56a2c2bb4425644a11d90547112ac8c594e7982a9784d0861a9c73c",
+      "ces_Latn": "052d5fae99e35b62761df25bf0a964ca180b9c27c0c5da7c2368b1ae18a10b78",
+      "hrv_Latn": "2712861ac7fcef21c1ab403b4ca1c11d194efbcc91f99202d5df36092246cb76",
+      "pol_Latn": "9f83586a28ede3948815fd711067c17fe0f3c85907c71ec33fb887c95a4fa7ef",
+      "slk_Latn": "4c7c38ac82db190c489bde910ee3ad81ab73e6276ccad644a01f352b1033871c",
+      "slv_Latn": "8a1e3fabbc43ee6fba8269055d1eebdb30a01b98321024343f7800a5e658f6ab"
+    },
+    "6": {
+      "bos_Latn": "6829155e41225e725fab494e1b13e90cda2771a6300631b67fd54f96dc517683",
+      "ces_Latn": "6a6e9eab3f10faef832342035cce5d3912cb5da502d7d403a0da3faac8c01b8e",
+      "hrv_Latn": "1d4b612440dec162105722c42383a9e31cf1f3e17c8f3fa0c0b22eccda86fbc6",
+      "pol_Latn": "5a94e3628472da19d5addd6896524c1c07012494d952d9b714d9dd40843c94aa",
+      "slk_Latn": "60c49a6f02383b573924dac6126623cfc3fd38b5f2170a0fe27a368b8c28eab0",
+      "slv_Latn": "be264d97900b7095e1d4271c91da0e0917fdfc380f960641581f2bdbbe93f5b9"
+    }
+  },
+  "schema": "parallelproof.collection.v1"
+}

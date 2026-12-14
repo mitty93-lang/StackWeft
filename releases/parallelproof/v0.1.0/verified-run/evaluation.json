@@ -1,0 +1,165 @@
+{
+  "aligned_groups_excluded_exact_overlap": 0,
+  "development_metrics": [
+    {
+      "by_locale": {
+        "bos_Latn": {
+          "bos_Latn": 61,
+          "hrv_Latn": 34,
+          "slv_Latn": 105
+        },
+        "ces_Latn": {
+          "ces_Latn": 199,
+          "slk_Latn": 1
+        },
+        "hrv_Latn": {
+          "bos_Latn": 61,
+          "hrv_Latn": 48,
+          "slv_Latn": 91
+        },
+        "pol_Latn": {
+          "pol_Latn": 200
+        },
+        "slk_Latn": {
+          "ces_Latn": 2,
+          "slk_Latn": 196,
+          "slv_Latn": 2
+        },
+        "slv_Latn": {
+          "hrv_Latn": 1,
+          "slv_Latn": 199
+        }
+      },
+      "right": 903,
+      "rows": 1200
+    },
+    {
+      "by_locale": {
+        "bos_Latn": {
+          "bos_Latn": 140,
+          "hrv_Latn": 60
+        },
+        "ces_Latn": {
+          "ces_Latn": 200
+        },
+        "hrv_Latn": {
+          "bos_Latn": 75,
+          "hrv_Latn": 125
+        },
+        "pol_Latn": {
+          "pol_Latn": 200
+        },
+        "slk_Latn": {
+          "ces_Latn": 1,
+          "slk_Latn": 199
+        },
+        "slv_Latn": {
+          "bos_Latn": 1,
+          "slv_Latn": 199
+        }
+      },
+      "right": 1063,
+      "rows": 1200
+    }
+  ],
+  "development_rows": 1200,
+  "heldout_metrics": [
+    {
+      "by_locale": {
+        "bos_Latn": {
+          "bos_Latn": 238,
+          "hrv_Latn": 270,
+          "pol_Latn": 1,
+          "slk_Latn": 3,
+          "slv_Latn": 500
+        },
+        "ces_Latn": {
+          "ces_Latn": 994,
+          "slk_Latn": 17,
+          "slv_Latn": 1
+        },
+        "hrv_Latn": {
+          "bos_Latn": 241,
+          "ces_Latn": 1,
+          "hrv_Latn": 289,
+          "slk_Latn": 2,
+          "slv_Latn": 479
+        },
+        "pol_Latn": {
+          "pol_Latn": 1011,
+          "slv_Latn": 1
+        },
+        "slk_Latn": {
+          "ces_Latn": 42,
+          "slk_Latn": 965,
+          "slv_Latn": 5
+        },
+        "slv_Latn": {
+          "ces_Latn": 1,
+          "hrv_Latn": 4,
+          "pol_Latn": 1,
+          "slk_Latn": 4,
+          "slv_Latn": 1002
+        }
+      },
+      "right": 4499,
+      "rows": 6072
+    },
+    {
+      "by_locale": {
+        "bos_Latn": {
+          "bos_Latn": 630,
+          "hrv_Latn": 382
+        },
+        "ces_Latn": {
+          "ces_Latn": 1007,
+          "pol_Latn": 1,
+          "slk_Latn": 4
+        },
+        "hrv_Latn": {
+          "bos_Latn": 386,
+          "hrv_Latn": 622,
+          "slv_Latn": 4
+        },
+        "pol_Latn": {
+          "pol_Latn": 1012
+        },
+        "slk_Latn": {
+          "ces_Latn": 2,
+          "slk_Latn": 1010
+        },
+        "slv_Latn": {
+          "bos_Latn": 3,
+          "slv_Latn": 1009
+        }
+      },
+      "right": 5290,
+      "rows": 6072
+    }
+  ],
+  "heldout_sha256": "eec2476fe10a1874fcb8dd71328b7d7c7c31746172591a3b98d2e158956f5de6",
+  "holdout_rows": 6072,
+  "majority_right": 1012,
+  "refit_rows": 5982,
+  "selected": 1,
+  "source_members": {
+    "dev": {
+      "bos_Latn": "c1e87e23a04131d13754beff5bc4f795e273dd1d36342024da60bef64415cf62",
+      "ces_Latn": "f7add857302b8224da3d7a39741043a91a1a5c286f5beac3362eab382c019eb0",
+      "hrv_Latn": "60416e67502bffa7f82a6f4a40507475ebc7bb12af8ec8eadb5dba8b94d5121e",
+      "pol_Latn": "1689a0f8e778bae6fbf87ead221643975f0255c74f01a325dd06b0b0934cc962",
+      "slk_Latn": "19715530e64985035e234765e10a210f7eb690f56fe041e2453c9ec9e584a632",
+      "slv_Latn": "e80c1ef5c808a04e183780dab2d57b659059a827ed6420ff068d2bd2bd4dfdb4"
+    },
+    "devtest": {
+      "bos_Latn": "816952373f4e90b98201602e55ebe2c7679f1565ea2db2db5ed275b2faaaf2c4",
+      "ces_Latn": "6914d87e4772e1c02e7c6a60c2550873d5660d859151c2b3f5d606a76d41a7d0",
+      "hrv_Latn": "950d6e68047ff1052f19fcb6c166e3d284593b593bb8125ab2065359d94c52f7",
+      "pol_Latn": "d8b3fcf1d2a9678dc5c40e7d9886b89a36615275f3c131125192ffacc38a4e95",
+      "slk_Latn": "b856fcafab3494048a61447a838999eef383ae312cb3d175a1d66c431bd5cfe9",
+      "slv_Latn": "45ed38648d8115967adac916ad40e992be0b9c3c3344f55870efb16916844eb9"
+    }
+  },
+  "source_sha256": "b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6",
+  "training_rows": 4782
+}
