@@ -78,6 +78,13 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("silhouettedesk-"):
+        run = weights.parent
+        output = subprocess.check_output([sys.executable, str(release / "silhouettedesk.py"), "audit", str(run / "example.json")], cwd=release)
+        require(json.loads(output) == json.loads((run / "example-result.json").read_text(encoding="utf-8")), "SilhouetteDesk model replay changed")
+        ev = json.loads((run / "evaluation.json").read_text(encoding="utf-8"))
+        require((ev["test_split_sha256"],ev["test_rows"],ev["held_out_correct"],ev["centroid_correct"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_correct"],entry["baseline_correct"]), "SilhouetteDesk benchmark changed")
+        return
     if case.startswith("meterintake-"):
         run = weights.parent
         script = release / "forecast.py"

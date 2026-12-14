@@ -1,0 +1,32 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T05:35:00Z",
+  "base_commit": "7f7d20b05052b2b63915ab1d0a8425a40b487e4b",
+  "artifact_commit": "4defbc17f84fd3699bf366d41979078552d137c7",
+  "release": {
+    "id": "silhouettedesk",
+    "version": "0.1.0",
+    "source": "releases/silhouettedesk/v0.1.0",
+    "zip": "releases/silhouettedesk/StackWeft-silhouettedesk-v0.1.0.zip",
+    "sha256": "0732b7b3e33c43a6b8e61106aaed650414baab58413f2820a601431b0d85e1c8",
+    "tests": 10,
+    "commit": "4defbc17f84fd3699bf366d41979078552d137c7"
+  },
+  "archive_bytes": 65737,
+  "weights_sha256": "f165c2b991ace02be32d49ef4d7e402b6d820207ff50ca5a9c6bc461c648ff78",
+  "data_source": "https://doi.org/10.24432/C5HG6N",
+  "data_sha256": "66ca807d5be5e3403cf035a579e85113880c3019d6cde825670deff05a4a71e0",
+  "data_license": "CC BY 4.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_qualified_objectives": {
+    "SW-23-02": "Offline batch review of pre-extracted optical inspection shape features, nearest alternative, out-of-range and near-competing-shape cues"
+  },
+  "holdout": {
+    "rows": 188,
+    "split_sha256": "f98f0aa17ccfdfc8194eea7ee9d42be5d64f311bc2b34cf116e0734a315ab8d6",
+    "correct": 128,
+    "centroid": 91,
+    "majority": 47,
+    "review_rows": 54
+  }
+}

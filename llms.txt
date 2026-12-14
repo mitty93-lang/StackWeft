@@ -232,3 +232,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/meterintake-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2003115c07996673261181d2a738d665052ed68b/releases/meterintake/StackWeft-meterintake-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T0105Z.json)
+
+- [SilhouetteDesk](releases/silhouettedesk/v0.1.0/README.md)
+- [Model card](models/silhouettedesk-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/4defbc17f84fd3699bf366d41979078552d137c7/releases/silhouettedesk/StackWeft-silhouettedesk-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T0535Z.json)

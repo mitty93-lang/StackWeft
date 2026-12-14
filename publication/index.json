@@ -847,6 +847,15 @@
       "sha256": "ce39200161beec039ae0f7ac72e48a0ec5631e712bda0b2986c76601e0a5ea69",
       "tests": 10,
       "commit": "2003115c07996673261181d2a738d665052ed68b"
+    },
+    {
+      "id": "silhouettedesk",
+      "version": "0.1.0",
+      "source": "releases/silhouettedesk/v0.1.0",
+      "zip": "releases/silhouettedesk/StackWeft-silhouettedesk-v0.1.0.zip",
+      "sha256": "0732b7b3e33c43a6b8e61106aaed650414baab58413f2820a601431b0d85e1c8",
+      "tests": 10,
+      "commit": "4defbc17f84fd3699bf366d41979078552d137c7"
     }
   ]
 }

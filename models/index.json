@@ -2097,6 +2097,35 @@
         "SW-07-02"
       ],
       "run": "python forecast.py predict verified-run/example.json --method ridge"
+    },
+    {
+      "id": "silhouettedesk-v0.1.0",
+      "name": "SilhouetteDesk",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "4defbc17f84fd3699bf366d41979078552d137c7",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/4defbc17f84fd3699bf366d41979078552d137c7/releases/silhouettedesk/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "f165c2b991ace02be32d49ef4d7e402b6d820207ff50ca5a9c6bc461c648ff78",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/4defbc17f84fd3699bf366d41979078552d137c7/releases/silhouettedesk/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/4defbc17f84fd3699bf366d41979078552d137c7/releases/silhouettedesk/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/4defbc17f84fd3699bf366d41979078552d137c7/releases/silhouettedesk/StackWeft-silhouettedesk-v0.1.0.zip",
+      "archive_sha256": "0732b7b3e33c43a6b8e61106aaed650414baab58413f2820a601431b0d85e1c8",
+      "complete_weights": true,
+      "architecture": "IQR-scaled nearest neighbor, validation selected, with competing class geometry cue",
+      "held_out_records": 188,
+      "held_out_correct": 128,
+      "baseline_correct": 91,
+      "held_out_split_sha256": "f98f0aa17ccfdfc8194eea7ee9d42be5d64f311bc2b34cf116e0734a315ab8d6",
+      "training_records": 658,
+      "data_source": "https://doi.org/10.24432/C5HG6N",
+      "data_license": "CC BY 4.0",
+      "data": "UCI Statlog Vehicle Silhouettes, authentic physical model laboratory photographs",
+      "catalogue_ids": [
+        "SW-23-02",
+        "SW-07-02"
+      ],
+      "run": "python silhouettedesk.py audit verified-run/example.json",
+      "holdout_scope": "Two held-out archive files; same four photographed physical objects across partitions"
     }
   ]
 }
