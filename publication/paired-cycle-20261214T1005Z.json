@@ -1,0 +1,46 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T10:05:00Z",
+  "base_commit": "1f2d64d670b006039f5a8165b5fc3b8ad467ee80",
+  "artifact_commit": "e30a4e6b5a046ab9f99217bfd9e783006750ce45",
+  "release": {
+    "id": "galleryroute",
+    "version": "0.1.0",
+    "source": "releases/galleryroute/v0.1.0",
+    "zip": "releases/galleryroute/StackWeft-galleryroute-v0.1.0.zip",
+    "sha256": "14fa427167855a9a4b1011f5baaec65c6d6de25d4d8f2ded5b169e362d2ef427",
+    "tests": 11,
+    "commit": "e30a4e6b5a046ab9f99217bfd9e783006750ce45"
+  },
+  "archive_bytes": 28293,
+  "weights_sha256": "f9b35e808d5e485da4ecab444af7109e6ddf208e7b05b8fe5ee458b04580410c",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://github.com/scikit-learn/scikit-learn/tree/f159b78dc59f250cdde8fe391a21f0bc871960ad/examples",
+  "data_sha256": "397adf6dd34f833aa0ac2ec0ac39722cab4fcdf32be18a6dfdd54aab02ff42ab",
+  "data_license": "BSD-3-Clause; original upstream notice preserved",
+  "holdout": {
+    "majority": {
+      "rows": 33,
+      "top1": 9,
+      "top3": 9
+    },
+    "prose": {
+      "rows": 33,
+      "top1": 27,
+      "top3": 31
+    },
+    "review_gate": {
+      "correct_first": 22,
+      "rows": 25
+    },
+    "title": {
+      "rows": 33,
+      "top1": 18,
+      "top3": 26
+    }
+  },
+  "holdout_sha256": "3151d098b5814890e9ded51e1b313d0216acc2384057f2e2550d04720567ba51",
+  "new_qualified_objectives": {
+    "SW-17-04": "Documentation draft classification, exact pinned gallery references and review-bound human assignment export"
+  }
+}

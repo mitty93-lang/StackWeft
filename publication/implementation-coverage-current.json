@@ -697,6 +697,14 @@
         "source": "releases/transitbench/v0.1.0/README.md",
         "cycle": "2026-12-14T09:35:00Z"
       }
+    ],
+    "SW-17-04": [
+      {
+        "project": "GalleryRoute",
+        "receipt": "publication/paired-cycle-20261214T1005Z.json",
+        "source": "releases/galleryroute/v0.1.0/README.md",
+        "cycle": "2026-12-14T10:05:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -774,7 +782,6 @@
     "SW-17-01",
     "SW-17-02",
     "SW-17-03",
-    "SW-17-04",
     "SW-17-05",
     "SW-17-06",
     "SW-18-01",
@@ -833,13 +840,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 35,
+      "product": 36,
       "resource": 1,
       "service": 5,
       "tool": 16
     },
     "without_increment": {
-      "product": 53,
+      "product": 52,
       "resource": 9,
       "service": 43,
       "tool": 19
@@ -908,7 +915,7 @@
       "Robotics, edge and physical automation": 4,
       "Science, engineering and public services": 4,
       "Security, safety and privacy": 0,
-      "Software engineering and IT": 0
+      "Software engineering and IT": 1
     },
     "without_increment": {
       "AI operations and reliability": 4,
@@ -940,9 +947,9 @@
       "Robotics, edge and physical automation": 2,
       "Science, engineering and public services": 2,
       "Security, safety and privacy": 6,
-      "Software engineering and IT": 6
+      "Software engineering and IT": 5
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261214T0935Z.json"
+  "last_receipt": "publication/paired-cycle-20261214T1005Z.json"
 }

@@ -78,6 +78,14 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("galleryroute-"):
+        r = weights.parent
+        q = subprocess.check_output([sys.executable, str(release / "galleryroute.py"), "review", str(r / "example.json"), "--weights", str(weights)], cwd=release)
+        require(json.loads(q) == json.loads((r / "example-result.json").read_text()), "GalleryRoute draft replay differs")
+        ev = json.loads((r / "evaluation.json").read_text())
+        t=ev["heldout"]
+        require((ev["holdout_sha256"],t["prose"]["rows"],t["prose"]["top1"],t["prose"]["top3"],t["title"]["top1"],t["title"]["top3"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_top1"],entry["held_out_top3"],entry["title_baseline_top1"],entry["title_baseline_top3"]), "GalleryRoute archive benchmark differs")
+        return
     if case.startswith("transitbench-"):
         r = weights.parent
         q = subprocess.check_output([sys.executable, str(release / "transitbench.py"), "review", str(r / "example.json"), "--weights", str(weights)], cwd=release)

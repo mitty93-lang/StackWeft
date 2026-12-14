@@ -964,6 +964,15 @@
       "sha256": "2b059bf62e49707dd85425c8df16f1e409a5a7903e0f53b20d66030d296a4f7b",
       "tests": 11,
       "commit": "4b7c3b38abf6c5b792011e42658832beb0c0af11"
+    },
+    {
+      "id": "galleryroute",
+      "version": "0.1.0",
+      "source": "releases/galleryroute/v0.1.0",
+      "zip": "releases/galleryroute/StackWeft-galleryroute-v0.1.0.zip",
+      "sha256": "14fa427167855a9a4b1011f5baaec65c6d6de25d4d8f2ded5b169e362d2ef427",
+      "tests": 11,
+      "commit": "e30a4e6b5a046ab9f99217bfd9e783006750ce45"
     }
   ]
 }
