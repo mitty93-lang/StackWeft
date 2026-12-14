@@ -1,0 +1,63 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T09:35:00Z",
+  "base_commit": "f3515b27a2c19c0b6e8ad55757556e4fe58c9ad2",
+  "artifact_commit": "4b7c3b38abf6c5b792011e42658832beb0c0af11",
+  "release": {
+    "id": "transitbench",
+    "version": "0.1.0",
+    "source": "releases/transitbench/v0.1.0",
+    "zip": "releases/transitbench/StackWeft-transitbench-v0.1.0.zip",
+    "sha256": "2b059bf62e49707dd85425c8df16f1e409a5a7903e0f53b20d66030d296a4f7b",
+    "tests": 11,
+    "commit": "4b7c3b38abf6c5b792011e42658832beb0c0af11"
+  },
+  "archive_bytes": 14761,
+  "weights_sha256": "32732fa7db98f900c7bb373139fadccd77d0f8ffbe53d1163573be99ba227619",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://exoplanetarchive.ipac.caltech.edu/docs/PurposeOfKOITable.html",
+  "data_sha256": "39594ef046e93c7a8f8a046077ec0a42ec5207d92642ad33bf76ce69bfbd110b",
+  "data_license": "NASA Exoplanet Archive publicly delivered factual measurements; source terms and credit preserved",
+  "holdout": {
+    "majority": {
+      "balanced_accuracy": 0.5,
+      "correct": 763,
+      "fn": 0,
+      "fp": 815,
+      "rows": 1578,
+      "tn": 0,
+      "tp": 763
+    },
+    "model": {
+      "balanced_accuracy": 0.767947,
+      "correct": 1208,
+      "fn": 121,
+      "fp": 249,
+      "rows": 1578,
+      "tn": 566,
+      "tp": 642
+    },
+    "radius_only": {
+      "balanced_accuracy": 0.7407288,
+      "correct": 1159,
+      "fn": 53,
+      "fp": 366,
+      "rows": 1578,
+      "tn": 449,
+      "tp": 710
+    },
+    "snr_only": {
+      "balanced_accuracy": 0.51225627,
+      "correct": 784,
+      "fn": 15,
+      "fp": 779,
+      "rows": 1578,
+      "tn": 36,
+      "tp": 748
+    }
+  },
+  "holdout_sha256": "44d87aede6a560a8fb36de6c05b89e33a7c8d2803e43d98583dfa1739377610d",
+  "new_qualified_objectives": {
+    "SW-26-05": "Offline scientific transit measurement intake, cautious archived disposition comparison and auditable result check"
+  }
+}

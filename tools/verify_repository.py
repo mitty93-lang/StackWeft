@@ -78,6 +78,14 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("transitbench-"):
+        r = weights.parent
+        q = subprocess.check_output([sys.executable, str(release / "transitbench.py"), "review", str(r / "example.json"), "--weights", str(weights)], cwd=release)
+        require(json.loads(q) == json.loads((r / "example-result.json").read_text()), "TransitBench batch replay differs")
+        ev = json.loads((r / "evaluation.json").read_text())
+        t = ev["holdout"]
+        require((ev["holdout_groups_sha256"],t["model"]["rows"],t["model"]["correct"],t["model"]["balanced_accuracy"],t["radius_only"]["balanced_accuracy"],t["snr_only"]["balanced_accuracy"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_correct"],entry["held_out_balanced_accuracy"],entry["baseline_radius_balanced_accuracy"],entry["baseline_snr_balanced_accuracy"]), "TransitBench benchmark differs")
+        return
     if case.startswith("strokeatlas-"):
         r = weights.parent
         output = subprocess.check_output([sys.executable, str(release / "strokeatlas.py"), "review", str(r / "example.json"), "--weights", str(weights)], cwd=release)

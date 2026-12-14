@@ -2466,6 +2466,37 @@
       ],
       "run": "python strokeatlas.py review verified-run/example.json",
       "holdout_scope": "Exact-trajectory-disjoint archive replay only. The source did not provide per-row performer/session labels; no translation or external validation."
+    },
+    {
+      "id": "transitbench-v0.1.0",
+      "name": "TransitBench",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "4b7c3b38abf6c5b792011e42658832beb0c0af11",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/4b7c3b38abf6c5b792011e42658832beb0c0af11/releases/transitbench/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "32732fa7db98f900c7bb373139fadccd77d0f8ffbe53d1163573be99ba227619",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/4b7c3b38abf6c5b792011e42658832beb0c0af11/releases/transitbench/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/4b7c3b38abf6c5b792011e42658832beb0c0af11/releases/transitbench/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/4b7c3b38abf6c5b792011e42658832beb0c0af11/releases/transitbench/StackWeft-transitbench-v0.1.0.zip",
+      "archive_sha256": "2b059bf62e49707dd85425c8df16f1e409a5a7903e0f53b20d66030d296a4f7b",
+      "complete_weights": true,
+      "architecture": "Portable seven-feature logistic coefficient vector with explicit fit support, radius and SNR comparators",
+      "held_out_records": 1578,
+      "held_out_correct": 1208,
+      "held_out_balanced_accuracy": 0.767947,
+      "baseline_radius_balanced_accuracy": 0.7407288,
+      "baseline_snr_balanced_accuracy": 0.51225627,
+      "held_out_split_sha256": "44d87aede6a560a8fb36de6c05b89e33a7c8d2803e43d98583dfa1739377610d",
+      "training_records": 4747,
+      "data_source": "https://exoplanetarchive.ipac.caltech.edu/docs/PurposeOfKOITable.html",
+      "data_license": "NASA Exoplanet Archive publicly delivered factual measurements; source terms and credit preserved",
+      "data": "Genuine NASA Kepler Q1–Q17 DR25 measured fit summaries and archived original pipeline labels",
+      "catalogue_ids": [
+        "SW-26-05",
+        "SW-07-02"
+      ],
+      "run": "python transitbench.py review verified-run/example.json",
+      "holdout_scope": "1,578 support-eligible test cases from stars kept out of fit and development. Archive-label agreement, not discovery."
     }
   ]
 }
