@@ -1,0 +1,31 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T11:35:00Z",
+  "base_commit": "03386853a8596d915a883e1af788b01ec5ee61b7",
+  "artifact_commit": "26fba7c96b6699fe9d5e45a319a4a1befe02b913",
+  "release": {
+    "id": "paperloom",
+    "version": "0.1.0",
+    "source": "releases/paperloom/v0.1.0",
+    "zip": "releases/paperloom/StackWeft-paperloom-v0.1.0.zip",
+    "sha256": "19baf7aa110c8691140efc340e9364e1c7bff65dae36137221baabd99f3b1af9",
+    "tests": 11,
+    "commit": "26fba7c96b6699fe9d5e45a319a4a1befe02b913"
+  },
+  "archive_bytes": 42555,
+  "weights_sha256": "76f2d3cb6a78c3d7cecc17b7b6444c69def5001992cf3c0b1b541467e953167c",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/307/aaai+2014+accepted+papers",
+  "data_sha256": "7410ed35e85b092dd7eed549f3f63bb19959f7bf0449c4d6cc7fdc693517083b",
+  "data_license": "CC BY 4.0; named UCI dataset authors and original DOI retained",
+  "holdout": {
+    "rows": 86,
+    "supported_true_labels": 154,
+    "top1": 48,
+    "true_labels_in_top3": 96
+  },
+  "holdout_sha256": "226435dc4ab73ea492653817319c3b38d1f265419622390076dfd8dbd3a11984",
+  "new_qualified_objectives": {
+    "SW-26-06": "Offline scientific catalogue intake, evidence-linked multi-label topic shortlist and explicit reviewer-approved export"
+  }
+}

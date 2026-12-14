@@ -2590,6 +2590,39 @@
       ],
       "run": "python thermolite.py forecast verified-run/example.csv",
       "holdout_scope": "Supported windows from the later original data file; same home. Simple drift was strongest on this holdout."
+    },
+    {
+      "id": "paperloom-v0.1.0",
+      "name": "PaperLoom",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "26fba7c96b6699fe9d5e45a319a4a1befe02b913",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/26fba7c96b6699fe9d5e45a319a4a1befe02b913/releases/paperloom/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "76f2d3cb6a78c3d7cecc17b7b6444c69def5001992cf3c0b1b541467e953167c",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/26fba7c96b6699fe9d5e45a319a4a1befe02b913/releases/paperloom/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/26fba7c96b6699fe9d5e45a319a4a1befe02b913/releases/paperloom/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/26fba7c96b6699fe9d5e45a319a4a1befe02b913/releases/paperloom/StackWeft-paperloom-v0.1.0.zip",
+      "archive_sha256": "19baf7aa110c8691140efc340e9364e1c7bff65dae36137221baabd99f3b1af9",
+      "complete_weights": true,
+      "architecture": "Fitted sparse words log-likelihood ranking of author-selected research-paper topic labels with explicit reviewer approval export",
+      "held_out_records": 86,
+      "held_out_top1": 48,
+      "held_out_top3_label_hits": 96,
+      "held_out_label_targets": 154,
+      "held_out_split_sha256": "226435dc4ab73ea492653817319c3b38d1f265419622390076dfd8dbd3a11984",
+      "title_baseline_top3_label_hits": 69,
+      "popularity_top3_label_hits": 42,
+      "training_records": 234,
+      "data_source": "https://archive.ics.uci.edu/dataset/307/aaai+2014+accepted+papers",
+      "data_license": "CC BY 4.0",
+      "data": "Carla Brodley, UCI AAAI 2014 Accepted Papers metadata (DOI 10.24432/C5S31F); original records, no raw abstracts redistributed",
+      "catalogue_ids": [
+        "SW-26-06",
+        "SW-07-02"
+      ],
+      "run": "python paperloom.py review verified-run/example.json",
+      "frontier_capability_reference": "Google Gemini Embedding official text classification task; no service invocation or parity claim",
+      "holdout_scope": "86 held-out distinct title groups with 154 available supported labels; within one conference edition, not author-disjoint."
     }
   ]
 }

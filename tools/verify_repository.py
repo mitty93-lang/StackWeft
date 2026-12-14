@@ -78,6 +78,16 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("paperloom-"):
+        r = weights.parent
+        q = subprocess.check_output([sys.executable, str(release / "paperloom.py"), "review", str(r / "example.json"), "--weights", str(weights)], cwd=release)
+        require(json.loads(q) == json.loads((r / "example-result.json").read_text()), "PaperLoom review replay differs")
+        q = subprocess.check_output([sys.executable, str(release / "paperloom.py"), "export", str(r / "example.json"), str(r / "example-result.json"), str(r / "example-choices.json"), "--weights", str(weights)], cwd=release)
+        require(json.loads(q) == json.loads((r / "example-tags.json").read_text()), "PaperLoom approval replay differs")
+        ev = json.loads((r / "evaluation.json").read_text())
+        t = ev["test"][ev["selected"]]
+        require((ev["heldout_sha256"],t["rows"],t["top1"],t["true_labels_in_top3"],t["supported_true_labels"],ev["test"]["title"]["true_labels_in_top3"],ev["test"]["popularity"]["true_labels_in_top3"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_top1"],entry["held_out_top3_label_hits"],entry["held_out_label_targets"],entry["title_baseline_top3_label_hits"],entry["popularity_top3_label_hits"]), "PaperLoom benchmark differs")
+        return
     if case.startswith("thermolite-"):
         r = weights.parent
         q = subprocess.check_output([sys.executable, str(release / "thermolite.py"), "forecast", str(r / "example.csv"), "--weights", str(weights)], cwd=release)

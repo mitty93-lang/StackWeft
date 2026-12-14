@@ -991,6 +991,15 @@
       "sha256": "883e0049661236e99b539f31b09626f32b2a6eb0c6ca261d185732d1e75576f7",
       "tests": 11,
       "commit": "dc969dd50c687b7a1279757096be60e654cb9996"
+    },
+    {
+      "id": "paperloom",
+      "version": "0.1.0",
+      "source": "releases/paperloom/v0.1.0",
+      "zip": "releases/paperloom/StackWeft-paperloom-v0.1.0.zip",
+      "sha256": "19baf7aa110c8691140efc340e9364e1c7bff65dae36137221baabd99f3b1af9",
+      "tests": 11,
+      "commit": "26fba7c96b6699fe9d5e45a319a4a1befe02b913"
     }
   ]
 }

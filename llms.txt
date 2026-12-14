@@ -312,3 +312,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/thermolite-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/dc969dd50c687b7a1279757096be60e654cb9996/releases/thermolite/StackWeft-thermolite-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T1105Z.json)
+
+- [PaperLoom](releases/paperloom/v0.1.0/README.md)
+- [Model card](models/paperloom-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/26fba7c96b6699fe9d5e45a319a4a1befe02b913/releases/paperloom/StackWeft-paperloom-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261214T1135Z.json)
