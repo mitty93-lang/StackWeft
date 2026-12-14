@@ -1,0 +1,215 @@
+{
+  "pin": "2614b0b2958dd1ce3f52e172a43e5f4d0e29570f",
+  "repository": "OpenScore/StringQuartets",
+  "license": "CC0-1.0",
+  "scores": [
+    {
+      "split": "train",
+      "path": "scores/Beethoven,_Ludwig_van/String_Quartet_No.1,_Op.18_No.1/sq8071278.mxl",
+      "composer": "Beethoven,_Ludwig_van",
+      "file": "sq8071278.mxl",
+      "bytes": 240096,
+      "sha256": "4d826dc1397e8346e164be0b4492ede834b6827fb2c087e601a247bde0ea17ac"
+    },
+    {
+      "split": "train",
+      "path": "scores/Beethoven,_Ludwig_van/String_Quartet_No.12,_Op.127/sq10527526.mxl",
+      "composer": "Beethoven,_Ludwig_van",
+      "file": "sq10527526.mxl",
+      "bytes": 359583,
+      "sha256": "edd72933bd43e89ce9aa8ebf396118253f82714b55a5065337946c536db3ab94"
+    },
+    {
+      "split": "train",
+      "path": "scores/Beethoven,_Ludwig_van/String_Quartet_No.13_in_B♭_major,_Op.130/sq11539384.mxl",
+      "composer": "Beethoven,_Ludwig_van",
+      "file": "sq11539384.mxl",
+      "bytes": 378084,
+      "sha256": "5be3ded9a5af7ec600595ab68cc5c546132807203643068ae55cd445ebf6861c"
+    },
+    {
+      "split": "train",
+      "path": "scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.14_in_G_major,_K.387_(Op._10,_No._1)/sq7103818.mxl",
+      "composer": "Mozart,_Wolfgang_Amadeus",
+      "file": "sq7103818.mxl",
+      "bytes": 177409,
+      "sha256": "0061967f36eadce546c810458d1167aaf769ed8ad2ae10aa3969bf238d6a84b5"
+    },
+    {
+      "split": "train",
+      "path": "scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.15_in_D_minor,_K.421417b_(Op._10,_No._2)/sq7294793.mxl",
+      "composer": "Mozart,_Wolfgang_Amadeus",
+      "file": "sq7294793.mxl",
+      "bytes": 146629,
+      "sha256": "a8c8ad4b515f215dff949981175c91b51b9ce44f5569ff959d072a35cf40b9e1"
+    },
+    {
+      "split": "train",
+      "path": "scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.16_in_E-flat_major,_K.428421b_(Op._10,_No._4)/sq7302710.mxl",
+      "composer": "Mozart,_Wolfgang_Amadeus",
+      "file": "sq7302710.mxl",
+      "bytes": 160378,
+      "sha256": "1ac1d1ddf2b1dfb570e5bee06ca98b2c7815c321b2e3dffcbafb4b849727bf45"
+    },
+    {
+      "split": "train",
+      "path": "scores/Haydn,_Joseph/String_Quartet_in_A_major,_Hob.III24,_Op.9_No.6/sq9146376.mxl",
+      "composer": "Haydn,_Joseph",
+      "file": "sq9146376.mxl",
+      "bytes": 85118,
+      "sha256": "c72f0dcf81e8de3b3176fcd58928ebf8cb74d992c1686c57fd007028d5802f7d"
+    },
+    {
+      "split": "train",
+      "path": "scores/Haydn,_Joseph/String_Quartet_in_A_major,_Hob.III36,_Op.20_No.6/sq8796660.mxl",
+      "composer": "Haydn,_Joseph",
+      "file": "sq8796660.mxl",
+      "bytes": 116649,
+      "sha256": "0952e321d05ad7b6f19471adfa9c256a24eb119b2e67cdbcb51027beb0a6f514"
+    },
+    {
+      "split": "train",
+      "path": "scores/Haydn,_Joseph/String_Quartet_in_A_major,_Hob.III7,_Op.2_No.1/sq25463992.mxl",
+      "composer": "Haydn,_Joseph",
+      "file": "sq25463992.mxl",
+      "bytes": 106882,
+      "sha256": "6d7c0dfbb8dd0f7b5dbe0fe214349476df49e826a37ef343b7b95bccea51656a"
+    },
+    {
+      "split": "train",
+      "path": "scores/Schubert,_Franz/String_Quartet_in_A_minor,_D.804,_No.13/sq29218964.mxl",
+      "composer": "Schubert,_Franz",
+      "file": "sq29218964.mxl",
+      "bytes": 295440,
+      "sha256": "060252ee241cb6d02eba7537f499c0dc152249636798309239247cfbcaa2cb2a"
+    },
+    {
+      "split": "train",
+      "path": "scores/Schubert,_Franz/String_Quartet_in_B-flat_major,_D.36,_No.3/sq30897104.mxl",
+      "composer": "Schubert,_Franz",
+      "file": "sq30897104.mxl",
+      "bytes": 212452,
+      "sha256": "ec55d51c09d923a7df58f5075af672212d37408ecf07397f6d68c04d97bf246c"
+    },
+    {
+      "split": "train",
+      "path": "scores/Schubert,_Franz/String_Quartet_in_C_minor,_D.703,_No.12/sq7648382.mxl",
+      "composer": "Schubert,_Franz",
+      "file": "sq7648382.mxl",
+      "bytes": 69401,
+      "sha256": "a324c9268225e3456e4af0e180ee3403dfa6cfd8b79b77229504e79024153b22"
+    },
+    {
+      "split": "development",
+      "path": "scores/Mendelssohn,_Felix/String_Quartet_No.1,_Op.12/sq7224846.mxl",
+      "composer": "Mendelssohn,_Felix",
+      "file": "sq7224846.mxl",
+      "bytes": 235048,
+      "sha256": "4e2b85ef35d493fa7e19ca6fe59522bd5f5914b8994b49a2851c310682333c4a"
+    },
+    {
+      "split": "development",
+      "path": "scores/Mendelssohn,_Felix/String_Quartet_No.2,_Op.13/sq8885571.mxl",
+      "composer": "Mendelssohn,_Felix",
+      "file": "sq8885571.mxl",
+      "bytes": 268493,
+      "sha256": "6c9ce9e78bc98e750a635888eccc9d12f5c7b25c29c6c025269ab22d86ad8534"
+    },
+    {
+      "split": "development",
+      "path": "scores/Mendelssohn,_Felix/String_Quartet_No.3,_Op.44_No.1/sq25717423.mxl",
+      "composer": "Mendelssohn,_Felix",
+      "file": "sq25717423.mxl",
+      "bytes": 355706,
+      "sha256": "6e5b0a80ea7189258e643b8e396649298a893c4cff1099217bd35df908bfdeb7"
+    },
+    {
+      "split": "development",
+      "path": "scores/Schumann,_Robert/String_Quartet_No.1,_Op.41_No.1/sq9010547.mxl",
+      "composer": "Schumann,_Robert",
+      "file": "sq9010547.mxl",
+      "bytes": 237621,
+      "sha256": "70fdb94d63512cc9e4d83ff3253b69f21ea10092cbfa755b82560626b8d015d4"
+    },
+    {
+      "split": "development",
+      "path": "scores/Schumann,_Robert/String_Quartet_No.2,_Op.41_No.2/sq9160476.mxl",
+      "composer": "Schumann,_Robert",
+      "file": "sq9160476.mxl",
+      "bytes": 272821,
+      "sha256": "1608abaa27e65f9a33da71bdebef23c9d8b0d7829c22664172331e350d3418c9"
+    },
+    {
+      "split": "development",
+      "path": "scores/Schumann,_Robert/String_Quartet_No.3,_Op.41_No.3/sq9529900.mxl",
+      "composer": "Schumann,_Robert",
+      "file": "sq9529900.mxl",
+      "bytes": 249438,
+      "sha256": "884953786be6d685906ddf63a2c169c1bae7806663388e7cbc580e56a567e7f7"
+    },
+    {
+      "split": "test",
+      "path": "scores/Brahms,_Johannes/String_Quartet_No.1,_Op.51_No.1/sq7108150.mxl",
+      "composer": "Brahms,_Johannes",
+      "file": "sq7108150.mxl",
+      "bytes": 258221,
+      "sha256": "1b8b4ad4651ade2462c7de1838e7e72b4096b69c83487f867013d40c701da4b9"
+    },
+    {
+      "split": "test",
+      "path": "scores/Brahms,_Johannes/String_Quartet_No.2,_Op.51_No.2/sq7302602.mxl",
+      "composer": "Brahms,_Johannes",
+      "file": "sq7302602.mxl",
+      "bytes": 290629,
+      "sha256": "0ab0ebc557cd177cfe75421b7694ec0bb52de382d17152916872a3fcd195b61e"
+    },
+    {
+      "split": "test",
+      "path": "scores/Brahms,_Johannes/String_Quartet_No.3,_Op.67/sq8928855.mxl",
+      "composer": "Brahms,_Johannes",
+      "file": "sq8928855.mxl",
+      "bytes": 271559,
+      "sha256": "18bef5350c3a71c54fbfcf1efb8f58382597147e9ecadfbe7198b242b11dbbf7"
+    },
+    {
+      "split": "test",
+      "path": "scores/Borodin,_Alexander/String_Quartet_No.1/sq8811375.mxl",
+      "composer": "Borodin,_Alexander",
+      "file": "sq8811375.mxl",
+      "bytes": 393321,
+      "sha256": "49fb91719cafca2a1657765f47fccfd14e419429eed40d67284769d919061872"
+    },
+    {
+      "split": "test",
+      "path": "scores/Borodin,_Alexander/String_Quartet_No.2/sq10675759.mxl",
+      "composer": "Borodin,_Alexander",
+      "file": "sq10675759.mxl",
+      "bytes": 276712,
+      "sha256": "4e4ed43ab0989842e62a372dd113dd5488e59f49535bb1e3a8455b790adc6826"
+    },
+    {
+      "split": "test",
+      "path": "scores/Dvořák,_Antonín/String_Quartet_No.10,_Op.51/sq9137469.mxl",
+      "composer": "Dvořák,_Antonín",
+      "file": "sq9137469.mxl",
+      "bytes": 290831,
+      "sha256": "73a38a5e7e7a200d8746ff18063b196be91348c3bc9c04962d0723b3626b4ec5"
+    },
+    {
+      "split": "test",
+      "path": "scores/Dvořák,_Antonín/String_Quartet_No.11,_Op.61/sq27306844.mxl",
+      "composer": "Dvořák,_Antonín",
+      "file": "sq27306844.mxl",
+      "bytes": 463368,
+      "sha256": "066753c7c87d717a29b6ec237b28317ee65538e02a145e6d8b85121f91d26023"
+    },
+    {
+      "split": "test",
+      "path": "scores/Dvořák,_Antonín/String_Quartet_No.12,_Op.96_(“American”)/sq8885439.mxl",
+      "composer": "Dvořák,_Antonín",
+      "file": "sq8885439.mxl",
+      "bytes": 246552,
+      "sha256": "43d011444059c64c1b7607d28f3ef847419cfe06ad6608b94b1e524b00173461"
+    }
+  ]
+}
