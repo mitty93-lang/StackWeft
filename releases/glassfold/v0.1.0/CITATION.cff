@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite GlassFold when using this package."
+title: "StackWeft GlassFold"
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+repository-code: https://github.com/mitty93-lang/StackWeft
+references:
+  - type: data
+    title: Glass Identification
+    authors:
+      - family-names: German
+        given-names: B.
+    doi: 10.24432/C5WW2P
+    license: CC-BY-4.0

@@ -1,0 +1,2 @@
+GlassFold is created by Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+Original code MIT. B. German (1987), Glass Identification, UCI Machine Learning Repository, https://doi.org/10.24432/C5WW2P, CC BY 4.0. The neighbor-model vectors are standardized measurements adapted from this dataset and retain CC BY 4.0. The example removes UCI row IDs and renames the columns; the scorecard contains derived probabilities with content-key pseudonyms and reference class, no original specimen identifier.
