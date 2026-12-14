@@ -78,6 +78,16 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("thermolite-"):
+        r = weights.parent
+        q = subprocess.check_output([sys.executable, str(release / "thermolite.py"), "forecast", str(r / "example.csv"), "--weights", str(weights)], cwd=release)
+        require(json.loads(q) == json.loads((r / "example-result.json").read_text()), "ThermoLite forecast replay differs")
+        q = subprocess.check_output([sys.executable, str(release / "thermolite.py"), "reconcile", str(r / "example.csv"), str(r / "example-result.json"), str(r / "example-outcomes.csv"), "--weights", str(weights)], cwd=release)
+        require(json.loads(q) == json.loads((r / "example-reconciliation.json").read_text()), "ThermoLite outcomes replay differs")
+        ev = json.loads((r / "evaluation.json").read_text())
+        t = ev["test"]
+        require((ev["heldout_sha256"],t["rows"],t["model_mae_c"],t["drift_mae_c"],t["persistence_mae_c"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_mae_c"],entry["drift_baseline_mae_c"],entry["persistence_baseline_mae_c"]), "ThermoLite benchmark differs")
+        return
     if case.startswith("queueweave-"):
         r = weights.parent
         q = subprocess.check_output([sys.executable, str(release / "queueweave.py"), "review", str(r / "example.json"), "--weights", str(weights)], cwd=release)

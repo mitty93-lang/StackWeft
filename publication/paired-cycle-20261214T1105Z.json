@@ -1,0 +1,32 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T11:05:00Z",
+  "base_commit": "5c40e5e7b2cf2bbf8dca1b78742366d7f30798e1",
+  "artifact_commit": "dc969dd50c687b7a1279757096be60e654cb9996",
+  "release": {
+    "id": "thermolite",
+    "version": "0.1.0",
+    "source": "releases/thermolite/v0.1.0",
+    "zip": "releases/thermolite/StackWeft-thermolite-v0.1.0.zip",
+    "sha256": "883e0049661236e99b539f31b09626f32b2a6eb0c6ca261d185732d1e75576f7",
+    "tests": 11,
+    "commit": "dc969dd50c687b7a1279757096be60e654cb9996"
+  },
+  "archive_bytes": 15389,
+  "weights_sha256": "e7cca776f415d3a7faf0a71eeaf60b9dd2b72f32563e19d852a45c93210fc928",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/274/sml2010",
+  "data_sha256": "c270da7bca968dba4c117c3580b56d49a5031afea5cbf483951aa21f174545fa",
+  "data_license": "CC BY 4.0; named UCI dataset authors and original DOI retained",
+  "holdout": {
+    "available": 1249,
+    "drift_mae_c": 0.138125667,
+    "model_mae_c": 0.14115516,
+    "persistence_mae_c": 0.449913667,
+    "rows": 1200
+  },
+  "holdout_sha256": "09b234e3318390472397634b41e5fee7bd3f8007c0f169717f9552a94a6ff3b5",
+  "new_qualified_objectives": {
+    "SW-07-06": "Compact portable hour-ahead indoor temperature model and exact later sensor-outcome reconciliation"
+  }
+}

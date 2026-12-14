@@ -982,6 +982,15 @@
       "sha256": "2888ebebb96e22fd3ac1d7c215dc8918ae393edd26f2a603623c6392358b23ce",
       "tests": 11,
       "commit": "ad42d76211969ff4599b3f36c3d5a97df233b18c"
+    },
+    {
+      "id": "thermolite",
+      "version": "0.1.0",
+      "source": "releases/thermolite/v0.1.0",
+      "zip": "releases/thermolite/StackWeft-thermolite-v0.1.0.zip",
+      "sha256": "883e0049661236e99b539f31b09626f32b2a6eb0c6ca261d185732d1e75576f7",
+      "tests": 11,
+      "commit": "dc969dd50c687b7a1279757096be60e654cb9996"
     }
   ]
 }

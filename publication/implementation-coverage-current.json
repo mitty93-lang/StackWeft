@@ -713,6 +713,14 @@
         "source": "releases/queueweave/v0.1.0/README.md",
         "cycle": "2026-12-14T10:35:00Z"
       }
+    ],
+    "SW-07-06": [
+      {
+        "project": "ThermoLite",
+        "receipt": "publication/paired-cycle-20261214T1105Z.json",
+        "source": "releases/thermolite/v0.1.0/README.md",
+        "cycle": "2026-12-14T11:05:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -749,7 +757,6 @@
     "SW-07-01",
     "SW-07-03",
     "SW-07-04",
-    "SW-07-06",
     "SW-08-06",
     "SW-09-01",
     "SW-09-04",
@@ -847,13 +854,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 37,
+      "product": 38,
       "resource": 1,
       "service": 5,
       "tool": 16
     },
     "without_increment": {
-      "product": 51,
+      "product": 50,
       "resource": 9,
       "service": 43,
       "tool": 19
@@ -914,7 +921,7 @@
       "Inference and performance": 3,
       "Labeling and synthetic data": 0,
       "Marketing, commerce and sales": 4,
-      "Model products and access": 2,
+      "Model products and access": 3,
       "Personal and workplace productivity": 1,
       "Predictive and decision intelligence": 5,
       "Research and model development": 2,
@@ -946,7 +953,7 @@
       "Inference and performance": 4,
       "Labeling and synthetic data": 6,
       "Marketing, commerce and sales": 2,
-      "Model products and access": 4,
+      "Model products and access": 3,
       "Personal and workplace productivity": 5,
       "Predictive and decision intelligence": 1,
       "Research and model development": 4,
@@ -958,5 +965,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261214T1035Z.json"
+  "last_receipt": "publication/paired-cycle-20261214T1105Z.json"
 }

@@ -2559,6 +2559,37 @@
       ],
       "run": "python queueweave.py review verified-run/example.json",
       "holdout_scope": "577 official-test distinct records after normalized train overlap excluded. Archive intent agreement only."
+    },
+    {
+      "id": "thermolite-v0.1.0",
+      "name": "ThermoLite",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "dc969dd50c687b7a1279757096be60e654cb9996",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/dc969dd50c687b7a1279757096be60e654cb9996/releases/thermolite/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "e7cca776f415d3a7faf0a71eeaf60b9dd2b72f32563e19d852a45c93210fc928",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/dc969dd50c687b7a1279757096be60e654cb9996/releases/thermolite/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/dc969dd50c687b7a1279757096be60e654cb9996/releases/thermolite/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/dc969dd50c687b7a1279757096be60e654cb9996/releases/thermolite/StackWeft-thermolite-v0.1.0.zip",
+      "archive_sha256": "883e0049661236e99b539f31b09626f32b2a6eb0c6ca261d185732d1e75576f7",
+      "complete_weights": true,
+      "architecture": "Compact JSON ridge weights, ordinary Python inference with four-at-most measured environmental features",
+      "held_out_records": 1200,
+      "held_out_available": 1249,
+      "held_out_mae_c": 0.14115516,
+      "drift_baseline_mae_c": 0.138125667,
+      "persistence_baseline_mae_c": 0.449913667,
+      "held_out_split_sha256": "09b234e3318390472397634b41e5fee7bd3f8007c0f169717f9552a94a6ff3b5",
+      "training_records": 1889,
+      "data_source": "https://archive.ics.uci.edu/dataset/274/sml2010",
+      "data_license": "CC BY 4.0",
+      "data": "UCI SML2010 original measured house environmental readings (Romeu-Guallart and Zamora-Martinez, DOI 10.24432/C5RS3S)",
+      "catalogue_ids": [
+        "SW-07-06",
+        "SW-07-02"
+      ],
+      "run": "python thermolite.py forecast verified-run/example.csv",
+      "holdout_scope": "Supported windows from the later original data file; same home. Simple drift was strongest on this holdout."
     }
   ]
 }
