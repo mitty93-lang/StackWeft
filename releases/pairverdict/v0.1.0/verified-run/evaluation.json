@@ -1,0 +1,168 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "chosen_mode": "raw",
+  "chosen_neighbors": 5,
+  "development": [
+    {
+      "correct": 287,
+      "count": 319,
+      "macro_recall": 0.8990927419,
+      "mode": "centered",
+      "neighbors": 1
+    },
+    {
+      "correct": 287,
+      "count": 319,
+      "macro_recall": 0.8990927419,
+      "mode": "centered",
+      "neighbors": 3
+    },
+    {
+      "correct": 280,
+      "count": 319,
+      "macro_recall": 0.877016129,
+      "mode": "centered",
+      "neighbors": 5
+    },
+    {
+      "correct": 286,
+      "count": 319,
+      "macro_recall": 0.8959677419,
+      "mode": "raw",
+      "neighbors": 1
+    },
+    {
+      "correct": 286,
+      "count": 319,
+      "macro_recall": 0.8960685484,
+      "mode": "raw",
+      "neighbors": 3
+    },
+    {
+      "correct": 288,
+      "count": 319,
+      "macro_recall": 0.9022177419,
+      "mode": "raw",
+      "neighbors": 5
+    }
+  ],
+  "development_count": 319,
+  "duplicate_vectors_excluded": 0,
+  "fit_count": 951,
+  "holdout_sha256": "26ce74099345656da203521b51be2c1fc1c159ddb8c536a4ef50553ae3fa8dff",
+  "source_rows": 1593,
+  "source_sha256": "6fb091394714cddda5751d4e1c2781ab094e7cf15de07917fb40e581f19efc75",
+  "test": {
+    "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+    "classes": [
+      {
+        "candidate_correct": 33,
+        "candidate_minus_raw_recall": 0.03030303,
+        "conditions": [],
+        "count": 33,
+        "digit": 0,
+        "majority_correct": 0,
+        "raw_correct": 32
+      },
+      {
+        "candidate_correct": 30,
+        "candidate_minus_raw_recall": -0.03030303,
+        "conditions": [],
+        "count": 33,
+        "digit": 1,
+        "majority_correct": 33,
+        "raw_correct": 31
+      },
+      {
+        "candidate_correct": 31,
+        "candidate_minus_raw_recall": 0.0,
+        "conditions": [],
+        "count": 32,
+        "digit": 2,
+        "majority_correct": 0,
+        "raw_correct": 31
+      },
+      {
+        "candidate_correct": 31,
+        "candidate_minus_raw_recall": 0.03125,
+        "conditions": [],
+        "count": 32,
+        "digit": 3,
+        "majority_correct": 0,
+        "raw_correct": 30
+      },
+      {
+        "candidate_correct": 29,
+        "candidate_minus_raw_recall": -0.03030303,
+        "conditions": [],
+        "count": 33,
+        "digit": 4,
+        "majority_correct": 0,
+        "raw_correct": 30
+      },
+      {
+        "candidate_correct": 28,
+        "candidate_minus_raw_recall": 0.03125,
+        "conditions": [],
+        "count": 32,
+        "digit": 5,
+        "majority_correct": 0,
+        "raw_correct": 27
+      },
+      {
+        "candidate_correct": 32,
+        "candidate_minus_raw_recall": 0.03030303,
+        "conditions": [],
+        "count": 33,
+        "digit": 6,
+        "majority_correct": 0,
+        "raw_correct": 31
+      },
+      {
+        "candidate_correct": 29,
+        "candidate_minus_raw_recall": 0.0,
+        "conditions": [],
+        "count": 32,
+        "digit": 7,
+        "majority_correct": 0,
+        "raw_correct": 29
+      },
+      {
+        "candidate_correct": 24,
+        "candidate_minus_raw_recall": 0.09677419,
+        "conditions": [],
+        "count": 31,
+        "digit": 8,
+        "majority_correct": 0,
+        "raw_correct": 21
+      },
+      {
+        "candidate_correct": 19,
+        "candidate_minus_raw_recall": 0.0,
+        "conditions": [],
+        "count": 32,
+        "digit": 9,
+        "majority_correct": 0,
+        "raw_correct": 19
+      }
+    ],
+    "correct": {
+      "candidate": 286,
+      "majority": 33,
+      "raw": 281
+    },
+    "count": 323,
+    "disposition": "no_configured_condition_triggered",
+    "missing_classes": [],
+    "paired": {
+      "both_correct": 276,
+      "candidate_only": 10,
+      "neither_correct": 32,
+      "raw_only": 5
+    },
+    "policy_sha256": "db5f4c4c332345a2ff08d5775181120a00689a2bfafa45d38cf873aa34a78c58",
+    "predictions_sha256": "7a2af8cab9a8b4fafe288db1bf38b43f568f513d6aed649adc0db506b21ddab5",
+    "schema": "pairverdict.audit.v1",
+    "truth_sha256": "a890cc5c331172f08b8597083cb30e7ac9d8f5df9b6849eac37afc394ed907e7"
+  }
+}

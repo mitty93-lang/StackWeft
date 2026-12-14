@@ -1,0 +1,11 @@
+# PairVerdict model card
+
+**Function.** Replayable independent same-cohort checks for discrete digit predictions, paired win/loss accounting, class-specific support/recall policy, and verified review artifacts. Catalogue SW-13-03 Independent audits and SW-07-02 trained models. [Google Cloud model evaluation](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/models/eval-overview) documents pointwise and pairwise evaluations. PairVerdict independently implements a narrow local measured-label comparison; it does not offer model-judged generation, service integration, third-party certification, or capability parity.
+
+**Fitted recognizer.** K-nearest neighbors in 256-dimensional binary pixel space, Hamming distance. Selection ranked raw and centered features with one, three and five neighbors by development macro recall, then hit count and deterministic ties. On 951 fit and 319 development rows, raw five-neighbor was selected. [Full weights](verified-run/weights.json) are the public measured fit references plus exact selection configuration. [Evaluation and paired output](verified-run/evaluation.json) and [source recipe](PROVENANCE.md) are included.
+
+**Measured held-out results.** Same 323 observed handwritten sketches, 286 fitted, 281 raw three-neighbor, 33 fit-majority. Paired table: 276 both correct; 10 candidate only; five reference only; 32 neither. The audit does not calculate an independent-case p-value because the archive does not identify writers. Some individual digit recalls decrease even though total hits increase. The audit’s support and drop settings are descriptive policy checks, not statistically validated confidence gates.
+
+**Replay.** With the exact UCI ZIP, run `python pairverdict.py train original.zip replay`. All eight original outputs in the source package reproduce. `predict` reads rows in the same measured 16×16 row-major format. The comparative audit checks labels and manifests; attribution and byte digests are not independent authentication. Original tooling MIT. Original numeric examples, stored fit references and weights retain the Semeion data's CC BY 4.0 [attribution](NOTICE) and [source identity](PROVENANCE.md).
+
+Created by Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.

@@ -1,0 +1,4 @@
+{
+  "max_recall_drop": 0.05,
+  "min_support": 25
+}

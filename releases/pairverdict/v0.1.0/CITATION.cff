@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: Cite PairVerdict and the original Semeion measurement collection.
+title: "PairVerdict: exact same-cohort classifier audits"
+version: 0.1.0
+authors:
+  - given-names: Adam Joseph
+    family-names: Rivers
+    affiliation: Synthicsoft Labs LLC
+repository-code: https://github.com/mitty93-lang/StackWeft
+license: MIT
+abstract: "Creator: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. Observed Semeion digit archive and derived references retain source attribution and CC BY 4.0, DOI 10.24432/C5SC8V."

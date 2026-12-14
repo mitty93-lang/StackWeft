@@ -1,0 +1,1946 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "input_sha256": "c849ae84952f615a4cd573c114651c49e2979312f0cc1a6495192b3c29915996",
+  "records": [
+    {
+      "candidate": 0,
+      "id": "heldout-0001",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0002",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0003",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0004",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0005",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0006",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0007",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0008",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0009",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0010",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0011",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0012",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0013",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0014",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0015",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0016",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0017",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0018",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0019",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0020",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0021",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0022",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0023",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0024",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0025",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0026",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0027",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0028",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0029",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0030",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0031",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0032",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0033",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0034",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0035",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0036",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0037",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0038",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0039",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0040",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0041",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0042",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0043",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0044",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0045",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0046",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0047",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0048",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0049",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0050",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0051",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0052",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0053",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0054",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0055",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0056",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0057",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0058",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0059",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0060",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0061",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0062",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0063",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0064",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0065",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0066",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0067",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0068",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0069",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0070",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0071",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0072",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0073",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0074",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0075",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0076",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0077",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0078",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0079",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0080",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0081",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0082",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0083",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0084",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0085",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0086",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0087",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0088",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0089",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0090",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0091",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0092",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0093",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0094",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0095",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0096",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0097",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0098",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0099",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0100",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0101",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0102",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0103",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0104",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0105",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0106",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0107",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0108",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0109",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0110",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0111",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0112",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0113",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0114",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0115",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0116",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0117",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0118",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0119",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0120",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0121",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0122",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0123",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0124",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0125",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0126",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0127",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0128",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0129",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0130",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0131",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0132",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0133",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0134",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0135",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0136",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0137",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0138",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0139",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0140",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0141",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0142",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0143",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0144",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0145",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0146",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0147",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0148",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0149",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0150",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0151",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0152",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0153",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0154",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0155",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0156",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0157",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0158",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0159",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0160",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0161",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0162",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 4,
+      "id": "heldout-0163",
+      "majority": 1,
+      "raw": 4
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0164",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0165",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0166",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0167",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0168",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0169",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0170",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0171",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0172",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0173",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0174",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0175",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0176",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0177",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0178",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0179",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0180",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0181",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0182",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0183",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0184",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0185",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0186",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0187",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0188",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0189",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0190",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0191",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0192",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0193",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0194",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0195",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0196",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0197",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0198",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0199",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0200",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0201",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0202",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0203",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0204",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0205",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0206",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0207",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0208",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0209",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0210",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0211",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0212",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0213",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0214",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0215",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0216",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0217",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0218",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0219",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0220",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0221",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0222",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0223",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0224",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0225",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0226",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0227",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0228",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0229",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0230",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0231",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0232",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0233",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0234",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0235",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0236",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0237",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0238",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0239",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0240",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0241",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0242",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0243",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0244",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0245",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0246",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0247",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0248",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0249",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0250",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0251",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0252",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0253",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0254",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0255",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0256",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0257",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0258",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0259",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0260",
+      "majority": 1,
+      "raw": 7
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0261",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 6,
+      "id": "heldout-0262",
+      "majority": 1,
+      "raw": 6
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0263",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0264",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0265",
+      "majority": 1,
+      "raw": 2
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0266",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0267",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0268",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0269",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0270",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 2,
+      "id": "heldout-0271",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0272",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0273",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0274",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0275",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0276",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0277",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0278",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0279",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0280",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0281",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0282",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0283",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0284",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0285",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0286",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0287",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0288",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0289",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0290",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0291",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0292",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0293",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0294",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0295",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0296",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0297",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0298",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0299",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0300",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0301",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0302",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0303",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0304",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0305",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0306",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0307",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0308",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 0,
+      "id": "heldout-0309",
+      "majority": 1,
+      "raw": 0
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0310",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 8,
+      "id": "heldout-0311",
+      "majority": 1,
+      "raw": 8
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0312",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 1,
+      "id": "heldout-0313",
+      "majority": 1,
+      "raw": 1
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0314",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0315",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0316",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0317",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0318",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0319",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 9,
+      "id": "heldout-0320",
+      "majority": 1,
+      "raw": 9
+    },
+    {
+      "candidate": 3,
+      "id": "heldout-0321",
+      "majority": 1,
+      "raw": 3
+    },
+    {
+      "candidate": 5,
+      "id": "heldout-0322",
+      "majority": 1,
+      "raw": 5
+    },
+    {
+      "candidate": 7,
+      "id": "heldout-0323",
+      "majority": 1,
+      "raw": 9
+    }
+  ],
+  "schema": "pairverdict.predictions.v1",
+  "weights_sha256": "6c078a1f2344e69a2398574f524e0c49ac55770c6a23f004b4a1b3d3a2cfd2b4"
+}

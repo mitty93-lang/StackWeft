@@ -1,0 +1,1294 @@
+[
+  {
+    "id": "heldout-0001",
+    "ink_hex": "00ff07830f031e031c0378067006f00cf018b018307030e031c01b801f000600"
+  },
+  {
+    "id": "heldout-0002",
+    "ink_hex": "007e01fe033e061b0c3b1e7330e731c66386e70ec61ccc38dc70f9c0ff803c00"
+  },
+  {
+    "id": "heldout-0003",
+    "ink_hex": "1ff87c1c700ee007c003dc037003e003c006c00ec01cc038c1f07f807f001c00"
+  },
+  {
+    "id": "heldout-0004",
+    "ink_hex": "07f01e9c300e6006e002c003c003c003c003c003c002c006600c701c3ff00fc0"
+  },
+  {
+    "id": "heldout-0005",
+    "ink_hex": "07f80f1c0c0e9806d807d803d803c003c003c003c0036006701e381c1ff807c0"
+  },
+  {
+    "id": "heldout-0006",
+    "ink_hex": "01fc078c1e0738077003f003e003c003c007c007c00ec01ce07c60f07fe01e00"
+  },
+  {
+    "id": "heldout-0007",
+    "ink_hex": "1ff0383c700ec002c003c0038003c003c003c006600c7018dc70c7e077803f00"
+  },
+  {
+    "id": "heldout-0008",
+    "ink_hex": "0ff83c18380c600ec0066006e003c003c003c003e0036006380e1c1c07b801e0"
+  },
+  {
+    "id": "heldout-0009",
+    "ink_hex": "03f80ffc1e0c380e70066007e003c003c003c007c006c01ec03ce0787fe03fc0"
+  },
+  {
+    "id": "heldout-0010",
+    "ink_hex": "0ffc3e1e780e60036003c003c003c003c007c006c01cc03ce03870f03fe01f80"
+  },
+  {
+    "id": "heldout-0011",
+    "ink_hex": "03f80f3c5c0ef806f007f003e003e003e003e003c006e00ee01c70783ff00f80"
+  },
+  {
+    "id": "heldout-0012",
+    "ink_hex": "1ffc3f8ef806f807f007f006f006e00ee01ee01ce038707070e07fc03f800600"
+  },
+  {
+    "id": "heldout-0013",
+    "ink_hex": "0ffc1c0c3c063806f007e003e003c003c003c003c007c007e00e781c3ff807c0"
+  },
+  {
+    "id": "heldout-0014",
+    "ink_hex": "0ff87c7cf83ef007e001c003c00380038006800e8018c000c000f0007f800400"
+  },
+  {
+    "id": "heldout-0015",
+    "ink_hex": "1ffc3c1e700ef007e007c003c003c003f007e007700e701c303838f01fe00780"
+  },
+  {
+    "id": "heldout-0016",
+    "ink_hex": "00fe03c60e03180338036003c00380030006300c301c3038206031e03f803c00"
+  },
+  {
+    "id": "heldout-0017",
+    "ink_hex": "0ffc1f9e7c077003e003e003c003c003c003c006c00ee01ce03870f03fc01f80"
+  },
+  {
+    "id": "heldout-0018",
+    "ink_hex": "003800ee0006c0028003800180018001c0014001600138011c03070703fe0070"
+  },
+  {
+    "id": "heldout-0019",
+    "ink_hex": "1fe03ff07ff8ee1cdc0edc0ff807f807f807f807fc0f7c0e781e3c3c1ff80fe0"
+  },
+  {
+    "id": "heldout-0020",
+    "ink_hex": "07fc0f0e1c063803300370037003e003e007f006f00ef00cf81c7c787ff03fc0"
+  },
+  {
+    "id": "heldout-0021",
+    "ink_hex": "03fc07ec0fc61f0f1efe1df63fc63f0c7e0c780c7038e030f0f0f1c0bf801e00"
+  },
+  {
+    "id": "heldout-0022",
+    "ink_hex": "03fc078e1e073c077803f803f003f003c003c007e00ee00e601c78f83fe01f80"
+  },
+  {
+    "id": "heldout-0023",
+    "ink_hex": "03c01ff83ffc701c600ee006e007e003e003e003c007c006e00ef07c7ff00fc0"
+  },
+  {
+    "id": "heldout-0024",
+    "ink_hex": "00000fc01ff0781ce00ec006c003c003c003c003e002780e1e1c07f800e00000"
+  },
+  {
+    "id": "heldout-0025",
+    "ink_hex": "3ff0703c600cc004c0028003800100010001800380038006c00c601c7ff80fc0"
+  },
+  {
+    "id": "heldout-0026",
+    "ink_hex": "03f00ff83c1c700ee007c003e003e003e003e003e006f00ef01c78781ff00780"
+  },
+  {
+    "id": "heldout-0027",
+    "ink_hex": "0fe01c18380e6006e003c003c0038001800180038003c006c00c603c38f01fc0"
+  },
+  {
+    "id": "heldout-0028",
+    "ink_hex": "1fc8386c603ce006c006c006c007c00380038007c007c006700e1e3c0ff800c0"
+  },
+  {
+    "id": "heldout-0029",
+    "ink_hex": "03fc07061c0630037003e003c003d80398038c068c0e8c0c8c18c67867e023c0"
+  },
+  {
+    "id": "heldout-0030",
+    "ink_hex": "000000601ff83e1ef80ef803e003c003c003c007e00e783e3ff80fc000000000"
+  },
+  {
+    "id": "heldout-0031",
+    "ink_hex": "01fe038706030c031c033e073806380e780c6038e078c0e0c1c0c780fe007c00"
+  },
+  {
+    "id": "heldout-0032",
+    "ink_hex": "003e080238033003300760066006c004c01cc018c030c060e1e0e7807f003c00"
+  },
+  {
+    "id": "heldout-0033",
+    "ink_hex": "007c0006000307031f03380370036002c002c006800c80188030c0e07f803e00"
+  },
+  {
+    "id": "heldout-0034",
+    "ink_hex": "01fe000f000f000f001e003e0038007801f803e007c00f003e007c00e0008000"
+  },
+  {
+    "id": "heldout-0035",
+    "ink_hex": "00070007000e000e000e003e003e007e01ee038eff0e000e000e000600060002"
+  },
+  {
+    "id": "heldout-0036",
+    "ink_hex": "0007000f001e003c007800f003e003c01f80ff80f300070006800f800f000600"
+  },
+  {
+    "id": "heldout-0037",
+    "ink_hex": "0007000e001c007c01d80f18fc18c038003800300070007000e000e000c000c0"
+  },
+  {
+    "id": "heldout-0038",
+    "ink_hex": "000300070006000e000c001c00380070007000f003e006600e601c60f860e000"
+  },
+  {
+    "id": "heldout-0039",
+    "ink_hex": "001e003e003e003c007800f807f80f381e38f83c801c001c001c000e000f0007"
+  },
+  {
+    "id": "heldout-0040",
+    "ink_hex": "00070007001e001c003c00f801f007f01fe038e0f1e001c00180038003800100"
+  },
+  {
+    "id": "heldout-0041",
+    "ink_hex": "0007001e003c00f803f807f01ee0f8e0c1c003c00380070006000e000e000e00"
+  },
+  {
+    "id": "heldout-0042",
+    "ink_hex": "0007000f000f000f000f000f000e000e001c001c003c00fc01cc078c7e06f003"
+  },
+  {
+    "id": "heldout-0043",
+    "ink_hex": "00070006001e001c003800e001c00f807f00c6000c001c003800700060007000"
+  },
+  {
+    "id": "heldout-0044",
+    "ink_hex": "001f003f003b003b003b003b003e003e003c0038007800f803dc0f1c7e08f000"
+  },
+  {
+    "id": "heldout-0045",
+    "ink_hex": "0007000e001c007c007c01dc039c07183e18f0188038003800180018001c000c"
+  },
+  {
+    "id": "heldout-0046",
+    "ink_hex": "00c000c001c003c006c00cc03cc070c0e0e000e00060006007ff0fe00fe00060"
+  },
+  {
+    "id": "heldout-0047",
+    "ink_hex": "0007000f000e000e000c003c00ec018c1f0c780cc00c000c000c000e000e0004"
+  },
+  {
+    "id": "heldout-0048",
+    "ink_hex": "000f003e007c01fc03980f383c38f070c06000e000c000c001c0018003800300"
+  },
+  {
+    "id": "heldout-0049",
+    "ink_hex": "00f000f001f000f001e001e003c007c00f800f000f001e001e001c001c001800"
+  },
+  {
+    "id": "heldout-0050",
+    "ink_hex": "003000300038003800300030007000e000e003a007200e20383071f8c1ff00e0"
+  },
+  {
+    "id": "heldout-0051",
+    "ink_hex": "0007001e001c007c00fc03d807181e387070e07080e000e000e000c001e000e0"
+  },
+  {
+    "id": "heldout-0052",
+    "ink_hex": "003800380038003c007c00fe01ce038e070e0e0e3c0ff007e007000700070007"
+  },
+  {
+    "id": "heldout-0053",
+    "ink_hex": "000f003e01fc03f8fff8f07800780078007800780078007800780078003f000c"
+  },
+  {
+    "id": "heldout-0054",
+    "ink_hex": "0030003000300070007000f001f0011003188e18f818f01c000c000600070003"
+  },
+  {
+    "id": "heldout-0055",
+    "ink_hex": "01800180038003800f801d80198039c0e1c0c0c080c000c000c01ffe3fff0080"
+  },
+  {
+    "id": "heldout-0056",
+    "ink_hex": "000f000e001e001c007c00f803f007f01ef038e0f0e000c000c000c000f00030"
+  },
+  {
+    "id": "heldout-0057",
+    "ink_hex": "001c001c001c00180018003800f8019803181e18f00ce00c000c078c07ff0007"
+  },
+  {
+    "id": "heldout-0058",
+    "ink_hex": "007e007e007c007c03f80f381c1c001c001e000e0006000e003c0070ffff1dfc"
+  },
+  {
+    "id": "heldout-0059",
+    "ink_hex": "001f003e007800f001e007c0038007000f000c001c0070007000e000e000c000"
+  },
+  {
+    "id": "heldout-0060",
+    "ink_hex": "001f007f03fe0fbc3c78107000e003c007800e001c003c0078007000e000c000"
+  },
+  {
+    "id": "heldout-0061",
+    "ink_hex": "0007000700070007000f000e000c001c003c007800d803981e183818f018c000"
+  },
+  {
+    "id": "heldout-0062",
+    "ink_hex": "00e000e001e001c007e00ee01ce030e0e060006000600030003000300ffe01ff"
+  },
+  {
+    "id": "heldout-0063",
+    "ink_hex": "0007001f007f00f703c70f871e073806f00e000e000e000e000e000e000e000c"
+  },
+  {
+    "id": "heldout-0064",
+    "ink_hex": "000f000f000b001b001f001e001e001c001c0038007800f803cc070efe077000"
+  },
+  {
+    "id": "heldout-0065",
+    "ink_hex": "00ff003e007000f000e003e0038007801f001c0038007000e000e000c000c000"
+  },
+  {
+    "id": "heldout-0066",
+    "ink_hex": "007801f001e003e003e003c007c007000f000e000e001e003c00380018000e00"
+  },
+  {
+    "id": "heldout-0067",
+    "ink_hex": "7fc0c1e000e000f000e001e001c007801f007800f000c000e0007f801fff00ff"
+  },
+  {
+    "id": "heldout-0068",
+    "ink_hex": "07f0007c000e000300070006001e003803f02f80fe0007000300030003e00080"
+  },
+  {
+    "id": "heldout-0069",
+    "ink_hex": "3f80fbc0f0e07fe038e001c00380038007000e001c0038007000f01ffffc7f80"
+  },
+  {
+    "id": "heldout-0070",
+    "ink_hex": "7f00e300f300370006000e000c0018003000700060006000600060007fff1ff8"
+  },
+  {
+    "id": "heldout-0071",
+    "ink_hex": "1fe03c70e0308030806000c001c00180030007000c001c07181c19f81fc00e00"
+  },
+  {
+    "id": "heldout-0072",
+    "ink_hex": "0ffc7e1ef00eff8e3f0c003c003800f001e003c00f801f003c0038003fee1fff"
+  },
+  {
+    "id": "heldout-0073",
+    "ink_hex": "1f803f80e380838007000e000c001c003c007000f000e000e000ffff7fe00e40"
+  },
+  {
+    "id": "heldout-0074",
+    "ink_hex": "ffff40ff0006001c007001e003800f001e00380038007000700078003e000ffe"
+  },
+  {
+    "id": "heldout-0075",
+    "ink_hex": "1f003b807380618001c0018003800380038007000e00fe00ff00e3f0007f000f"
+  },
+  {
+    "id": "heldout-0076",
+    "ink_hex": "7ff00030003000300070006000c003801e0038007000e000c000c000f1ff7df0"
+  },
+  {
+    "id": "heldout-0077",
+    "ink_hex": "0ffc0f3f0007000f003e007801f0038007003e0070007000e000c01effff7ff0"
+  },
+  {
+    "id": "heldout-0078",
+    "ink_hex": "3f00e380838003800380070006000e000e003c00380070007003607e7ff01e00"
+  },
+  {
+    "id": "heldout-0079",
+    "ink_hex": "0ff83c1820180078006000c007c00e001e007c007000e000e000e000fe003fff"
+  },
+  {
+    "id": "heldout-0080",
+    "ink_hex": "07e00cf0043800380038007000e001c007800f003c007800f000c000ffff7ff8"
+  },
+  {
+    "id": "heldout-0081",
+    "ink_hex": "f0001e000600070007000700060006000c001c00380030007003e003fffe3f00"
+  },
+  {
+    "id": "heldout-0082",
+    "ink_hex": "0ff01e701870007001e003801f0018003000f000c000c000e000ffff1fe00100"
+  },
+  {
+    "id": "heldout-0083",
+    "ink_hex": "fe008f00038003800380038003000f000e001c007800e000e000ffff7ff01200"
+  },
+  {
+    "id": "heldout-0084",
+    "ink_hex": "3f80ffc0c0c0e0e0f0e000e000c001c0038003800f000e003c0038007fff1f80"
+  },
+  {
+    "id": "heldout-0085",
+    "ink_hex": "01fe078f1c03380330073007000e001c003800f003c00f803e00f81cfffffc00"
+  },
+  {
+    "id": "heldout-0086",
+    "ink_hex": "1ff07838e018803800380030006000e001c0038007001e00380071ffffe0f800"
+  },
+  {
+    "id": "heldout-0087",
+    "ink_hex": "03e0077006300430043007300760006000e001c1038307067e0eff3cf3f000e0"
+  },
+  {
+    "id": "heldout-0088",
+    "ink_hex": "007e00e601c301030307000e003c00e071e0ff80fc002e08060c073c03f801e0"
+  },
+  {
+    "id": "heldout-0089",
+    "ink_hex": "f000f8005c000e000700030003000300030006000e001c0018001f000ffc000f"
+  },
+  {
+    "id": "heldout-0090",
+    "ink_hex": "00f8009800180030007000e001c0038007000e00fc03f007f80e383c1ff80fe0"
+  },
+  {
+    "id": "heldout-0091",
+    "ink_hex": "7fc0e0e040e000e000e001c0038007000e001c0038007000e000c000ffff7fc0"
+  },
+  {
+    "id": "heldout-0092",
+    "ink_hex": "01f803fc0f1c1c1838387070e0e0c1c0c180c30006000e000e0007cf01fe0078"
+  },
+  {
+    "id": "heldout-0093",
+    "ink_hex": "ff80c1c000e000700030003000300030006000e0018003800300038001ff00fe"
+  },
+  {
+    "id": "heldout-0094",
+    "ink_hex": "0f001f803f80f380e300e300c7000e000e001e0038003800f000ffffffffffe0"
+  },
+  {
+    "id": "heldout-0095",
+    "ink_hex": "3f007f8061e020600ff00790001000100030006001e003007e00e000fffc0007"
+  },
+  {
+    "id": "heldout-0096",
+    "ink_hex": "003f00070007000e00fe03e007800e007c00e000e000c000f8003f800ffe003e"
+  },
+  {
+    "id": "heldout-0097",
+    "ink_hex": "7f00e380c180808081808180030007001e0038007003c006c01ce1f87fc03e00"
+  },
+  {
+    "id": "heldout-0098",
+    "ink_hex": "1fe0fff0c07000700070006000e001c003c0038007000e003c3f38fc3ff01e00"
+  },
+  {
+    "id": "heldout-0099",
+    "ink_hex": "fff80f1800380030007003c007803ff0383c000c000e0007000300037fff03fe"
+  },
+  {
+    "id": "heldout-0100",
+    "ink_hex": "07fc0e1e180e000e000e001c00380038007e000300030007000e003cfff01f00"
+  },
+  {
+    "id": "heldout-0101",
+    "ink_hex": "7ff0f0f8807800f007e00f000700038001e00078001c000e700670073fff03fc"
+  },
+  {
+    "id": "heldout-0102",
+    "ink_hex": "ffe0fff00078007803f00fc01f800fc003c001f8003c001e001e07ff07fc00c0"
+  },
+  {
+    "id": "heldout-0103",
+    "ink_hex": "ffc000e000300030007001e03fe000f8001e0007000300030007601e3ff80080"
+  },
+  {
+    "id": "heldout-0104",
+    "ink_hex": "1fe038702070007000e001c00380030001fe000f00030007000e001ce078ffe0"
+  },
+  {
+    "id": "heldout-0105",
+    "ink_hex": "ff80e1c0606000c001c03fc003f00038000e00073c03f003c003e00f7cf81fe0"
+  },
+  {
+    "id": "heldout-0106",
+    "ink_hex": "7fe0707c001c000c003c7ff87fc007f0007c001c000f0007000f003efffc1e00"
+  },
+  {
+    "id": "heldout-0107",
+    "ink_hex": "0fe0003800180018007800e01fc01fc0007c000600030003000e003c5ff0ff00"
+  },
+  {
+    "id": "heldout-0108",
+    "ink_hex": "1fe00878001c000401fc03000300018000e00030001c000cc00760033f8f00fe"
+  },
+  {
+    "id": "heldout-0109",
+    "ink_hex": "1ffcfe0e000e003c007007e01c001c001ff000f8001e0007000e001c07f8ff00"
+  },
+  {
+    "id": "heldout-0110",
+    "ink_hex": "01ff00030006003e00f003c007c001f0007800180038003001f00780ff00f000"
+  },
+  {
+    "id": "heldout-0111",
+    "ink_hex": "0ff0187018700070006000c00180038001fe0007000300030007001ec0f8ffe0"
+  },
+  {
+    "id": "heldout-0112",
+    "ink_hex": "0fc018e000e001c007800ff0003c000f0f0300030003c003e0067c0e0ffc01f0"
+  },
+  {
+    "id": "heldout-0113",
+    "ink_hex": "1ffc000e0007000e00fc03e00f00078001f0003000380038e070e1e07fc01c00"
+  },
+  {
+    "id": "heldout-0114",
+    "ink_hex": "ffe08ff8001c0038007803e01f803c007f003ffc001f0003000700fefff83c00"
+  },
+  {
+    "id": "heldout-0115",
+    "ink_hex": "fffce03e001c003800f003e007801f001ff800ff001f0007000f003e03f80780"
+  },
+  {
+    "id": "heldout-0116",
+    "ink_hex": "1fe0f8608060006000e03fc07ff83c3c000e000700036007e01ec03cfff00400"
+  },
+  {
+    "id": "heldout-0117",
+    "ink_hex": "0ff00c3800180018003800e03f803fe0007c000e000700030003000ffffcff80"
+  },
+  {
+    "id": "heldout-0118",
+    "ink_hex": "1ffc783f00070007001e03f83f801fc001f8001e000700030003000fc0fcffc0"
+  },
+  {
+    "id": "heldout-0119",
+    "ink_hex": "1ff8fe3c001c003c003000f001e00180038003c001ff0007003f01fc3fe03000"
+  },
+  {
+    "id": "heldout-0120",
+    "ink_hex": "0ffcfc0e800e000e001c01f83ff83f1c1c0f000300030007000ff01e7ff80180"
+  },
+  {
+    "id": "heldout-0121",
+    "ink_hex": "01ff03830707001e003800f01ff00c38001c000e000600070006c01efffc07e0"
+  },
+  {
+    "id": "heldout-0122",
+    "ink_hex": "0fe01ff01ef000e001e003c0038003c003f000f8003e000ec00fff0ffffe0ff8"
+  },
+  {
+    "id": "heldout-0123",
+    "ink_hex": "7f000380018007801e007800f8003f8001f8001e00060007000f001cfff83f80"
+  },
+  {
+    "id": "heldout-0124",
+    "ink_hex": "3fff6003400300020006003c0060ffc0ffc000c000c00080018087009c00f000"
+  },
+  {
+    "id": "heldout-0125",
+    "ink_hex": "03fe0307000300070006031e03f801c00060007000380018e01ce01cfc3c1ff8"
+  },
+  {
+    "id": "heldout-0126",
+    "ink_hex": "1fe0386000700060006003c0ff00ffc000f8001c000700070007007e37e03f00"
+  },
+  {
+    "id": "heldout-0127",
+    "ink_hex": "7ffce00f000701fe0300030001e000700018000e00073003300318060ffe01e0"
+  },
+  {
+    "id": "heldout-0128",
+    "ink_hex": "7fe0f0700070006001e003800e001ff01c7e000700030007000f003c01f003c0"
+  },
+  {
+    "id": "heldout-0129",
+    "ink_hex": "fff0f8780038007803e00f003c001e000ff0003e000600030007001e0ffc0f80"
+  },
+  {
+    "id": "heldout-0130",
+    "ink_hex": "ffe080f0003000e003c00f00ff80c7e0007c000e000720033007380e1ffc01e0"
+  },
+  {
+    "id": "heldout-0131",
+    "ink_hex": "0018007800f001e0038007001e0038007007e01ec1fcff9c001800380038001c"
+  },
+  {
+    "id": "heldout-0132",
+    "ink_hex": "001c00180030007001c003800f031c07780ffffec0f800180030007000700020"
+  },
+  {
+    "id": "heldout-0133",
+    "ink_hex": "07800e001c001800300070006000e007c006c00ec00ee0ec7f8e000e00060002"
+  },
+  {
+    "id": "heldout-0134",
+    "ink_hex": "00030007003e007c03f81f7078e0e1c0c380e7f87ff00c001c00380070007000"
+  },
+  {
+    "id": "heldout-0135",
+    "ink_hex": "01b801f001e001c007c00ec01ee03ce0fcfffff8f0e000e000e000e000e000e0"
+  },
+  {
+    "id": "heldout-0136",
+    "ink_hex": "00e001c0038007001e0038007801e003e007f0077fff1ffe001c001c001c0008"
+  },
+  {
+    "id": "heldout-0137",
+    "ink_hex": "30006008e018c018c0308070c070c060e06370fe3ff800c000c000c000c00040"
+  },
+  {
+    "id": "heldout-0138",
+    "ink_hex": "0c001c001c001c00180018003800380f7c3e7ffe600ee00ec00ec00c001c0008"
+  },
+  {
+    "id": "heldout-0139",
+    "ink_hex": "003000e001e0038007000e003e003800f00fffff1f380038007800f000f80070"
+  },
+  {
+    "id": "heldout-0140",
+    "ink_hex": "0007001c0030006001c003000e001800701cc018f87000c001c0030006000600"
+  },
+  {
+    "id": "heldout-0141",
+    "ink_hex": "0c003c0078007000e007e006e00ee00e780e1ffe001e000c001c000c000c0004"
+  },
+  {
+    "id": "heldout-0142",
+    "ink_hex": "007801e003800f001e0038007000e000e03fc3feffbc7e7800f000c001c000c0"
+  },
+  {
+    "id": "heldout-0143",
+    "ink_hex": "00f001f001f003f00f700ec01cc018c070c0f1cfc7fffffcc180038003800180"
+  },
+  {
+    "id": "heldout-0144",
+    "ink_hex": "0038007003f007800e003e007800e000e01ee3fffffc007000f003c003800100"
+  },
+  {
+    "id": "heldout-0145",
+    "ink_hex": "0380078007801f803bc031c0e1c0c0e0c0fffff80070003000380018001c000c"
+  },
+  {
+    "id": "heldout-0146",
+    "ink_hex": "018003000e001c00180070006002c00fc00ef00e3ffc000c000c000c000f000e"
+  },
+  {
+    "id": "heldout-0147",
+    "ink_hex": "007000c003c0038007800e001e001c007800f00ff03ffffe7fbe003c003c001c"
+  },
+  {
+    "id": "heldout-0148",
+    "ink_hex": "000e001e003800f001e003c00f001e001c00780ef01ee07efffe7c1e000e0007"
+  },
+  {
+    "id": "heldout-0149",
+    "ink_hex": "00c001c00380038007000e001c7838e770ffe1f0c7c0fee07060006000600060"
+  },
+  {
+    "id": "heldout-0150",
+    "ink_hex": "0e000c00380030007000e00cc00cc00cc01ffffc3e1c001c00180018001c000c"
+  },
+  {
+    "id": "heldout-0151",
+    "ink_hex": "1000300060204060c0e080c080c3c3fe3ff00180018001800180018001800180"
+  },
+  {
+    "id": "heldout-0152",
+    "ink_hex": "3000200060006000c000c070c0f0e0c07fc01fff038003800300030003000300"
+  },
+  {
+    "id": "heldout-0153",
+    "ink_hex": "380070007000e000e000e01ee01ce01cf07f7ffc0e1c003c0038003800380030"
+  },
+  {
+    "id": "heldout-0154",
+    "ink_hex": "00c0018003000f000c0018003807700ee01ec1f8fff0ff700070007000700060"
+  },
+  {
+    "id": "heldout-0155",
+    "ink_hex": "0006001e003e007e01cc03980f181c307830e036c7fffff00060006000e00040"
+  },
+  {
+    "id": "heldout-0156",
+    "ink_hex": "0c000c001c00380038003000700f601fe01fc03ec03cfff800380038001c0006"
+  },
+  {
+    "id": "heldout-0157",
+    "ink_hex": "038007800f001e001e003c007800700ef01ee01cfffcfff800780078003c000f"
+  },
+  {
+    "id": "heldout-0158",
+    "ink_hex": "180038007000e000e000c000c000c007e00fe07e79fc3fdc001c001c000e0007"
+  },
+  {
+    "id": "heldout-0159",
+    "ink_hex": "30003000600060006030e030c030c030c030c0fffff000300030002000200020"
+  },
+  {
+    "id": "heldout-0160",
+    "ink_hex": "00c001c0038307060e0c0c0c181c3018703ce03cc07cc1f8ffe078c001800080"
+  },
+  {
+    "id": "heldout-0161",
+    "ink_hex": "038007001f003f007700e300c3fffffcff80038001c001c001c000c000e00060"
+  },
+  {
+    "id": "heldout-0162",
+    "ink_hex": "00c001c0038007800e001c07780f700fe00ffe1f3ffe03fc0038003800780030"
+  },
+  {
+    "id": "heldout-0163",
+    "ink_hex": "0e000c0038007000e000e000e00ec00ee03fe0ff3fcf0e0f000e000e000f000e"
+  },
+  {
+    "id": "heldout-0164",
+    "ink_hex": "06031e1f3ffc6fe0c000c000700038001c000e00060006000e001c00f800f000"
+  },
+  {
+    "id": "heldout-0165",
+    "ink_hex": "07ff1f800e000c000c001c0018001f003fc010e00070003000300070ffe07c00"
+  },
+  {
+    "id": "heldout-0166",
+    "ink_hex": "03e007f80f7f0e000c001c001c001c001f00078003c001c003800f80fc007000"
+  },
+  {
+    "id": "heldout-0167",
+    "ink_hex": "00ff0ff80f000e001c0038003ff80ffc000f000300030007001e00fcfff07c00"
+  },
+  {
+    "id": "heldout-0168",
+    "ink_hex": "07ff06000c0018000c000c000e0006000300038001800080c0c060c038c00fc0"
+  },
+  {
+    "id": "heldout-0169",
+    "ink_hex": "00ff03fc0ff00e000e000f00070003c001f8003c000f000700fffffce0003800"
+  },
+  {
+    "id": "heldout-0170",
+    "ink_hex": "03fe0ffe3c007000e000f0007f8007e000f8001c000e000600077c1e7ffc0ff0"
+  },
+  {
+    "id": "heldout-0171",
+    "ink_hex": "00f81ff0fe008000c000f0003f0003c000f8001e000700030003700e7ffc0fc0"
+  },
+  {
+    "id": "heldout-0172",
+    "ink_hex": "0fff1f803800300060007f00038001c000c000c001c0c180c300c700fe003c00"
+  },
+  {
+    "id": "heldout-0173",
+    "ink_hex": "fff8e03ec003c000c000c000cf80ffe0e03cc00e000700030003000f3c7c0fe0"
+  },
+  {
+    "id": "heldout-0174",
+    "ink_hex": "3fff7800c000c000c780fff8e01c800e000700033803e007c00ec01c79f03f80"
+  },
+  {
+    "id": "heldout-0175",
+    "ink_hex": "03ff1e003000000080008000c000f000ff8007f00018000c001c003800701fc0"
+  },
+  {
+    "id": "heldout-0176",
+    "ink_hex": "07fe1ffc7000e000c000e0007fc001fc000f0007001e003c03f01f80f800e000"
+  },
+  {
+    "id": "heldout-0177",
+    "ink_hex": "0fff7801400040004000c000ff00ffe000780018000c0006000c001c03f80180"
+  },
+  {
+    "id": "heldout-0178",
+    "ink_hex": "03ff00000e001c007800e000fff00078001c000e000e001c703c60707fe01f00"
+  },
+  {
+    "id": "heldout-0179",
+    "ink_hex": "0fff3f007000e000c000dc00ff80e3e0e0f0003800180018f038f0707fe00780"
+  },
+  {
+    "id": "heldout-0180",
+    "ink_hex": "001f00fe01f00fc01c003800380038001e000f0003f00078001c0078fff8fc00"
+  },
+  {
+    "id": "heldout-0181",
+    "ink_hex": "0fff0180018001800180008000c000c000e0006000600060fc60fc601ee007c0"
+  },
+  {
+    "id": "heldout-0182",
+    "ink_hex": "03ffff80c000c000c000c000c000c000fe000fc000c000e000e001c0ff803800"
+  },
+  {
+    "id": "heldout-0183",
+    "ink_hex": "1ffffff0e000c000e0007fc007f800180018003800f003c00f003c00f000e000"
+  },
+  {
+    "id": "heldout-0184",
+    "ink_hex": "00fc0ffc07f01c0038003fe07ff87c3e00070003000f001e007c61e0ffc07c00"
+  },
+  {
+    "id": "heldout-0185",
+    "ink_hex": "003f07f01f001800000020006000e000c000c6009f00f9800180018003000600"
+  },
+  {
+    "id": "heldout-0186",
+    "ink_hex": "0fe0ffe0fc00700070007f007fe07ff0f03c600e000700030003180f1ffc0ff8"
+  },
+  {
+    "id": "heldout-0187",
+    "ink_hex": "01ff07e0c000c000c000c000fc000e000700038001800380038067007e001c00"
+  },
+  {
+    "id": "heldout-0188",
+    "ink_hex": "003f00f00180030006000fc000e00060006000c001c003800f001c00f800c000"
+  },
+  {
+    "id": "heldout-0189",
+    "ink_hex": "1ffffff0e000e000c000c000c000e00078001c000f00038001c060c07fc00f80"
+  },
+  {
+    "id": "heldout-0190",
+    "ink_hex": "1ff87c00c000c000e00078001c000fc001f8001c000f0003000340037fff01f8"
+  },
+  {
+    "id": "heldout-0191",
+    "ink_hex": "07fe1ffc300070006000ffc0fff8c01c000f000300030003000f603c3ff00fc0"
+  },
+  {
+    "id": "heldout-0192",
+    "ink_hex": "7e00fffc00f84000c000e000c000e3c0fffc700f0003000300030007781e3ffc"
+  },
+  {
+    "id": "heldout-0193",
+    "ink_hex": "00ff7ffec0008000c000c000600030000000000000700030c0f0c180ff801000"
+  },
+  {
+    "id": "heldout-0194",
+    "ink_hex": "001f00f003e03f8038006000e000c000e0007fe00030003000e033c0ff007800"
+  },
+  {
+    "id": "heldout-0195",
+    "ink_hex": "003f0ff83f80f000c000e000ff800fc000f0007000e001c007803e00f0008000"
+  },
+  {
+    "id": "heldout-0196",
+    "ink_hex": "000f003801f003800f003c0070007000e7e0cc60f830f060e060f9c07f003e00"
+  },
+  {
+    "id": "heldout-0197",
+    "ink_hex": "00f803e007c00e003e00380070007000e000e7f0fffcfc0ef80f7e3e3ff80380"
+  },
+  {
+    "id": "heldout-0198",
+    "ink_hex": "007f01e003c007000e001e001f803fe078f0f878f038f018301838381ff00e00"
+  },
+  {
+    "id": "heldout-0199",
+    "ink_hex": "0ffe1e033800f000c000c000c000c000c380fff8e01cf00cfc0c7e1c07f800e0"
+  },
+  {
+    "id": "heldout-0200",
+    "ink_hex": "00f801e007c00e003c007000f000e000e000e7f8fc1ef806f807380e3ffe03e0"
+  },
+  {
+    "id": "heldout-0201",
+    "ink_hex": "038007000f000c001c001c003800380038803ffc3c1ff807fc071c0f0ffe01f0"
+  },
+  {
+    "id": "heldout-0202",
+    "ink_hex": "01e003800f001e003c007000f000e000c000c000c000c7fcffff70077fff0ff8"
+  },
+  {
+    "id": "heldout-0203",
+    "ink_hex": "000f003d00f001c007000e001c00180038007ff87c0cf00cf01cbc380ff00400"
+  },
+  {
+    "id": "heldout-0204",
+    "ink_hex": "007f00c303c006000e001c00780070006000c7fccc06f806e00ef83c3ff807c0"
+  },
+  {
+    "id": "heldout-0205",
+    "ink_hex": "1e0038007000c000c000c000c000c1f8c7dcce1e7c03780738031e060f9c00f0"
+  },
+  {
+    "id": "heldout-0206",
+    "ink_hex": "0f001c00700060006000e000c008c03fc1c3c181e307770e7e3c3ff007000380"
+  },
+  {
+    "id": "heldout-0207",
+    "ink_hex": "01e003c007800f001e003c0038007000f000e1f8fffef807f807f00f7efe1ff0"
+  },
+  {
+    "id": "heldout-0208",
+    "ink_hex": "0ffe3fff7800e000e000c300cff0ccf8fc3cf80e7c073c071c030f0707fe0010"
+  },
+  {
+    "id": "heldout-0209",
+    "ink_hex": "007f01e307800e001c0038007000e000e0c0c7fccc1ecc06e006701e3ffc07e0"
+  },
+  {
+    "id": "heldout-0210",
+    "ink_hex": "00f003f007000e001c0038007020e0fcc3fec707c603cc07e60fe61c7ff81fe0"
+  },
+  {
+    "id": "heldout-0211",
+    "ink_hex": "001c00f800e0038007000e001c00380031fe67877e03f003e00ef03cbff80780"
+  },
+  {
+    "id": "heldout-0212",
+    "ink_hex": "001f007300e001c0078006001c001800798063c0eec0f8c0f1c0e380ff003c00"
+  },
+  {
+    "id": "heldout-0213",
+    "ink_hex": "0006003c0000000000000c00380030006000eff0f81ec006c007e007fc7e1ff0"
+  },
+  {
+    "id": "heldout-0214",
+    "ink_hex": "001f00f000c003800e000c00180030007000e000c7c0ffe0f060e0c0ffc03f00"
+  },
+  {
+    "id": "heldout-0215",
+    "ink_hex": "003c007003c00e001c00300060002000fffcf00ec007e003f807783e1ff00300"
+  },
+  {
+    "id": "heldout-0216",
+    "ink_hex": "0ffc3f8e7c00f000e000e000c000e000fff0e078e01ff00778073f0f07fe01f8"
+  },
+  {
+    "id": "heldout-0217",
+    "ink_hex": "007e01fc03c00f803e0038007800f000e000e000e000fffffe07fc077ffe03f0"
+  },
+  {
+    "id": "heldout-0218",
+    "ink_hex": "007c00f007c00e003c00300070006000e000c3f8cffcf807f003fc07cffee7fc"
+  },
+  {
+    "id": "heldout-0219",
+    "ink_hex": "001f007c01f003c007000e001c0038f877fe7e06f806f806f00efc3ceff07fc0"
+  },
+  {
+    "id": "heldout-0220",
+    "ink_hex": "001f007801e003000f0018003f007f80f8e0e060e060c060c0c0c180ff803800"
+  },
+  {
+    "id": "heldout-0221",
+    "ink_hex": "007800e007c00f000e003c0038007800fff8f03ce00ee003e003f01f7ff81fe0"
+  },
+  {
+    "id": "heldout-0222",
+    "ink_hex": "00f007800e00180070006000c000c000c000c030c7fede03d803f01e7ff81f80"
+  },
+  {
+    "id": "heldout-0223",
+    "ink_hex": "01e00f001c0030007000e000c000c3f0df3ef006f003e003600378060ffc0080"
+  },
+  {
+    "id": "heldout-0224",
+    "ink_hex": "001f00f000e0038007000e001c003000707ee1e6c306cf0efc3cf8707fe00400"
+  },
+  {
+    "id": "heldout-0225",
+    "ink_hex": "003f007003e00f000e003c0038007000f1fce31ce61ce018e038e0f07fc03f00"
+  },
+  {
+    "id": "heldout-0226",
+    "ink_hex": "00ff01e30f811c003c0070007ff8fc38f01ee00ec00ec00ee03ce0f07fe01f00"
+  },
+  {
+    "id": "heldout-0227",
+    "ink_hex": "07f81e1f38016000c000c000800087e0ce70dc30f8b878d838f81db00ff003c0"
+  },
+  {
+    "id": "heldout-0228",
+    "ink_hex": "03f00f001c003c007800f000e000e000fff8fffcf00ef80ffc0f0e0f0fff00f8"
+  },
+  {
+    "id": "heldout-0229",
+    "ink_hex": "ffe0ffe000e000e000e000e000e001c0ffffb3fe03c001c001c001c001c00080"
+  },
+  {
+    "id": "heldout-0230",
+    "ink_hex": "fff01078001800380078007000e0fde0ffc07fff0380078007c007c007800780"
+  },
+  {
+    "id": "heldout-0231",
+    "ink_hex": "07ff000e001c003800f000c00780ffe0fff81c00380078007000e000c0008000"
+  },
+  {
+    "id": "heldout-0232",
+    "ink_hex": "ffe00070003000300030003000300070006001ff3fe000c000c0018001800080"
+  },
+  {
+    "id": "heldout-0233",
+    "ink_hex": "3fe0fce0807000700060006000600060006003e001ff00e000e000e000c000c0"
+  },
+  {
+    "id": "heldout-0234",
+    "ink_hex": "3fff0007000e001e003c00700ff8fff0c7800f001e003c0038007000f000e000"
+  },
+  {
+    "id": "heldout-0235",
+    "ink_hex": "03f81e18f018803800300070006003ff3fc03180238003000200060006000400"
+  },
+  {
+    "id": "heldout-0236",
+    "ink_hex": "8030fff00020006000600060006030603fff0060006000600030003c001c000c"
+  },
+  {
+    "id": "heldout-0237",
+    "ink_hex": "600f703f3efc0ff001c003c003000700fe00fff01c2018003800380038003800"
+  },
+  {
+    "id": "heldout-0238",
+    "ink_hex": "fffc07fc00300070006000e001c061c07f800ffe07ff06000c000c001c001c00"
+  },
+  {
+    "id": "heldout-0239",
+    "ink_hex": "c007f01e3ff800300070006000e03ec03fff18c009c001800180038003800380"
+  },
+  {
+    "id": "heldout-0240",
+    "ink_hex": "38003c000f070fff0c380ce00dc003800700fff0fff01c003800300030003800"
+  },
+  {
+    "id": "heldout-0241",
+    "ink_hex": "003800f007e0ffc000c001c00180038003f03fffff8066003e000e000e000e00"
+  },
+  {
+    "id": "heldout-0242",
+    "ink_hex": "ffe0e0f0003800380030003000601fe01fff01800380030006000e001c001800"
+  },
+  {
+    "id": "heldout-0243",
+    "ink_hex": "fe006f8001c000c000c000c000c000c001800f801fff0300070006000e000c00"
+  },
+  {
+    "id": "heldout-0244",
+    "ink_hex": "038f01ff00070006000e01ec00fcfff87c180030003000700060006000600060"
+  },
+  {
+    "id": "heldout-0245",
+    "ink_hex": "301f3ffe1fdc001800f800e001c003800f800f783ff87e00f000e000e000c000"
+  },
+  {
+    "id": "heldout-0246",
+    "ink_hex": "fffe001f00070007000f001e003c0038007000e001e003c0038007800f000600"
+  },
+  {
+    "id": "heldout-0247",
+    "ink_hex": "180f0c0e0ffc00380030006000600060ffe0fff000e000c000c000c000c00080"
+  },
+  {
+    "id": "heldout-0248",
+    "ink_hex": "000f87fefffc047000e000e0ffc0fffc67fc2f000e000e001e001c001c001c00"
+  },
+  {
+    "id": "heldout-0249",
+    "ink_hex": "3fc030f00038001800380070007000e0ffff71c0018003800380030003800380"
+  },
+  {
+    "id": "heldout-0250",
+    "ink_hex": "3f0003800380030007000e000e00fffffe003800380070006000600060006000"
+  },
+  {
+    "id": "heldout-0251",
+    "ink_hex": "001cc03870f01fe00fc0018003000300ffc0cfff0c000c000800180010001000"
+  },
+  {
+    "id": "heldout-0252",
+    "ink_hex": "001e0078fff000e000c00180038003007fc0fffe8e0f0c000c001c0018001800"
+  },
+  {
+    "id": "heldout-0253",
+    "ink_hex": "3803780f781e70f8ffe081c003800700e7f8ffc0580078007000e000c0008000"
+  },
+  {
+    "id": "heldout-0254",
+    "ink_hex": "1f807980c180030003000700060006004600ffff0c000c000c000c0006000600"
+  },
+  {
+    "id": "heldout-0255",
+    "ink_hex": "001ffffffe0c00180030006000e001c0078007fe06000c001c0018003c001c00"
+  },
+  {
+    "id": "heldout-0256",
+    "ink_hex": "ffff0007000f000e001c003000f000c007f83fc00f000e000e001c001e000e00"
+  },
+  {
+    "id": "heldout-0257",
+    "ink_hex": "ffe000e000e000c000c001c001c00180018001bf03f8ffc0ff80038001800180"
+  },
+  {
+    "id": "heldout-0258",
+    "ink_hex": "ffe020f0003800380070006000e001e0ffc41fff03f00700078007c007800700"
+  },
+  {
+    "id": "heldout-0259",
+    "ink_hex": "fff87e3000e000e001c0018003deffff07000e000c001c003800380030002000"
+  },
+  {
+    "id": "heldout-0260",
+    "ink_hex": "00ff1ffff81c0038007000e000e001800380ffff0e000e001c00180038003800"
+  },
+  {
+    "id": "heldout-0261",
+    "ink_hex": "1ff83c1e300338031c070f0f07bcfff8ffc0e0e060e06060306018601fe007c0"
+  },
+  {
+    "id": "heldout-0262",
+    "ink_hex": "007f03e3070f0c1c1cf83fc03f003dc070e0e070c030c030c030e06079e00f00"
+  },
+  {
+    "id": "heldout-0263",
+    "ink_hex": "01f81ffe78066004c00ce038607078f01fc00fe03c7ef00fc003800ffffc1e00"
+  },
+  {
+    "id": "heldout-0264",
+    "ink_hex": "003f006301c30186018e03bc03e003c00f803900e300c300c700ce00fc007c00"
+  },
+  {
+    "id": "heldout-0265",
+    "ink_hex": "03fe06060e07060e071c03f800e003c00fe01c38781ce00ce00ce01c7fe00f80"
+  },
+  {
+    "id": "heldout-0266",
+    "ink_hex": "3fc060606038601c203c00f03fc038e0e03cc00cc006c007e00330071ffe07c0"
+  },
+  {
+    "id": "heldout-0267",
+    "ink_hex": "003f00f303e7070e061c0c780ce01fc01fc038e070c0e0c0c1c08780ce007c00"
+  },
+  {
+    "id": "heldout-0268",
+    "ink_hex": "01ff1f873c3e703871e07f803c007e00f780c180c1c0e0e060e078e01fe00180"
+  },
+  {
+    "id": "heldout-0269",
+    "ink_hex": "01f8079c06180e780ee007c00fc03cf0703c000e00076003c007e0067ffe1ff0"
+  },
+  {
+    "id": "heldout-0270",
+    "ink_hex": "00fe01830303030f019e01f800e000e00ff07e38e01cc00ec00ef00e1ff80080"
+  },
+  {
+    "id": "heldout-0271",
+    "ink_hex": "7fe0c07cc00ef0077e03070f038e01fc01f003b00f301c3018101c380ff003c0"
+  },
+  {
+    "id": "heldout-0272",
+    "ink_hex": "00fe03ff07030e030e070e0e1e1c0e380ff007c007801f8079c060c0ffc0ff80"
+  },
+  {
+    "id": "heldout-0273",
+    "ink_hex": "1fe030303018100c1c1c0ff007c001d01ff8701cc0068003c00360077f7e0ff0"
+  },
+  {
+    "id": "heldout-0274",
+    "ink_hex": "07fc7e0ef00ec01cc078fff01fc01ff0f878c01ec00fe00378071e0707fe0078"
+  },
+  {
+    "id": "heldout-0275",
+    "ink_hex": "07fe0e0e1c071c071c0e1c1e0e3807f00fe01ce078707070e0f0c1c0ff803800"
+  },
+  {
+    "id": "heldout-0276",
+    "ink_hex": "1ffc380730037003700731fc3ff838007800cc0086008300c38041807f800e00"
+  },
+  {
+    "id": "heldout-0277",
+    "ink_hex": "00e803880e080c190c7f0ffc0c700dc00f800f807b80c0c0c0c0c0c073c03f80"
+  },
+  {
+    "id": "heldout-0278",
+    "ink_hex": "1ff8181c201c607861e07f807f00f780c1e08078c01e600770031c030f3f03fc"
+  },
+  {
+    "id": "heldout-0279",
+    "ink_hex": "0ff03c387008601838381c300f7003c00f707c1ce006c0078003e0033fff03f8"
+  },
+  {
+    "id": "heldout-0280",
+    "ink_hex": "01fe07c71f873e073c1e0fb803f001f00ff80c18381e701cf018e078fff03e00"
+  },
+  {
+    "id": "heldout-0281",
+    "ink_hex": "001f003f003e007c007800f001e007c07fe0e0c0c0c0c0c0e1c071c03d800f80"
+  },
+  {
+    "id": "heldout-0282",
+    "ink_hex": "007f00e700870180019801f001c00f807980c0808080c180c180c180ff801f00"
+  },
+  {
+    "id": "heldout-0283",
+    "ink_hex": "0ff818187008e018c038c3f0ffe07c001ff8303c300f30033007100e1f3e03f0"
+  },
+  {
+    "id": "heldout-0284",
+    "ink_hex": "03fe0f070c070c1e0c7c0fe00f0007803f007380e1c0c1c0e0c070603ee00fc0"
+  },
+  {
+    "id": "heldout-0285",
+    "ink_hex": "3ff8601c60076003700730061c3c0cf00f807f00e180c18080c0c0c070c03f80"
+  },
+  {
+    "id": "heldout-0286",
+    "ink_hex": "0ff87ffef00fe01fe07671e03fc01f801fe03cf8f83ee00ee00ee00e7ffc1fe0"
+  },
+  {
+    "id": "heldout-0287",
+    "ink_hex": "0ffe1c0f38073803300738071c0f0e0c07fc0ff8fcf0c038c01ce00c7ffc0ff8"
+  },
+  {
+    "id": "heldout-0288",
+    "ink_hex": "0fe07fe0e001c007e01e703c3cf81fe007800fc01ce03ce038701c700ff001c0"
+  },
+  {
+    "id": "heldout-0289",
+    "ink_hex": "071e3c03c001c0037007381c0f787ff0fff8f03080188018801800303fe00c00"
+  },
+  {
+    "id": "heldout-0290",
+    "ink_hex": "01fe03c70307070707070e0e0e0c0e3c0ff00fc01f803f00f380e380ff800e00"
+  },
+  {
+    "id": "heldout-0291",
+    "ink_hex": "03fe03f6078307030607060e0e7c0ee00fc01f807e00ce008c00cc00dc007800"
+  },
+  {
+    "id": "heldout-0292",
+    "ink_hex": "03fe3c077c07f00ec07efffc7c3c007000e001e007800f001e003c007c007800"
+  },
+  {
+    "id": "heldout-0293",
+    "ink_hex": "7fc0f0fce00e70063807dc0efe3c7ff8038001c000e000e00060007000600060"
+  },
+  {
+    "id": "heldout-0294",
+    "ink_hex": "1fe07c7ee07fc07efff87ff0007000700038003800380038003800f087e0ff00"
+  },
+  {
+    "id": "heldout-0295",
+    "ink_hex": "03fe1f03380360036007fffec07cc0e07fe00ce000c001c001c001c001c00180"
+  },
+  {
+    "id": "heldout-0296",
+    "ink_hex": "01f801f8038c038c03fc01f80070003c000e000f00030007000f007cffe01000"
+  },
+  {
+    "id": "heldout-0297",
+    "ink_hex": "1ffc3c0ef007c007c00efffe0ffc00180078007000f000c001c007c007800600"
+  },
+  {
+    "id": "heldout-0298",
+    "ink_hex": "07ffffff7f1f601e603c7ff83fb8003000300070006000e000e000e000e000c0"
+  },
+  {
+    "id": "heldout-0299",
+    "ink_hex": "0ffe0c073f8771e0e0feffe77c07001c003c00f801e001c00380070007c000f0"
+  },
+  {
+    "id": "heldout-0300",
+    "ink_hex": "01f8078e06070607060f07fe07ff07c30003000300030003e0037c031fff00fc"
+  },
+  {
+    "id": "heldout-0301",
+    "ink_hex": "00fe03870f030c031c070c060f7e07fc00ce0006000600020006c006fffe0fc0"
+  },
+  {
+    "id": "heldout-0302",
+    "ink_hex": "01fe07860e070c0c1cfc0fe00f00030003800380018003800300fe00f8002000"
+  },
+  {
+    "id": "heldout-0303",
+    "ink_hex": "07fc1e067c037006f03e7ff07fc01f000f0007c000e000e000e003e0ff807e00"
+  },
+  {
+    "id": "heldout-0304",
+    "ink_hex": "0ff81c1e30067007e00ee00ef07e7fe61f0e000e000e000c001c007801f00380"
+  },
+  {
+    "id": "heldout-0305",
+    "ink_hex": "0ffc7c06e006e00fffff3fee3fdc003c007800e000e003c007800e001f000c00"
+  },
+  {
+    "id": "heldout-0306",
+    "ink_hex": "1ffc3c04e007e00ff3ff3fc700070007000700070007000f003e003c3ff83f80"
+  },
+  {
+    "id": "heldout-0307",
+    "ink_hex": "1ff8703ce00ec007c003c007ce0fec3f7efe3ffe000600060006000600060006"
+  },
+  {
+    "id": "heldout-0308",
+    "ink_hex": "1ffc780fe003c003c007c00ef83e7ffe3fee000e000e000e000e000e001e03f8"
+  },
+  {
+    "id": "heldout-0309",
+    "ink_hex": "03fe0f031e033c0f3ffe388070006000e000e000e000e000e000e000f800f800"
+  },
+  {
+    "id": "heldout-0310",
+    "ink_hex": "7ff0ef38e738e71ce79cf3f83ff80ff00038000c000e00060007000e0ffe0ff8"
+  },
+  {
+    "id": "heldout-0311",
+    "ink_hex": "7f80e1e0e03ce006f007f803fc077e1c3ff8018000e0006000380018fe380ff0"
+  },
+  {
+    "id": "heldout-0312",
+    "ink_hex": "0fff3ff7707f707c78783ff00670007000e000e001e003c003800f80fe004000"
+  },
+  {
+    "id": "heldout-0313",
+    "ink_hex": "003f00730e671cfe39f81fe001c003800380070007000e001c0038007800e000"
+  },
+  {
+    "id": "heldout-0314",
+    "ink_hex": "3c3e787fe077e07ff0fe7ffe0ff003e000e000e000c000c001c001801f801f80"
+  },
+  {
+    "id": "heldout-0315",
+    "ink_hex": "00fc008c000c0006000c061c067807f0018c0006000700030003c003fe0f1ffc"
+  },
+  {
+    "id": "heldout-0316",
+    "ink_hex": "3fe07070e030f830fe7cfffc7fdc000c000e00060007000700070007fffe81fc"
+  },
+  {
+    "id": "heldout-0317",
+    "ink_hex": "07fc0ff01e783ffe3f1c3f3c3e383ff80ff003e000f8003c001e0007fffff01e"
+  },
+  {
+    "id": "heldout-0318",
+    "ink_hex": "07f80f1c0e0e0e030f020f8e0ffc03f000700030003800180018fff8ffc00800"
+  },
+  {
+    "id": "heldout-0319",
+    "ink_hex": "007f00e301c70fc61fdef9f8e1f0c7e0ffe000600070003000300030f1f0ffe0"
+  },
+  {
+    "id": "heldout-0320",
+    "ink_hex": "1ffcf003c0038001c007fe1e1ffc0fc600060006000600060006000600060006"
+  },
+  {
+    "id": "heldout-0321",
+    "ink_hex": "038003f01ff878f0f078c07cc0fce1ce7f87000300030003000f701e7ffc07e0"
+  },
+  {
+    "id": "heldout-0322",
+    "ink_hex": "01f003f837b07f20ff60e7c0c7c0dde0f8f8001c000f00030003007ebfe0f800"
+  },
+  {
+    "id": "heldout-0323",
+    "ink_hex": "0f7e3c0f380e1c1cfff000f8001c001c0038007800f001e001c003c003800300"
+  }
+]
