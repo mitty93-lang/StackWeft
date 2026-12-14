@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "2007": 109,
+    "2008": 114,
+    "2009": 119
+  },
+  "development": {
+    "all": 111,
+    "bill": 108,
+    "size": 76
+  },
+  "holdout": {
+    "all": 115,
+    "bill": 107,
+    "size": 88
+  },
+  "holdout_sha256": "aa6a8558901ce9b87d61ed59051e3436c9c5dd3de26a5b51661f4e3e3c988b59",
+  "majority": 52,
+  "selected": "all",
+  "source_sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93"
+}
