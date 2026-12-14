@@ -1,0 +1,78 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "creationInfo": {
+    "created": "2026-12-14T23:39:00Z",
+    "creators": [
+      "Organization: Synthicsoft Labs LLC",
+      "Tool: InteropMint-0.1.0"
+    ]
+  },
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://github.com/mitty93-lang/StackWeft/spdx/5c61633948f0cd4fc3854de0c6726f8ee47b601e93c1f6b8c6340b76303057fb",
+  "files": [
+    {
+      "SPDXID": "SPDXRef-ONNX",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5c61633948f0cd4fc3854de0c6726f8ee47b601e93c1f6b8c6340b76303057fb"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./model.onnx",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "MIT"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Weights",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "987e22a75487f3f076cf2d488cecf614d6fc25f8e75667f9263607f36d1d1530"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./weights.json",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "MIT"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Data",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1f3f83c0d8485ae9148061389d19628607e3f5660e3d6f40ec9102fb398bb12f"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "../data/seeds_dataset.txt",
+      "licenseConcluded": "CC-BY-4.0",
+      "licenseInfoInFiles": [
+        "CC-BY-4.0"
+      ]
+    }
+  ],
+  "name": "StackWeft InteropMint trained model",
+  "relationships": [
+    {
+      "relatedSpdxElement": "SPDXRef-ONNX",
+      "relationshipType": "DESCRIBES",
+      "spdxElementId": "SPDXRef-DOCUMENT"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Weights",
+      "relationshipType": "DESCRIBES",
+      "spdxElementId": "SPDXRef-DOCUMENT"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Data",
+      "relationshipType": "DESCRIBES",
+      "spdxElementId": "SPDXRef-DOCUMENT"
+    }
+  ],
+  "spdxVersion": "SPDX-2.3"
+}

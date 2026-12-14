@@ -1,0 +1,29 @@
+{
+  "confusion_rows_actual_columns_predicted": [
+    [
+      16,
+      1,
+      3
+    ],
+    [
+      1,
+      19,
+      0
+    ],
+    [
+      1,
+      0,
+      19
+    ]
+  ],
+  "heldout_records": 60,
+  "heldout_sha256": "27b2fd3b1cfaa069fb775e287a2c086e73a3f5aa9e955e90171a6d4177c065d0",
+  "holdout": {
+    "area_only": 51,
+    "majority": 20,
+    "top1": 54
+  },
+  "reference_parity": 60,
+  "source_sha256": "1f3f83c0d8485ae9148061389d19628607e3f5660e3d6f40ec9102fb398bb12f",
+  "train_records": 150
+}
