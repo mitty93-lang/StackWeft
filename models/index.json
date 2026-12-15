@@ -3550,6 +3550,35 @@
         "SW-25-06"
       ],
       "run": "python canopygate.py predict verified-run/weights.json verified-run/example.json"
+    },
+    {
+      "id": "spotledger-v0.1.0",
+      "name": "SpotLedger",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "9b6eed349c538db0a7f5e77143ce0a22485746e1",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/9b6eed349c538db0a7f5e77143ce0a22485746e1/releases/spotledger/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "5f61040ad493dd7fba519add4a633e32574fb8774833c8d1318f6efcfd117c4d",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/9b6eed349c538db0a7f5e77143ce0a22485746e1/releases/spotledger/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/9b6eed349c538db0a7f5e77143ce0a22485746e1/releases/spotledger/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/9b6eed349c538db0a7f5e77143ce0a22485746e1/releases/spotledger/StackWeft-spotledger-v0.1.0.zip",
+      "archive_sha256": "d5b2987f0826c504b5c4eaaa4e1bf1e9c0b70ca56c05b8aea855250f79d8d7de",
+      "complete_weights": true,
+      "architecture": "Tempered Laplace-smoothed categorical model with exact-feature group holdout",
+      "held_out_records": 188,
+      "held_out_brier": 0.15760915,
+      "baseline_brier": 0.19248202,
+      "held_out_split_sha256": "a2a3a1519a0f3da88a31eb0bac1a26cc5e3d2ccee7aff4def77b06ac2102a1fb",
+      "training_records": 677,
+      "validation_records": 201,
+      "data_source": "https://archive.ics.uci.edu/dataset/89/solar%2Bflare",
+      "data_license": "CC BY 4.0",
+      "data": "UCI Solar Flare corrected 1978 active-region observations, DOI 10.24432/C5530G",
+      "catalogue_ids": [
+        "SW-20-06"
+      ],
+      "run": "python spotledger.py predict verified-run/weights.json verified-run/challenge.json predictions.json",
+      "holdout_scope": "188 held-out historic case rows; exact feature vector groups cannot cross partitions. Region/time grouping unavailable."
     }
   ]
 }

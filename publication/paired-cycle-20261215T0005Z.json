@@ -1,0 +1,38 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T00:05:00Z",
+  "execution_kind": "regular scheduled slot, released after qualification",
+  "base_commit": "dbf1b746195c8673f1f0a54e055d63a79e0a5083",
+  "artifact_commit": "9b6eed349c538db0a7f5e77143ce0a22485746e1",
+  "release": {
+    "id": "spotledger",
+    "version": "0.1.0",
+    "source": "releases/spotledger/v0.1.0",
+    "zip": "releases/spotledger/StackWeft-spotledger-v0.1.0.zip",
+    "sha256": "d5b2987f0826c504b5c4eaaa4e1bf1e9c0b70ca56c05b8aea855250f79d8d7de",
+    "tests": 7,
+    "commit": "9b6eed349c538db0a7f5e77143ce0a22485746e1"
+  },
+  "archive_bytes": 22665,
+  "weights_sha256": "5f61040ad493dd7fba519add4a633e32574fb8774833c8d1318f6efcfd117c4d",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/89/solar%2Bflare",
+  "data_sha256": "78fdb7a42bfc9c8c3fffc81624b18a700a2e2aeca7a47e3c1f4939c830b41832",
+  "holdout": {
+    "constant": {
+      "brier": 0.19316442,
+      "selected_actual_positive": 10
+    },
+    "paired_model": {
+      "brier": 0.15760915,
+      "selected_actual_positive": 24
+    },
+    "prior_activity_only": {
+      "brier": 0.19248202,
+      "selected_actual_positive": 12
+    }
+  },
+  "new_qualified_objectives": {
+    "SW-20-06": "SWO-0156 original offline calibration and review-budget model training, forecasting exercise, grade and benchmark"
+  }
+}

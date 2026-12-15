@@ -452,3 +452,8 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/canopygate-v0.1.0/MODEL-CARD.md)
 - [Exact ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0139a4cf1e2cbe82a6f97279ca7e111acf777a5f/releases/canopygate/StackWeft-canopygate-v0.1.0.zip)
 - [Recovered slot receipt](publication/paired-cycle-20261214T0435Z.json)
+
+- [SpotLedger](releases/spotledger/v0.1.0/README.md)
+- [Model card](models/spotledger-v0.1.0/MODEL-CARD.md)
+- [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9b6eed349c538db0a7f5e77143ce0a22485746e1/releases/spotledger/StackWeft-spotledger-v0.1.0.zip)
+- [Release receipt](publication/paired-cycle-20261215T0005Z.json)

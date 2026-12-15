@@ -945,6 +945,14 @@
         "source": "releases/canopygate/v0.1.0/README.md",
         "cycle": "2026-12-14T04:35:00Z"
       }
+    ],
+    "SW-20-06": [
+      {
+        "project": "SpotLedger",
+        "receipt": "publication/paired-cycle-20261215T0005Z.json",
+        "source": "releases/spotledger/v0.1.0/README.md",
+        "cycle": "2026-12-15T00:05:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -1007,7 +1015,6 @@
     "SW-19-03",
     "SW-19-06",
     "SW-20-03",
-    "SW-20-06",
     "SW-21-01",
     "SW-21-02",
     "SW-21-03",
@@ -1052,13 +1059,13 @@
     "verified_increment": {
       "product": 45,
       "resource": 7,
-      "service": 14,
+      "service": 15,
       "tool": 22
     },
     "without_increment": {
       "product": 43,
       "resource": 3,
-      "service": 34,
+      "service": 33,
       "tool": 13
     }
   },
@@ -1108,7 +1115,7 @@
       "Data sourcing and rights": 3,
       "Defense and emergency response market": 0,
       "Developer platforms and integration": 2,
-      "Education and labor development": 4,
+      "Education and labor development": 5,
       "Evaluation, verification and assurance": 6,
       "Finance, insurance and legal services": 0,
       "Governance, compliance and legal": 1,
@@ -1140,7 +1147,7 @@
       "Data sourcing and rights": 3,
       "Defense and emergency response market": 6,
       "Developer platforms and integration": 4,
-      "Education and labor development": 2,
+      "Education and labor development": 1,
       "Evaluation, verification and assurance": 0,
       "Finance, insurance and legal services": 6,
       "Governance, compliance and legal": 5,
@@ -1161,5 +1168,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261214T0435Z.json"
+  "last_receipt": "publication/paired-cycle-20261215T0005Z.json"
 }

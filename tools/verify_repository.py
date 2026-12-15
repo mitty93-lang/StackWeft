@@ -114,6 +114,18 @@ def model_inference(entry, weights):
             subprocess.check_call([*cmd,"publish",str(staged),str(r/"example-review.json"),str(output)],cwd=release)
             require(output.read_bytes()==(r/"example-result.json").read_bytes(),"LeafIntake reviewed export differs")
         return
+    if case.startswith("spotledger-"):
+        import tempfile
+        r=weights.parent
+        cmd=[sys.executable,str(release/"spotledger.py")]
+        with tempfile.TemporaryDirectory() as tmp:
+            forecast=Path(tmp)/"forecast.json"
+            report=Path(tmp)/"report.json"
+            subprocess.check_call([*cmd,"predict",str(weights),str(r/"challenge.json"),str(forecast)],cwd=release)
+            require(forecast.read_bytes()==(r/"example.json").read_bytes(),"SpotLedger exact forecast differs")
+            subprocess.check_call([*cmd,"grade",str(r/"challenge.json"),str(forecast),str(r/"truth.json"),str(report),"--budget","47"],cwd=release)
+            require(report.read_bytes()==(r/"example-result.json").read_bytes(),"SpotLedger exact grade differs")
+        return
     if case.startswith("interopmint-"):
         r=weights.parent
         cmd=[sys.executable,str(release/"interopmint.py"),"predict",str(release/"data/seeds_dataset.txt"),str(r),str(r/"example.json")]
