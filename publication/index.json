@@ -1549,6 +1549,15 @@
       "sha256": "becfaed8d1ac159f63ca84c97f9afba610e6a7d073cf5ac9979a925f2b7b39b2",
       "tests": 8,
       "commit": "d091640ef4e03d0bd63f33626b58726f094e596e"
+    },
+    {
+      "id": "paletteassist",
+      "version": "0.1.0",
+      "source": "releases/paletteassist/v0.1.0",
+      "zip": "releases/paletteassist/StackWeft-paletteassist-v0.1.0.zip",
+      "sha256": "27f5ae614b8f9ad12739e9bb48cbfce2b68a97111e95f4f5a4c095b55ae7c2e2",
+      "tests": 7,
+      "commit": "4f368a9c0b534cb72b3ccd884bfb04423459a305"
     }
   ]
 }

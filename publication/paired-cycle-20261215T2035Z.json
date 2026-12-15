@@ -1,0 +1,32 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T20:35:00Z",
+  "execution_kind": "regular scheduled product scope; distinct catalogue increment",
+  "base_commit": "b4a02cc4a1471b48367c2c482dbd5b8194dbcccc",
+  "artifact_commit": "4f368a9c0b534cb72b3ccd884bfb04423459a305",
+  "release": {
+    "id": "paletteassist",
+    "version": "0.1.0",
+    "source": "releases/paletteassist/v0.1.0",
+    "zip": "releases/paletteassist/StackWeft-paletteassist-v0.1.0.zip",
+    "sha256": "27f5ae614b8f9ad12739e9bb48cbfce2b68a97111e95f4f5a4c095b55ae7c2e2",
+    "tests": 7,
+    "commit": "4f368a9c0b534cb72b3ccd884bfb04423459a305"
+  },
+  "archive_bytes": 47241,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-28-03": "Design-time visual assistance with auditable opaque sRGB contrast and an exact shared-token palette repair workflow"
+  },
+  "scope": {
+    "category_complete": false,
+    "authentic_compiled_contrast_pairs": 24,
+    "authentic_compiled_passes": 24,
+    "proposed_override_failed_pairs": 9,
+    "allowed_global_assignments": 256,
+    "feasible_global_assignments": 1,
+    "changed_shared_labels": 3,
+    "remaining_failed_pairs": 0
+  }
+}

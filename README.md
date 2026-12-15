@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: WeaveRun v0.1.0.** Chain fixed local archive-evidence checks, resume from a durable journal, and hold only dependents of a failed branch. [Quickstart](releases/weaverun/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d091640ef4e03d0bd63f33626b58726f094e596e/releases/weaverun/StackWeft-weaverun-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261215T2005Z.json).
+**Latest indexed release: PaletteAssist v0.1.0.** Audit color pairs across declared theme states and resolve failures with the least-cost shared-token changes from an approved palette. [Quickstart](releases/paletteassist/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/4f368a9c0b534cb72b3ccd884bfb04423459a305/releases/paletteassist/StackWeft-paletteassist-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261215T2035Z.json).
+
+**Previous indexed release: WeaveRun v0.1.0.** Chain fixed local archive-evidence checks, resume from a durable journal, and hold only dependents of a failed branch. [Quickstart](releases/weaverun/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d091640ef4e03d0bd63f33626b58726f094e596e/releases/weaverun/StackWeft-weaverun-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261215T2005Z.json).
 
 **Previous indexed release: CustodyRoster v0.1.0.** Reconcile pinned model registers, witness local weight bytes, and route missing or overdue reviews without approving deployments. [Quickstart](releases/custodyroster/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/4c751ce0d95e48b0c835daf5699cc4c9df628925/releases/custodyroster/StackWeft-custodyroster-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261215T1935Z.json).
 

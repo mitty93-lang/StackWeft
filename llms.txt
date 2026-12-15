@@ -515,3 +515,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [WeaveRun: restartable local release evidence workflow](releases/weaverun/v0.1.0/README.md)
 - [WeaveRun verification receipt](publication/paired-cycle-20261215T2005Z.json)
+
+- [PaletteAssist: test and repair shared accessible color tokens](releases/paletteassist/v0.1.0/README.md)
+- [PaletteAssist verification receipt](publication/paired-cycle-20261215T2035Z.json)
