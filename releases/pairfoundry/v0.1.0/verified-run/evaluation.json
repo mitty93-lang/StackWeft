@@ -1,0 +1,15 @@
+{
+  "category_mean_correct": 1467,
+  "category_mean_mae": 0.22307224,
+  "distinct_profiles": 941,
+  "exact_duplicate_rows_removed": 39,
+  "fit_profiles": 756,
+  "fit_sha256": "8c957e2811ca6b1eb2d3f90d4aa65e24a42c61010d3e75ca11bc6e9ac17b1641",
+  "fitted_correct": 1492,
+  "fitted_mae": 0.19204959,
+  "heldout_informative_pairs": 1562,
+  "holdout_profiles": 185,
+  "holdout_sha256": "a0a4d289607fca403019003b35d494cbb7e9defb8e6513d2fa0e60d1ad1b1d40",
+  "margin_thousandths": 250,
+  "source_rows": 980
+}
