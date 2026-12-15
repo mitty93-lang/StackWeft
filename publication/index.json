@@ -1414,6 +1414,15 @@
       "sha256": "d4f3da5099f1001fc20c9e007d018746a4291934845d723ba36f0d014e743b7d",
       "tests": 5,
       "commit": "c2a38f9b426ee0ddb68b54dde082b574035d542d"
+    },
+    {
+      "id": "shardfacet",
+      "version": "0.1.0",
+      "source": "releases/shardfacet/v0.1.0",
+      "zip": "releases/shardfacet/StackWeft-shardfacet-v0.1.0.zip",
+      "sha256": "662dd587ea2c1fe85b24738a4c7fb5282fb08f61fada44b4c57ca5761ec44323",
+      "tests": 5,
+      "commit": "f0c3d5b983d38af1dc3f193a2da31ca8e05a8065"
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "id": "shardfacet-v0.1.0",
+  "name": "ShardFacet descriptor centroids",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "f0c3d5b983d38af1dc3f193a2da31ca8e05a8065",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/f0c3d5b983d38af1dc3f193a2da31ca8e05a8065/releases/shardfacet/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "93e9e692c84437486b40b0719f4369336ba22a2c36966336c23f06274d3a4fb6",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/f0c3d5b983d38af1dc3f193a2da31ca8e05a8065/releases/shardfacet/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/f0c3d5b983d38af1dc3f193a2da31ca8e05a8065/releases/shardfacet/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/f0c3d5b983d38af1dc3f193a2da31ca8e05a8065/releases/shardfacet/StackWeft-shardfacet-v0.1.0.zip",
+  "archive_sha256": "662dd587ea2c1fe85b24738a4c7fb5282fb08f61fada44b4c57ca5761ec44323",
+  "complete_weights": true,
+  "architecture": "Cosine centroid ranking from exact merged integer vector sums",
+  "training_records": 1200,
+  "held_out_records": 400,
+  "held_out_accuracy": 0.46,
+  "held_out_split_sha256": "061ef12827b3566cd4ffd560ff0626c8619d799e7ac38f50db6c1a27a42cfde0",
+  "data_source": "https://archive.ics.uci.edu/dataset/241/one+hundred+plant+species+leaves+data+set",
+  "data_license": "CC BY 4.0 source descriptors; MIT original implementation and fitted weights",
+  "catalogue_ids": [
+    "SW-06-04",
+    "SW-07-02"
+  ]
+}

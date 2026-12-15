@@ -4,7 +4,9 @@
 
 **Recovered 08:35 UTC addition:** [AnnealDesk v0.1.0](releases/annealdesk/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/272eccb06df9b381448947d5948eab2b3b700291/releases/annealdesk/StackWeft-annealdesk-v0.1.0.zip) · [Model card](models/annealdesk-v0.1.0/MODEL-CARD.md). Review historical annealing archive records locally. The model scored 91/96 against 74/96 for majority on an exact-deduplicated holdout.
 
-**Latest indexed addition:** [CashFold](releases/cashfold/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/c2a38f9b426ee0ddb68b54dde082b574035d542d/releases/cashfold/StackWeft-cashfold-v0.1.0.zip) · [Model card](models/cashfold-v0.1.0/MODEL-CARD.md). Reconcile published federal cash statements offline and flag unexpected balance differences.
+**Latest indexed addition:** [ShardFacet](releases/shardfacet/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f0c3d5b983d38af1dc3f193a2da31ca8e05a8065/releases/shardfacet/StackWeft-shardfacet-v0.1.0.zip) · [Model card](models/shardfacet-v0.1.0/MODEL-CARD.md). Merge disjoint local training summaries and reject duplicate contributions.
+
+**Previous indexed addition:** [CashFold](releases/cashfold/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/c2a38f9b426ee0ddb68b54dde082b574035d542d/releases/cashfold/StackWeft-cashfold-v0.1.0.zip) · [Model card](models/cashfold-v0.1.0/MODEL-CARD.md). Reconcile published federal cash statements offline and flag unexpected balance differences.
 
 **Previous indexed addition:** [FrameReview](releases/framereview/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/c09535f1b64b4ff07ffde40e5d7e4874a39e57eb/releases/framereview/StackWeft-framereview-v0.1.0.zip) · [Model card](models/framereview-v0.1.0/MODEL-CARD.md). Review numerical acoustic frames and save a decision bound to the original audit.
 

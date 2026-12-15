@@ -1,0 +1,31 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T13:05:00Z",
+  "execution_kind": "regular scheduled paired slot",
+  "base_commit": "2358f2ebb184e50f4f62d6b26f6686bdd302b554",
+  "artifact_commit": "f0c3d5b983d38af1dc3f193a2da31ca8e05a8065",
+  "release": {
+    "id": "shardfacet",
+    "version": "0.1.0",
+    "source": "releases/shardfacet/v0.1.0",
+    "zip": "releases/shardfacet/StackWeft-shardfacet-v0.1.0.zip",
+    "sha256": "662dd587ea2c1fe85b24738a4c7fb5282fb08f61fada44b4c57ca5761ec44323",
+    "tests": 5,
+    "commit": "f0c3d5b983d38af1dc3f193a2da31ca8e05a8065"
+  },
+  "archive_bytes": 35854,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/241/one+hundred+plant+species+leaves+data+set",
+  "weights_sha256": "93e9e692c84437486b40b0719f4369336ba22a2c36966336c23f06274d3a4fb6",
+  "holdout": {
+    "heldout": 400,
+    "heldout_sha256": "061ef12827b3566cd4ffd560ff0626c8619d799e7ac38f50db6c1a27a42cfde0",
+    "majority": 4,
+    "top1": 184,
+    "top5": 290,
+    "train": 1200
+  },
+  "new_qualified_objectives": {
+    "SW-06-04": "Merge independently computed disjoint local training statistics with explicit duplicate refusal"
+  }
+}
