@@ -1,0 +1,26 @@
+{
+  "citations": [
+    {
+      "key": "[2001] HCA 63",
+      "occurrences": [
+        {
+          "column": 76,
+          "context": "Case index: Australian Broadcasting Corporation v Lenah Game Meats Pty Ltd [2001] HCA 63\nOriginal judgment identifier: [2001] HCA 63",
+          "context_first_line": 1,
+          "line": 1,
+          "matched": "[2001] HCA 63"
+        },
+        {
+          "column": 31,
+          "context": "Case index: Australian Broadcasting Corporation v Lenah Game Meats Pty Ltd [2001] HCA 63\nOriginal judgment identifier: [2001] HCA 63",
+          "context_first_line": 1,
+          "line": 2,
+          "matched": "[2001] HCA 63"
+        }
+      ]
+    }
+  ],
+  "distinct_citations": 1,
+  "document_sha256": "a4e6e6f4322b64b6065a76584d318cddcd1d6e3a88a786ee5a75467db5ac82d7",
+  "occurrence_count": 2
+}
