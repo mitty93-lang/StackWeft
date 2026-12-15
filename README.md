@@ -2,7 +2,9 @@
 
 ## Repository navigation
 
-**Latest indexed addition:** [ContextParcel v0.1.0](releases/contextparcel/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0/releases/contextparcel/StackWeft-contextparcel-v0.1.0.zip) · [Model card](models/contextparcel-v0.1.0/MODEL-CARD.md). Packs whole cited evidence records within a byte budget and reports everything it omitted.
+**Latest indexed addition:** [IntegerLoom v0.1.0](releases/integerloom/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e7a6fd2954028ce2866ad4f68c6f3fc80ead79b2/releases/integerloom/StackWeft-integerloom-v0.1.0.zip) · [Model card](models/integerloom-v0.1.0/MODEL-CARD.md). Run a portable dense classifier offline on CPU; inputs and integer arithmetic bounds are checked before scoring.
+
+**Previous indexed addition:** [ContextParcel v0.1.0](releases/contextparcel/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0/releases/contextparcel/StackWeft-contextparcel-v0.1.0.zip) · [Model card](models/contextparcel-v0.1.0/MODEL-CARD.md). Packs whole cited evidence records within a byte budget and reports everything it omitted.
 
 [Release index and checksums](publication/index.json) · [Current capability coverage](publication/implementation-coverage-current.json) · [R&D and release methodology](project/rd-procedure.md) · [Model release standard](project/model-release-standard.md) · [Failure ledger](FAILURE-LEDGER.md)
 

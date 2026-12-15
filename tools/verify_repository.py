@@ -78,6 +78,12 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("integerloom-"):
+        result = subprocess.check_output([sys.executable, str(release / "integerloom.py"),
+            "predict", str(weights), str(weights.parent / "fixture.json")], cwd=release)
+        require(result == (weights.parent / "fixture-result.json").read_bytes(),
+                "IntegerLoom exact batch replay changed")
+        return
     if case.startswith("contextparcel-"):
         r=weights.parent
         cmd=[sys.executable,str(release/"contextparcel.py"),"assemble",str(r/"fixture.json"),str(weights)]

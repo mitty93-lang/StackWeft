@@ -1270,6 +1270,15 @@
       "sha256": "e84e33da311045155a2c8b21ecba7d94225e6073efb251b3bff847ccb9ff3d99",
       "tests": 7,
       "commit": "620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0"
+    },
+    {
+      "id": "integerloom",
+      "version": "0.1.0",
+      "source": "releases/integerloom/v0.1.0",
+      "zip": "releases/integerloom/StackWeft-integerloom-v0.1.0.zip",
+      "sha256": "7f79884676b705a85c04238fcb4713627098e2c92ecefb09c1bae6ffe55e48cf",
+      "tests": 8,
+      "commit": "e7a6fd2954028ce2866ad4f68c6f3fc80ead79b2"
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "id": "integerloom-v0.1.0",
+  "name": "IntegerLoom",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "e7a6fd2954028ce2866ad4f68c6f3fc80ead79b2",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/e7a6fd2954028ce2866ad4f68c6f3fc80ead79b2/releases/integerloom/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "605f237ddafdfd3b9a5fea0b07aa12ae7bdd30938c845b0e054b89281db00bee",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/e7a6fd2954028ce2866ad4f68c6f3fc80ead79b2/releases/integerloom/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/e7a6fd2954028ce2866ad4f68c6f3fc80ead79b2/releases/integerloom/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/e7a6fd2954028ce2866ad4f68c6f3fc80ead79b2/releases/integerloom/StackWeft-integerloom-v0.1.0.zip",
+  "archive_sha256": "7f79884676b705a85c04238fcb4713627098e2c92ecefb09c1bae6ffe55e48cf",
+  "complete_weights": true,
+  "architecture": "Inverse-variance weighted nearest-centroid discriminant exported as integer coefficients and offsets",
+  "held_out_records": 43,
+  "held_out_accuracy": 0.9534883720930233,
+  "raw_centroid_baseline_accuracy": 0.7209302325581395,
+  "majority_baseline_accuracy": 0.3953488372093023,
+  "held_out_split_sha256": "59d3a424f4d381309172bc7931ef4d71b74a78fd4d03aa61c370fd97cd8d9996",
+  "training_records": 135,
+  "data_source": "https://archive.ics.uci.edu/dataset/109/wine",
+  "data_license": "CC BY 4.0 upstream measured data; MIT original code and weights",
+  "data": "Aeberhard and Forina, UCI Wine, chemically measured historical records",
+  "catalogue_ids": [
+    "SW-01-04",
+    "SW-07-02"
+  ],
+  "run": "python integerloom.py predict verified-run/weights.json verified-run/fixture.json",
+  "holdout_scope": "43 class-stratified held-out records; not independent vintages or regions"
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T06:05:00Z",
+  "execution_kind": "regular scheduled slot",
+  "base_commit": "00da1e2d5db86a7de0298d200b47150f6f572686",
+  "artifact_commit": "e7a6fd2954028ce2866ad4f68c6f3fc80ead79b2",
+  "release": {
+    "id": "integerloom",
+    "version": "0.1.0",
+    "source": "releases/integerloom/v0.1.0",
+    "zip": "releases/integerloom/StackWeft-integerloom-v0.1.0.zip",
+    "sha256": "7f79884676b705a85c04238fcb4713627098e2c92ecefb09c1bae6ffe55e48cf",
+    "tests": 8,
+    "commit": "e7a6fd2954028ce2866ad4f68c6f3fc80ead79b2"
+  },
+  "archive_bytes": 10204,
+  "weights_sha256": "605f237ddafdfd3b9a5fea0b07aa12ae7bdd30938c845b0e054b89281db00bee",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/109/wine",
+  "data_sha256": "2bae62c4481220623579d4c4fb36b55652b6b75e06e49fa1981b8198362dfdab",
+  "holdout": {
+    "correct": {
+      "integer": 41,
+      "majority": 17,
+      "raw_centroid": 31
+    },
+    "holdout_rows": 43,
+    "holdout_sha256": "59d3a424f4d381309172bc7931ef4d71b74a78fd4d03aa61c370fd97cd8d9996",
+    "integer_confusion": {
+      "1": {
+        "1": 14,
+        "2": 0,
+        "3": 0
+      },
+      "2": {
+        "1": 0,
+        "2": 15,
+        "3": 2
+      },
+      "3": {
+        "1": 0,
+        "2": 0,
+        "3": 12
+      }
+    },
+    "rational_vs_integer_disagreements": 0,
+    "train_rows": 135
+  },
+  "new_qualified_objectives": {
+    "SW-01-04": "SWO-0527 portable CPU fully connected fixed-point inference, bounded batch validation and exact signed accumulation proof"
+  }
+}
