@@ -1378,6 +1378,15 @@
       "sha256": "d317be3a0f19469e0e2658ff83912b950fa8a4bdf67e5b50df39af9ec62fc4d4",
       "tests": 3,
       "commit": "9a1d95e94109826b0c4d3bf4c2eafac72510ed48"
+    },
+    {
+      "id": "tideframes",
+      "version": "0.1.0",
+      "source": "releases/tideframes/v0.1.0",
+      "zip": "releases/tideframes/StackWeft-tideframes-v0.1.0.zip",
+      "sha256": "e07d5da6dbabd760d4b414915e2ce9f0a22c9482349758fc6df164a97e1c6fe7",
+      "tests": 10,
+      "commit": "1469a9a5e576bc1d3bfdf61e829eb1fcfb4eb6ed"
     }
   ]
 }

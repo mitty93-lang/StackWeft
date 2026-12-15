@@ -744,6 +744,14 @@
         "cycle": "2026-12-14T00:35:00Z"
       }
     ],
+    "SW-19-03": [
+      {
+        "project": "TideFrames",
+        "receipt": "publication/paired-cycle-20261215T1105Z.json",
+        "source": "releases/tideframes/v0.1.0/README.md",
+        "cycle": "2026-12-15T11:05:00Z"
+      }
+    ],
     "SW-19-04": [
       {
         "project": "OpeningStencil",
@@ -1098,7 +1106,6 @@
     "SW-17-06",
     "SW-18-01",
     "SW-18-02",
-    "SW-19-03",
     "SW-19-06",
     "SW-20-03",
     "SW-21-01",
@@ -1140,13 +1147,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 51,
+      "product": 52,
       "resource": 8,
       "service": 16,
       "tool": 25
     },
     "without_increment": {
-      "product": 37,
+      "product": 36,
       "resource": 2,
       "service": 32,
       "tool": 10
@@ -1193,7 +1200,7 @@
       "Commercial channels and professional services": 2,
       "Compute and silicon": 1,
       "Consumer devices and embedded products": 3,
-      "Creative media and entertainment": 4,
+      "Creative media and entertainment": 5,
       "Data processing and stewardship": 6,
       "Data sourcing and rights": 4,
       "Defense and emergency response market": 0,
@@ -1225,7 +1232,7 @@
       "Commercial channels and professional services": 4,
       "Compute and silicon": 5,
       "Consumer devices and embedded products": 3,
-      "Creative media and entertainment": 2,
+      "Creative media and entertainment": 1,
       "Data processing and stewardship": 0,
       "Data sourcing and rights": 2,
       "Defense and emergency response market": 6,
@@ -1251,5 +1258,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261215T1035Z.json"
+  "last_receipt": "publication/paired-cycle-20261215T1105Z.json"
 }

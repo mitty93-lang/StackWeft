@@ -87,6 +87,13 @@ def model_inference(entry, weights):
             {"archive_class": "3", "line": 3, "log_score_margin": 5.5698287, "state": "suggestion", "unseen_fields": 0}]},
             "AnnealDesk exact archive review changed")
         return
+    if case.startswith("tideframes-"):
+        r = weights.parent
+        result = subprocess.check_output([sys.executable, str(release / "tideframes.py"),
+            "predict", str(weights), str(r / "fixture.json")], cwd=release)
+        require(result == (r / "fixture-result.json").read_bytes(),
+                "TideFrames exact historical tide predictions changed")
+        return
     if case.startswith("tolerancedesk-"):
         r = weights.parent
         result = subprocess.check_output([sys.executable, str(release / "tolerancedesk.py"),

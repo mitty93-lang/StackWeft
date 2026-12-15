@@ -1,0 +1,46 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T11:05:00Z",
+  "execution_kind": "regular scheduled paired slot",
+  "base_commit": "6c7cfb70714f7e89a890f83cfa592a5991176005",
+  "artifact_commit": "1469a9a5e576bc1d3bfdf61e829eb1fcfb4eb6ed",
+  "release": {
+    "id": "tideframes",
+    "version": "0.1.0",
+    "source": "releases/tideframes/v0.1.0",
+    "zip": "releases/tideframes/StackWeft-tideframes-v0.1.0.zip",
+    "sha256": "e07d5da6dbabd760d4b414915e2ce9f0a22c9482349758fc6df164a97e1c6fe7",
+    "tests": 10,
+    "commit": "1469a9a5e576bc1d3bfdf61e829eb1fcfb4eb6ed"
+  },
+  "archive_bytes": 22172,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://api.tidesandcurrents.noaa.gov/api/prod/",
+  "snapshot_sha256": "9ed46cb146d41871ad0ae605d4991f6bf467bc2fa092e9f5adcb5a076dc3c633",
+  "weights_sha256": "79bdada640ff29a48d04169c9c434a6b5ed0efb4d8b0b8569abaa179499b3f86",
+  "holdout": {
+    "chosen": 2,
+    "development_mae_mm": [
+      66.60215054,
+      49.93951613,
+      34.3938172
+    ],
+    "development_rows": 744,
+    "fit_rows": 1416,
+    "heldout_mae_mm": 43.71527778,
+    "heldout_sha256": "d7bdf231a32d3c3ed499af6cea0ac7d1ad14c6ffbce9b92faaba419023022f81",
+    "holdout_rows": 720,
+    "same_hour_previous_day_mae_mm": 47.45555556,
+    "snapshot_sha256": "9ed46cb146d41871ad0ae605d4991f6bf467bc2fa092e9f5adcb5a076dc3c633",
+    "training_mean_mae_mm": 145.64305556
+  },
+  "rendered_sample": {
+    "gif_frames": 24,
+    "gif_duration_s": 8,
+    "gif_sha256": "21c1c0bbfaafe34d956d418753129a85d858335b9c2caa4bd18fcccc51900f18",
+    "svg_sha256": "805501666c70cc0fca7383e19734600fc4e1601ae3a0991b38f270486ecafa70"
+  },
+  "new_qualified_objectives": {
+    "SW-19-03": "Measured-data scene animation renderer with self-contained GIF/SVG; no video generation, Runway API or current navigation functionality"
+  }
+}

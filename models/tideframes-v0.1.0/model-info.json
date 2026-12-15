@@ -1,0 +1,30 @@
+{
+  "id": "tideframes-v0.1.0",
+  "name": "TideFrames archival Honolulu harmonic model",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "1469a9a5e576bc1d3bfdf61e829eb1fcfb4eb6ed",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/1469a9a5e576bc1d3bfdf61e829eb1fcfb4eb6ed/releases/tideframes/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "79bdada640ff29a48d04169c9c434a6b5ed0efb4d8b0b8569abaa179499b3f86",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/1469a9a5e576bc1d3bfdf61e829eb1fcfb4eb6ed/releases/tideframes/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/1469a9a5e576bc1d3bfdf61e829eb1fcfb4eb6ed/releases/tideframes/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/1469a9a5e576bc1d3bfdf61e829eb1fcfb4eb6ed/releases/tideframes/StackWeft-tideframes-v0.1.0.zip",
+  "archive_sha256": "e07d5da6dbabd760d4b414915e2ce9f0a22c9482349758fc6df164a97e1c6fe7",
+  "complete_weights": true,
+  "architecture": "Offset and seven fixed tidal-scale sine/cosine periods fitted by least squares, selected on March development data",
+  "held_out_records": 720,
+  "held_out_mae_mm": 43.71527778,
+  "same_hour_previous_day_mae_mm": 47.45555556,
+  "training_mean_mae_mm": 145.64305556,
+  "held_out_split_sha256": "d7bdf231a32d3c3ed499af6cea0ac7d1ad14c6ffbce9b92faaba419023022f81",
+  "training_records": 1416,
+  "data_source": "https://api.tidesandcurrents.noaa.gov/api/prod/",
+  "data_license": "Attributed NOAA government observation data; MIT original utility and fitted model weights",
+  "data": "Verified historical NOAA Honolulu station 1612340 top-of-hour metre heights sourced from January–April 2023 six-minute data",
+  "catalogue_ids": [
+    "SW-19-03",
+    "SW-07-02"
+  ],
+  "run": "python tideframes.py predict verified-run/weights.json verified-run/fixture.json",
+  "holdout_scope": "720 future hours in April 2023, fixed from January-February fit and March development; not a current tide or navigation service."
+}
