@@ -1,0 +1,36 @@
+{
+  "baseline_correct": 74,
+  "baseline_macro": 0.25,
+  "dataset_sha256": {
+    "anneal.data": "d72d954215fe205ba51365a5850ec7db9a0def2b1f5514250db6248852bd0789",
+    "anneal.test": "ccc4601cb1dcf0da78444e206aeed69896ada93616776775bc51fb59138afa37"
+  },
+  "excluded_repeated": 4,
+  "heldout": 96,
+  "model_correct": 91,
+  "model_macro": 0.775,
+  "official_test": 100,
+  "per_class": {
+    "2": [
+      10,
+      9,
+      0
+    ],
+    "3": [
+      74,
+      74,
+      74
+    ],
+    "5": [
+      7,
+      7,
+      0
+    ],
+    "U": [
+      5,
+      1,
+      0
+    ]
+  },
+  "train": 798
+}
