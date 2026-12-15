@@ -1,0 +1,24 @@
+{
+  "heldout_records": 188,
+  "heldout_sha256": "a2a3a1519a0f3da88a31eb0bac1a26cc5e3d2ccee7aff4def77b06ac2102a1fb",
+  "holdout": {
+    "constant": {
+      "brier": 0.19316442,
+      "selected_actual_positive": 10
+    },
+    "paired_model": {
+      "brier": 0.15760915,
+      "selected_actual_positive": 24
+    },
+    "prior_activity_only": {
+      "brier": 0.19248202,
+      "selected_actual_positive": 12
+    }
+  },
+  "observed_heldout_positive": 45,
+  "review_budget": 47,
+  "selected_weight": 0.5,
+  "source_sha256": "78fdb7a42bfc9c8c3fffc81624b18a700a2e2aeca7a47e3c1f4939c830b41832",
+  "train_records": 677,
+  "validation_records": 201
+}

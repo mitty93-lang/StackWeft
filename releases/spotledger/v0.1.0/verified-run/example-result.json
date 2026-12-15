@@ -1,0 +1,89 @@
+{
+  "brier": 0.15760915,
+  "budget": 47,
+  "calibration_buckets": [
+    {
+      "bucket": 0,
+      "count": 133,
+      "mean_probability": 0.09129162,
+      "outcomes_positive": 20
+    },
+    {
+      "bucket": 1,
+      "count": 21,
+      "mean_probability": 0.26391276,
+      "outcomes_positive": 6
+    },
+    {
+      "bucket": 2,
+      "count": 27,
+      "mean_probability": 0.51167014,
+      "outcomes_positive": 15
+    },
+    {
+      "bucket": 3,
+      "count": 4,
+      "mean_probability": 0.70440072,
+      "outcomes_positive": 3
+    },
+    {
+      "bucket": 4,
+      "count": 3,
+      "mean_probability": 0.83529698,
+      "outcomes_positive": 1
+    }
+  ],
+  "cases": 188,
+  "challenge_sha256": "a2a3a1519a0f3da88a31eb0bac1a26cc5e3d2ccee7aff4def77b06ac2102a1fb",
+  "observed_positive": 45,
+  "review_ids": [
+    "030d88133f2d4a42",
+    "6940087c559bcdfd",
+    "d0f63aaf8612cc4c",
+    "a7add84fb2a65fb8",
+    "5f2b2a0b86b07b83",
+    "90263c6041f01dfb",
+    "76cd90d9e81cee84",
+    "41e713d6253190b6",
+    "638b5fd12e6575f5",
+    "78ffce4656672010",
+    "c6c3d009dbeb2fc1",
+    "52043cce3b484ee9",
+    "c21c0f34411c6d1b",
+    "984f454033080747",
+    "9957959038ea745c",
+    "e028db5ee0ef15cf",
+    "e384ec1f7705b49c",
+    "6b6334bf8d8e44ae",
+    "a8dff85eca4672bf",
+    "b300988431cabe5c",
+    "e980cac9bf35c0c1",
+    "017c112a7901103e",
+    "4ee677de1ea42e80",
+    "67814b2d489194c8",
+    "86f0d7498fa7b8e3",
+    "8c11b209d59b7d9e",
+    "b8b611bd48d6559d",
+    "bfc2311812fd8480",
+    "8c41b37db8b3f2f8",
+    "2425ff1a7eb75450",
+    "6337546968771a44",
+    "715fc44de2e63d85",
+    "a6950d8cdd8a1c9b",
+    "517ccdb20cc9bffe",
+    "7d23b5aa7b47111a",
+    "ef010f034280af7f",
+    "390ed621fc5932c8",
+    "c86121452d891e33",
+    "5d25d097e492a44e",
+    "d2cc9bd69126f495",
+    "eee125e59958f4da",
+    "8a81f594b543f9da",
+    "c78c119151fa61d0",
+    "e5cab8d3630f2442",
+    "30722795b7209f58",
+    "34dfb20ea1772ac8",
+    "403c5c66ad088856"
+  ],
+  "selected_actual_positive": 24
+}
