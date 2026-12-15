@@ -17,4 +17,6 @@
 
 Retain the evidence for each stage. Report measured results and specific remaining failures. Preserve earlier release artifacts and avoid assigning any build or verification steps to the user.
 
-[Model release standard](model-release-standard.md)
+At selection, state the exact catalogue objective, intended user, finished workflow, and what only counts as component evidence. At public release, record the resulting scope as qualified only if a clean user can finish the documented job. Keep market mapping, tests, published artifacts, model qualification and completed product scopes as separate claims. Related component work can continue across cycles toward a defined product outcome. Documentation-only alignment carries no new release or R&D cycle credit.
+
+[Roadmap and current product milestone](ROADMAP.md) · [Model release standard](model-release-standard.md)

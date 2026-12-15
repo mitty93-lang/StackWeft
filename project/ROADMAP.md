@@ -10,4 +10,22 @@ The catalogue is a map of named market offerings. A first-party workflow with te
 
 ## Development queue
 
-Use the exact remaining category IDs in the coverage ledger to select a distinct workload each cycle. Keep source evidence checked across domains and release runnable tools alongside whole, loadable models and documented tests on measured, openly licensed data. Publish immutable checksums and retain earlier releases and evaluation evidence. See the [R&D sequence](rd-procedure.md), [model release standard](model-release-standard.md), and [failure and correction ledger](../FAILURE-LEDGER.md).
+The objective is usable industry capabilities, not a release count. Group complementary increments around one real user workflow when that moves a catalogue objective closer to an integrated release. A release receipt records verified work, not a new product by itself. Record whether work is market research, a reusable component, a qualified artifact/model, or a completed defined product scope. A docs-only change and a re-publication of previously built work are not fresh R&D.
+
+For models, publish complete loadable weights, a runnable user-facing entry point, authentic rights-cleared inputs, a documented held-out split, and a comparison with a relevant baseline. Preserve failed results as experiments; do not count them as qualified model releases. Claim frontier performance only for a named capability with reproducible comparative results on equivalent tasks.
+
+## Next integrated milestone: local model serving (SW-09-07)
+
+**Status: planned.** The catalogue lists [KServe](https://kserve.github.io/website/) (SWO-0013) and [Hugging Face Text Embeddings Inference](https://huggingface.co/docs/text-embeddings-inference/index) (SWO-0385) under model-serving infrastructure. The first target is the single-workstation, offline batch-serving variant. It does not cover managed hosting, distributed inference, arbitrary third-party code or vendor parity.
+
+A local ML engineer should be able to install one release, register two supported model types, check the data and weights against their published digests, run a real inference job, then restart, promote or roll back versions and inspect the resulting receipts. Reuse the verified patterns from [WeightVault](../releases/weightvault/v0.1.0/README.md), [GateSpool](../releases/gatespool/v0.1.0/README.md) and [InteropMint](../releases/interopmint/v0.1.0/README.md). Those are separate components, not the integrated release.
+
+**Acceptance evidence**
+
+1. From a clean extract, one documented workflow registers two supported data-only model formats and processes at least one rights-cleared held-out batch per model. All outputs match their independent native runners within the threshold documented before testing; any categorical differences fail. The user receives saved output, pinned model versions and exact receipts.
+2. Restart preserves job history and active model versions. Promote and roll back both models, with the next complete job using the expected version and the receipt retaining the original version record.
+3. Exercise a corrupt weight file, wrong input shape, unsupported model schema and interrupted job. Failed input produces no successful receipt or partial result. Restart or retry has a tested deterministic recovery path. The verifier does not execute arbitrary source, fetch remote artifacts or need network privileges.
+4. Report cold and warm throughput, p50/p95 latency and peak memory on the same documented machine and held-out batches for the integrated path and both native runners. Report model performance separately against an appropriate baseline; deployment success is not model superiority.
+5. Download one immutable public archive, verify its digest, execute both successful workflows and the negative cases from extraction, and pass the stock verifier and hosted CI at the exact publication commit.
+
+Use the [R&D sequence](rd-procedure.md), [model release standard](model-release-standard.md) and [failure ledger](../FAILURE-LEDGER.md). Retain existing release history and evidence.

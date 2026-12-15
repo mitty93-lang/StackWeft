@@ -60,6 +60,19 @@ Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
 StackWeft is an AI market directory and a collection of software and models you can run yourself. Use the [catalogue](releases/catalogue/v0.1.29/README.md) to find products, tools, services and resources by category, with links to their sources. Download a release to run a tool locally or check how an open-weight model was evaluated. The catalogue contains **30 domains, 181 categories, and 676 named offerings**. A listing does not mean StackWeft built that product.
 
+### What counts as delivered
+
+StackWeft maps the AI market and builds open alternatives for the capabilities it identifies. The map is separate from what the team has built.
+
+- **Mapped offering:** a named market product, tool, resource or service with a source. It is not a StackWeft build.
+- **Initial implementation evidence:** a tested first-party component that implements a named part of a category. A component can be useful on its own without completing the category.
+- **Qualified artifact or model:** an immutable public package that passes its declared tests. A qualified model also has runnable full weights, source rights, a documented holdout and a measured comparison. A negative experiment is not a qualified model.
+- **Completed product scope:** a specified user workflow that works from a clean download through a useful result, including supported failure and recovery paths. This validates only the named scope, not everything in the market category.
+
+At the [alignment audit checkpoint](https://github.com/mitty93-lang/StackWeft/blob/2255affce4bcfa72cf3b085b485a0d0fb3e8ec6d/publication/implementation-coverage-current.json), 110 of 181 categories had initial implementation evidence, 71 did not, and zero were marked complete. The [current coverage ledger](publication/implementation-coverage-current.json), [release index](publication/index.json) and [model registry](models/index.json) count different things.
+
+**Next integrated milestone: [local model serving (SW-09-07)](project/ROADMAP.md#next-integrated-milestone-local-model-serving-sw-09-07).** The user job is to register, verify, run and roll back approved models from one offline release. It is planned; the separate model, gateway and verification components do not yet deliver that workflow together.
+
 ## Choose your first download
 
 Download one ZIP, extract it, and open a terminal in the extracted folder. Both examples use Python 3.10 or newer. They work offline and require no account, API key or extra Python packages.
