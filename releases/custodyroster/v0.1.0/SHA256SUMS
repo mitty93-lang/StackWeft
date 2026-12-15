@@ -1,0 +1,13 @@
+ab31d8eb28178fa4e8a022314934878d9adafe43add2a81360fc98db89cf1f8a  ./DEMO-RESULT.json
+e9e9f0854e484bf75a145eabc32c338c54b764276585300014eba9bb39ed46be  ./LICENSE
+b33331d95492ec5e2e3f4fbc8cdaeb283e492a2f37d282023f9f7141795e0bcd  ./NOTICE
+adf9e050c1ba005add002a4a2141184ee604a4bed6b63322b55a33874c85f1f6  ./PACKAGE-COMPRESSION
+ef1a3488de390aae373b7454934c6ccb13372b9d43b2d6695826914e73267bb4  ./README.md
+1239a17ffb6ab61912277ddf5140d7a7ec111954e99242bfe90d33b7fec771a7  ./demo.py
+eed18f5244eea52bf589e66367d3a74b1e766579d405b8fd156e5f0258876a8f  ./fixture/releases/real-data-benchmark/v0.1.0/verified-run/weights.json
+6ccd7bb17f3c605e10368cb6e96a0c20fd3747bdb72dfaeeaf7fb4eefe44564f  ./inputs/33c8618-models-index.json
+9b31980368b5f6600959bb856bebcc1fd702888f4368c8cc64df5d8df5bbb3a4  ./inputs/33c8618-publication-index.json
+b91b39a40e4970e5f9230b7186eb0f77389e27d7020170e19339eab9149b5d27  ./inputs/5ac08ab-models-index.json
+444bf60e53e2f16c29206c8efb0ea76ff0b0c3e92605ea79493b051649b19e70  ./inputs/5ac08ab-publication-index.json
+0e76e0beaaad23a36aca073d8996bcb2811b097e0ee38000f7773aa2c8db8af7  ./roster.py
+d7c85d6d6fec153ec68c11b5eb6d415e1d8b1e53c5cc9b41e3c241882be87800  ./test_roster.py

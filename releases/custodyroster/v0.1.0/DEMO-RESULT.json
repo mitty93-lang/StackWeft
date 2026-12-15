@@ -1,0 +1,16 @@
+{
+  "earlier_model_count": 127,
+  "later_model_count": 128,
+  "change": {
+    "absent_from_new_snapshot": [],
+    "added": [
+      "phasedesk-v0.1.0"
+    ],
+    "changed": [],
+    "unchanged": 127
+  },
+  "fixture_witness": {
+    "matched": 2,
+    "missing": 126
+  }
+}

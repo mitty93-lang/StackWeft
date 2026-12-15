@@ -1,0 +1,1527 @@
+{
+  "schema": "stackweft.release-index.v1",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "releases": [
+    {
+      "id": "catalogue",
+      "version": "0.1.0",
+      "source": "releases/catalogue/v0.1.0",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.0.zip",
+      "sha256": "b63dd1c4b20c17fdb651f01867fa2582b7b32879167401a38c5eaa31eba782a1",
+      "tests": 7,
+      "commit": "60a95925bd25c44ed73ec3aa7a98ff6f4f8edebe"
+    },
+    {
+      "id": "model-lab",
+      "version": "0.1.0",
+      "source": "releases/model-lab/v0.1.0",
+      "zip": "releases/model-lab/StackWeft-model-lab-v0.1.0.zip",
+      "sha256": "43be30bd4d67911f5890a7a06437e01d3fe68fff01b93caf3fec5fe829452e69",
+      "tests": 6,
+      "commit": "60a95925bd25c44ed73ec3aa7a98ff6f4f8edebe"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.1",
+      "source": "releases/catalogue/v0.1.1",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.1.zip",
+      "sha256": "0b6be709b46a5ad24ac3e10f88867e7f31dc17500bd24418035ef42e1632b344",
+      "tests": 6,
+      "commit": "17144c7946c484f4927cd701669f7829d62ea95b"
+    },
+    {
+      "id": "real-data-benchmark",
+      "version": "0.1.0",
+      "source": "releases/real-data-benchmark/v0.1.0",
+      "zip": "releases/real-data-benchmark/StackWeft-real-data-benchmark-v0.1.0.zip",
+      "sha256": "5762f108d52a4433c3e828485531feb36d2912a635aece4420d2f0522f504be9",
+      "tests": 6,
+      "commit": "c6af7b339143bc99b029b4e6c5ada8af76e03094"
+    },
+    {
+      "id": "real-data-neighbors",
+      "version": "0.1.0",
+      "source": "releases/real-data-neighbors/v0.1.0",
+      "zip": "releases/real-data-neighbors/StackWeft-real-data-neighbors-v0.1.0.zip",
+      "sha256": "e2ea3970b0dc9ddeece1b2d258c1e8c5ede30ce338a8af274af2fada3591d4f3",
+      "tests": 6,
+      "commit": "1848979155100c9a9507effde49acbd27909b023"
+    },
+    {
+      "id": "digit-prototypes-u8",
+      "version": "0.1.0",
+      "source": "releases/digit-prototypes-u8/v0.1.0",
+      "zip": "releases/digit-prototypes-u8/StackWeft-digit-prototypes-u8-v0.1.0.zip",
+      "sha256": "71e7e9157b6a4a0d00e6e283c9319288a13fcd0eb81f2784197989d7802a448b",
+      "tests": 6,
+      "commit": "41a74fb2a9037a136c45a64ca571a70414c9ebc5"
+    },
+    {
+      "id": "coverage-audit",
+      "version": "0.1.0",
+      "source": "releases/coverage-audit/v0.1.0",
+      "zip": "releases/coverage-audit/StackWeft-coverage-audit-v0.1.0.zip",
+      "sha256": "e3caa8a36fd4b502a327c0292993207c666c935d725399ca566e00c0cd1cec2f",
+      "tests": 9,
+      "commit": "09ffdf2a6061313afa3f99a0fd14957f894f2ee4"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.2",
+      "source": "releases/catalogue/v0.1.2",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.2.zip",
+      "sha256": "645ed43e75bb61413a7b68675eabf9ab3d827afbb81642d64147483e860f4061",
+      "tests": 11,
+      "commit": "9366f6668bbda4b4e2232915f13647456fa707bd"
+    },
+    {
+      "id": "digit-mlp-q16",
+      "version": "0.1.0",
+      "source": "releases/digit-mlp-q16/v0.1.0",
+      "zip": "releases/digit-mlp-q16/StackWeft-digit-mlp-q16-v0.1.0.zip",
+      "sha256": "3e65bb196b8c755c3826bf36ac7db3b2e67d48296942be95604b5bf39ad37554",
+      "tests": 7,
+      "commit": "fbbb2aa8b5cd9e4ffe51d4449c32699cb011b813"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.3",
+      "source": "releases/catalogue/v0.1.3",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.3.zip",
+      "sha256": "4082f65ad2fffa0e47053b865528666fcc30fc1f6fe0a01fb4e4c93d82145d1c",
+      "tests": 16,
+      "commit": "b3fd02e8d290e1c16a3d483e37955c0feceae9dc"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.4",
+      "source": "releases/catalogue/v0.1.4",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.4.zip",
+      "sha256": "7383893b4908a44f62dab4dc237daccebaa2154c8330d38307b3ebdcf81b4be5",
+      "tests": 22,
+      "commit": "085b574e5b8eaec56269d24b9dae81090b910a1b"
+    },
+    {
+      "id": "auto-mpg-ridge",
+      "version": "0.1.0",
+      "source": "releases/auto-mpg-ridge/v0.1.0",
+      "zip": "releases/auto-mpg-ridge/StackWeft-auto-mpg-ridge-v0.1.0.zip",
+      "sha256": "609e37528331ffffd65734d6a654df2e38b9b0fbedef2a63ac933dd97ab79b3a",
+      "tests": 6,
+      "commit": "df09ce271938aa17921a9896ad7e9bc48b2352d0"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.5",
+      "source": "releases/catalogue/v0.1.5",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.5.zip",
+      "sha256": "bdbed0e4b8a1c84d8736092b735f9b025607b8029f70a262258a82967a272380",
+      "tests": 27,
+      "commit": "29dfeb53edc9b174af5cd9d2abdcd4ee752a3b76"
+    },
+    {
+      "id": "seeds-discriminant",
+      "version": "0.1.0",
+      "source": "releases/seeds-discriminant/v0.1.0",
+      "zip": "releases/seeds-discriminant/StackWeft-seeds-discriminant-v0.1.0.zip",
+      "sha256": "405ae1a93205af296704446a8ee254cda2c9af399b680737cd1f0d043b8ba714",
+      "tests": 7,
+      "commit": "0231b07a0866de8f4ee64df5645353d33b16ff46"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.6",
+      "source": "releases/catalogue/v0.1.6",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.6.zip",
+      "sha256": "366549831619f89fbf60cfe6bdfb741ece5470c648bc4dadc3cf0e5eda35ad2c",
+      "tests": 32,
+      "commit": "71a841eb50da4679049ebd6380123e48485a35e2"
+    },
+    {
+      "id": "concrete-mix-ridge",
+      "version": "0.1.0",
+      "source": "releases/concrete-mix-ridge/v0.1.0",
+      "zip": "releases/concrete-mix-ridge/StackWeft-concrete-mix-ridge-v0.1.0.zip",
+      "sha256": "6b261fb6b316edd3026e8c88a5d41b96c0c802813d2e65bfb5581e273e6d8a65",
+      "tests": 6,
+      "commit": "5679cd30b4f9628579f1869c5a3cea8bbcc7c9c2"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.7",
+      "source": "releases/catalogue/v0.1.7",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.7.zip",
+      "sha256": "ada95312877836894b485025ed4e788e70800037bad30aa6dbccd7f7e5650787",
+      "tests": 37,
+      "commit": "7fa061f91644422ae9ecfa62f3c68b3684527e4c"
+    },
+    {
+      "id": "bikeshare-daily-ridge",
+      "version": "0.1.0",
+      "source": "releases/bikeshare-daily-ridge/v0.1.0",
+      "zip": "releases/bikeshare-daily-ridge/StackWeft-bikeshare-daily-ridge-v0.1.0.zip",
+      "sha256": "1ffe08db23c7cb876555abdfe3c09239454affd769269a1a9988f85bf5920828",
+      "tests": 6,
+      "commit": "43950e2f77182587027074c677b93d8471856577"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.8",
+      "source": "releases/catalogue/v0.1.8",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.8.zip",
+      "sha256": "62b309100c8c05b808cc5017bda2fd916f47e58693b270f88a22a0b3c0473349",
+      "tests": 42,
+      "commit": "8c16954b87c8d44918e69a4c89ad44b2a5968b11"
+    },
+    {
+      "id": "review-sentiment-transfer",
+      "version": "0.1.0",
+      "source": "releases/review-sentiment-transfer/v0.1.0",
+      "zip": "releases/review-sentiment-transfer/StackWeft-review-sentiment-transfer-v0.1.0.zip",
+      "sha256": "8314c9bf36f4c8018be03d65701c57e32bd6fd9d44154d1f79566c29079b8357",
+      "tests": 6,
+      "commit": "66ae3872c02e934d19e19bff62bb112e76e0ede5"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.9",
+      "source": "releases/catalogue/v0.1.9",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.9.zip",
+      "sha256": "da45f4a059ae48aa9cabd6eac92625c30a7e99605068be8c43fcae3945f44ceb",
+      "tests": 48,
+      "commit": "7a47f49ce353c71f17af8d944876e0c40af60826"
+    },
+    {
+      "id": "pulsar-candidate-ranker",
+      "version": "0.1.0",
+      "source": "releases/pulsar-candidate-ranker/v0.1.0",
+      "zip": "releases/pulsar-candidate-ranker/StackWeft-pulsar-candidate-ranker-v0.1.0.zip",
+      "sha256": "4a7930a7a1723f7104ce5d6fdf5a13953b6169b38581faab09262d4e2c6d8403",
+      "tests": 7,
+      "commit": "1c1ae8506ecd76cb720045cb56fa144a70f253c0"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.10",
+      "source": "releases/catalogue/v0.1.10",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.10.zip",
+      "sha256": "6d8351776a8a934035ccb131dcf7b828542a357dce5ee7b0f1bd0523cb58440d",
+      "tests": 51,
+      "commit": "58080e19be8c812e892a4a02c844995cf349b57e"
+    },
+    {
+      "id": "dry-bean-shape-qda",
+      "version": "0.1.0",
+      "source": "releases/dry-bean-shape-qda/v0.1.0",
+      "zip": "releases/dry-bean-shape-qda/StackWeft-dry-bean-shape-qda-v0.1.0.zip",
+      "sha256": "bb901c0efe04c19e88f8e9e4d54fda1765687978171a29a3dfc30c06d97bdae9",
+      "tests": 6,
+      "commit": "58080e19be8c812e892a4a02c844995cf349b57e"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.11",
+      "source": "releases/catalogue/v0.1.11",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.11.zip",
+      "sha256": "17c0706240678c318576e8c0a80e90afbf461ae9dd7ff0903bbd19fa7e0e710e",
+      "tests": 54,
+      "commit": "d88af1bbddc56aed8aba973d7410b4965e8ef265"
+    },
+    {
+      "id": "airfoil-noise-regressor",
+      "version": "0.1.0",
+      "source": "releases/airfoil-noise-regressor/v0.1.0",
+      "zip": "releases/airfoil-noise-regressor/StackWeft-airfoil-noise-regressor-v0.1.0.zip",
+      "sha256": "96a9b9ae11578fc47a0969bd55ba557bf1287ce5a088a9c80b9f1c0912b9f53b",
+      "tests": 6,
+      "commit": "d88af1bbddc56aed8aba973d7410b4965e8ef265"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.12",
+      "source": "releases/catalogue/v0.1.12",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.12.zip",
+      "sha256": "fb82e595f17bee89cb9f591aa1383b5b0312f305e3c3996ee8f51bc527924599",
+      "tests": 57,
+      "commit": "ffa74ad7938ec7d17e97a041d739f637cb331f2b"
+    },
+    {
+      "id": "room-occupancy-tree",
+      "version": "0.1.0",
+      "source": "releases/room-occupancy-tree/v0.1.0",
+      "zip": "releases/room-occupancy-tree/StackWeft-room-occupancy-tree-v0.1.0.zip",
+      "sha256": "3f0e68937017365cb679667bab798bcbab9531a8b233295881707e8501fdf2cd",
+      "tests": 6,
+      "commit": "ffa74ad7938ec7d17e97a041d739f637cb331f2b"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.13",
+      "source": "releases/catalogue/v0.1.13",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.13.zip",
+      "sha256": "65433a8a10285dd34d324d38b1fd9f6fcac50fac6dc017c559f6d68944d73b0e",
+      "tests": 60,
+      "commit": "bdb55a6876914c20232985f4af11b6ca51263690"
+    },
+    {
+      "id": "abalone-ring-interval",
+      "version": "0.1.0",
+      "source": "releases/abalone-ring-interval/v0.1.0",
+      "zip": "releases/abalone-ring-interval/StackWeft-abalone-ring-interval-v0.1.0.zip",
+      "sha256": "29a72b0c364000dd378abaa5a3a60da32d1445bc04d27180b40818adce86705e",
+      "tests": 6,
+      "commit": "bdb55a6876914c20232985f4af11b6ca51263690"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.14",
+      "source": "releases/catalogue/v0.1.14",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.14.zip",
+      "sha256": "4847afe36775f75f1ff15dd0de121e5b7b564df0c31d73b2aec729aa29585018",
+      "tests": 63,
+      "commit": "4cb03ef7e2c9f748dbe42d544f750ee0149e8d84"
+    },
+    {
+      "id": "page-block-forest",
+      "version": "0.1.0",
+      "source": "releases/page-block-forest/v0.1.0",
+      "zip": "releases/page-block-forest/StackWeft-page-block-forest-v0.1.0.zip",
+      "sha256": "92e554368b2aa328acf0049ef663047973c41b0996d87771c58eaf20293ae820",
+      "tests": 6,
+      "commit": "4cb03ef7e2c9f748dbe42d544f750ee0149e8d84"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.15",
+      "source": "releases/catalogue/v0.1.15",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.15.zip",
+      "sha256": "69c023aeea3e5f3c172027cdd377359359264dccd36d73aa2b8e7e79855468df",
+      "tests": 66,
+      "commit": "6acf404928cbc0fc5e7d6e0e959fba882e24bda7"
+    },
+    {
+      "id": "appliance-energy-forecast",
+      "version": "0.1.0",
+      "source": "releases/appliance-energy-forecast/v0.1.0",
+      "zip": "releases/appliance-energy-forecast/StackWeft-appliance-energy-forecast-v0.1.0.zip",
+      "sha256": "c7dfda5e3496a1f17afbc00b5fd0fb9688e18aad07f3f3f8798c49b2bf754b9f",
+      "tests": 6,
+      "commit": "6acf404928cbc0fc5e7d6e0e959fba882e24bda7"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.16",
+      "source": "releases/catalogue/v0.1.16",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.16.zip",
+      "sha256": "f6bfb56e6b0394195cd0bf206f068eb9f40c083864bc53640626e8db65094241",
+      "tests": 72,
+      "commit": "2ee94ae68172d7a29b6014f577afff9ebe1cbfec"
+    },
+    {
+      "id": "phone-motion-classifier",
+      "version": "0.1.0",
+      "source": "releases/phone-motion-classifier/v0.1.0",
+      "zip": "releases/phone-motion-classifier/StackWeft-phone-motion-classifier-v0.1.0.zip",
+      "sha256": "8e4f467160da9b6952aa1a22e820e2120fca1529c4a0b9c1cbeb7e377e3cfc41",
+      "tests": 6,
+      "commit": "2ee94ae68172d7a29b6014f577afff9ebe1cbfec"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.17",
+      "source": "releases/catalogue/v0.1.17",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.17.zip",
+      "sha256": "7cd0c4ce1f9b1a404e710e8c34fd580b3c5e66f68c58ef8302eb273bdb067e63",
+      "tests": 78,
+      "commit": "e84fb220d80929fe9efa79ab6c34afb47a4d8e49"
+    },
+    {
+      "id": "steel-fault-triage",
+      "version": "0.1.0",
+      "source": "releases/steel-fault-triage/v0.1.0",
+      "zip": "releases/steel-fault-triage/StackWeft-steel-fault-triage-v0.1.0.zip",
+      "sha256": "0b364a46b02bd95fd0f8b81bff6737006e03e11bdd60ac867a0240ec68e55e07",
+      "tests": 6,
+      "commit": "e84fb220d80929fe9efa79ab6c34afb47a4d8e49"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.18",
+      "source": "releases/catalogue/v0.1.18",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.18.zip",
+      "sha256": "969ed65badf159668f0d723fa358898f72b710de261b6bbff1d7b2e0bb95c2ce",
+      "tests": 85,
+      "commit": "3fe70126560c672e89930e3af3f185c4f8294177"
+    },
+    {
+      "id": "session-conversion-score",
+      "version": "0.1.0",
+      "source": "releases/session-conversion-score/v0.1.0",
+      "zip": "releases/session-conversion-score/StackWeft-session-conversion-score-v0.1.0.zip",
+      "sha256": "b61b6524789095b7ded9bb5b049ce3e2d677658c08feabebe027961efe758730",
+      "tests": 6,
+      "commit": "3fe70126560c672e89930e3af3f185c4f8294177"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.19",
+      "source": "releases/catalogue/v0.1.19",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.19.zip",
+      "sha256": "7b754e15394be6d3fe51eed6c67ab103170670e4b11a92bb570bc8832c2e67ac",
+      "tests": 93,
+      "commit": "6a4d37b212a45a6edfe84cb3225cf9dd6af33ce0"
+    },
+    {
+      "id": "forest-cover-classifier",
+      "version": "0.1.0",
+      "source": "releases/forest-cover-classifier/v0.1.0",
+      "zip": "releases/forest-cover-classifier/StackWeft-forest-cover-classifier-v0.1.0.zip",
+      "sha256": "a4c02a75e015fb97450c0bdead9f183167c7ec507f4c497238bf662f6f1253b0",
+      "tests": 5,
+      "commit": "6a4d37b212a45a6edfe84cb3225cf9dd6af33ce0"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.20",
+      "source": "releases/catalogue/v0.1.20",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.20.zip",
+      "sha256": "fcba0f229b65675c3cecaf4e99cdd0df8f2ae62f9c4b59eae5d777203a3f909a",
+      "tests": 100,
+      "commit": "9cc2bec119c148f3a21eb73f55267c1c9bd9d316"
+    },
+    {
+      "id": "article-engagement-score",
+      "version": "0.1.0",
+      "source": "releases/article-engagement-score/v0.1.0",
+      "zip": "releases/article-engagement-score/StackWeft-article-engagement-score-v0.1.0.zip",
+      "sha256": "1b46e0884150b151f1a53fadc7de00a73660296e805929636bf12b9f3fe14ccc",
+      "tests": 5,
+      "commit": "9cc2bec119c148f3a21eb73f55267c1c9bd9d316"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.21",
+      "source": "releases/catalogue/v0.1.21",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.21.zip",
+      "sha256": "4702a5c3543a1a50cfc45be5fdb23acfa08a5207ee7b759b81aed65574445a46",
+      "tests": 108,
+      "commit": "c783c33a9d256dfdf2facd7f81ae4b1c07436496"
+    },
+    {
+      "id": "yacht-resistance",
+      "version": "0.1.0",
+      "source": "releases/yacht-resistance/v0.1.0",
+      "zip": "releases/yacht-resistance/StackWeft-yacht-resistance-v0.1.0.zip",
+      "sha256": "670872267ba28932301a11f5cd2b9c59748b2bca0693d581adb97e5474b3afca",
+      "tests": 5,
+      "commit": "c783c33a9d256dfdf2facd7f81ae4b1c07436496"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.22",
+      "source": "releases/catalogue/v0.1.22",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.22.zip",
+      "sha256": "6628dbca967ec71aaed2b825f082f79df676bed37072bf6e7654cc40242046ea",
+      "tests": 114,
+      "commit": "04d52d5d64dfdade20f89889aec205060f4cdcde"
+    },
+    {
+      "id": "pm25-next-hour",
+      "version": "0.1.0",
+      "source": "releases/pm25-next-hour/v0.1.0",
+      "zip": "releases/pm25-next-hour/StackWeft-pm25-next-hour-v0.1.0.zip",
+      "sha256": "1b4f4381c26ec606db96712c1c333e5dc70a9b62b88b2bfccad462ec8d1f6b4a",
+      "tests": 6,
+      "commit": "04d52d5d64dfdade20f89889aec205060f4cdcde"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.23",
+      "source": "releases/catalogue/v0.1.23",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.23.zip",
+      "sha256": "eeeca942f43d63caca3391a424dc96417eceee7bea95bd1e5a94a3eb1d870b31",
+      "tests": 121,
+      "commit": "463b976ca19f94da48eb3bc2e56e1d0af97aabd7"
+    },
+    {
+      "id": "letterform-voice",
+      "version": "0.1.0",
+      "source": "releases/letterform-voice/v0.1.0",
+      "zip": "releases/letterform-voice/StackWeft-letterform-voice-v0.1.0.zip",
+      "sha256": "05aac71c14d5e772a7bbbf7791aee4e984c98c159984be8c820bddce9f69417b",
+      "tests": 5,
+      "commit": "463b976ca19f94da48eb3bc2e56e1d0af97aabd7"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.24",
+      "source": "releases/catalogue/v0.1.24",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.24.zip",
+      "sha256": "26eb6680046b5a128133aa0c8ed6c41c1a8574597ebc30a4840c2a13d0630fcf",
+      "tests": 128,
+      "commit": "88524c2f9621bdac0cda407095ac058f1d28e9c4"
+    },
+    {
+      "id": "plant-output",
+      "version": "0.1.0",
+      "source": "releases/plant-output/v0.1.0",
+      "zip": "releases/plant-output/StackWeft-plant-output-v0.1.0.zip",
+      "sha256": "c55dec8d6eb445bc826cc76ece274d434eb555009026a0d9d06f5a7c95e9606c",
+      "tests": 6,
+      "commit": "88524c2f9621bdac0cda407095ac058f1d28e9c4"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.25",
+      "source": "releases/catalogue/v0.1.25",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.25.zip",
+      "sha256": "93b0754f354702c68307a1a9fb77ca6aa43e1ee75ad0b81246055b11f34eae30",
+      "tests": 140,
+      "commit": "08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5"
+    },
+    {
+      "id": "mail-sift",
+      "version": "0.1.0",
+      "source": "releases/mail-sift/v0.1.0",
+      "zip": "releases/mail-sift/StackWeft-mail-sift-v0.1.0.zip",
+      "sha256": "257d0ae9230dfb47f7113bb2c1a9b76ef665ea60c849354bc08ca8bcec0b3c87",
+      "tests": 6,
+      "commit": "08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.26",
+      "source": "releases/catalogue/v0.1.26",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.26.zip",
+      "sha256": "ec9957835823252f14a73971df2ba3e9339922db41f3cf53b75f27525d502f93",
+      "tests": 11,
+      "commit": "b5015a6cef430f48d6901ca94b5dd13e957fd6f0"
+    },
+    {
+      "id": "raisin-morph",
+      "version": "0.1.0",
+      "source": "releases/raisin-morph/v0.1.0",
+      "zip": "releases/raisin-morph/StackWeft-raisin-morph-v0.1.0.zip",
+      "sha256": "6fe520ef31b4a3f07d5b387874724a72a9663a50b2838656ca0492f28c3279ae",
+      "tests": 5,
+      "commit": "b5015a6cef430f48d6901ca94b5dd13e957fd6f0"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.27",
+      "source": "releases/catalogue/v0.1.27",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.27.zip",
+      "sha256": "f3a920b5a50971f00d751a830b1ac5d739a1d5d16ee9d1b69b7c2902f0a3fb11",
+      "tests": 8,
+      "commit": "20560428c0a87b6b8293a72bf0fab81a1a28a2cf"
+    },
+    {
+      "id": "drive-signature",
+      "version": "0.1.0",
+      "source": "releases/drive-signature/v0.1.0",
+      "zip": "releases/drive-signature/StackWeft-drive-signature-v0.1.0.zip",
+      "sha256": "b4d376033f34f6fe201eec2a78b03dccfd2f47409dcd05c8be827d04dff9d792",
+      "tests": 5,
+      "commit": "20560428c0a87b6b8293a72bf0fab81a1a28a2cf"
+    },
+    {
+      "source": "releases/catalogue/v0.1.28",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.28.zip",
+      "version": "0.1.28",
+      "tests": 13,
+      "id": "catalogue",
+      "commit": "be3e106d639a8a58878bd75cbcc82eeb9d8f4d88",
+      "sha256": "719c00ba756bbe44ee835b32e020a4b61090ccce968c7f720c27b5d243b386e4"
+    },
+    {
+      "source": "releases/critical-temperature/v0.1.0",
+      "zip": "releases/critical-temperature/StackWeft-critical-temperature-v0.1.0.zip",
+      "version": "0.1.0",
+      "tests": 5,
+      "id": "critical-temperature",
+      "commit": "be3e106d639a8a58878bd75cbcc82eeb9d8f4d88",
+      "sha256": "f00a57c15453deb064a80a245653a03f530f5c33d6f28be276dd8d0ef949391c"
+    },
+    {
+      "source": "releases/metro-hour-benchmark/v0.1.0",
+      "zip": "releases/metro-hour-benchmark/StackWeft-metro-hour-benchmark-v0.1.0.zip",
+      "version": "0.1.0",
+      "tests": 7,
+      "id": "metro-hour-benchmark",
+      "commit": "be3e106d639a8a58878bd75cbcc82eeb9d8f4d88",
+      "sha256": "d2f9908182f9632ec1baf337931725aa11a9e0a85b761b5e50eb95272239f992"
+    },
+    {
+      "source": "releases/foldfence/v0.1.0",
+      "zip": "releases/foldfence/StackWeft-foldfence-v0.1.0.zip",
+      "version": "0.1.0",
+      "tests": 9,
+      "id": "foldfence",
+      "commit": "be3e106d639a8a58878bd75cbcc82eeb9d8f4d88",
+      "sha256": "4c8be2026a0a1e790c6cb152411d92bab7163fc67455cb793a5e3ff72d9f2914"
+    },
+    {
+      "id": "catalogue",
+      "version": "0.1.29",
+      "source": "releases/catalogue/v0.1.29",
+      "zip": "releases/catalogue/StackWeft-catalogue-v0.1.29.zip",
+      "sha256": "464e263696c801f4829696f46a3f0a7b7492edfc939448beb137f8f4c2b6a74e",
+      "tests": 11,
+      "commit": "cfcc1dec760797d4a624f8b2253f61df72d9a01f"
+    },
+    {
+      "id": "cyclemark",
+      "version": "0.1.0",
+      "source": "releases/cyclemark/v0.1.0",
+      "zip": "releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip",
+      "sha256": "5a0d0c1d90b632b0e3e509075b56dbe67a9783c9d690d479d9c7a40acb17e2ea",
+      "tests": 6,
+      "commit": "34add6777ce325780bcc1a6fed8a45133104a693"
+    },
+    {
+      "id": "terrainweft",
+      "version": "0.1.0",
+      "source": "releases/terrainweft/v0.1.0",
+      "zip": "releases/terrainweft/StackWeft-terrainweft-v0.1.0.zip",
+      "sha256": "4b8d0e48bb2e973f645ddaa7420f5237410b42beecd3edb80f70662adb708dbc",
+      "tests": 8,
+      "commit": "f0fab3427d883a6405b00162f65b1117ed1bf225"
+    },
+    {
+      "id": "lexweft",
+      "version": "0.1.0",
+      "source": "releases/lexweft/v0.1.0",
+      "zip": "releases/lexweft/StackWeft-lexweft-v0.1.0.zip",
+      "sha256": "aab38981228626f4e84ee4a32b9ed8834916b6e1e37f972b8dcbf2ce10d6cf0f",
+      "tests": 9,
+      "commit": "3592731e7c209a8370ebafcaa0148b31e3bfe91e"
+    },
+    {
+      "id": "digitcaption",
+      "version": "0.1.0",
+      "source": "releases/digitcaption/v0.1.0",
+      "zip": "releases/digitcaption/StackWeft-digitcaption-v0.1.0.zip",
+      "sha256": "98fe6d522fa1a2d2a000561a3ccc684213142150e0ad8d84cf1baaf434358a03",
+      "tests": 8,
+      "commit": "0b9446416b6b237053b454f5abd8c9476907635c"
+    },
+    {
+      "id": "garmentcue",
+      "version": "0.1.0",
+      "source": "releases/garmentcue/v0.1.0",
+      "zip": "releases/garmentcue/StackWeft-garmentcue-v0.1.0.zip",
+      "sha256": "838f56b1e1b0f5bd9bec0c87c4bc5e322abaf7ad839c90a535942e12a0fa093d",
+      "tests": 8,
+      "commit": "84793a54172e86a0468c3b0ac27c75edd2c4cacf"
+    },
+    {
+      "id": "meterbend",
+      "version": "0.1.0",
+      "source": "releases/meterbend/v0.1.0",
+      "zip": "releases/meterbend/StackWeft-meterbend-v0.1.0.zip",
+      "sha256": "233674c3c4c709a76c29a291abcd85d963ac3c9d321848889d869c4ad5be3f3d",
+      "tests": 9,
+      "commit": "da98f8cfecc906c2032e2588766e009fd46bf6f9"
+    },
+    {
+      "id": "syntaxweft",
+      "version": "0.1.0",
+      "source": "releases/syntaxweft/v0.1.0",
+      "zip": "releases/syntaxweft/StackWeft-syntaxweft-v0.1.0.zip",
+      "sha256": "a6c89f3f25eec67c068fae6ba6514cf259664e8e0ac42887b59b0c23e78b4283",
+      "tests": 9,
+      "commit": "7b3c64bdfc930d756177c29daf3eb61414f31026"
+    },
+    {
+      "id": "shelfpair",
+      "version": "0.1.0",
+      "source": "releases/shelfpair/v0.1.0",
+      "zip": "releases/shelfpair/StackWeft-shelfpair-v0.1.0.zip",
+      "sha256": "93e8c243dfbb51d977c57e83187e7bc7dbf17257f568e0f1769ea54d20382811",
+      "tests": 10,
+      "commit": "0cd0464871198dd38714e1fdadb3256d610fa1b5"
+    },
+    {
+      "id": "rainwindow",
+      "version": "0.1.0",
+      "source": "releases/rainwindow/v0.1.0",
+      "zip": "releases/rainwindow/StackWeft-rainwindow-v0.1.0.zip",
+      "sha256": "6f84cc10251869b3a5220bfd83493922a430572f154117bcae4152a860167792",
+      "tests": 9,
+      "commit": "9bb7e9c8ef1735326f81ea0741678f8f4499bf29"
+    },
+    {
+      "id": "roomweave",
+      "version": "0.1.0",
+      "source": "releases/roomweave/v0.1.0",
+      "zip": "releases/roomweave/StackWeft-roomweave-v0.1.0.zip",
+      "sha256": "894f4634ccf93a47cc402d9d363b2d45feb2e39c4ca2008b4ad1a516c493338b",
+      "tests": 9,
+      "commit": "0d081697d3f6b0bae5d2a15549d197d832029fc1"
+    },
+    {
+      "id": "stresslens",
+      "version": "0.1.0",
+      "source": "releases/stresslens/v0.1.0",
+      "zip": "releases/stresslens/StackWeft-stresslens-v0.1.0.zip",
+      "sha256": "aeaa11fb0572099b8a0149e8cc8731ac3c57f6fa240e909d1dd27969ffc83759",
+      "tests": 9,
+      "commit": "da4c9b5df87f904484f208b20f430c1f77d34f20"
+    },
+    {
+      "id": "slumptrace",
+      "version": "0.1.0",
+      "source": "releases/slumptrace/v0.1.0",
+      "zip": "releases/slumptrace/StackWeft-slumptrace-v0.1.0.zip",
+      "sha256": "59b7fba423d19f933be0cd59a54a74adf7d1db6b432296e775c83969ee9ef9ef",
+      "tests": 10,
+      "commit": "ee1eb4c0a064ffa8314571f39202195a3eba5b48"
+    },
+    {
+      "id": "localelens",
+      "version": "0.1.0",
+      "source": "releases/localelens/v0.1.0",
+      "zip": "releases/localelens/StackWeft-localelens-v0.1.0.zip",
+      "sha256": "61a7e767dcfa0426be18b8783530dd652403283ddb2fdae77ea977d1ba5f4f68",
+      "tests": 9,
+      "commit": "54d609b89324da25db140817cb0240a2dec11e72"
+    },
+    {
+      "id": "coolerbench",
+      "version": "0.1.0",
+      "source": "releases/coolerbench/v0.1.0",
+      "zip": "releases/coolerbench/StackWeft-coolerbench-v0.1.0.zip",
+      "sha256": "f8f2db42fdc61f0c5ab13787cbddb5f8f06a085e935eda576cd060624da91393",
+      "tests": 10,
+      "commit": "4c6645a3d086520ce11efda672b80220110616c0"
+    },
+    {
+      "id": "openingstencil",
+      "version": "0.1.0",
+      "source": "releases/openingstencil/v0.1.0",
+      "zip": "releases/openingstencil/StackWeft-openingstencil-v0.1.0.zip",
+      "sha256": "13f9de45d56e3a4eb154ddc6d32fe2467dd62fafe1bedb8f62a055a9706dbe0c",
+      "tests": 9,
+      "commit": "7094c3cc13d88f3fe455cb473cf2255975881a65"
+    },
+    {
+      "id": "airgapcal",
+      "version": "0.1.0",
+      "source": "releases/airgapcal/v0.1.0",
+      "zip": "releases/airgapcal/StackWeft-airgapcal-v0.1.0.zip",
+      "sha256": "faf2462801ef6300a95867044c8bdf4e4332e7a7f9e09972c27f69f626d9e491",
+      "tests": 10,
+      "commit": "76251947d6ecf5d8c930540ce9f17985c14e7c09"
+    },
+    {
+      "id": "airgapcal",
+      "version": "0.1.1",
+      "source": "releases/airgapcal/v0.1.1",
+      "zip": "releases/airgapcal/StackWeft-airgapcal-v0.1.1.zip",
+      "sha256": "8f18ba89975d8cafe18776e87aebd682fffc30c16522019983759e30d3389bb4",
+      "tests": 11,
+      "commit": "b3aa1c701507f57d76a42c8315dc53e6d1fa9409"
+    },
+    {
+      "id": "gridhour",
+      "version": "0.1.0",
+      "source": "releases/gridhour/v0.1.0",
+      "zip": "releases/gridhour/StackWeft-gridhour-v0.1.0.zip",
+      "sha256": "eaea10d2da557fb6231a7c8001eb3c98d7467dc9e38fd0b2f730cdbca141e78e",
+      "tests": 10,
+      "commit": "89c923d5db15775323754c151a2c95720b9d1a6f"
+    },
+    {
+      "id": "parcelcover",
+      "version": "0.1.0",
+      "source": "releases/parcelcover/v0.1.0",
+      "zip": "releases/parcelcover/StackWeft-parcelcover-v0.1.0.zip",
+      "sha256": "928f5eab10e825b2b8ed41d038b8007992387a4a531ef4ff9ffcea4fcff34d71",
+      "tests": 10,
+      "commit": "ca1d538418319b838dd47997315f01c309b2e843"
+    },
+    {
+      "id": "sonarledger",
+      "version": "0.1.0",
+      "source": "releases/sonarledger/v0.1.0",
+      "zip": "releases/sonarledger/StackWeft-sonarledger-v0.1.0.zip",
+      "sha256": "b8422f212d284c4456afd46fa8cc3100eff3a0b2b006d64c735383ba931ea7ab",
+      "tests": 10,
+      "commit": "77c7f8a1e394b8f36f7c2f496506f5df37fe58de"
+    },
+    {
+      "id": "stockpulse",
+      "version": "0.1.0",
+      "source": "releases/stockpulse/v0.1.0",
+      "zip": "releases/stockpulse/StackWeft-stockpulse-v0.1.0.zip",
+      "sha256": "1c1305af3fe4a62c38fb1c809abc0bd0e478daf091803faffeae2c326c51deb6",
+      "tests": 10,
+      "commit": "ed64668d80cde957bd544ccafa3d283f7cf70b82"
+    },
+    {
+      "id": "inkrelay",
+      "version": "0.1.0",
+      "source": "releases/inkrelay/v0.1.0",
+      "zip": "releases/inkrelay/StackWeft-inkrelay-v0.1.0.zip",
+      "sha256": "bee2e884fdf569a0a5cf1367fcfe25063035f207b461b9cb121271dc63be5227",
+      "tests": 10,
+      "commit": "ea9fd165351efb603ba0b55e86be0bc803d2cc70"
+    },
+    {
+      "id": "harvestmorph",
+      "version": "0.1.0",
+      "source": "releases/harvestmorph/v0.1.0",
+      "zip": "releases/harvestmorph/StackWeft-harvestmorph-v0.1.0.zip",
+      "sha256": "f1e87ac4e2ecf6d84e836f66cd4bf8393157544a27e35b71d05852ec63e142bf",
+      "tests": 11,
+      "commit": "fa259eda7b6b85d52bbdeabc948e6ee8e8c1f7af"
+    },
+    {
+      "id": "coursepulse",
+      "version": "0.1.0",
+      "source": "releases/coursepulse/v0.1.0",
+      "zip": "releases/coursepulse/StackWeft-coursepulse-v0.1.0.zip",
+      "sha256": "90bf1ae2dba3c8e9bb191bed5c68a686fc449d279a2d256fea560e20b4f5a95c",
+      "tests": 10,
+      "commit": "03a9d3ea4e366159456cf5b371ae618c213e3db9"
+    },
+    {
+      "id": "relieftwin",
+      "version": "0.1.0",
+      "source": "releases/relieftwin/v0.1.0",
+      "zip": "releases/relieftwin/StackWeft-relieftwin-v0.1.0.zip",
+      "sha256": "370d9d5a031d68a619e8f0a88ed29dd5b96a0e978605ffc29408c24065b62214",
+      "tests": 10,
+      "commit": "3352698e9ece163ee42f75ddd11d8c7d56642364"
+    },
+    {
+      "id": "gesturebench",
+      "version": "0.1.0",
+      "source": "releases/gesturebench/v0.1.0",
+      "zip": "releases/gesturebench/StackWeft-gesturebench-v0.1.0.zip",
+      "sha256": "2c9bea30fac57b81da2af54796ec757e0b6b43de28a7c3cbcfe6599fb17fbc54",
+      "tests": 10,
+      "commit": "f6cd9250617e9ba412885f87c5de60abf1efe17e"
+    },
+    {
+      "id": "motiondeck",
+      "version": "0.1.0",
+      "source": "releases/motiondeck/v0.1.0",
+      "zip": "releases/motiondeck/StackWeft-motiondeck-v0.1.0.zip",
+      "sha256": "297cac0afc9ac221e2dcc309f972e3515cf80219cd7c475c8cd146d65b83e59e",
+      "tests": 10,
+      "commit": "61ade730158d75b6d1be413b0d31f946ddb4f83d"
+    },
+    {
+      "id": "patchquant",
+      "version": "0.1.0",
+      "source": "releases/patchquant/v0.1.0",
+      "zip": "releases/patchquant/StackWeft-patchquant-v0.1.0.zip",
+      "sha256": "ed820c023120f7069b7d17d46d172f118d937b40b2cd69694bb027d6ae59d83a",
+      "tests": 10,
+      "commit": "37b6397151ed9f8cc84a4298f859f8c2b5e833cf"
+    },
+    {
+      "id": "glassfold",
+      "version": "0.1.0",
+      "source": "releases/glassfold/v0.1.0",
+      "zip": "releases/glassfold/StackWeft-glassfold-v0.1.0.zip",
+      "sha256": "e02e084b902e04cc2f007c7859838b7e18a05774b997007be934c6c1372234b6",
+      "tests": 11,
+      "commit": "0404ea4bb915346726bdb7a53f5d25f091dbff8f"
+    },
+    {
+      "id": "quartetdraft",
+      "version": "0.1.0",
+      "source": "releases/quartetdraft/v0.1.0",
+      "zip": "releases/quartetdraft/StackWeft-quartetdraft-v0.1.0.zip",
+      "sha256": "1ea8ce6984edc26756838a55c742073aff5e018b9f80494c15f90f87cf1f863b",
+      "tests": 10,
+      "commit": "b1ca23accc1240b47f1544a6ff988f354e1d3ec1"
+    },
+    {
+      "id": "meterintake",
+      "version": "0.1.0",
+      "source": "releases/meterintake/v0.1.0",
+      "zip": "releases/meterintake/StackWeft-meterintake-v0.1.0.zip",
+      "sha256": "ce39200161beec039ae0f7ac72e48a0ec5631e712bda0b2986c76601e0a5ea69",
+      "tests": 10,
+      "commit": "2003115c07996673261181d2a738d665052ed68b"
+    },
+    {
+      "id": "silhouettedesk",
+      "version": "0.1.0",
+      "source": "releases/silhouettedesk/v0.1.0",
+      "zip": "releases/silhouettedesk/StackWeft-silhouettedesk-v0.1.0.zip",
+      "sha256": "0732b7b3e33c43a6b8e61106aaed650414baab58413f2820a601431b0d85e1c8",
+      "tests": 10,
+      "commit": "4defbc17f84fd3699bf366d41979078552d137c7"
+    },
+    {
+      "id": "recipebench",
+      "version": "0.1.0",
+      "source": "releases/recipebench/v0.1.0",
+      "zip": "releases/recipebench/StackWeft-recipebench-v0.1.0.zip",
+      "sha256": "8fc2b6f1bcd95e51059b00f01bb31eec980740b49460d9a9877b7aed62c1fb0a",
+      "tests": 10,
+      "commit": "20133708308843f2f287f4169025b041800d6cdb"
+    },
+    {
+      "id": "trialstamp",
+      "version": "0.1.0",
+      "source": "releases/trialstamp/v0.1.0",
+      "zip": "releases/trialstamp/StackWeft-trialstamp-v0.1.0.zip",
+      "sha256": "563ab7998d62677666fcb8a869d21c7194de60291c511a294782c4c90bd76f0b",
+      "tests": 10,
+      "commit": "83752e198a53217c213e25b268887b0d64a7f669"
+    },
+    {
+      "id": "lexbridge",
+      "version": "0.1.0",
+      "source": "releases/lexbridge/v0.1.0",
+      "zip": "releases/lexbridge/StackWeft-lexbridge-v0.1.0.zip",
+      "sha256": "8aa4b857b41c32547ab035b2103b6c757b3e72005f0e4f3449f2bd607eba40c2",
+      "tests": 11,
+      "commit": "5ffeafeb266e1166db440b74097badb81ed6bfc6"
+    },
+    {
+      "id": "chorustune",
+      "version": "0.1.0",
+      "source": "releases/chorustune/v0.1.0",
+      "zip": "releases/chorustune/StackWeft-chorustune-v0.1.0.zip",
+      "sha256": "249bebfc938df7cb7cbe3d2faaaefd40efa4df6022d94427cd7439325691b99d",
+      "tests": 10,
+      "commit": "bb09a0308e37df547987b5493eb3bed2eed78de3"
+    },
+    {
+      "id": "indicatorgraph",
+      "version": "0.1.0",
+      "source": "releases/indicatorgraph/v0.1.0",
+      "zip": "releases/indicatorgraph/StackWeft-indicatorgraph-v0.1.0.zip",
+      "sha256": "83046f55530eba7d7c35dbbe0d006c342af8b7e3881c7fa758dcff88923f854a",
+      "tests": 11,
+      "commit": "99e76dd854085bbb353f64c3dfc05355349d737a"
+    },
+    {
+      "id": "fleetwindow",
+      "version": "0.1.0",
+      "source": "releases/fleetwindow/v0.1.0",
+      "zip": "releases/fleetwindow/StackWeft-fleetwindow-v0.1.0.zip",
+      "sha256": "3ca54bd1287b24e2b0bc435e17e81e332a7c345c032ad7c397e1a5e16b2b21f8",
+      "tests": 11,
+      "commit": "2cacd202189e838b7b50051d8c57e42c308b7c18"
+    },
+    {
+      "id": "pathshelf",
+      "version": "0.1.0",
+      "source": "releases/pathshelf/v0.1.0",
+      "zip": "releases/pathshelf/StackWeft-pathshelf-v0.1.0.zip",
+      "sha256": "deeab0e64b3fdd0862dfab867558ac4dee058078bb8748563fa7adb8aa83adf0",
+      "tests": 10,
+      "commit": "7ae6f546e14cdd61d991df5216960d642addd538"
+    },
+    {
+      "id": "roomload",
+      "version": "0.1.0",
+      "source": "releases/roomload/v0.1.0",
+      "zip": "releases/roomload/StackWeft-roomload-v0.1.0.zip",
+      "sha256": "3897f18b0b3cc55f3fb8e1158be5840f4f37be27e470f56f40b25b6c1a6e84ff",
+      "tests": 11,
+      "commit": "7a3af20e5ad1a8035ebf2144cdf6df911504eee4"
+    },
+    {
+      "id": "tracebench",
+      "version": "0.1.0",
+      "source": "releases/tracebench/v0.1.0",
+      "zip": "releases/tracebench/StackWeft-tracebench-v0.1.0.zip",
+      "sha256": "22b606c3f000237a7ee744a0c2730239f68a58d9ecb84629320665f2c54d8c57",
+      "tests": 11,
+      "commit": "f090b381572fb19d3f6930794ab2c4cf8218eb7b"
+    },
+    {
+      "id": "postscope",
+      "version": "0.1.0",
+      "source": "releases/postscope/v0.1.0",
+      "zip": "releases/postscope/StackWeft-postscope-v0.1.0.zip",
+      "sha256": "d044c0af1aeae97472c521e74805deb8bce71f6ff5caa09d31a08c6a3bf9e881",
+      "tests": 11,
+      "commit": "b386355472953a25911d16ce926000c912f39288"
+    },
+    {
+      "id": "strokeatlas",
+      "version": "0.1.0",
+      "source": "releases/strokeatlas/v0.1.0",
+      "zip": "releases/strokeatlas/StackWeft-strokeatlas-v0.1.0.zip",
+      "sha256": "136781c2fdf15f8ec45271da35880a043db00870faee59373c0433c70b36e087",
+      "tests": 11,
+      "commit": "6c47650a03c3259edd3d33207d5e3fc9c33b0f8a"
+    },
+    {
+      "id": "transitbench",
+      "version": "0.1.0",
+      "source": "releases/transitbench/v0.1.0",
+      "zip": "releases/transitbench/StackWeft-transitbench-v0.1.0.zip",
+      "sha256": "2b059bf62e49707dd85425c8df16f1e409a5a7903e0f53b20d66030d296a4f7b",
+      "tests": 11,
+      "commit": "4b7c3b38abf6c5b792011e42658832beb0c0af11"
+    },
+    {
+      "id": "galleryroute",
+      "version": "0.1.0",
+      "source": "releases/galleryroute/v0.1.0",
+      "zip": "releases/galleryroute/StackWeft-galleryroute-v0.1.0.zip",
+      "sha256": "14fa427167855a9a4b1011f5baaec65c6d6de25d4d8f2ded5b169e362d2ef427",
+      "tests": 11,
+      "commit": "e30a4e6b5a046ab9f99217bfd9e783006750ce45"
+    },
+    {
+      "id": "queueweave",
+      "version": "0.1.0",
+      "source": "releases/queueweave/v0.1.0",
+      "zip": "releases/queueweave/StackWeft-queueweave-v0.1.0.zip",
+      "sha256": "2888ebebb96e22fd3ac1d7c215dc8918ae393edd26f2a603623c6392358b23ce",
+      "tests": 11,
+      "commit": "ad42d76211969ff4599b3f36c3d5a97df233b18c"
+    },
+    {
+      "id": "thermolite",
+      "version": "0.1.0",
+      "source": "releases/thermolite/v0.1.0",
+      "zip": "releases/thermolite/StackWeft-thermolite-v0.1.0.zip",
+      "sha256": "883e0049661236e99b539f31b09626f32b2a6eb0c6ca261d185732d1e75576f7",
+      "tests": 11,
+      "commit": "dc969dd50c687b7a1279757096be60e654cb9996"
+    },
+    {
+      "id": "paperloom",
+      "version": "0.1.0",
+      "source": "releases/paperloom/v0.1.0",
+      "zip": "releases/paperloom/StackWeft-paperloom-v0.1.0.zip",
+      "sha256": "19baf7aa110c8691140efc340e9364e1c7bff65dae36137221baabd99f3b1af9",
+      "tests": 11,
+      "commit": "26fba7c96b6699fe9d5e45a319a4a1befe02b913"
+    },
+    {
+      "id": "steadyrun",
+      "version": "0.1.0",
+      "source": "releases/steadyrun/v0.1.0",
+      "zip": "releases/steadyrun/StackWeft-steadyrun-v0.1.0.zip",
+      "sha256": "5fda611e25343ac3847b3d07f9f06b90f4fc3552c7f1922ce33fc5bc24a144a3",
+      "tests": 12,
+      "commit": "5027caffc2172061060fa2041131ddbd0c645958"
+    },
+    {
+      "id": "lessonweave",
+      "version": "0.1.0",
+      "source": "releases/lessonweave/v0.1.0",
+      "zip": "releases/lessonweave/StackWeft-lessonweave-v0.1.0.zip",
+      "sha256": "8754696dcf71c2970de3f454e6dad605ed19587f31327b551a3e925613be0537",
+      "tests": 12,
+      "commit": "729ab92315b4efeac2f7de3eda14174dcbcd9ec9"
+    },
+    {
+      "id": "cellveil",
+      "version": "0.1.0",
+      "source": "releases/cellveil/v0.1.0",
+      "zip": "releases/cellveil/StackWeft-cellveil-v0.1.0.zip",
+      "sha256": "2b43d4454531fc7b919a0ef64dfde1ca793b4d1daac49c235da492397e5f40a2",
+      "tests": 13,
+      "commit": "4ab7902f53af0c0f5438e873d1e9de87b4d5b7a8"
+    },
+    {
+      "id": "specimenchain",
+      "version": "0.1.0",
+      "source": "releases/specimenchain/v0.1.0",
+      "zip": "releases/specimenchain/StackWeft-specimenchain-v0.1.0.zip",
+      "sha256": "8bf8139637abb8ae8d6ce446bf6710322c2bcb57e370c90eef33b60082603ee7",
+      "tests": 14,
+      "commit": "67afa9feda9d56e432934850ce7aa7ecdbcfacbd"
+    },
+    {
+      "id": "tracespindle",
+      "version": "0.1.0",
+      "source": "releases/tracespindle/v0.1.0",
+      "zip": "releases/tracespindle/StackWeft-tracespindle-v0.1.0.zip",
+      "sha256": "2408ae9349bbf6acbb3ca9d77f38107665009914411459015b6a054560d2b0ee",
+      "tests": 13,
+      "commit": "28eb884860166500b6c356528710bc5b6430be9f"
+    },
+    {
+      "id": "pairverdict",
+      "version": "0.1.0",
+      "source": "releases/pairverdict/v0.1.0",
+      "zip": "releases/pairverdict/StackWeft-pairverdict-v0.1.0.zip",
+      "sha256": "da8ff3dbd0a7a97a01b6d285d07f0e70343abe422829dd74f11075d5f421a931",
+      "tests": 14,
+      "commit": "de1f5e44fb49392afa06895b93d5c6e36507a3ad"
+    },
+    {
+      "id": "suitemill",
+      "version": "0.1.0",
+      "source": "releases/suitemill/v0.1.0",
+      "zip": "releases/suitemill/StackWeft-suitemill-v0.1.0.zip",
+      "sha256": "5cbe85bc965e4d17b9d12b96ddb1dd1c1d2efed5f2ca489a2f957759632e47c3",
+      "tests": 14,
+      "commit": "eb905896c07c919e145fc0b1bc67a85e5762f0b5"
+    },
+    {
+      "id": "routekeep",
+      "version": "0.1.0",
+      "source": "releases/routekeep/v0.1.0",
+      "zip": "releases/routekeep/StackWeft-routekeep-v0.1.0.zip",
+      "sha256": "975fcd311f5f57b1d9f0671a301a2768ea9cd578b2857415f2a79004a7777fcf",
+      "tests": 13,
+      "commit": "903f150539adfa465b8b295a896f9a7bd795f290"
+    },
+    {
+      "id": "reviewmantle",
+      "version": "0.1.0",
+      "source": "releases/reviewmantle/v0.1.0",
+      "zip": "releases/reviewmantle/StackWeft-reviewmantle-v0.1.0.zip",
+      "sha256": "5ffc57b9271d462c00de17163b94fdb3a62cdf1bcf9b3acdded27aeb33e091a6",
+      "tests": 14,
+      "commit": "d414aba9866b54c948956f7f6b84d54a0c0e2b63"
+    },
+    {
+      "id": "climateindex",
+      "version": "0.1.0",
+      "source": "releases/climateindex/v0.1.0",
+      "zip": "releases/climateindex/StackWeft-climateindex-v0.1.0.zip",
+      "sha256": "6c21d1074219476ce59554de64a939df526b4567b582c6c3be49161858680320",
+      "tests": 13,
+      "commit": "2c2f6fea239b13715622b3cb8f7828d740689f20"
+    },
+    {
+      "id": "labelrelay",
+      "version": "0.1.0",
+      "source": "releases/labelrelay/v0.1.0",
+      "zip": "releases/labelrelay/StackWeft-labelrelay-v0.1.0.zip",
+      "sha256": "c5c44c7ab97e5b25e0d728d0e56a0f431972b81a3c7269cc82daacd55209032c",
+      "tests": 13,
+      "commit": "d246df0fbfdb695d174a98e614e81d0e16fba13e"
+    },
+    {
+      "id": "intakespool",
+      "version": "0.1.0",
+      "source": "releases/intakespool/v0.1.0",
+      "zip": "releases/intakespool/StackWeft-intakespool-v0.1.0.zip",
+      "sha256": "da79ddc9ef4d56965d24a57922aead152a7a17072a6ef523aff8a4144bdabb85",
+      "tests": 13,
+      "commit": "cf6ce8944f1da85c7f2f41d6f280e29b393659e8"
+    },
+    {
+      "id": "shelfthread",
+      "version": "0.1.0",
+      "source": "releases/shelfthread/v0.1.0",
+      "zip": "releases/shelfthread/StackWeft-shelfthread-v0.1.0.zip",
+      "sha256": "832d28286a2f61e1aa9cb97a62abc3063547d9c9e571a450d4af7a1b9c096a64",
+      "tests": 13,
+      "commit": "9cbfc4c86d49b714bae1bc116901f6a2eff0ff64"
+    },
+    {
+      "id": "benchfold",
+      "version": "0.1.0",
+      "source": "releases/benchfold/v0.1.0",
+      "zip": "releases/benchfold/StackWeft-benchfold-v0.1.0.zip",
+      "sha256": "059d3b4bca590e1a2819c6a4ec43e7c435ef6649d17ef2b98566395aa7019c75",
+      "tests": 6,
+      "commit": "1f68745f88c7a00e768bddec4f85db25815d5cf6"
+    },
+    {
+      "id": "catalogwire",
+      "version": "0.1.0",
+      "source": "releases/catalogwire/v0.1.0",
+      "zip": "releases/catalogwire/StackWeft-catalogwire-v0.1.0.zip",
+      "sha256": "2fcc1d2dd5b0825edd6a742b3f6fc7d3d44167548ef60db2ca3c2f3662e3591f",
+      "tests": 7,
+      "commit": "f1fede27c8adf0129ef4c1026b79aef1055c21ab"
+    },
+    {
+      "id": "reportweft",
+      "version": "0.1.0",
+      "source": "releases/reportweft/v0.1.0",
+      "zip": "releases/reportweft/StackWeft-reportweft-v0.1.0.zip",
+      "sha256": "a3bb69614a04283f06ae937ee3f047cfe983e0df1b07d70388c63a29acde54cb",
+      "tests": 7,
+      "commit": "5f0a2796e9b0186ba7d432ab5b497c87cc2b4eb8"
+    },
+    {
+      "id": "vectordock",
+      "version": "0.1.0",
+      "source": "releases/vectordock/v0.1.0",
+      "zip": "releases/vectordock/StackWeft-vectordock-v0.1.0.zip",
+      "sha256": "2816ba8b488a0faa7b91db225cc80f493c7f10ced4d28a39cbf175583d61d561",
+      "tests": 12,
+      "commit": "a0f12cea2bdda1342c7825a92d8031c7b341f8c1"
+    },
+    {
+      "id": "weightvault",
+      "version": "0.1.0",
+      "source": "releases/weightvault/v0.1.0",
+      "zip": "releases/weightvault/StackWeft-weightvault-v0.1.0.zip",
+      "sha256": "543702016f606369023a33c05d9761e5c636857416cfe5e185f3c82c669d99be",
+      "tests": 8,
+      "commit": "44b6480244c0dd03e1f04668491e8fe767d12f9d"
+    },
+    {
+      "id": "parallelproof",
+      "version": "0.1.0",
+      "source": "releases/parallelproof/v0.1.0",
+      "zip": "releases/parallelproof/StackWeft-parallelproof-v0.1.0.zip",
+      "sha256": "c98df0f4abe13c5e904756b9c96b4f38136ea03ad81f39edb0d46b2a25d49310",
+      "tests": 8,
+      "commit": "da90be345bd5df6a08ea3caacdcdef5f50674e1b"
+    },
+    {
+      "id": "fleetfueldesk",
+      "version": "0.1.0",
+      "source": "releases/fleetfueldesk/v0.1.0",
+      "zip": "releases/fleetfueldesk/StackWeft-fleetfueldesk-v0.1.0.zip",
+      "sha256": "555fba176a640c3bb53d916375bf4437c913460d0e8b0e9fbf086d29b9d9426e",
+      "tests": 9,
+      "commit": "07bc1a3eeb31567c1ab2a64708b7335bb194abd0"
+    },
+    {
+      "id": "gatespool",
+      "version": "0.1.0",
+      "source": "releases/gatespool/v0.1.0",
+      "zip": "releases/gatespool/StackWeft-gatespool-v0.1.0.zip",
+      "sha256": "e4a1a03228499f55f6d1a2b169444b38a09da608a7ab60a37a35ba4eb5b4186e",
+      "tests": 9,
+      "commit": "33c6d3775023dc026b73abe8f19a5979dce59dce"
+    },
+    {
+      "id": "interopmint",
+      "version": "0.1.0",
+      "source": "releases/interopmint/v0.1.0",
+      "zip": "releases/interopmint/StackWeft-interopmint-v0.1.0.zip",
+      "sha256": "9d7c643e6926ab7c5268dc297d9f0543815ca12d5aa731a3747e02e167eb7bd3",
+      "tests": 7,
+      "commit": "bded5f64e5967a0e16812b8b379841ab1eaa9bfd"
+    },
+    {
+      "id": "leafintake",
+      "version": "0.1.0",
+      "source": "releases/leafintake/v0.1.0",
+      "zip": "releases/leafintake/StackWeft-leafintake-v0.1.0.zip",
+      "sha256": "46ea0c767ed8c32566a98b742a16694e241f44c82c4e4c7e17636b98a02a93b8",
+      "tests": 7,
+      "commit": "cd95ab32eb8b6247cce5fb3a4d402277505b3610"
+    },
+    {
+      "id": "dotglyph",
+      "version": "0.1.0",
+      "source": "releases/dotglyph/v0.1.0",
+      "zip": "releases/dotglyph/StackWeft-dotglyph-v0.1.0.zip",
+      "sha256": "6e022cd6384a1a7a436dd910f486d267133ab84e1325d2797381ac5ba3696fda",
+      "tests": 7,
+      "commit": "b9056e22665f0361413f2ace170afe878ac164ba"
+    },
+    {
+      "id": "foliomeasure",
+      "version": "0.1.0",
+      "source": "releases/foliomeasure/v0.1.0",
+      "zip": "releases/foliomeasure/StackWeft-foliomeasure-v0.1.0.zip",
+      "sha256": "401f9cb8bbfb3d1bfa262b61b204169c5bc396c855fd3c38e531747118b1ccb1",
+      "tests": 7,
+      "commit": "477c94c803b33a56eaa025c08398ec21bd2d2030"
+    },
+    {
+      "id": "stockwindow",
+      "version": "0.1.0",
+      "source": "releases/stockwindow/v0.1.0",
+      "zip": "releases/stockwindow/StackWeft-stockwindow-v0.1.0.zip",
+      "sha256": "4210448b911ac31cfd34a764869a7ea3db9cbd313372a493962788bcf6286d2d",
+      "tests": 7,
+      "commit": "cca18dfd2661ce30c3bf72294eb2625255801764"
+    },
+    {
+      "id": "canopygate",
+      "version": "0.1.0",
+      "source": "releases/canopygate/v0.1.0",
+      "zip": "releases/canopygate/StackWeft-canopygate-v0.1.0.zip",
+      "sha256": "db0e8148d6d2c55311472d6907a1cb36f73026b9e9750dc3b8ad5e1421a291d7",
+      "tests": 7,
+      "commit": "0139a4cf1e2cbe82a6f97279ca7e111acf777a5f"
+    },
+    {
+      "id": "spotledger",
+      "version": "0.1.0",
+      "source": "releases/spotledger/v0.1.0",
+      "zip": "releases/spotledger/StackWeft-spotledger-v0.1.0.zip",
+      "sha256": "d5b2987f0826c504b5c4eaaa4e1bf1e9c0b70ca56c05b8aea855250f79d8d7de",
+      "tests": 7,
+      "commit": "9b6eed349c538db0a7f5e77143ce0a22485746e1"
+    },
+    {
+      "id": "shiftpanel",
+      "version": "0.1.0",
+      "source": "releases/shiftpanel/v0.1.0",
+      "zip": "releases/shiftpanel/StackWeft-shiftpanel-v0.1.0.zip",
+      "sha256": "154bf26778fec0106392ff1ffdb960560e0068d2b03c203526e986810c0e3555",
+      "tests": 7,
+      "commit": "7180e706971285c4286152897c436538e25b7ad7"
+    },
+    {
+      "id": "contextparcel",
+      "version": "0.1.0",
+      "source": "releases/contextparcel/v0.1.0",
+      "zip": "releases/contextparcel/StackWeft-contextparcel-v0.1.0.zip",
+      "sha256": "e84e33da311045155a2c8b21ecba7d94225e6073efb251b3bff847ccb9ff3d99",
+      "tests": 7,
+      "commit": "620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0"
+    },
+    {
+      "id": "integerloom",
+      "version": "0.1.0",
+      "source": "releases/integerloom/v0.1.0",
+      "zip": "releases/integerloom/StackWeft-integerloom-v0.1.0.zip",
+      "sha256": "7f79884676b705a85c04238fcb4713627098e2c92ecefb09c1bae6ffe55e48cf",
+      "tests": 8,
+      "commit": "e7a6fd2954028ce2866ad4f68c6f3fc80ead79b2"
+    },
+    {
+      "id": "anchoraccess",
+      "version": "0.1.0",
+      "source": "releases/anchoraccess/v0.1.0",
+      "zip": "releases/anchoraccess/StackWeft-anchoraccess-v0.1.0.zip",
+      "sha256": "0aeb04022d2079baa6e15ea6d0109d312ba96e55744e509a2419c9272a93ba97",
+      "tests": 10,
+      "commit": "e0cdfe0422f07fcc75f061a03b42ca2a0c5e3b91"
+    },
+    {
+      "id": "vowelfacet",
+      "version": "0.1.0",
+      "source": "releases/vowelfacet/v0.1.0",
+      "zip": "releases/vowelfacet/StackWeft-vowelfacet-v0.1.0.zip",
+      "sha256": "552ce675c857730d113248a77773c6fd397cf8c97b98347794e165818eee04fe",
+      "tests": 7,
+      "commit": "b3f19622b4b3d7d7c05d9d71a07e64c0f2a1629b"
+    },
+    {
+      "id": "rightspin",
+      "version": "0.1.0",
+      "source": "releases/rightspin/v0.1.0",
+      "zip": "releases/rightspin/StackWeft-rightspin-v0.1.0.zip",
+      "sha256": "e2c82526897058a329e020a32c0decf6e416e945711201062e0cfac3e49449c9",
+      "tests": 10,
+      "commit": "91f195fbbe737784ed218e6d5217d2d315df3863"
+    },
+    {
+      "id": "streetdesk",
+      "version": "0.1.0",
+      "source": "releases/streetdesk/v0.1.0",
+      "zip": "releases/streetdesk/StackWeft-streetdesk-v0.1.0.zip",
+      "sha256": "2787b44d6c0a0ef053dba8012cb4409b861b3e5b6f07dc8e7e6b9966b6b1dc65",
+      "tests": 9,
+      "commit": "960b9a18c8037ce1af21339e6abfcf40f1283a44"
+    },
+    {
+      "id": "deskphrase",
+      "version": "0.1.0",
+      "source": "releases/deskphrase/v0.1.0",
+      "zip": "releases/deskphrase/StackWeft-deskphrase-v0.1.0.zip",
+      "sha256": "367671ca0805ef85aa35c1769ae3e6b4a6978ccc877f5fa17ec0139ed49f65d8",
+      "tests": 9,
+      "commit": "f2ff60c96e18f4dc642185db2bb5140758546584"
+    },
+    {
+      "id": "annealdesk",
+      "version": "0.1.0",
+      "source": "releases/annealdesk/v0.1.0",
+      "zip": "releases/annealdesk/StackWeft-annealdesk-v0.1.0.zip",
+      "sha256": "c16a4a7d85fa7519bac2906cd0e5f496e9eddbda325f02309c80ab3b99c62ad2",
+      "tests": 7,
+      "commit": "272eccb06df9b381448947d5948eab2b3b700291"
+    },
+    {
+      "id": "registerscout",
+      "version": "0.1.0",
+      "source": "releases/registerscout/v0.1.0",
+      "zip": "releases/registerscout/StackWeft-registerscout-v0.1.0.zip",
+      "sha256": "13077bd7952866454e74840490a36c79127d2893ec1611510669d9006bf755fa",
+      "tests": 9,
+      "commit": "1e95ee73756709f16993f7b45fcc495ffbccbae3"
+    },
+    {
+      "id": "sparseloom",
+      "version": "0.1.0",
+      "source": "releases/sparseloom/v0.1.0",
+      "zip": "releases/sparseloom/StackWeft-sparseloom-v0.1.0.zip",
+      "sha256": "d6c3cf4cb7b04a9fead676c0183d2977f25d20a681f89c33401f620e4493e9dc",
+      "tests": 10,
+      "commit": "bc0b216ac9618f62ec94dddc59af0a0e3f846059"
+    },
+    {
+      "id": "gramsshift",
+      "version": "0.1.0",
+      "source": "releases/gramsshift/v0.1.0",
+      "zip": "releases/gramsshift/StackWeft-gramsshift-v0.1.0.zip",
+      "sha256": "b44900f6dc046bc152bcdb23bf6affe573aa0e5d36cc064b21ba673800a906ef",
+      "tests": 9,
+      "commit": "b77c2b6967baff89cbf4e17786c88b4bff086024"
+    },
+    {
+      "id": "tolerancedesk",
+      "version": "0.1.0",
+      "source": "releases/tolerancedesk/v0.1.0",
+      "zip": "releases/tolerancedesk/StackWeft-tolerancedesk-v0.1.0.zip",
+      "sha256": "c364a50ef11053286ff27b9057ab6ceb5b3b38ae8ecb2cb1dfb86b0215b6a5ea",
+      "tests": 10,
+      "commit": "f974c46f382f371a34e7d4ac1415e7d264ba1516"
+    },
+    {
+      "id": "windowtally",
+      "version": "0.1.0",
+      "source": "releases/windowtally/v0.1.0",
+      "zip": "releases/windowtally/StackWeft-windowtally-v0.1.0.zip",
+      "sha256": "d317be3a0f19469e0e2658ff83912b950fa8a4bdf67e5b50df39af9ec62fc4d4",
+      "tests": 3,
+      "commit": "9a1d95e94109826b0c4d3bf4c2eafac72510ed48"
+    },
+    {
+      "id": "tideframes",
+      "version": "0.1.0",
+      "source": "releases/tideframes/v0.1.0",
+      "zip": "releases/tideframes/StackWeft-tideframes-v0.1.0.zip",
+      "sha256": "e07d5da6dbabd760d4b414915e2ce9f0a22c9482349758fc6df164a97e1c6fe7",
+      "tests": 10,
+      "commit": "1469a9a5e576bc1d3bfdf61e829eb1fcfb4eb6ed"
+    },
+    {
+      "id": "chordbench",
+      "version": "0.1.0",
+      "source": "releases/chordbench/v0.1.0",
+      "zip": "releases/chordbench/StackWeft-chordbench-v0.1.0.zip",
+      "sha256": "306f335bf80670a583de3ff1e8a8ffd837b714d5ae61b2cf468d203f1564bc49",
+      "tests": 6,
+      "commit": "65c9d406caa3b786e83257fac9aa8c83e3abc77c"
+    },
+    {
+      "id": "framereview",
+      "version": "0.1.0",
+      "source": "releases/framereview/v0.1.0",
+      "zip": "releases/framereview/StackWeft-framereview-v0.1.0.zip",
+      "sha256": "c66e559eb1e82d1220bc17cfc44c9b2e0f1e74903af8bd92c8ebe49d44377974",
+      "tests": 5,
+      "commit": "c09535f1b64b4ff07ffde40e5d7e4874a39e57eb"
+    },
+    {
+      "id": "cashfold",
+      "version": "0.1.0",
+      "source": "releases/cashfold/v0.1.0",
+      "zip": "releases/cashfold/StackWeft-cashfold-v0.1.0.zip",
+      "sha256": "d4f3da5099f1001fc20c9e007d018746a4291934845d723ba36f0d014e743b7d",
+      "tests": 5,
+      "commit": "c2a38f9b426ee0ddb68b54dde082b574035d542d"
+    },
+    {
+      "id": "shardfacet",
+      "version": "0.1.0",
+      "source": "releases/shardfacet/v0.1.0",
+      "zip": "releases/shardfacet/StackWeft-shardfacet-v0.1.0.zip",
+      "sha256": "662dd587ea2c1fe85b24738a4c7fb5282fb08f61fada44b4c57ca5761ec44323",
+      "tests": 5,
+      "commit": "f0c3d5b983d38af1dc3f193a2da31ca8e05a8065"
+    },
+    {
+      "id": "agendacue",
+      "version": "0.1.0",
+      "source": "releases/agendacue/v0.1.0",
+      "zip": "releases/agendacue/StackWeft-agendacue-v0.1.0.zip",
+      "sha256": "c89891102ee07d6e15391b1899e73a1ab7744f3e240176a9053eb0f93e5213fe",
+      "tests": 7,
+      "commit": "b70b918b6fae0ec770f374eeaf202afa903958ff"
+    },
+    {
+      "id": "windowceiling",
+      "version": "0.1.0",
+      "source": "releases/windowceiling/v0.1.0",
+      "zip": "releases/windowceiling/StackWeft-windowceiling-v0.1.0.zip",
+      "sha256": "3ad9dc04b60659508d08145350ba6af23f73fc1dc083aa3e68371bc0605c8897",
+      "tests": 3,
+      "commit": "04e5920cb7a04d28722366f29fdd5b772c8af36a"
+    },
+    {
+      "id": "citeddesk",
+      "version": "0.1.0",
+      "source": "releases/citeddesk/v0.1.0",
+      "zip": "releases/citeddesk/StackWeft-citeddesk-v0.1.0.zip",
+      "sha256": "281299407f4b1d6ac286ffe4c25a4b1a77306215090a8628173d1a212d1ac803",
+      "tests": 9,
+      "commit": "073be34c4ba4d99abee7defa0b189e7c096c8ac3"
+    },
+    {
+      "id": "pairfoundry",
+      "version": "0.1.0",
+      "source": "releases/pairfoundry/v0.1.0",
+      "zip": "releases/pairfoundry/StackWeft-pairfoundry-v0.1.0.zip",
+      "sha256": "57352e250cc090cb4597593300c63d3821fc153ebc4e21347cdcff065cda6fd0",
+      "tests": 9,
+      "commit": "da7152c24dfd90b772288cfd72ecb8ca1fe99f15"
+    },
+    {
+      "id": "bedwindow",
+      "version": "0.1.0",
+      "source": "releases/bedwindow/v0.1.0",
+      "zip": "releases/bedwindow/StackWeft-bedwindow-v0.1.0.zip",
+      "sha256": "5cf38fa52da006a35f032931a757d4274422c958c8e03ccd826b27fc3215d1f4",
+      "tests": 9,
+      "commit": "c0b2e89379ca4851cd1d39e091b67c5683554b7c"
+    },
+    {
+      "id": "portstencil",
+      "version": "0.1.0",
+      "source": "releases/portstencil/v0.1.0",
+      "zip": "releases/portstencil/StackWeft-portstencil-v0.1.0.zip",
+      "sha256": "24de2c320c986ec34b2484674fb8430b962b52cf1dc950a8ab40a6a490bb8c1b",
+      "tests": 9,
+      "commit": "de96610c5c18bd2579c85b3e35bd871a8e341891"
+    },
+    {
+      "id": "windowsensitivity",
+      "version": "0.1.0",
+      "source": "releases/windowsensitivity/v0.1.0",
+      "zip": "releases/windowsensitivity/StackWeft-windowsensitivity-v0.1.0.zip",
+      "sha256": "a8d65fe94f29b07129d05c63c86bc53f9ec77f940c7b7d0c380a451280c12c1d",
+      "tests": 3,
+      "commit": "4042a0f885e4ef0c0e9d346fa6c53860ba9fcf84"
+    },
+    {
+      "id": "localbatch",
+      "version": "0.1.0",
+      "source": "releases/localbatch/v0.1.0",
+      "zip": "releases/localbatch/StackWeft-localbatch-v0.1.0.zip",
+      "sha256": "46137aea703d61b9dd52244f8c490d736730a5a42aa3eec6b9e0e4d6a5418ed0",
+      "tests": 12,
+      "commit": "0b06375483d33ca2ddc90c5273ac53a1ac9b8eda"
+    },
+    {
+      "id": "releasegate",
+      "version": "0.1.0",
+      "source": "releases/releasegate/v0.1.0",
+      "zip": "releases/releasegate/StackWeft-releasegate-v0.1.0.zip",
+      "sha256": "b9ef8997cc90c7e62872f50f6551ef4955435042f6cf6fdcc7e946eadc575113",
+      "tests": 6,
+      "commit": "4ac912249b462dcb64c692aa9ff27dc2b7636e9d"
+    },
+    {
+      "id": "windowbudget",
+      "version": "0.1.0",
+      "source": "releases/windowbudget/v0.1.0",
+      "zip": "releases/windowbudget/StackWeft-windowbudget-v0.1.0.zip",
+      "sha256": "57fb3ec29c68b485a8e5fae925994225223110377a42b89be94be1cf93724ff1",
+      "tests": 3,
+      "commit": "7f6c990801815afd032be40420516e2f4c92b795"
+    },
+    {
+      "id": "phasedesk",
+      "version": "0.1.0",
+      "source": "releases/phasedesk/v0.1.0",
+      "zip": "releases/phasedesk/StackWeft-phasedesk-v0.1.0.zip",
+      "sha256": "5ce5f2e33893caf24a68c0f507fdbaed1c3b38f6b3307d51f5d1c936f058843d",
+      "tests": 8,
+      "commit": "4abd2c132a97ae1e45b18df4e7d315e1db59dac5"
+    }
+  ]
+}
