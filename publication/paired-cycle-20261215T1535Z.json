@@ -1,0 +1,33 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T15:35:00Z",
+  "execution_kind": "regular scheduled paired slot",
+  "base_commit": "b8bbecf7e316664e2107e24d2c27b9adc0157ebd",
+  "artifact_commit": "de96610c5c18bd2579c85b3e35bd871a8e341891",
+  "release": {
+    "id": "portstencil",
+    "version": "0.1.0",
+    "source": "releases/portstencil/v0.1.0",
+    "zip": "releases/portstencil/StackWeft-portstencil-v0.1.0.zip",
+    "sha256": "24de2c320c986ec34b2484674fb8430b962b52cf1dc950a8ab40a6a490bb8c1b",
+    "tests": 9,
+    "commit": "de96610c5c18bd2579c85b3e35bd871a8e341891"
+  },
+  "archive_bytes": 21417,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://github.com/python/cpython/tags",
+  "weights_sha256": "e3ea7846f293e79ab9c7183c2ce00c0d2fee69bbf283fa1b0e32bec00268a0c6",
+  "holdout": {
+    "families": 34,
+    "files": 78,
+    "legacy_marker_correct": 65,
+    "majority_correct": 39,
+    "model_correct": 68,
+    "python3_parser_correct": 67,
+    "skipped_pairs": 0,
+    "split_sha256": "f108756749fa68ea6fdb542a6a97e3363a584bf0c8d1d39c2aba0c1be421ce67"
+  },
+  "new_qualified_objectives": {
+    "SW-17-05": "Offline read-only token audit of selected Python 2-to-3 migration patterns with exact source lines, columns, and strict optional gate"
+  }
+}

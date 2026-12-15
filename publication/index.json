@@ -1468,6 +1468,15 @@
       "sha256": "5cf38fa52da006a35f032931a757d4274422c958c8e03ccd826b27fc3215d1f4",
       "tests": 9,
       "commit": "c0b2e89379ca4851cd1d39e091b67c5683554b7c"
+    },
+    {
+      "id": "portstencil",
+      "version": "0.1.0",
+      "source": "releases/portstencil/v0.1.0",
+      "zip": "releases/portstencil/StackWeft-portstencil-v0.1.0.zip",
+      "sha256": "24de2c320c986ec34b2484674fb8430b962b52cf1dc950a8ab40a6a490bb8c1b",
+      "tests": 9,
+      "commit": "de96610c5c18bd2579c85b3e35bd871a8e341891"
     }
   ]
 }

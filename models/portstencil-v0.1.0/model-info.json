@@ -1,0 +1,25 @@
+{
+  "id": "portstencil-v0.1.0",
+  "name": "PortStencil CPython release-origin model",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "de96610c5c18bd2579c85b3e35bd871a8e341891",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/de96610c5c18bd2579c85b3e35bd871a8e341891/releases/portstencil/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "e3ea7846f293e79ab9c7183c2ce00c0d2fee69bbf283fa1b0e32bec00268a0c6",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/de96610c5c18bd2579c85b3e35bd871a8e341891/releases/portstencil/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/de96610c5c18bd2579c85b3e35bd871a8e341891/releases/portstencil/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/de96610c5c18bd2579c85b3e35bd871a8e341891/releases/portstencil/StackWeft-portstencil-v0.1.0.zip",
+  "archive_sha256": "24de2c320c986ec34b2484674fb8430b962b52cf1dc950a8ab40a6a490bb8c1b",
+  "complete_weights": true,
+  "architecture": "Bernoulli naive Bayes on fixed lexical and parse features",
+  "training_records": 760,
+  "held_out_records": 78,
+  "held_out_split_sha256": "f108756749fa68ea6fdb542a6a97e3363a584bf0c8d1d39c2aba0c1be421ce67",
+  "held_out_correct": 68,
+  "data_source": "https://github.com/python/cpython/tags",
+  "data_license": "Upstream release-specific Python Software Foundation licenses bundled for excerpts; original code and fitted weights MIT",
+  "catalogue_ids": [
+    "SW-17-05",
+    "SW-07-02"
+  ]
+}
