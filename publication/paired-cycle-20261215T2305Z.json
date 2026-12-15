@@ -1,0 +1,33 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T23:05:00Z",
+  "execution_kind": "regular scheduled product scope; distinct catalogue increment",
+  "base_commit": "4909ae9e123a4c2721c59566accdcfadc5d27d7f",
+  "artifact_commit": "744c9eaadddd25a14babe442a41f2aa084cc267b",
+  "release": {
+    "id": "weatherreplay",
+    "version": "0.1.0",
+    "source": "releases/weatherreplay/v0.1.0",
+    "zip": "releases/weatherreplay/StackWeft-weatherreplay-v0.1.0.zip",
+    "sha256": "bc31fafbdcf2d61e6ad193da2eb02a94fda66aa51bd13cf489c54a2c6d9c7d7e",
+    "tests": 5,
+    "commit": "744c9eaadddd25a14babe442a41f2aa084cc267b"
+  },
+  "archive_bytes": 113360,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-05-05": "Real-observation historical simulation input registry with independent archived station periods, source QC and exact episode replay"
+  },
+  "scope": {
+    "category_complete": false,
+    "noaa_observed_sites": 2,
+    "full_annual_inputs": 4,
+    "asheville_ready_observed_hours": 72,
+    "asheville_selected_families": 3,
+    "asheville_heat_only_families": 1,
+    "austin_hold_no_fabrication": true,
+    "austin_partial_hours": 72,
+    "new_synthetic_samples": 0
+  }
+}

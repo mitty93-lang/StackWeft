@@ -1,5 +1,7 @@
 # StackWeft
 
+**Latest indexed release: WeatherReplay v0.1.0.** Build simulation input sequences from verified weather observations and retain a visible hold where a required event family is absent. [Quickstart](releases/weatherreplay/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/744c9eaadddd25a14babe442a41f2aa084cc267b/releases/weatherreplay/StackWeft-weatherreplay-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261215T2305Z.json).
+
 **Latest indexed release: WindowQuota v0.1.0.** Choose an ordered AI batching schedule with a hard limit on window changes. [Quickstart](releases/windowquota/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d5f367b538f534c8012c7a15894341524c35dc8b/releases/windowquota/StackWeft-windowquota-v0.1.0.zip) · [Release receipt](publication/windowquota-v0.1.0.json).
 
 **Previous indexed release: LicenseWeft v0.1.0.** Match declared package-license branches to a written policy, retaining precise holds for missing metadata and unresolved terms. [Quickstart](releases/licenseweft/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f29d90b1f050000d7e395a4b95a38f28b6dc2e85/releases/licenseweft/StackWeft-licenseweft-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261215T2235Z.json).

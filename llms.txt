@@ -537,3 +537,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [LicenseWeft verification receipt](publication/paired-cycle-20261215T2235Z.json)
 
 - **WindowQuota v0.1.0**. Choose an ordered AI batching schedule with a hard limit on window changes. [Source](https://github.com/mitty93-lang/StackWeft/tree/d5f367b538f534c8012c7a15894341524c35dc8b/releases/windowquota/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d5f367b538f534c8012c7a15894341524c35dc8b/releases/windowquota/StackWeft-windowquota-v0.1.0.zip) · [Receipt](publication/windowquota-v0.1.0.json).
+
+- [WeatherReplay: offline actual-weather simulation input replay](releases/weatherreplay/v0.1.0/README.md)
+- [WeatherReplay verification receipt](publication/paired-cycle-20261215T2305Z.json)
