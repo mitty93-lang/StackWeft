@@ -1522,6 +1522,15 @@
       "sha256": "5ce5f2e33893caf24a68c0f507fdbaed1c3b38f6b3307d51f5d1c936f058843d",
       "tests": 8,
       "commit": "4abd2c132a97ae1e45b18df4e7d315e1db59dac5"
+    },
+    {
+      "id": "custodyroster",
+      "version": "0.1.0",
+      "source": "releases/custodyroster/v0.1.0",
+      "zip": "releases/custodyroster/StackWeft-custodyroster-v0.1.0.zip",
+      "sha256": "4e8e57f700269d9af282a874c05e69b859794c6a869dcb72f00e876b4a7aad58",
+      "tests": 8,
+      "commit": "4c751ce0d95e48b0c835daf5699cc4c9df628925"
     }
   ]
 }

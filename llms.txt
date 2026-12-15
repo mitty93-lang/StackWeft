@@ -507,3 +507,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [PhaseDesk: blind two-reviewer motion-phase labeling workflow](releases/phasedesk/v0.1.0/README.md)
 - [PhaseDesk model card](models/phasedesk-v0.1.0/MODEL-CARD.md)
 - [PhaseDesk verified release receipt](publication/paired-cycle-20261215T1805Z.json)
+
+- [CustodyRoster: local AI model inventory, witness and review](releases/custodyroster/v0.1.0/README.md)
+- [CustodyRoster verification receipt](publication/paired-cycle-20261215T1935Z.json)

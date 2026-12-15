@@ -690,6 +690,14 @@
         "catalogue_version": "0.1.24"
       }
     ],
+    "SW-15-01": [
+      {
+        "project": "CustodyRoster",
+        "receipt": "publication/paired-cycle-20261215T1935Z.json",
+        "source": "releases/custodyroster/v0.1.0/README.md",
+        "cycle": "2026-12-15T19:35:00Z"
+      }
+    ],
     "SW-15-02": [
       {
         "project": "ReleaseGate",
@@ -1183,7 +1191,6 @@
     "SW-14-04",
     "SW-14-05",
     "SW-14-06",
-    "SW-15-01",
     "SW-15-03",
     "SW-15-04",
     "SW-15-05",
@@ -1231,13 +1238,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 57,
+      "product": 58,
       "resource": 8,
       "service": 20,
       "tool": 28
     },
     "without_increment": {
-      "product": 31,
+      "product": 30,
       "resource": 2,
       "service": 28,
       "tool": 7
@@ -1292,7 +1299,7 @@
       "Education and labor development": 5,
       "Evaluation, verification and assurance": 6,
       "Finance, insurance and legal services": 2,
-      "Governance, compliance and legal": 2,
+      "Governance, compliance and legal": 3,
       "Health and life sciences": 1,
       "Industrial, logistics and mobility": 4,
       "Inference and performance": 6,
@@ -1324,7 +1331,7 @@
       "Education and labor development": 1,
       "Evaluation, verification and assurance": 0,
       "Finance, insurance and legal services": 4,
-      "Governance, compliance and legal": 4,
+      "Governance, compliance and legal": 3,
       "Health and life sciences": 5,
       "Industrial, logistics and mobility": 2,
       "Inference and performance": 1,
@@ -1342,5 +1349,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261215T1805Z.json"
+  "last_receipt": "publication/paired-cycle-20261215T1935Z.json"
 }

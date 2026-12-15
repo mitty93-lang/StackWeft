@@ -1,0 +1,36 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T19:35:00Z",
+  "execution_kind": "regular scheduled product scope; distinct catalogue increment",
+  "base_commit": "5ac08ab7cf40427e47e3b25feb2329c4cc1ba18e",
+  "artifact_commit": "4c751ce0d95e48b0c835daf5699cc4c9df628925",
+  "release": {
+    "id": "custodyroster",
+    "version": "0.1.0",
+    "source": "releases/custodyroster/v0.1.0",
+    "zip": "releases/custodyroster/StackWeft-custodyroster-v0.1.0.zip",
+    "sha256": "4e8e57f700269d9af282a874c05e69b859794c6a869dcb72f00e876b4a7aad58",
+    "tests": 8,
+    "commit": "4c751ce0d95e48b0c835daf5699cc4c9df628925"
+  },
+  "archive_bytes": 163791,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-15-01": "Local registered model inventory and custody service with immutable release reconciliation, weight witness and review-expiry lifecycle"
+  },
+  "scope": {
+    "category_complete": false,
+    "catalogue_transition": {
+      "before": 127,
+      "after": 128,
+      "added": [
+        "phasedesk-v0.1.0"
+      ],
+      "unchanged": 127
+    },
+    "full_local_qualified_weight_references": 128,
+    "embedded_fixture_distinct_files": 1,
+    "embedded_fixture_registered_models_matched": 2
+  }
+}
