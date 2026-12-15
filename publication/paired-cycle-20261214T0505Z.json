@@ -1,0 +1,30 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T05:05:00Z",
+  "execution_kind": "recovery backlog, built after the missed nominal slot",
+  "base_commit": "ce112f4108d0921c59b134eb19603a7ae70d60b8",
+  "artifact_commit": "7180e706971285c4286152897c436538e25b7ad7",
+  "release": {
+    "id": "shiftpanel",
+    "version": "0.1.0",
+    "source": "releases/shiftpanel/v0.1.0",
+    "zip": "releases/shiftpanel/StackWeft-shiftpanel-v0.1.0.zip",
+    "sha256": "154bf26778fec0106392ff1ffdb960560e0068d2b03c203526e986810c0e3555",
+    "tests": 7,
+    "commit": "7180e706971285c4286152897c436538e25b7ad7"
+  },
+  "archive_bytes": 15805,
+  "weights_sha256": "60cdf6d3e88289d4252e6aaa5361b219c4df9d86b60eded06ba4f444f4c6431e",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/409/daily%2Bdemand%2Bforecasting%2Borders",
+  "data_sha256": "adf8dda021beae76b13b1cbb5b3c075d064f03b3353a711c1ddc357c6f89e924",
+  "holdout": {
+    "estimate": 47.823417,
+    "previous": 62.63675,
+    "train_median": 49.0095,
+    "weekday_median": 55.154792
+  },
+  "new_qualified_objectives": {
+    "SW-10-03": "SWO-0072 original declarative local application panel, model-backed inputs, validation, and dependency-free standalone HTML export"
+  }
+}

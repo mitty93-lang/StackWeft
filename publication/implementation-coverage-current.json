@@ -953,6 +953,14 @@
         "source": "releases/spotledger/v0.1.0/README.md",
         "cycle": "2026-12-15T00:05:00Z"
       }
+    ],
+    "SW-10-03": [
+      {
+        "project": "ShiftPanel",
+        "receipt": "publication/paired-cycle-20261214T0505Z.json",
+        "source": "releases/shiftpanel/v0.1.0/README.md",
+        "cycle": "2026-12-14T05:05:00Z"
+      }
     ]
   },
   "without_verified_first_party_increment": [
@@ -983,7 +991,6 @@
     "SW-07-04",
     "SW-09-05",
     "SW-09-07",
-    "SW-10-03",
     "SW-10-04",
     "SW-10-05",
     "SW-10-06",
@@ -1060,13 +1067,13 @@
       "product": 45,
       "resource": 7,
       "service": 15,
-      "tool": 22
+      "tool": 23
     },
     "without_increment": {
       "product": 43,
       "resource": 3,
       "service": 33,
-      "tool": 13
+      "tool": 12
     }
   },
   "counts_by_domain": {
@@ -1114,7 +1121,7 @@
       "Data processing and stewardship": 6,
       "Data sourcing and rights": 3,
       "Defense and emergency response market": 0,
-      "Developer platforms and integration": 2,
+      "Developer platforms and integration": 3,
       "Education and labor development": 5,
       "Evaluation, verification and assurance": 6,
       "Finance, insurance and legal services": 0,
@@ -1146,7 +1153,7 @@
       "Data processing and stewardship": 0,
       "Data sourcing and rights": 3,
       "Defense and emergency response market": 6,
-      "Developer platforms and integration": 4,
+      "Developer platforms and integration": 3,
       "Education and labor development": 1,
       "Evaluation, verification and assurance": 0,
       "Finance, insurance and legal services": 6,
@@ -1168,5 +1175,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261215T0005Z.json"
+  "last_receipt": "publication/paired-cycle-20261214T0505Z.json"
 }

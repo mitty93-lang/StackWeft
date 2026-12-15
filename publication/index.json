@@ -1252,6 +1252,15 @@
       "sha256": "d5b2987f0826c504b5c4eaaa4e1bf1e9c0b70ca56c05b8aea855250f79d8d7de",
       "tests": 7,
       "commit": "9b6eed349c538db0a7f5e77143ce0a22485746e1"
+    },
+    {
+      "id": "shiftpanel",
+      "version": "0.1.0",
+      "source": "releases/shiftpanel/v0.1.0",
+      "zip": "releases/shiftpanel/StackWeft-shiftpanel-v0.1.0.zip",
+      "sha256": "154bf26778fec0106392ff1ffdb960560e0068d2b03c203526e986810c0e3555",
+      "tests": 7,
+      "commit": "7180e706971285c4286152897c436538e25b7ad7"
     }
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "id": "shiftpanel-v0.1.0",
+  "name": "ShiftPanel",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "7180e706971285c4286152897c436538e25b7ad7",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/7180e706971285c4286152897c436538e25b7ad7/releases/shiftpanel/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "60cdf6d3e88289d4252e6aaa5361b219c4df9d86b60eded06ba4f444f4c6431e",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/7180e706971285c4286152897c436538e25b7ad7/releases/shiftpanel/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/7180e706971285c4286152897c436538e25b7ad7/releases/shiftpanel/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/7180e706971285c4286152897c436538e25b7ad7/releases/shiftpanel/StackWeft-shiftpanel-v0.1.0.zip",
+  "archive_sha256": "154bf26778fec0106392ff1ffdb960560e0068d2b03c203526e986810c0e3555",
+  "complete_weights": true,
+  "architecture": "Validation-selected blend of weekday medians and recent rolling order median",
+  "held_out_records": 12,
+  "held_out_mae": 47.823417,
+  "baseline_mae": 49.0095,
+  "held_out_split_sha256": "63ab2445d06ec55d3ba2a3caa551eb2fd9865ff65e840ca835ab64a2e5109d11",
+  "training_records": 31,
+  "validation_records": 12,
+  "data_source": "https://archive.ics.uci.edu/dataset/409/daily%2Bdemand%2Bforecasting%2Borders",
+  "data_license": "CC BY 4.0",
+  "data": "UCI Daily Demand Forecasting Orders observed aggregate archive, DOI 10.24432/C5BC8T",
+  "catalogue_ids": [
+    "SW-10-03"
+  ],
+  "run": "python shiftpanel.py estimate verified-run/weights.json verified-run/example.json estimate.json",
+  "holdout_scope": "12 held-out source-order rows after model selection; preceding observations available, calendar dates unavailable."
+}

@@ -114,6 +114,18 @@ def model_inference(entry, weights):
             subprocess.check_call([*cmd,"publish",str(staged),str(r/"example-review.json"),str(output)],cwd=release)
             require(output.read_bytes()==(r/"example-result.json").read_bytes(),"LeafIntake reviewed export differs")
         return
+    if case.startswith("shiftpanel-"):
+        import tempfile
+        r=weights.parent
+        cmd=[sys.executable,str(release/"shiftpanel.py")]
+        with tempfile.TemporaryDirectory() as tmp:
+            estimate=Path(tmp)/"estimate.json"
+            panel=Path(tmp)/"board.html"
+            subprocess.check_call([*cmd,"estimate",str(weights),str(r/"example.json"),str(estimate)],cwd=release)
+            require(estimate.read_bytes()==(r/"example-result.json").read_bytes(),"ShiftPanel exact estimate differs")
+            subprocess.check_call([*cmd,"render",str(weights),str(release/"panel.json"),str(r/"example.json"),str(panel)],cwd=release)
+            require(panel.read_bytes()==(r/"board.html").read_bytes(),"ShiftPanel exact rendered panel differs")
+        return
     if case.startswith("spotledger-"):
         import tempfile
         r=weights.parent
