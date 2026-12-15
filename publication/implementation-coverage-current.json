@@ -904,6 +904,14 @@
         "receipt": "publication/paired-cycle-20261215T1505Z.json"
       }
     ],
+    "SW-22-02": [
+      {
+        "project": "CohortProof",
+        "receipt": "publication/paired-cycle-20261215T2105Z.json",
+        "source": "releases/cohortproof/v0.1.0/README.md",
+        "cycle": "2026-12-15T21:05:00Z"
+      }
+    ],
     "SW-22-04": [
       {
         "project": "CashFold",
@@ -1223,7 +1231,6 @@
     "SW-21-05",
     "SW-21-06",
     "SW-22-01",
-    "SW-22-02",
     "SW-22-03",
     "SW-22-06",
     "SW-23-05",
@@ -1252,13 +1259,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 59,
+      "product": 60,
       "resource": 8,
       "service": 20,
       "tool": 29
     },
     "without_increment": {
-      "product": 29,
+      "product": 28,
       "resource": 2,
       "service": 28,
       "tool": 6
@@ -1312,7 +1319,7 @@
       "Developer platforms and integration": 4,
       "Education and labor development": 5,
       "Evaluation, verification and assurance": 6,
-      "Finance, insurance and legal services": 2,
+      "Finance, insurance and legal services": 3,
       "Governance, compliance and legal": 3,
       "Health and life sciences": 1,
       "Industrial, logistics and mobility": 4,
@@ -1344,7 +1351,7 @@
       "Developer platforms and integration": 2,
       "Education and labor development": 1,
       "Evaluation, verification and assurance": 0,
-      "Finance, insurance and legal services": 4,
+      "Finance, insurance and legal services": 3,
       "Governance, compliance and legal": 3,
       "Health and life sciences": 5,
       "Industrial, logistics and mobility": 2,
@@ -1363,5 +1370,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261215T2035Z.json"
+  "last_receipt": "publication/paired-cycle-20261215T2105Z.json"
 }

@@ -1,0 +1,32 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T21:05:00Z",
+  "execution_kind": "regular scheduled product scope; distinct catalogue increment",
+  "base_commit": "fcea8dbccda33652df4663e3fe1cc502e08fdaf4",
+  "artifact_commit": "2707ca4bba6a099d8623dc392e87d06900af426a",
+  "release": {
+    "id": "cohortproof",
+    "version": "0.1.0",
+    "source": "releases/cohortproof/v0.1.0",
+    "zip": "releases/cohortproof/StackWeft-cohortproof-v0.1.0.zip",
+    "sha256": "4951b9ed7b10e0b34ec213923215aff22954ab25ec3ed9cad4374544df41254a",
+    "tests": 5,
+    "commit": "2707ca4bba6a099d8623dc392e87d06900af426a"
+  },
+  "archive_bytes": 12757,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 1,
+  "new_qualified_objectives": {
+    "SW-22-02": "Retrospective aggregate model-risk benchmark with held-out comparison and explicit subgroup-regression evidence"
+  },
+  "scope": {
+    "category_complete": false,
+    "operationally_qualified": false,
+    "training_rows": 19566,
+    "heldout_rows": 5955,
+    "candidate_brier": 0.143294677,
+    "comparison_brier": 0.150966542,
+    "recent_delay_regression_retained": true,
+    "weights_sha256": "8ab0a6eefee8092d3659ba7b7e2cce286f48eb296b17a2a3ae4fb31bb0fb160e"
+  }
+}

@@ -1567,6 +1567,15 @@
       "sha256": "ca440e627e65fe4e7e37a0d2d3571d4f987ffe1e39234e6cede3cfa6f2cb4c70",
       "tests": 3,
       "commit": "66f6030a32e48ad91a3e3241f68ca4507df44bd3"
+    },
+    {
+      "id": "cohortproof",
+      "version": "0.1.0",
+      "source": "releases/cohortproof/v0.1.0",
+      "zip": "releases/cohortproof/StackWeft-cohortproof-v0.1.0.zip",
+      "sha256": "4951b9ed7b10e0b34ec213923215aff22954ab25ec3ed9cad4374544df41254a",
+      "tests": 5,
+      "commit": "2707ca4bba6a099d8623dc392e87d06900af426a"
     }
   ]
 }

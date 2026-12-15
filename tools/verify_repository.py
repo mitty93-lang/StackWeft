@@ -76,6 +76,19 @@ def import_local(name, file):
 
 
 def model_inference(entry, weights):
+    if entry["id"] == "cohortproof-v0.1.0":
+        q = weights.parent
+        result = subprocess.check_output([sys.executable, str(q.parent / "verify.py"), "--weights", str(weights)], cwd=q.parent)
+        require(result == (q / "centroid-result.json").read_bytes(), "CohortProof portable cohort fixture changed")
+        ev = json.loads((q/"evaluation.json").read_bytes())
+        a = ev["heldout"]["all"]
+        require(a["rows"] == entry["held_out_records"] and ev["heldout_population_sha256"] == entry["held_out_split_sha256"]
+                and a["model"]["brier"] == entry["held_out_brier"]
+                and a["latest-delay-only"]["brier"] == entry["baseline_brier"]
+                and ev["brier_gate"]["pass"]
+                and ev["heldout"]["recent-delay"]["model"]["brier"] > ev["heldout"]["recent-delay"]["latest-delay-only"]["brier"],
+                "CohortProof scope or aggregate evaluation changed")
+        return
     if entry["id"] == "phasedesk-v0.1.0":
         q = weights.parent
         result = subprocess.check_output([sys.executable, str(q.parent / "phasedesk.py"), "suggest", str(q / "example.json"), str(weights)], cwd=q.parent)
@@ -1442,6 +1455,12 @@ def verify(root, deep=False):
                 completed = subprocess.run([sys.executable, "test.py"], cwd=root/e["source"],
                                            check=True, timeout=60, capture_output=True, text=True)
                 require(completed.stdout.strip() == "3 CLI fixtures passed", "WindowRegret fixtures did not run")
+            elif (e["id"], e["version"], e["commit"]) == ("windowpair", "0.1.0", "66f6030a32e48ad91a3e3241f68ca4507df44bd3"):
+                require(e["tests"] == 3 and e["source"] == "releases/windowpair/v0.1.0" and
+                        e["sha256"] == "ca440e627e65fe4e7e37a0d2d3571d4f987ffe1e39234e6cede3cfa6f2cb4c70", "WindowPair harness receipt changed")
+                completed = subprocess.run([sys.executable, "test.py"], cwd=root/e["source"],
+                                           check=True, timeout=60, capture_output=True, text=True)
+                require(completed.stdout.strip() == "3 CLI fixtures passed", "WindowPair fixtures did not run")
             else:
                 subprocess.run([sys.executable,"-m","unittest","discover","-q"],cwd=root/e["source"],check=True,timeout=60)
         result["release_test_suites"] = len(entries)

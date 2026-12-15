@@ -1,5 +1,7 @@
 # StackWeft
 
+**Latest indexed release: CohortProof v0.1.0.** Reproduce a historical aggregate model-risk comparison and see where a measured overall gain hid weaker results for a delayed-payment cohort. This release is for retrospective audit, not lending decisions. [Quickstart](releases/cohortproof/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2707ca4bba6a099d8623dc392e87d06900af426a/releases/cohortproof/StackWeft-cohortproof-v0.1.0.zip) · [Model card](models/cohortproof-v0.1.0/MODEL-CARD.md) · [Receipt](publication/paired-cycle-20261215T2105Z.json).
+
 **Latest indexed release: WindowPair v0.1.0.** Select two batch windows and route workloads to minimize worst excess padding. [Quickstart](releases/windowpair/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/66f6030a32e48ad91a3e3241f68ca4507df44bd3/releases/windowpair/StackWeft-windowpair-v0.1.0.zip) · [Release receipt](publication/windowpair-v0.1.0.json).
 
 **Previous indexed release: PaletteAssist v0.1.0.** Audit color pairs across declared theme states and resolve failures with the least-cost shared-token changes from an approved palette. [Quickstart](releases/paletteassist/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/4f368a9c0b534cb72b3ccd884bfb04423459a305/releases/paletteassist/StackWeft-paletteassist-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261215T2035Z.json).
