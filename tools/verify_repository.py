@@ -78,6 +78,15 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case == "annealdesk-v0.1.0":
+        result = json.loads(subprocess.check_output([sys.executable, str(release / "annealdesk.py"),
+            "review", str(weights.parent / "example.csv")], cwd=release))
+        require(result == {"records": [
+            {"archive_class": "3", "line": 1, "log_score_margin": 2.7550675, "state": "suggestion", "unseen_fields": 0},
+            {"archive_class": "3", "line": 2, "log_score_margin": 6.7254079, "state": "suggestion", "unseen_fields": 0},
+            {"archive_class": "3", "line": 3, "log_score_margin": 5.5698287, "state": "suggestion", "unseen_fields": 0}]},
+            "AnnealDesk exact archive review changed")
+        return
     if case.startswith("deskphrase-"):
         r = weights.parent
         result = subprocess.check_output([sys.executable, str(release / "deskphrase.py"),
