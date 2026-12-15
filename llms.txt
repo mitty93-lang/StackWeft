@@ -485,3 +485,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [ShardFacet](releases/shardfacet/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f0c3d5b983d38af1dc3f193a2da31ca8e05a8065/releases/shardfacet/StackWeft-shardfacet-v0.1.0.zip) · [Model card](models/shardfacet-v0.1.0/MODEL-CARD.md) · [Receipt](publication/paired-cycle-20261215T1305Z.json)
 
 - [AgendaCue](releases/agendacue/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b70b918b6fae0ec770f374eeaf202afa903958ff/releases/agendacue/StackWeft-agendacue-v0.1.0.zip) · [Model card](models/agendacue-v0.1.0/MODEL-CARD.md) · [Receipt](publication/paired-cycle-20261215T1335Z.json)
+
+- **WindowCeiling v0.1.0**. Select the measured batching plan within a reorder ceiling. [Source](https://github.com/mitty93-lang/StackWeft/tree/04e5920cb7a04d28722366f29fdd5b772c8af36a/releases/windowceiling/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/04e5920cb7a04d28722366f29fdd5b772c8af36a/releases/windowceiling/StackWeft-windowceiling-v0.1.0.zip) · [Receipt](publication/windowceiling-v0.1.0.json).

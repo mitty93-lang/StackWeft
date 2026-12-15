@@ -1432,6 +1432,15 @@
       "sha256": "c89891102ee07d6e15391b1899e73a1ab7744f3e240176a9053eb0f93e5213fe",
       "tests": 7,
       "commit": "b70b918b6fae0ec770f374eeaf202afa903958ff"
+    },
+    {
+      "id": "windowceiling",
+      "version": "0.1.0",
+      "source": "releases/windowceiling/v0.1.0",
+      "zip": "releases/windowceiling/StackWeft-windowceiling-v0.1.0.zip",
+      "sha256": "3ad9dc04b60659508d08145350ba6af23f73fc1dc083aa3e68371bc0605c8897",
+      "tests": 3,
+      "commit": "04e5920cb7a04d28722366f29fdd5b772c8af36a"
     }
   ]
 }

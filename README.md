@@ -1088,3 +1088,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 </details>
 
 - **WindowTally v0.1.0**. Compare batching windows on saved jobs. [Quick start](releases/windowtally/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9a1d95e94109826b0c4d3bf4c2eafac72510ed48/releases/windowtally/StackWeft-windowtally-v0.1.0.zip) · [Receipt](publication/windowtally-v0.1.0.json).
+
+- **WindowCeiling v0.1.0**. Select the measured batching plan within a reorder ceiling. [Source](https://github.com/mitty93-lang/StackWeft/tree/04e5920cb7a04d28722366f29fdd5b772c8af36a/releases/windowceiling/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/04e5920cb7a04d28722366f29fdd5b772c8af36a/releases/windowceiling/StackWeft-windowceiling-v0.1.0.zip) · [Receipt](publication/windowceiling-v0.1.0.json).
