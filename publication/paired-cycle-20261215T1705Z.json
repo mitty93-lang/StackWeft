@@ -1,0 +1,31 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T17:05:00Z",
+  "execution_kind": "regular scheduled product scope; completion of prior 16:35 checkpoint",
+  "base_commit": "e519c0b6365b0f6c6377dc17c166d29c2e18a983",
+  "artifact_commit": "4ac912249b462dcb64c692aa9ff27dc2b7636e9d",
+  "release": {
+    "id": "releasegate",
+    "version": "0.1.0",
+    "source": "releases/releasegate/v0.1.0",
+    "zip": "releases/releasegate/StackWeft-releasegate-v0.1.0.zip",
+    "sha256": "b9ef8997cc90c7e62872f50f6551ef4955435042f6cf6fdcc7e946eadc575113",
+    "tests": 6,
+    "commit": "4ac912249b462dcb64c692aa9ff27dc2b7636e9d"
+  },
+  "archive_bytes": 52405,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "prior_checkpoint_sha256": "4b955a3333ce4f64c50f2209be197d778a58aff9fbc40e05a1bf808be8577f85",
+  "new_qualified_objectives": {
+    "SW-15-02": "Local evidence-backed model change gate with exact input/label and weight pins, cohort and resource policies and externally anchored decision register"
+  },
+  "scope": {
+    "held_out": 237,
+    "healthy_candidate_correct": 225,
+    "healthy_comparator_correct": 222,
+    "reverse_decision": "HOLD",
+    "external_head_truncation_test": true,
+    "category_complete": false
+  }
+}

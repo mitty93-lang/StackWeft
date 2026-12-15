@@ -1495,6 +1495,15 @@
       "sha256": "46137aea703d61b9dd52244f8c490d736730a5a42aa3eec6b9e0e4d6a5418ed0",
       "tests": 12,
       "commit": "0b06375483d33ca2ddc90c5273ac53a1ac9b8eda"
+    },
+    {
+      "id": "releasegate",
+      "version": "0.1.0",
+      "source": "releases/releasegate/v0.1.0",
+      "zip": "releases/releasegate/StackWeft-releasegate-v0.1.0.zip",
+      "sha256": "b9ef8997cc90c7e62872f50f6551ef4955435042f6cf6fdcc7e946eadc575113",
+      "tests": 6,
+      "commit": "4ac912249b462dcb64c692aa9ff27dc2b7636e9d"
     }
   ]
 }
