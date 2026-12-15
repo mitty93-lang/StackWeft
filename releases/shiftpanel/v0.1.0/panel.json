@@ -1,0 +1,9 @@
+{
+  "title": "Offline Order Planning Panel",
+  "description": "Estimate a historical-style working day from a weekday code and the preceding recorded volumes. Use archive units; no actions or orders are sent.",
+  "labels": {
+    "weekday": "Weekday code (2 Monday to 6 Friday)",
+    "previous": "Previous observed order total",
+    "recent_median": "Median of the preceding five observed totals"
+  }
+}

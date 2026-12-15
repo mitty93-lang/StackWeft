@@ -1,0 +1,112 @@
+{
+  "heldout_records": 12,
+  "heldout_sha256": "63ab2445d06ec55d3ba2a3caa551eb2fd9865ff65e840ca835ab64a2e5109d11",
+  "holdout": {
+    "estimate": 47.823417,
+    "previous": 62.63675,
+    "train_median": 49.0095,
+    "weekday_median": 55.154792
+  },
+  "records": [
+    {
+      "actual": 402.607,
+      "estimate": 258.341,
+      "previous": 244.235,
+      "row": 49,
+      "train_median": 289.657,
+      "weekday_median": 263.043
+    },
+    {
+      "actual": 255.061,
+      "estimate": 253.363,
+      "previous": 402.607,
+      "row": 50,
+      "train_median": 289.657,
+      "weekday_median": 251.4025
+    },
+    {
+      "actual": 342.606,
+      "estimate": 368.096,
+      "previous": 255.061,
+      "row": 51,
+      "train_median": 289.657,
+      "weekday_median": 404.38
+    },
+    {
+      "actual": 268.64,
+      "estimate": 285.393,
+      "previous": 342.606,
+      "row": 52,
+      "train_median": 289.657,
+      "weekday_median": 294.1085
+    },
+    {
+      "actual": 188.601,
+      "estimate": 252.404,
+      "previous": 268.64,
+      "row": 53,
+      "train_median": 289.657,
+      "weekday_median": 246.992
+    },
+    {
+      "actual": 202.022,
+      "estimate": 264.442,
+      "previous": 188.601,
+      "row": 54,
+      "train_median": 289.657,
+      "weekday_median": 263.043
+    },
+    {
+      "actual": 213.509,
+      "estimate": 252.317,
+      "previous": 202.022,
+      "row": 55,
+      "train_median": 289.657,
+      "weekday_median": 251.4025
+    },
+    {
+      "actual": 316.849,
+      "estimate": 356.662,
+      "previous": 213.509,
+      "row": 56,
+      "train_median": 289.657,
+      "weekday_median": 404.38
+    },
+    {
+      "actual": 286.412,
+      "estimate": 273.959,
+      "previous": 316.849,
+      "row": 57,
+      "train_median": 289.657,
+      "weekday_median": 294.1085
+    },
+    {
+      "actual": 303.447,
+      "estimate": 238.621,
+      "previous": 286.412,
+      "row": 58,
+      "train_median": 289.657,
+      "weekday_median": 246.992
+    },
+    {
+      "actual": 304.95,
+      "estimate": 268.885,
+      "previous": 303.447,
+      "row": 59,
+      "train_median": 289.657,
+      "weekday_median": 263.043
+    },
+    {
+      "actual": 331.9,
+      "estimate": 264.414,
+      "previous": 304.95,
+      "row": 60,
+      "train_median": 289.657,
+      "weekday_median": 251.4025
+    }
+  ],
+  "source_sha256": "adf8dda021beae76b13b1cbb5b3c075d064f03b3353a711c1ddc357c6f89e924",
+  "train_records": 31,
+  "validation_records": 12,
+  "weekday_weight": 0.75
+}

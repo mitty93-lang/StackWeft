@@ -1,0 +1,14 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "schema": "stackweft.shiftpanel.model.v1",
+  "source_sha256": "adf8dda021beae76b13b1cbb5b3c075d064f03b3353a711c1ddc357c6f89e924",
+  "train_median": 289.657,
+  "weekday_medians": {
+    "2": 404.38,
+    "3": 294.1085,
+    "4": 246.992,
+    "5": 263.043,
+    "6": 251.4025
+  },
+  "weekday_weight": 0.75
+}
