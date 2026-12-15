@@ -1,0 +1,10 @@
+{
+  "id": "windowswitch",
+  "version": "0.1.0",
+  "source": "releases/windowswitch/v0.1.0",
+  "zip": "releases/windowswitch/StackWeft-windowswitch-v0.1.0.zip",
+  "sha256": "cbdf4042a22e729b766fba8c53b1c78b83f79a4755aeb40ee34981311f31b971",
+  "tests": 3,
+  "commit": "882bb50b37d5e8e2d50be1ee3ab6bd14bdbf3200",
+  "archive_bytes": 7446
+}

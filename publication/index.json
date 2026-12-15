@@ -1585,6 +1585,15 @@
       "sha256": "6e2edd17344bd2aeb5d229761d2ac0c3e41adb896b8dcdbc77229a22c08acf1d",
       "tests": 6,
       "commit": "b805569ba826d1a329fc47dade45dbd1a1ecb457"
+    },
+    {
+      "id": "windowswitch",
+      "version": "0.1.0",
+      "source": "releases/windowswitch/v0.1.0",
+      "zip": "releases/windowswitch/StackWeft-windowswitch-v0.1.0.zip",
+      "sha256": "cbdf4042a22e729b766fba8c53b1c78b83f79a4755aeb40ee34981311f31b971",
+      "tests": 3,
+      "commit": "882bb50b37d5e8e2d50be1ee3ab6bd14bdbf3200"
     }
   ]
 }
