@@ -76,6 +76,21 @@ def import_local(name, file):
 
 
 def model_inference(entry, weights):
+    if entry["id"] == "phasedesk-v0.1.0":
+        q = weights.parent
+        result = subprocess.check_output([sys.executable, str(q.parent / "phasedesk.py"), "suggest", str(q / "example.json"), str(weights)], cwd=q.parent)
+        require(result == (q / "fixture-result.json").read_bytes(), "PhaseDesk portable predictions differ")
+        ev = json.loads((q / "evaluation.json").read_bytes())
+        require(ev["fit_rows"] == entry["training_records"]
+                and ev["heldout_rows"] == entry["held_out_records"]
+                and ev["heldout_participant_count"] == 1
+                and ev["heldout_sha256"] == entry["held_out_split_sha256"]
+                and ev["slices"]["all"]["model"]["correct"] == entry["held_out_correct"]
+                and ev["slices"]["all"]["model"]["macro_f1"] == entry["held_out_macro_f1"]
+                and ev["slices"]["all"]["majority"]["correct"] == entry["baseline_correct"]
+                and ev["slices"]["all"]["majority"]["macro_f1"] == entry["baseline_macro_f1"],
+                "PhaseDesk evaluation differs")
+        return
     if entry["id"] == "portstencil-v0.1.0":
         q = weights.parent
         result = subprocess.check_output([sys.executable, str(q.parent / "portstencil.py"), "score", str(weights), str(q / "example.json")], cwd=q.parent)
@@ -1411,6 +1426,15 @@ def verify(root, deep=False):
                 completed = subprocess.run([sys.executable, "test.py"], cwd=root/e["source"],
                                            check=True, timeout=60, capture_output=True, text=True)
                 require(completed.stdout.strip() == "3 CLI cases passed", "WindowCeiling did not execute its three cases")
+            elif (e["id"], e["version"], e["commit"]) == ("windowbudget", "0.1.0", "7f6c990801815afd032be40420516e2f4c92b795"):
+                # This exact existing release runs CLI fixtures, not unittest cases.
+                require(e["tests"] == 3 and e["source"] == "releases/windowbudget/v0.1.0" and
+                        e["sha256"] == "57fb3ec29c68b485a8e5fae925994225223110377a42b89be94be1cf93724ff1",
+                        "WindowBudget harness receipt changed")
+                completed = subprocess.run([sys.executable, "test.py"], cwd=root/e["source"],
+                                           check=True, timeout=60, capture_output=True, text=True)
+                require(completed.stdout.strip() == "3 CLI fixtures passed",
+                        "WindowBudget did not execute its three CLI fixtures")
             else:
                 subprocess.run([sys.executable,"-m","unittest","discover","-q"],cwd=root/e["source"],check=True,timeout=60)
         result["release_test_suites"] = len(entries)

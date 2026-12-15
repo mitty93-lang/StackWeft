@@ -503,3 +503,7 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [ReleaseGate](releases/releasegate/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/4ac912249b462dcb64c692aa9ff27dc2b7636e9d/releases/releasegate/StackWeft-releasegate-v0.1.0.zip) · [Receipt](publication/paired-cycle-20261215T1705Z.json)
 
 - **WindowBudget v0.1.0**. Evaluate batching windows against a measured budget. [Source](https://github.com/mitty93-lang/StackWeft/tree/7f6c990801815afd032be40420516e2f4c92b795/releases/windowbudget/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7f6c990801815afd032be40420516e2f4c92b795/releases/windowbudget/StackWeft-windowbudget-v0.1.0.zip) · [Receipt](publication/windowbudget-v0.1.0.json).
+
+- [PhaseDesk: blind two-reviewer motion-phase labeling workflow](releases/phasedesk/v0.1.0/README.md)
+- [PhaseDesk model card](models/phasedesk-v0.1.0/MODEL-CARD.md)
+- [PhaseDesk verified release receipt](publication/paired-cycle-20261215T1805Z.json)

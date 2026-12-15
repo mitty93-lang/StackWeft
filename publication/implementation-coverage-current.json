@@ -282,6 +282,14 @@
         "cycle": "2026-12-14T23:05:00Z"
       }
     ],
+    "SW-05-01": [
+      {
+        "project": "PhaseDesk",
+        "receipt": "publication/paired-cycle-20261215T1805Z.json",
+        "source": "releases/phasedesk/v0.1.0/README.md",
+        "cycle": "2026-12-15T18:05:00Z"
+      }
+    ],
     "SW-05-02": [
       {
         "project": "LabelRelay",
@@ -1158,7 +1166,6 @@
     "SW-02-05",
     "SW-03-03",
     "SW-03-06",
-    "SW-05-01",
     "SW-05-04",
     "SW-05-05",
     "SW-06-06",
@@ -1226,13 +1233,13 @@
     "verified_increment": {
       "product": 57,
       "resource": 8,
-      "service": 19,
+      "service": 20,
       "tool": 28
     },
     "without_increment": {
       "product": 31,
       "resource": 2,
-      "service": 29,
+      "service": 28,
       "tool": 7
     }
   },
@@ -1289,7 +1296,7 @@
       "Health and life sciences": 1,
       "Industrial, logistics and mobility": 4,
       "Inference and performance": 6,
-      "Labeling and synthetic data": 3,
+      "Labeling and synthetic data": 4,
       "Marketing, commerce and sales": 4,
       "Model products and access": 4,
       "Personal and workplace productivity": 4,
@@ -1321,7 +1328,7 @@
       "Health and life sciences": 5,
       "Industrial, logistics and mobility": 2,
       "Inference and performance": 1,
-      "Labeling and synthetic data": 3,
+      "Labeling and synthetic data": 2,
       "Marketing, commerce and sales": 2,
       "Model products and access": 2,
       "Personal and workplace productivity": 2,
@@ -1335,5 +1342,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261215T1705Z.json"
+  "last_receipt": "publication/paired-cycle-20261215T1805Z.json"
 }

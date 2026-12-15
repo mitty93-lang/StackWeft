@@ -1513,6 +1513,15 @@
       "sha256": "57fb3ec29c68b485a8e5fae925994225223110377a42b89be94be1cf93724ff1",
       "tests": 3,
       "commit": "7f6c990801815afd032be40420516e2f4c92b795"
+    },
+    {
+      "id": "phasedesk",
+      "version": "0.1.0",
+      "source": "releases/phasedesk/v0.1.0",
+      "zip": "releases/phasedesk/StackWeft-phasedesk-v0.1.0.zip",
+      "sha256": "5ce5f2e33893caf24a68c0f507fdbaed1c3b38f6b3307d51f5d1c936f058843d",
+      "tests": 8,
+      "commit": "4abd2c132a97ae1e45b18df4e7d315e1db59dac5"
     }
   ]
 }

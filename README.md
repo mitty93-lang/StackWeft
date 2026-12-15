@@ -1,10 +1,12 @@
 # StackWeft
 
+**Latest indexed release: PhaseDesk v0.1.0.** A research coordinator can send separate gesture-phase review packets, document disagreements, and finalize only consensus or explicit adjudication. The included fitted model supplies separate triage suggestions. [Start here](releases/phasedesk/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/4abd2c132a97ae1e45b18df4e7d315e1db59dac5/releases/phasedesk/StackWeft-phasedesk-v0.1.0.zip) · [Model card](models/phasedesk-v0.1.0/MODEL-CARD.md) · [Release receipt](publication/paired-cycle-20261215T1805Z.json).
+
 ## Repository navigation
 
 **Recovered 08:35 UTC addition:** [AnnealDesk v0.1.0](releases/annealdesk/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/272eccb06df9b381448947d5948eab2b3b700291/releases/annealdesk/StackWeft-annealdesk-v0.1.0.zip) · [Model card](models/annealdesk-v0.1.0/MODEL-CARD.md). Review historical annealing archive records locally. The model scored 91/96 against 74/96 for majority on an exact-deduplicated holdout.
 
-**Latest indexed addition:** [ReleaseGate v0.1.0](releases/releasegate/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/4ac912249b462dcb64c692aa9ff27dc2b7636e9d/releases/releasegate/StackWeft-releasegate-v0.1.0.zip) · [Receipt](publication/paired-cycle-20261215T1705Z.json). Compare two supported classifier versions on pinned labels, hold a regressing change and verify the local decision register against an external head.
+**Earlier indexed addition:** [ReleaseGate v0.1.0](releases/releasegate/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/4ac912249b462dcb64c692aa9ff27dc2b7636e9d/releases/releasegate/StackWeft-releasegate-v0.1.0.zip) · [Receipt](publication/paired-cycle-20261215T1705Z.json). Compare two supported classifier versions on pinned labels, hold a regressing change and verify the local decision register against an external head.
 
 **Previous indexed addition:** [LocalBatch v0.1.0](releases/localbatch/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0b06375483d33ca2ddc90c5273ac53a1ac9b8eda/releases/localbatch/StackWeft-localbatch-v0.1.0.zip) · [Model reuse and limits](releases/localbatch/v0.1.0/MODEL-REUSE.md). Register, verify and run two approved offline model formats, keep job results across restart, and promote or roll back versions. Exact parity on 4,213 original held-out rows.
 

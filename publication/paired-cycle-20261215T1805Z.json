@@ -1,0 +1,35 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T18:05:00Z",
+  "execution_kind": "regular scheduled product scope; completes the disclosed 17:35 checkpoint",
+  "base_commit": "33c8618953935d1796d3105de36ad5e6aad6c689",
+  "artifact_commit": "4abd2c132a97ae1e45b18df4e7d315e1db59dac5",
+  "release": {
+    "id": "phasedesk",
+    "version": "0.1.0",
+    "source": "releases/phasedesk/v0.1.0",
+    "zip": "releases/phasedesk/StackWeft-phasedesk-v0.1.0.zip",
+    "sha256": "5ce5f2e33893caf24a68c0f507fdbaed1c3b38f6b3307d51f5d1c936f058843d",
+    "tests": 8,
+    "commit": "4abd2c132a97ae1e45b18df4e7d315e1db59dac5"
+  },
+  "archive_bytes": 155072,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 1,
+  "prior_checkpoint_sha256": "f747717ce4f2369f46dd67f457ae78a9931e9d730a42214771246c5fcaf9470d",
+  "new_qualified_objectives": {
+    "SW-05-01": "Local two-reviewer blind annotation, disagreement adjudication and separate model-assisted triage"
+  },
+  "scope": {
+    "category_complete": false,
+    "fit_rows": 7322,
+    "held_out_rows": 2551,
+    "held_out_participants": 1,
+    "correct": 1207,
+    "baseline_correct": 651,
+    "macro_f1": 0.44657016,
+    "baseline_macro_f1": 0.08132417,
+    "weight_sha256": "a79531ff460363c9bdf95301860b961ebb0b98c4b157c97c8775f7cd9f4cb22a",
+    "deterministic_extracted_replay": true
+  }
+}
