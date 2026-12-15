@@ -1342,6 +1342,15 @@
       "sha256": "13077bd7952866454e74840490a36c79127d2893ec1611510669d9006bf755fa",
       "tests": 9,
       "commit": "1e95ee73756709f16993f7b45fcc495ffbccbae3"
+    },
+    {
+      "id": "sparseloom",
+      "version": "0.1.0",
+      "source": "releases/sparseloom/v0.1.0",
+      "zip": "releases/sparseloom/StackWeft-sparseloom-v0.1.0.zip",
+      "sha256": "d6c3cf4cb7b04a9fead676c0183d2977f25d20a681f89c33401f620e4493e9dc",
+      "tests": 10,
+      "commit": "bc0b216ac9618f62ec94dddc59af0a0e3f846059"
     }
   ]
 }

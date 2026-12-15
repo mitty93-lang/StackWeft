@@ -1,0 +1,40 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T09:35:00Z",
+  "execution_kind": "regular scheduled paired slot",
+  "base_commit": "d87031ad265a7387f5f84c1f15274215e94ba6b8",
+  "artifact_commit": "bc0b216ac9618f62ec94dddc59af0a0e3f846059",
+  "release": {
+    "id": "sparseloom",
+    "version": "0.1.0",
+    "source": "releases/sparseloom/v0.1.0",
+    "zip": "releases/sparseloom/StackWeft-sparseloom-v0.1.0.zip",
+    "sha256": "d6c3cf4cb7b04a9fead676c0183d2977f25d20a681f89c33401f620e4493e9dc",
+    "tests": 10,
+    "commit": "bc0b216ac9618f62ec94dddc59af0a0e3f846059"
+  },
+  "archive_bytes": 15214,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://doi.org/10.24432/C51G7P",
+  "data_sha256": "458957518ec4339e0fc456837a96d44419ef81ae61425a6cdf2451112f18fbaa",
+  "weights_sha256": "4b1d150b480cb17049248fbc9e6413760768a482ce132ba943a26e24880f58ca",
+  "holdout": {
+    "development_correct": {
+      "bernoulli": 178,
+      "complement": 180,
+      "multinomial": 183
+    },
+    "development_records": 192,
+    "excluded_conflicting_group_records": 0,
+    "heldout_correct": 225,
+    "heldout_majority_correct": 23,
+    "heldout_records": 237,
+    "heldout_sha256": "abb8c26396769ed08b9fd9a97950c74e7e254161567b134e0922fe56cf1a36c4",
+    "selected": "multinomial",
+    "sha256_source": "458957518ec4339e0fc456837a96d44419ef81ae61425a6cdf2451112f18fbaa",
+    "train_records": 651
+  },
+  "new_qualified_objectives": {
+    "SW-06-02": "SWO-0022 sparse count model fit, portable export and local predict with three reusable architecture variants; no Spark compatibility"
+  }
+}

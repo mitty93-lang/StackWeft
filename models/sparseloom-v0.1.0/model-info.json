@@ -1,0 +1,29 @@
+{
+  "id": "sparseloom-v0.1.0",
+  "name": "SparseLoom CNAE-9",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "bc0b216ac9618f62ec94dddc59af0a0e3f846059",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/bc0b216ac9618f62ec94dddc59af0a0e3f846059/releases/sparseloom/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "4b1d150b480cb17049248fbc9e6413760768a482ce132ba943a26e24880f58ca",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/bc0b216ac9618f62ec94dddc59af0a0e3f846059/releases/sparseloom/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/bc0b216ac9618f62ec94dddc59af0a0e3f846059/releases/sparseloom/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/bc0b216ac9618f62ec94dddc59af0a0e3f846059/releases/sparseloom/StackWeft-sparseloom-v0.1.0.zip",
+  "archive_sha256": "d6c3cf4cb7b04a9fead676c0183d2977f25d20a681f89c33401f620e4493e9dc",
+  "complete_weights": true,
+  "architecture": "Sparse multinomial Naive Bayes with explicit nonzero fitted count matrices, trained alongside two candidates",
+  "held_out_records": 237,
+  "held_out_accuracy": 0.9493670886075949,
+  "majority_baseline_accuracy": 0.0970464135021097,
+  "held_out_split_sha256": "abb8c26396769ed08b9fd9a97950c74e7e254161567b134e0922fe56cf1a36c4",
+  "training_records": 651,
+  "data_source": "https://doi.org/10.24432/C51G7P",
+  "data_license": "CC BY 4.0 original corpus and numeric examples; MIT original software and fitted weights",
+  "data": "UCI CNAE-9 Ciarelli and Oliveira, 1,080 measured anonymized Brazilian business-description count vectors",
+  "catalogue_ids": [
+    "SW-06-02",
+    "SW-07-02"
+  ],
+  "run": "python sparseloom.py predict verified-run/weights.json verified-run/fixture.json",
+  "holdout_scope": "237 official measured vectors in binary-support-group-disjoint test partitions; no direct count vector or entity identities implied."
+}

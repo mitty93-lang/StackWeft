@@ -87,6 +87,13 @@ def model_inference(entry, weights):
             {"archive_class": "3", "line": 3, "log_score_margin": 5.5698287, "state": "suggestion", "unseen_fields": 0}]},
             "AnnealDesk exact archive review changed")
         return
+    if case.startswith("sparseloom-"):
+        r = weights.parent
+        result = subprocess.check_output([sys.executable, str(release / "sparseloom.py"),
+            "predict", str(weights), str(r / "fixture.json")], cwd=release)
+        require(result == (r / "fixture-result.json").read_bytes(),
+                "SparseLoom exact sparse predictions changed")
+        return
     if case.startswith("registerscout-"):
         r = weights.parent
         result = subprocess.check_output([sys.executable, str(release / "registerscout.py"),
