@@ -1,0 +1,104 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "decision": "HOLD",
+  "policy": {
+    "baseline": "760ec063af251cf259f64977e44bc5b9fc8e2ce93c9b6bc7611cebed6dfabf43",
+    "candidate": "67886a4958c140daec5d98fa18d9a3e6ce94d02b82e7952e7c80d4b482c05e14",
+    "holdout": "abb8c26396769ed08b9fd9a97950c74e7e254161567b134e0922fe56cf1a36c4",
+    "max_accuracy_drop": 0,
+    "max_recall_drop": 0.12,
+    "min_cohort": 15,
+    "p95_limit_ms": 250,
+    "peak_limit_bytes": 3000000,
+    "schema": "stackweft.releasegate.policy.v1",
+    "source": "458957518ec4339e0fc456837a96d44419ef81ae61425a6cdf2451112f18fbaa"
+  },
+  "quality": {
+    "baseline_correct": 225,
+    "baseline_only": 4,
+    "candidate_correct": 222,
+    "candidate_only": 1,
+    "cohorts": {
+      "1": {
+        "baseline_correct": 28,
+        "candidate_correct": 28,
+        "recall_delta": 0.0,
+        "support": 29
+      },
+      "2": {
+        "baseline_correct": 28,
+        "candidate_correct": 28,
+        "recall_delta": 0.0,
+        "support": 28
+      },
+      "3": {
+        "baseline_correct": 24,
+        "candidate_correct": 25,
+        "recall_delta": 0.0384615385,
+        "support": 26
+      },
+      "4": {
+        "baseline_correct": 21,
+        "candidate_correct": 20,
+        "recall_delta": -0.0434782609,
+        "support": 23
+      },
+      "5": {
+        "baseline_correct": 23,
+        "candidate_correct": 23,
+        "recall_delta": 0.0,
+        "support": 23
+      },
+      "6": {
+        "baseline_correct": 21,
+        "candidate_correct": 21,
+        "recall_delta": 0.0,
+        "support": 23
+      },
+      "7": {
+        "baseline_correct": 30,
+        "candidate_correct": 29,
+        "recall_delta": -0.0333333333,
+        "support": 30
+      },
+      "8": {
+        "baseline_correct": 29,
+        "candidate_correct": 29,
+        "recall_delta": 0.0,
+        "support": 31
+      },
+      "9": {
+        "baseline_correct": 21,
+        "candidate_correct": 19,
+        "recall_delta": -0.0833333333,
+        "support": 24
+      }
+    },
+    "holdout_sha256": "abb8c26396769ed08b9fd9a97950c74e7e254161567b134e0922fe56cf1a36c4",
+    "predictions_sha256": "6d2370dc5fa15b104f84f637168e12e8570ad7e15f8a09bbe0c877b72033bf66",
+    "rows": 237,
+    "source_sha256": "458957518ec4339e0fc456837a96d44419ef81ae61425a6cdf2451112f18fbaa"
+  },
+  "reasons": [
+    "accuracy"
+  ],
+  "register": {
+    "entries": 2,
+    "head_sha256": "3ea95d90751b12133eb2a9dc5f64c8cd86108b3520b23b73fe1c15a996872c1e"
+  },
+  "schema": "stackweft.releasegate.report.v1",
+  "timing": {
+    "baseline": {
+      "p50_ns": 5140012,
+      "p95_ns": 6641051,
+      "peak_python_bytes": 151072,
+      "sample_count": 11
+    },
+    "candidate": {
+      "p50_ns": 6848544,
+      "p95_ns": 8821145,
+      "peak_python_bytes": 151040,
+      "sample_count": 11
+    }
+  }
+}

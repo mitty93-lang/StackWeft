@@ -1,0 +1,12 @@
+{
+  "baseline": "67886a4958c140daec5d98fa18d9a3e6ce94d02b82e7952e7c80d4b482c05e14",
+  "candidate": "760ec063af251cf259f64977e44bc5b9fc8e2ce93c9b6bc7611cebed6dfabf43",
+  "holdout": "abb8c26396769ed08b9fd9a97950c74e7e254161567b134e0922fe56cf1a36c4",
+  "max_accuracy_drop": 0,
+  "max_recall_drop": 0.12,
+  "min_cohort": 15,
+  "p95_limit_ms": 250,
+  "peak_limit_bytes": 3000000,
+  "schema": "stackweft.releasegate.policy.v1",
+  "source": "458957518ec4339e0fc456837a96d44419ef81ae61425a6cdf2451112f18fbaa"
+}
