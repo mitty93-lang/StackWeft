@@ -1,0 +1,8 @@
+{
+  "budget_g": 2500,
+  "day": "2023-03-01",
+  "duration_slots": 4,
+  "first_slot": 16,
+  "last_slot": 47,
+  "power_w": 3500
+}

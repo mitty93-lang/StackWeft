@@ -1,0 +1,18 @@
+{
+  "allowed_windows": 29,
+  "budget_g": 2500,
+  "choice": {
+    "earliest_grams": 1422.75,
+    "end_utc": "2023-03-02T00:00:00+00:00",
+    "forecast_grams": 1300.25,
+    "forecast_savings_g": 122.5,
+    "start_utc": "2023-03-01T22:00:00+00:00"
+  },
+  "data_attribution": "Supported by National Energy SO Open Data",
+  "day": "2023-03-01",
+  "energy_wh": 7000.0,
+  "forecast_only": true,
+  "method": "adapted-profile",
+  "snapshot_sha256": "f4a51d381aefab2a40f3d66c38e46029ae0b3522c753a005f0a860cb79cd82d4",
+  "status": "planned"
+}
