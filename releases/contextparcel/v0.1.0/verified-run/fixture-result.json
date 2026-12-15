@@ -1,0 +1,87 @@
+{
+  "evidence": [
+    {
+      "archival_reference_next_year_count": 15641,
+      "citation": {
+        "archive_sha256": "cd78e975ed7bb358e018dd62fbe14ced89295e9581c49172ca4eedcb011b3724",
+        "publisher": "US Social Security Administration",
+        "row_sha256": "cd2fb1be9ff6814ed342d68756b5f5e9ed08fd055fedb30cb2907b262b407fd5",
+        "url": "https://www.ssa.gov/oact/babynames/limits.html"
+      },
+      "key": "emma",
+      "public_aggregate_counts": {
+        "2015": 20497,
+        "2016": 19568,
+        "2017": 19887,
+        "2018": 18833,
+        "2019": 17237
+      }
+    },
+    {
+      "archival_reference_next_year_count": 21321,
+      "citation": {
+        "archive_sha256": "cd78e975ed7bb358e018dd62fbe14ced89295e9581c49172ca4eedcb011b3724",
+        "publisher": "US Social Security Administration",
+        "row_sha256": "abafa3c7a840cb6f553ec655f6fd2fb782ebf4db33137439b83d7fc18113d364",
+        "url": "https://www.ssa.gov/oact/babynames/limits.html"
+      },
+      "key": "liam",
+      "public_aggregate_counts": {
+        "2015": 18431,
+        "2016": 18296,
+        "2017": 18912,
+        "2018": 20001,
+        "2019": 20661
+      }
+    },
+    {
+      "archival_reference_next_year_count": 19108,
+      "citation": {
+        "archive_sha256": "cd78e975ed7bb358e018dd62fbe14ced89295e9581c49172ca4eedcb011b3724",
+        "publisher": "US Social Security Administration",
+        "row_sha256": "ec33feb9253b56ef274a3cfd04b9f35e7d9508fec5fdd5e74195e75e1e8e85f1",
+        "url": "https://www.ssa.gov/oact/babynames/limits.html"
+      },
+      "key": "olivia",
+      "public_aggregate_counts": {
+        "2015": 19738,
+        "2016": 19430,
+        "2017": 18790,
+        "2018": 18070,
+        "2019": 18589
+      }
+    }
+  ],
+  "evidence_byte_budget": 1700,
+  "evidence_bytes": 1634,
+  "omitted": [
+    {
+      "key": "noah",
+      "reason": "byte_budget"
+    },
+    {
+      "key": "ava",
+      "reason": "byte_budget"
+    },
+    {
+      "key": "james",
+      "reason": "byte_budget"
+    },
+    {
+      "key": "mia",
+      "reason": "byte_budget"
+    },
+    {
+      "key": "benjamin",
+      "reason": "byte_budget"
+    },
+    {
+      "key": "sophia",
+      "reason": "byte_budget"
+    },
+    {
+      "key": "lucas",
+      "reason": "byte_budget"
+    }
+  ]
+}

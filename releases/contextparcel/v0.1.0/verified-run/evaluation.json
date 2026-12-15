@@ -1,0 +1,18 @@
+{
+  "development": {
+    "binned": 113.0134765,
+    "last": 114.1962103,
+    "trend": 107.784077
+  },
+  "development_rows": 6544,
+  "fit_rows": 20656,
+  "heldout_rows": 11038,
+  "heldout_sha256": "bad37b98e8e28f4cb54c70b3ac88efd38e2cf88225b3dc8f6e62efd93361b712",
+  "holdout": {
+    "binned": 99.1005091,
+    "last": 105.6368907,
+    "trend": 98.0920457
+  },
+  "selected": "trend",
+  "source_sha256": "cd78e975ed7bb358e018dd62fbe14ced89295e9581c49172ca4eedcb011b3724"
+}
