@@ -1,0 +1,85 @@
+{
+  "exact_capture_replay": [
+    {
+      "name": "attrs",
+      "verified_expression": "MIT",
+      "version": "25.4.0"
+    },
+    {
+      "name": "colorama",
+      "verified_expression": null,
+      "version": "0.4.6"
+    },
+    {
+      "name": "cryptography",
+      "verified_expression": "Apache-2.0 OR BSD-3-Clause",
+      "version": "46.0.3"
+    },
+    {
+      "name": "django",
+      "verified_expression": "BSD-3-Clause",
+      "version": "5.2.10"
+    },
+    {
+      "name": "flask",
+      "verified_expression": "BSD-3-Clause",
+      "version": "3.1.2"
+    },
+    {
+      "name": "numpy",
+      "verified_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "version": "2.4.0"
+    },
+    {
+      "name": "packaging",
+      "verified_expression": null,
+      "version": "25.0"
+    },
+    {
+      "name": "pillow",
+      "verified_expression": "MIT-CMU",
+      "version": "12.0.0"
+    },
+    {
+      "name": "pip",
+      "verified_expression": "MIT",
+      "version": "25.3"
+    },
+    {
+      "name": "pydantic",
+      "verified_expression": "MIT",
+      "version": "2.12.5"
+    },
+    {
+      "name": "requests",
+      "verified_expression": null,
+      "version": "2.32.5"
+    },
+    {
+      "name": "ruff",
+      "verified_expression": null,
+      "version": "0.14.1"
+    },
+    {
+      "name": "scipy",
+      "verified_expression": null,
+      "version": "1.16.3"
+    },
+    {
+      "name": "tomli",
+      "verified_expression": "MIT",
+      "version": "2.3.0"
+    },
+    {
+      "name": "urllib3",
+      "verified_expression": "MIT",
+      "version": "2.6.3"
+    },
+    {
+      "name": "uvicorn",
+      "verified_expression": "BSD-3-Clause",
+      "version": "0.40.0"
+    }
+  ],
+  "source_rows": 16
+}

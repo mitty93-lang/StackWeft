@@ -1,0 +1,14 @@
+{
+  "approved": [
+    "MIT",
+    "BSD-3-Clause",
+    "0BSD",
+    "CC0-1.0",
+    "MIT-CMU",
+    "Zlib"
+  ],
+  "denied": [
+    "Apache-2.0"
+  ],
+  "schema": "licenseweft.policy.v1"
+}

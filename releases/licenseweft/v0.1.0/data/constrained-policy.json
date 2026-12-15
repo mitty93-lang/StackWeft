@@ -1,0 +1,10 @@
+{
+  "approved": [
+    "MIT",
+    "BSD-3-Clause"
+  ],
+  "denied": [
+    "Apache-2.0"
+  ],
+  "schema": "licenseweft.policy.v1"
+}

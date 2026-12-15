@@ -1,0 +1,117 @@
+{
+  "packages": [
+    {
+      "expression": "MIT",
+      "name": "attrs",
+      "source": "https://pypi.org/pypi/attrs/25.4.0/json",
+      "source_sha256": "60411e19064f867302593b51264c13c199ef138cffa7d778d627b010d8afdbc4",
+      "version": "25.4.0"
+    },
+    {
+      "expression": null,
+      "name": "colorama",
+      "source": "https://pypi.org/pypi/colorama/0.4.6/json",
+      "source_sha256": "43fb351344384a44c2b7d7fff1c63496b89ac830aea714301525c1f3718addd1",
+      "version": "0.4.6"
+    },
+    {
+      "expression": "Apache-2.0 OR BSD-3-Clause",
+      "name": "cryptography",
+      "source": "https://pypi.org/pypi/cryptography/46.0.3/json",
+      "source_sha256": "ed8569bc11291448f2b13f2cacfb3f6d4bb31dd518b4bdce0620336a9b29c3c7",
+      "version": "46.0.3"
+    },
+    {
+      "expression": "BSD-3-Clause",
+      "name": "django",
+      "source": "https://pypi.org/pypi/django/5.2.10/json",
+      "source_sha256": "0e3ab9430b1770e939e61f54ef4beae0c91744ca8b060fba8a0380e6c777a0c7",
+      "version": "5.2.10"
+    },
+    {
+      "expression": "BSD-3-Clause",
+      "name": "flask",
+      "source": "https://pypi.org/pypi/flask/3.1.2/json",
+      "source_sha256": "8e4bce173151dc1f691b22390c3afb323cb97dae11dcf8d6a9d078ce7b841031",
+      "version": "3.1.2"
+    },
+    {
+      "expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "name": "numpy",
+      "source": "https://pypi.org/pypi/numpy/2.4.0/json",
+      "source_sha256": "e85385132f729c714794291b6b83cc81dcb54680dd6f8f83fdccb47f9b72e1aa",
+      "version": "2.4.0"
+    },
+    {
+      "expression": null,
+      "name": "packaging",
+      "source": "https://pypi.org/pypi/packaging/25.0/json",
+      "source_sha256": "3f37f70ae3aeccc27478101bb021e958d6450e3c9bf88762c2275f96152486d0",
+      "version": "25.0"
+    },
+    {
+      "expression": "MIT-CMU",
+      "name": "pillow",
+      "source": "https://pypi.org/pypi/pillow/12.0.0/json",
+      "source_sha256": "d4acb7cd316b76851ced6fbee8f24518ea4f6fb75858013d0a46a49bb0808cbb",
+      "version": "12.0.0"
+    },
+    {
+      "expression": "MIT",
+      "name": "pip",
+      "source": "https://pypi.org/pypi/pip/25.3/json",
+      "source_sha256": "9aaf96a9b4b0857dd336342eef7108324fd62b214a461d5cf5bab4f0670a39c3",
+      "version": "25.3"
+    },
+    {
+      "expression": "MIT",
+      "name": "pydantic",
+      "source": "https://pypi.org/pypi/pydantic/2.12.5/json",
+      "source_sha256": "b7f84b6d10959970cd4676a4d8844f700fc3ae2914ac55f0c7169e8b71d52515",
+      "version": "2.12.5"
+    },
+    {
+      "expression": null,
+      "name": "requests",
+      "source": "https://pypi.org/pypi/requests/2.32.5/json",
+      "source_sha256": "9d10d4c95b77114fff98d03808258e56753507b86328ad28759dda7df1a95775",
+      "version": "2.32.5"
+    },
+    {
+      "expression": null,
+      "name": "ruff",
+      "source": "https://pypi.org/pypi/ruff/0.14.1/json",
+      "source_sha256": "5bda70fdd840da485c3c2f3cb508c95aad147e2849095c6aa9fc147dca050aa5",
+      "version": "0.14.1"
+    },
+    {
+      "expression": null,
+      "name": "scipy",
+      "source": "https://pypi.org/pypi/scipy/1.16.3/json",
+      "source_sha256": "d3689b07c887762cb4fb6c71b1e94e72ca801cbcc6fdf4e152b66408627b677d",
+      "version": "1.16.3"
+    },
+    {
+      "expression": "MIT",
+      "name": "tomli",
+      "source": "https://pypi.org/pypi/tomli/2.3.0/json",
+      "source_sha256": "cd3a08c84919cee9bbe480fbf23f9325c8285fd4750076b0e32be8ea3e88104d",
+      "version": "2.3.0"
+    },
+    {
+      "expression": "MIT",
+      "name": "urllib3",
+      "source": "https://pypi.org/pypi/urllib3/2.6.3/json",
+      "source_sha256": "a4419b506fc57251889e86967364951ee0c3c9b5906b7eb521760fd314d5e261",
+      "version": "2.6.3"
+    },
+    {
+      "expression": "BSD-3-Clause",
+      "name": "uvicorn",
+      "source": "https://pypi.org/pypi/uvicorn/0.40.0/json",
+      "source_sha256": "6704983756ced5cd872133a206c8b6de0b81e1ab99caa4e0afbcee5e3766849d",
+      "version": "0.40.0"
+    }
+  ],
+  "schema": "licenseweft.manifest.v1"
+}
