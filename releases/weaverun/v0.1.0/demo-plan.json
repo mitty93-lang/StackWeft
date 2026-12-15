@@ -1,0 +1,53 @@
+{
+  "id": "archive-evidence-demo",
+  "nodes": [
+    {
+      "after": [],
+      "id": "catalogue-pin",
+      "op": "file-sha",
+      "path": "publication-index.json",
+      "sha256": "c1c292ecdfb29a59926a5f2a7f7fcbde0d7eadfea9eff9b0f8401f85c253a008"
+    },
+    {
+      "after": [
+        "catalogue-pin"
+      ],
+      "id": "custodyroster-archive",
+      "op": "zip-manifest",
+      "path": "custodyroster.zip",
+      "sha256": "4e8e57f700269d9af282a874c05e69b859794c6a869dcb72f00e876b4a7aad58"
+    },
+    {
+      "after": [
+        "custodyroster-archive"
+      ],
+      "id": "custodyroster-ready",
+      "op": "require-all"
+    },
+    {
+      "after": [
+        "catalogue-pin"
+      ],
+      "id": "releasegate-archive",
+      "op": "zip-manifest",
+      "path": "releasegate.zip",
+      "sha256": "b9ef8997cc90c7e62872f50f6551ef4955435042f6cf6fdcc7e946eadc575113"
+    },
+    {
+      "after": [
+        "releasegate-archive"
+      ],
+      "id": "releasegate-ready",
+      "op": "require-all"
+    },
+    {
+      "after": [
+        "custodyroster-ready",
+        "releasegate-ready"
+      ],
+      "id": "publish-evidence-ready",
+      "op": "require-all"
+    }
+  ],
+  "schema": "weaverun.plan.v1"
+}

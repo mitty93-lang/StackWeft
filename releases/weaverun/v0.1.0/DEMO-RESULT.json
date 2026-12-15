@@ -1,0 +1,44 @@
+{
+  "journal_head_sha256": "13233f62abc5add0ab1be64c10e48b4cfadee5c65ea7a829204530ae2304f4d4",
+  "nodes": {
+    "catalogue-pin": {
+      "bytes": 59228,
+      "sha256": "c1c292ecdfb29a59926a5f2a7f7fcbde0d7eadfea9eff9b0f8401f85c253a008",
+      "state": "PASS"
+    },
+    "custodyroster-archive": {
+      "bytes": 163791,
+      "members": 13,
+      "sha256": "4e8e57f700269d9af282a874c05e69b859794c6a869dcb72f00e876b4a7aad58",
+      "state": "PASS"
+    },
+    "custodyroster-ready": {
+      "pinned_predecessors": [
+        "custodyroster-archive"
+      ],
+      "state": "PASS"
+    },
+    "publish-evidence-ready": {
+      "pinned_predecessors": [
+        "custodyroster-ready",
+        "releasegate-ready"
+      ],
+      "state": "PASS"
+    },
+    "releasegate-archive": {
+      "bytes": 52405,
+      "members": 21,
+      "sha256": "b9ef8997cc90c7e62872f50f6551ef4955435042f6cf6fdcc7e946eadc575113",
+      "state": "PASS"
+    },
+    "releasegate-ready": {
+      "pinned_predecessors": [
+        "releasegate-archive"
+      ],
+      "state": "PASS"
+    }
+  },
+  "plan_sha256": "0c5977e2e82c2a39c939efb86f37061d29459f9641caa4abda067262f1382629",
+  "status": "PASS",
+  "workflow": "archive-evidence-demo"
+}
