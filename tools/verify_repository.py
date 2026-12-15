@@ -76,6 +76,11 @@ def import_local(name, file):
 
 
 def model_inference(entry, weights):
+    if entry["id"] == "cashfold-v0.1.0":
+        q = weights.parent
+        result = subprocess.check_output([sys.executable, str(q.parent / "cashfold.py"), "predict", str(weights), str(q / "fixture.json")], cwd=q.parent)
+        require(result == (q / "fixture-result.json").read_bytes(), "CashFold predictions differ")
+        return
     if entry["id"] == "framereview-v0.1.0":
         q = weights.parent
         result = subprocess.check_output([sys.executable, str(q.parent / "framereview.py"), "audit", str(weights), str(q / "fixture.json")], cwd=q.parent)

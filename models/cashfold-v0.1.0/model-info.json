@@ -1,0 +1,26 @@
+{
+  "id": "cashfold-v0.1.0",
+  "name": "CashFold historical cash balance",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "c2a38f9b426ee0ddb68b54dde082b574035d542d",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/c2a38f9b426ee0ddb68b54dde082b574035d542d/releases/cashfold/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "bc95d949557b016f742bca588d500bc906754ebd6b053f1ff5576dd22a6320e1",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/c2a38f9b426ee0ddb68b54dde082b574035d542d/releases/cashfold/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/c2a38f9b426ee0ddb68b54dde082b574035d542d/releases/cashfold/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/c2a38f9b426ee0ddb68b54dde082b574035d542d/releases/cashfold/StackWeft-cashfold-v0.1.0.zip",
+  "archive_sha256": "d4f3da5099f1001fc20c9e007d018746a4291934845d723ba36f0d014e743b7d",
+  "complete_weights": true,
+  "architecture": "Fit-set median weekday/month-end changes",
+  "training_records": 426,
+  "held_out_records": 251,
+  "held_out_mae": 19415.653386,
+  "baseline_mae": 22923.832669,
+  "held_out_split_sha256": "42039252876c5f41f0e23634c7884d848095825c16f0a2caf83d5aa4188a4a53",
+  "data_source": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/",
+  "data_license": "U.S. Government published aggregate data; original code and fitted weights MIT",
+  "catalogue_ids": [
+    "SW-22-04",
+    "SW-07-02"
+  ]
+}

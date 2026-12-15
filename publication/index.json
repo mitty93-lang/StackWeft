@@ -1405,6 +1405,15 @@
       "sha256": "c66e559eb1e82d1220bc17cfc44c9b2e0f1e74903af8bd92c8ebe49d44377974",
       "tests": 5,
       "commit": "c09535f1b64b4ff07ffde40e5d7e4874a39e57eb"
+    },
+    {
+      "id": "cashfold",
+      "version": "0.1.0",
+      "source": "releases/cashfold/v0.1.0",
+      "zip": "releases/cashfold/StackWeft-cashfold-v0.1.0.zip",
+      "sha256": "d4f3da5099f1001fc20c9e007d018746a4291934845d723ba36f0d014e743b7d",
+      "tests": 5,
+      "commit": "c2a38f9b426ee0ddb68b54dde082b574035d542d"
     }
   ]
 }

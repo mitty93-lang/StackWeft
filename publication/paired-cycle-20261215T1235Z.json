@@ -1,0 +1,30 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T12:35:00Z",
+  "execution_kind": "regular scheduled paired slot",
+  "base_commit": "1c0ade0b93a449c6599d53bfc49c2f00fbae9910",
+  "artifact_commit": "c2a38f9b426ee0ddb68b54dde082b574035d542d",
+  "release": {
+    "id": "cashfold",
+    "version": "0.1.0",
+    "source": "releases/cashfold/v0.1.0",
+    "zip": "releases/cashfold/StackWeft-cashfold-v0.1.0.zip",
+    "sha256": "d4f3da5099f1001fc20c9e007d018746a4291934845d723ba36f0d014e743b7d",
+    "tests": 5,
+    "commit": "c2a38f9b426ee0ddb68b54dde082b574035d542d"
+  },
+  "archive_bytes": 21241,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/",
+  "weights_sha256": "bc95d949557b016f742bca588d500bc906754ebd6b053f1ff5576dd22a6320e1",
+  "holdout": {
+    "heldout": 251,
+    "heldout_sha256": "42039252876c5f41f0e23634c7884d848095825c16f0a2caf83d5aa4188a4a53",
+    "model_mae_millions": 19415.653386,
+    "prior_close_mae_millions": 22923.832669,
+    "train": 426
+  },
+  "new_qualified_objectives": {
+    "SW-22-04": "Offline arithmetic reconciliation for published aggregate federal cash reports"
+  }
+}
