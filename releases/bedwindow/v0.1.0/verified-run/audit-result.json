@@ -1,0 +1,50 @@
+{
+  "complete_weeks": 3,
+  "source_blank_rows": 0,
+  "states": [
+    "IA",
+    "IL"
+  ],
+  "threshold_percent": 72.0,
+  "weeks": [
+    {
+      "above_user_threshold": false,
+      "missing_or_unusable": [],
+      "occupied": "23255.85",
+      "reporting": 2,
+      "required": 2,
+      "staffed": "34517.00",
+      "week_ending": "2024-04-06",
+      "weighted_percent": 67.37506156
+    },
+    {
+      "above_user_threshold": false,
+      "missing_or_unusable": [],
+      "occupied": "23042.57",
+      "reporting": 2,
+      "required": 2,
+      "staffed": "34096.57",
+      "week_ending": "2024-04-13",
+      "weighted_percent": 67.58031673
+    },
+    {
+      "missing_or_unusable": [
+        "IA",
+        "IL"
+      ],
+      "reporting": 0,
+      "required": 2,
+      "week_ending": "2024-04-20"
+    },
+    {
+      "above_user_threshold": false,
+      "missing_or_unusable": [],
+      "occupied": "22868.00",
+      "reporting": 2,
+      "required": 2,
+      "staffed": "34006.57",
+      "week_ending": "2024-04-27",
+      "weighted_percent": 67.24582926
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "fit": {
+    "count": 707,
+    "first": "2021-01-30",
+    "last": "2022-12-31",
+    "mae_percentage_points": {
+      "historical_model_percent": 0.92944716,
+      "last_four_week_mean_percent": 1.17128424,
+      "previous_week_percent": 0.96063025
+    },
+    "sha256": "8c087d83b216a57f80a0176d5ff557843620459f0c30d96f420f521574477a45"
+  },
+  "test": {
+    "count": 308,
+    "first": "2023-07-01",
+    "last": "2024-04-27",
+    "mae_percentage_points": {
+      "historical_model_percent": 0.94115195,
+      "last_four_week_mean_percent": 0.97010366,
+      "previous_week_percent": 0.99128689
+    },
+    "sha256": "11faf086d2f893ebea993567b8400b954813cd57e730d51279875f66478f6bd0"
+  },
+  "validation": {
+    "count": 175,
+    "first": "2023-01-07",
+    "last": "2023-06-24",
+    "mae_percentage_points": {
+      "historical_model_percent": 0.79688576,
+      "last_four_week_mean_percent": 0.82608902,
+      "previous_week_percent": 0.84237535
+    },
+    "sha256": "d22f143e3a280636d8b444d302908c0a89bc0165c829984eedb37d6e3335dcd3"
+  }
+}
