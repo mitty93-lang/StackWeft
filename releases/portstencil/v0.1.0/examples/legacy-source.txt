@@ -1,0 +1,2 @@
+from cStringIO import StringIO
+_idmap = ''.join(chr(x) for x in xrange(256))

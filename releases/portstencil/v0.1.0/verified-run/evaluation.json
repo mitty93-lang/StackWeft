@@ -1,0 +1,26 @@
+{
+  "example_provenance": {
+    "archive": "v2.7.18",
+    "path": "Lib/_pyio.py"
+  },
+  "fit": {
+    "families": 113,
+    "files": 760,
+    "legacy_marker_correct": 527,
+    "majority_correct": 380,
+    "model_correct": 541,
+    "python3_parser_correct": 502,
+    "skipped_pairs": 0,
+    "split_sha256": "5d1ee99dc0fbbf1b7ef335d051fd7136934231540ceebc62020ae3d265071abd"
+  },
+  "test": {
+    "families": 34,
+    "files": 78,
+    "legacy_marker_correct": 65,
+    "majority_correct": 39,
+    "model_correct": 68,
+    "python3_parser_correct": 67,
+    "skipped_pairs": 0,
+    "split_sha256": "f108756749fa68ea6fdb542a6a97e3363a584bf0c8d1d39c2aba0c1be421ce67"
+  }
+}

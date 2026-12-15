@@ -1,0 +1,21 @@
+{
+  "count": 2,
+  "findings": [
+    {
+      "column": 6,
+      "kind": "legacy_import",
+      "line": 1,
+      "review": "Review cStringIO migration to io",
+      "token": "cStringIO"
+    },
+    {
+      "column": 34,
+      "kind": "legacy_builtin",
+      "line": 2,
+      "review": "Review xrange call and range semantics",
+      "token": "xrange"
+    }
+  ],
+  "parseable_by_this_python3": true,
+  "source_sha256": "1cc8404b8d1970b0cdedcb1e527d3b67d92a30404a718cfe69da4e64cb5453dd"
+}
