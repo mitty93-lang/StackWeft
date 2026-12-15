@@ -1,0 +1,10 @@
+{
+  "id": "windowdwell",
+  "version": "0.1.0",
+  "source": "releases/windowdwell/v0.1.0",
+  "zip": "releases/windowdwell/StackWeft-windowdwell-v0.1.0.zip",
+  "sha256": "8f074d54ed378511f790e34f498862d431053af5310d5ea5f1de919546236e27",
+  "tests": 3,
+  "commit": "3cadd8ec60f244ec9b7314f5fadb9c13216b4de4",
+  "archive_bytes": 7820
+}

@@ -1639,6 +1639,15 @@
       "sha256": "a1782a244203e1b50290de31a741eb501b7e1893613f8546c99fa8dba818424b",
       "tests": 7,
       "commit": "8236e3c0ef3e25e68e26a9c2fdebcc1e02b0a065"
+    },
+    {
+      "id": "windowdwell",
+      "version": "0.1.0",
+      "source": "releases/windowdwell/v0.1.0",
+      "zip": "releases/windowdwell/StackWeft-windowdwell-v0.1.0.zip",
+      "sha256": "8f074d54ed378511f790e34f498862d431053af5310d5ea5f1de919546236e27",
+      "tests": 3,
+      "commit": "3cadd8ec60f244ec9b7314f5fadb9c13216b4de4"
     }
   ]
 }
