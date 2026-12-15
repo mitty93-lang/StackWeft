@@ -16,7 +16,9 @@ For models, publish complete loadable weights, a runnable user-facing entry poin
 
 ## Next integrated milestone: local model serving (SW-09-07)
 
-**Status: planned.** The catalogue lists [KServe](https://kserve.github.io/website/) (SWO-0013) and [Hugging Face Text Embeddings Inference](https://huggingface.co/docs/text-embeddings-inference/index) (SWO-0385) under model-serving infrastructure. The first target is the single-workstation, offline batch-serving variant. It does not cover managed hosting, distributed inference, arbitrary third-party code or vendor parity.
+**Status: verified for the defined offline batch variant by [LocalBatch v0.1.0](../releases/localbatch/v0.1.0/README.md).** [Receipt](../publication/paired-cycle-20261215T1605Z.json) · [Native parity evidence](../releases/localbatch/v0.1.0/evidence/workflow-receipt.json) · [Performance measurements](../releases/localbatch/v0.1.0/evidence/performance-receipt.json). The integrated release reuses two previously registered models; the model registry does not gain another entry.
+
+The catalogue lists [KServe](https://kserve.github.io/website/) (SWO-0013) and [Hugging Face Text Embeddings Inference](https://huggingface.co/docs/text-embeddings-inference/index) (SWO-0385) under model-serving infrastructure. The first target is the single-workstation, offline batch-serving variant. It does not cover managed hosting, distributed inference, arbitrary third-party code or vendor parity.
 
 A local ML engineer should be able to install one release, register two supported model types, check the data and weights against their published digests, run a real inference job, then restart, promote or roll back versions and inspect the resulting receipts. Reuse the verified patterns from [WeightVault](../releases/weightvault/v0.1.0/README.md), [GateSpool](../releases/gatespool/v0.1.0/README.md) and [InteropMint](../releases/interopmint/v0.1.0/README.md). Those are separate components, not the integrated release.
 

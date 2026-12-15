@@ -1486,6 +1486,15 @@
       "sha256": "a8d65fe94f29b07129d05c63c86bc53f9ec77f940c7b7d0c380a451280c12c1d",
       "tests": 3,
       "commit": "4042a0f885e4ef0c0e9d346fa6c53860ba9fcf84"
+    },
+    {
+      "id": "localbatch",
+      "version": "0.1.0",
+      "source": "releases/localbatch/v0.1.0",
+      "zip": "releases/localbatch/StackWeft-localbatch-v0.1.0.zip",
+      "sha256": "46137aea703d61b9dd52244f8c490d736730a5a42aa3eec6b9e0e4d6a5418ed0",
+      "tests": 12,
+      "commit": "0b06375483d33ca2ddc90c5273ac53a1ac9b8eda"
     }
   ]
 }

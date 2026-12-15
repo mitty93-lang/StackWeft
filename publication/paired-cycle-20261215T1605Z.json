@@ -1,0 +1,51 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T16:05:00Z",
+  "execution_kind": "regular scheduled integrated product release",
+  "cycle_result": "defined offline model-serving workflow qualified; no new standalone trained model",
+  "base_commit": "8fc3b15b6aef6b1402fa940f566d8c6a1fb38845",
+  "artifact_commit": "0b06375483d33ca2ddc90c5273ac53a1ac9b8eda",
+  "release": {
+    "id": "localbatch",
+    "version": "0.1.0",
+    "source": "releases/localbatch/v0.1.0",
+    "zip": "releases/localbatch/StackWeft-localbatch-v0.1.0.zip",
+    "sha256": "46137aea703d61b9dd52244f8c490d736730a5a42aa3eec6b9e0e4d6a5418ed0",
+    "tests": 12,
+    "commit": "0b06375483d33ca2ddc90c5273ac53a1ac9b8eda"
+  },
+  "archive_bytes": 57133,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_qualified_objectives": {
+    "SW-09-07": "Single-workstation offline batch serving: two approved native formats, pinned integrity, durable versioned jobs, complete results, promotion, revocation and rollback"
+  },
+  "qualified_product_scope": {
+    "category": "SW-09-07",
+    "scope_id": "single-workstation-offline-batch-v1",
+    "functional_acceptance": "passed",
+    "exact_test_cases": 12,
+    "all_category_variants_complete": false,
+    "heldout_native_parity_rows": 4213,
+    "source_data": {
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "cnae9": {
+        "holdout_sha256": "abb8c26396769ed08b9fd9a97950c74e7e254161567b134e0922fe56cf1a36c4",
+        "rows": 237,
+        "source_sha256": "458957518ec4339e0fc456837a96d44419ef81ae61425a6cdf2451112f18fbaa"
+      },
+      "weightvault": {
+        "holdout_sha256": "64e143be276cd34deaa5cc7f81156ecbf4752a38ba56a6101b715b0b983b18f7",
+        "member_sha256": "ea6a31aab095b15d3fd0c24a63d5d59822f1dd34922b09295179ea9c464a8d5b",
+        "rows": 3976,
+        "source_sha256": "b8166d06d0376775a026eeee1a929836948bd4e7f84c03f3b1b08a0543df97b1"
+      }
+    },
+    "workflow_receipt": "releases/localbatch/v0.1.0/evidence/workflow-receipt.json",
+    "measured_performance": "releases/localbatch/v0.1.0/evidence/performance-receipt.json",
+    "original_model_ids": [
+      "sparseloom-v0.1.0",
+      "weightvault-v0.1.0"
+    ],
+    "added_model_registry_entries": 0
+  }
+}

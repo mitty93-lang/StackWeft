@@ -4,7 +4,9 @@
 
 **Recovered 08:35 UTC addition:** [AnnealDesk v0.1.0](releases/annealdesk/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/272eccb06df9b381448947d5948eab2b3b700291/releases/annealdesk/StackWeft-annealdesk-v0.1.0.zip) · [Model card](models/annealdesk-v0.1.0/MODEL-CARD.md). Review historical annealing archive records locally. The model scored 91/96 against 74/96 for majority on an exact-deduplicated holdout.
 
-**Latest indexed addition:** [PortStencil v0.1.0](releases/portstencil/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/de96610c5c18bd2579c85b3e35bd871a8e341891/releases/portstencil/StackWeft-portstencil-v0.1.0.zip) · [Model card](models/portstencil-v0.1.0/MODEL-CARD.md). Find old Python imports and syntax to review without running or changing source. An independently evaluated model distinguishes archived source styles, not runtime compatibility.
+**Latest indexed addition:** [LocalBatch v0.1.0](releases/localbatch/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0b06375483d33ca2ddc90c5273ac53a1ac9b8eda/releases/localbatch/StackWeft-localbatch-v0.1.0.zip) · [Model reuse and limits](releases/localbatch/v0.1.0/MODEL-REUSE.md). Register, verify and run two approved offline model formats, keep job results across restart, and promote or roll back versions. Exact parity on 4,213 original held-out rows.
+
+**Previous indexed addition:** [PortStencil v0.1.0](releases/portstencil/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/de96610c5c18bd2579c85b3e35bd871a8e341891/releases/portstencil/StackWeft-portstencil-v0.1.0.zip) · [Model card](models/portstencil-v0.1.0/MODEL-CARD.md). Find old Python imports and syntax to review without running or changing source. An independently evaluated model distinguishes archived source styles, not runtime compatibility.
 
 **Previous indexed addition:** [BedWindow v0.1.0](releases/bedwindow/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/c0b2e89379ca4851cd1d39e091b67c5683554b7c/releases/bedwindow/StackWeft-bedwindow-v0.1.0.zip) · [Model card](models/bedwindow-v0.1.0/MODEL-CARD.md). Check archived staffed and occupied bed reports for missing states before comparing complete weeks. Includes a separate nonclinical historical forecast benchmark.
 
@@ -71,7 +73,7 @@ StackWeft maps the AI market and builds open alternatives for the capabilities i
 
 At the [alignment audit checkpoint](https://github.com/mitty93-lang/StackWeft/blob/2255affce4bcfa72cf3b085b485a0d0fb3e8ec6d/publication/implementation-coverage-current.json), 110 of 181 categories had initial implementation evidence, 71 did not, and zero were marked complete. The [current coverage ledger](publication/implementation-coverage-current.json), [release index](publication/index.json) and [model registry](models/index.json) count different things.
 
-**Next integrated milestone: [local model serving (SW-09-07)](project/ROADMAP.md#next-integrated-milestone-local-model-serving-sw-09-07).** The user job is to register, verify, run and roll back approved models from one offline release. It is planned; the separate model, gateway and verification components do not yet deliver that workflow together.
+**Completed defined product scope: [offline local model serving (SW-09-07)](project/ROADMAP.md#next-integrated-milestone-local-model-serving-sw-09-07).** LocalBatch delivers registration, verification, version-pinned batch jobs and rollback from one downloadable package. This does not mark managed or distributed serving complete.
 
 ## Choose your first download
 
