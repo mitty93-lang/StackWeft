@@ -1,0 +1,8 @@
+{
+  "heldout": 400,
+  "heldout_sha256": "061ef12827b3566cd4ffd560ff0626c8619d799e7ac38f50db6c1a27a42cfde0",
+  "majority": 4,
+  "top1": 184,
+  "top5": 290,
+  "train": 1200
+}

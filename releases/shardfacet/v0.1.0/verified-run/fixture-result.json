@@ -1,0 +1,24 @@
+{
+  "neighbors": [
+    {
+      "label": "Acer Capillipes",
+      "similarity": 0.9953065891
+    },
+    {
+      "label": "Betula Austrosinensis",
+      "similarity": 0.9926373644
+    },
+    {
+      "label": "Populus Adenopoda",
+      "similarity": 0.992228328
+    },
+    {
+      "label": "Quercus Vulcanica",
+      "similarity": 0.9921898386
+    },
+    {
+      "label": "Cornus Controversa",
+      "similarity": 0.9912236952
+    }
+  ]
+}
