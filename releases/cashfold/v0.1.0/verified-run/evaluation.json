@@ -1,0 +1,7 @@
+{
+  "heldout": 251,
+  "heldout_sha256": "42039252876c5f41f0e23634c7884d848095825c16f0a2caf83d5aa4188a4a53",
+  "model_mae_millions": 19415.653386,
+  "prior_close_mae_millions": 22923.832669,
+  "train": 426
+}

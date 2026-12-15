@@ -1,0 +1,23 @@
+[
+  {
+    "closing": 720401,
+    "date": "2024-12-27",
+    "deposits": 51473,
+    "opening": 688699,
+    "withdrawals": 19772
+  },
+  {
+    "closing": 745427,
+    "date": "2024-12-30",
+    "deposits": 44060,
+    "opening": 720401,
+    "withdrawals": 19033
+  },
+  {
+    "closing": 721992,
+    "date": "2024-12-31",
+    "deposits": 456284,
+    "opening": 745427,
+    "withdrawals": 479819
+  }
+]
