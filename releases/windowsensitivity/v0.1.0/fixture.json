@@ -1,0 +1,34 @@
+[
+  "window_sensitivity.py",
+  [
+    {
+      "window_size": 2,
+      "batch_count": 2,
+      "padding_tokens": 0
+    },
+    {
+      "window_size": 1,
+      "batch_count": 3,
+      "padding_tokens": 1
+    }
+  ],
+  [
+    {
+      "from_ceiling": 1,
+      "batch_count": 3,
+      "padding_tokens": 1
+    },
+    {
+      "from_ceiling": 2,
+      "batch_count": 2,
+      "padding_tokens": 0
+    }
+  ],
+  [
+    {
+      "window_size": true,
+      "batch_count": 2,
+      "padding_tokens": 0
+    }
+  ]
+]
