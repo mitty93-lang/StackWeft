@@ -1,0 +1,10 @@
+{
+  "id": "windowquota",
+  "version": "0.1.0",
+  "source": "releases/windowquota/v0.1.0",
+  "zip": "releases/windowquota/StackWeft-windowquota-v0.1.0.zip",
+  "sha256": "ef9941af40066bea3ad97c495adef33d0f763ddcd0d070a12fed7d4673e48722",
+  "tests": 3,
+  "commit": "d5f367b538f534c8012c7a15894341524c35dc8b",
+  "archive_bytes": 7761
+}
