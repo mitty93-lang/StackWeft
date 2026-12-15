@@ -1,0 +1,49 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-14T04:35:00Z",
+  "execution_kind": "late recovery of previously missing original slot",
+  "base_commit": "9cf7a35e3929fca085adae95eb1bc37513b6422e",
+  "artifact_commit": "0139a4cf1e2cbe82a6f97279ca7e111acf777a5f",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/333/forest%2Btype%2Bmapping",
+  "data_license": "CC BY 4.0",
+  "data_sha256": "5859642d8f5b5ad6e423a898eff252171fb9d8559db9a647ea5a203da8537280",
+  "archive_bytes": 8641,
+  "weights_sha256": "55d265b7ee5fdd39a4d9484712c64e8ea653a45c7d7319dfcdfd1294c4de6e3c",
+  "new_qualified_objectives": {
+    "SW-25-06": "Offline deployment evidence review with per-class recall and minimum support thresholds"
+  },
+  "holdout": {
+    "classes": {
+      "d": {
+        "correct": 85,
+        "rows": 105
+      },
+      "h": {
+        "correct": 33,
+        "rows": 38
+      },
+      "o": {
+        "correct": 34,
+        "rows": 46
+      },
+      "s": {
+        "correct": 125,
+        "rows": 136
+      }
+    },
+    "correct": 277,
+    "majority_correct": 136,
+    "removed_exact_feature_overlaps": 0,
+    "rows": 325
+  },
+  "release": {
+    "id": "canopygate",
+    "version": "0.1.0",
+    "source": "releases/canopygate/v0.1.0",
+    "zip": "releases/canopygate/StackWeft-canopygate-v0.1.0.zip",
+    "sha256": "db0e8148d6d2c55311472d6907a1cb36f73026b9e9750dc3b8ad5e1421a291d7",
+    "tests": 7,
+    "commit": "0139a4cf1e2cbe82a6f97279ca7e111acf777a5f"
+  }
+}

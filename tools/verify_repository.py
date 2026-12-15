@@ -78,6 +78,11 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("canopygate-"):
+        result=subprocess.check_output([sys.executable,str(release/"canopygate.py"),
+            "predict",str(weights),str(weights.parent/"example.json")],cwd=release)
+        require(json.loads(result)=={"label":"d"},"CanopyGate replay changed")
+        return
     if case.startswith("stockwindow-"):
         result=subprocess.check_output([sys.executable,str(release/"stockwindow.py"),
             "review",str(weights),str(weights.parent/"example.json")],cwd=release)

@@ -1234,6 +1234,15 @@
       "sha256": "4210448b911ac31cfd34a764869a7ea3db9cbd313372a493962788bcf6286d2d",
       "tests": 7,
       "commit": "cca18dfd2661ce30c3bf72294eb2625255801764"
+    },
+    {
+      "id": "canopygate",
+      "version": "0.1.0",
+      "source": "releases/canopygate/v0.1.0",
+      "zip": "releases/canopygate/StackWeft-canopygate-v0.1.0.zip",
+      "sha256": "db0e8148d6d2c55311472d6907a1cb36f73026b9e9750dc3b8ad5e1421a291d7",
+      "tests": 7,
+      "commit": "0139a4cf1e2cbe82a6f97279ca7e111acf777a5f"
     }
   ]
 }

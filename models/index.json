@@ -3526,6 +3526,30 @@
         "SW-08-06"
       ],
       "run": "python stockwindow.py review verified-run/weights.json verified-run/example.json"
+    },
+    {
+      "id": "canopygate-v0.1.0",
+      "name": "CanopyGate",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "0139a4cf1e2cbe82a6f97279ca7e111acf777a5f",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/0139a4cf1e2cbe82a6f97279ca7e111acf777a5f/releases/canopygate/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "55d265b7ee5fdd39a4d9484712c64e8ea653a45c7d7319dfcdfd1294c4de6e3c",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/0139a4cf1e2cbe82a6f97279ca7e111acf777a5f/releases/canopygate/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/0139a4cf1e2cbe82a6f97279ca7e111acf777a5f/releases/canopygate/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/0139a4cf1e2cbe82a6f97279ca7e111acf777a5f/releases/canopygate/StackWeft-canopygate-v0.1.0.zip",
+      "archive_sha256": "db0e8148d6d2c55311472d6907a1cb36f73026b9e9750dc3b8ad5e1421a291d7",
+      "complete_weights": true,
+      "architecture": "Regularized linear discriminant of 27 recorded ASTER features",
+      "held_out_records": 325,
+      "held_out_correct": 277,
+      "training_records": 198,
+      "data_source": "https://archive.ics.uci.edu/dataset/333/forest%2Btype%2Bmapping",
+      "data_license": "CC BY 4.0",
+      "catalogue_ids": [
+        "SW-25-06"
+      ],
+      "run": "python canopygate.py predict verified-run/weights.json verified-run/example.json"
     }
   ]
 }
