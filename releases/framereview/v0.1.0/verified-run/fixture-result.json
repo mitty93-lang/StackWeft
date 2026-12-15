@@ -1,0 +1,8 @@
+{
+  "absolute_error": 4.83595,
+  "approved": false,
+  "forecast": 15.16405,
+  "observed": 20,
+  "review": "requested",
+  "source_sha256": "418af382837a0413a157372f8a902172311d2589571d5d02ec23e0e96b13ab0b"
+}

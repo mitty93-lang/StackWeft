@@ -1,0 +1,8 @@
+{
+  "heldout_framesets": 205,
+  "heldout_sha256": "d593340ca94601a3d428346ed4985ff3a111a94e6519080eeb8ab2078951342f",
+  "heldout_speakers": 3,
+  "mae_frames": 4.05306,
+  "median_baseline_mae": 4.4341463,
+  "train_framesets": 435
+}
