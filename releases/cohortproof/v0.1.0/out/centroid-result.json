@@ -1,0 +1,15 @@
+{
+  "cohorts": [
+    {
+      "centroid_expression": 0.157475251,
+      "cohort": "no-recent-delay",
+      "rows": 4029
+    },
+    {
+      "centroid_expression": 0.610737768,
+      "cohort": "recent-delay",
+      "rows": 450
+    }
+  ],
+  "status": "numerical fixture only, not aggregate probability or individual score"
+}

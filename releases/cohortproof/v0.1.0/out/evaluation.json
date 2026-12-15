@@ -1,0 +1,166 @@
+{
+  "brier_gate": {
+    "pass": true,
+    "threshold_relative_improvement": 0.01
+  },
+  "credit": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "development": {
+    "all": {
+      "actual_rate": 0.214780085,
+      "defaults": 962,
+      "historical-prevalence": {
+        "average_precision": 0.214780085,
+        "brier": 0.168685121,
+        "mean_probability": 0.220740059,
+        "roc_auc": 0.5
+      },
+      "latest-delay-only": {
+        "average_precision": 0.442075625,
+        "brier": 0.144192477,
+        "mean_probability": 0.221043843,
+        "roc_auc": 0.694760584
+      },
+      "model": {
+        "average_precision": 0.520678201,
+        "brier": 0.135980097,
+        "mean_probability": 0.219374513,
+        "roc_auc": 0.761199833
+      },
+      "rows": 4479
+    },
+    "no-recent-delay": {
+      "actual_rate": 0.160833954,
+      "defaults": 648,
+      "historical-prevalence": {
+        "average_precision": 0.160833954,
+        "brier": 0.138555135,
+        "mean_probability": 0.220740059,
+        "roc_auc": 0.5
+      },
+      "latest-delay-only": {
+        "average_precision": 0.221410976,
+        "brier": 0.133613794,
+        "mean_probability": 0.184180043,
+        "roc_auc": 0.578397663
+      },
+      "model": {
+        "average_precision": 0.332614824,
+        "brier": 0.124030505,
+        "mean_probability": 0.177330655,
+        "roc_auc": 0.687359646
+      },
+      "rows": 4029
+    },
+    "recent-delay": {
+      "actual_rate": 0.697777778,
+      "defaults": 314,
+      "historical-prevalence": {
+        "average_precision": 0.697777778,
+        "brier": 0.438448935,
+        "mean_probability": 0.220740059,
+        "roc_auc": 0.5
+      },
+      "latest-delay-only": {
+        "average_precision": 0.704459885,
+        "brier": 0.238906945,
+        "mean_probability": 0.551097728,
+        "roc_auc": 0.510081023
+      },
+      "model": {
+        "average_precision": 0.742711376,
+        "brier": 0.242968783,
+        "mean_probability": 0.595807188,
+        "roc_auc": 0.533029693
+      },
+      "rows": 450
+    }
+  },
+  "heldout": {
+    "all": {
+      "actual_rate": 0.227539882,
+      "defaults": 1355,
+      "historical-prevalence": {
+        "average_precision": 0.227539882,
+        "brier": 0.175811722,
+        "mean_probability": 0.220740059,
+        "roc_auc": 0.5
+      },
+      "latest-delay-only": {
+        "average_precision": 0.445955721,
+        "brier": 0.150966542,
+        "mean_probability": 0.223390042,
+        "roc_auc": 0.688756056
+      },
+      "model": {
+        "average_precision": 0.532655936,
+        "brier": 0.143294677,
+        "mean_probability": 0.222968261,
+        "roc_auc": 0.758989251
+      },
+      "rows": 5955
+    },
+    "no-recent-delay": {
+      "actual_rate": 0.170244821,
+      "defaults": 904,
+      "historical-prevalence": {
+        "average_precision": 0.170244821,
+        "brier": 0.143811291,
+        "mean_probability": 0.220740059,
+        "roc_auc": 0.5
+      },
+      "latest-delay-only": {
+        "average_precision": 0.216788471,
+        "brier": 0.140525208,
+        "mean_probability": 0.183138471,
+        "roc_auc": 0.567325479
+      },
+      "model": {
+        "average_precision": 0.31922337,
+        "brier": 0.131642589,
+        "mean_probability": 0.176835284,
+        "roc_auc": 0.683128196
+      },
+      "rows": 5310
+    },
+    "recent-delay": {
+      "actual_rate": 0.699224806,
+      "defaults": 451,
+      "historical-prevalence": {
+        "average_precision": 0.699224806,
+        "brier": 0.43925713,
+        "mean_probability": 0.220740059,
+        "roc_auc": 0.5
+      },
+      "latest-delay-only": {
+        "average_precision": 0.707768432,
+        "brier": 0.236925435,
+        "mean_probability": 0.55476344,
+        "roc_auc": 0.528487668
+      },
+      "model": {
+        "average_precision": 0.769010201,
+        "brier": 0.239221164,
+        "mean_probability": 0.602760683,
+        "roc_auc": 0.556312433
+      },
+      "rows": 645
+    }
+  },
+  "heldout_population_sha256": "da3326b0a75b82d607ecd7fd0c5a11df78cd05152e5754724f22ab9c9e3f84bc",
+  "paired_brier_improvement": {
+    "assumption": "Historical account rows exchangeable; no external issuer or time generalization",
+    "bootstrap_95_percent": [
+      0.005195647,
+      0.009984967
+    ],
+    "mean": 0.007671866,
+    "resamples": 1000
+  },
+  "partitions": {
+    "dev": 4479,
+    "fit": 19566,
+    "heldout": 5955
+  },
+  "portable_vector_max_difference": 0.0,
+  "source_sha256": "56c885f84457f6680f8438f02bfcdac9579323d8a94465ee5f26e32baa727602"
+}
