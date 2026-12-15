@@ -1,0 +1,31 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T23:35:00Z",
+  "execution_kind": "regular scheduled product scope; distinct catalogue increment",
+  "base_commit": "833ed3b0883c38de63b1f68d22820090d36421b0",
+  "artifact_commit": "8236e3c0ef3e25e68e26a9c2fdebcc1e02b0a065",
+  "release": {
+    "id": "origingraph",
+    "version": "0.1.0",
+    "source": "releases/origingraph/v0.1.0",
+    "zip": "releases/origingraph/StackWeft-origingraph-v0.1.0.zip",
+    "sha256": "a1782a244203e1b50290de31a741eb501b7e1893613f8546c99fa8dba818424b",
+    "tests": 7,
+    "commit": "8236e3c0ef3e25e68e26a9c2fdebcc1e02b0a065"
+  },
+  "archive_bytes": 32164,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-14-05": "Offline release integrity verifier joining authentic anchored receipts, immutable artifacts and semantic schedule relationships"
+  },
+  "scope": {
+    "category_complete": false,
+    "genuine_anon_receipts_and_archives": 7,
+    "real_baseline_accept": 7,
+    "real_anchored_accept": 7,
+    "relabelled_controls_baseline_accept": 7,
+    "relabelled_controls_anchored_accept": 0,
+    "no_signing_identity_or_ci_attestation": true
+  }
+}

@@ -540,3 +540,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [WeatherReplay: offline actual-weather simulation input replay](releases/weatherreplay/v0.1.0/README.md)
 - [WeatherReplay verification receipt](publication/paired-cycle-20261215T2305Z.json)
+
+- [OriginGraph: offline anchored release provenance](releases/origingraph/v0.1.0/README.md)
+- [OriginGraph verification receipt](publication/paired-cycle-20261215T2335Z.json)

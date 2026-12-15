@@ -1630,6 +1630,15 @@
       "sha256": "bc31fafbdcf2d61e6ad193da2eb02a94fda66aa51bd13cf489c54a2c6d9c7d7e",
       "tests": 5,
       "commit": "744c9eaadddd25a14babe442a41f2aa084cc267b"
+    },
+    {
+      "id": "origingraph",
+      "version": "0.1.0",
+      "source": "releases/origingraph/v0.1.0",
+      "zip": "releases/origingraph/StackWeft-origingraph-v0.1.0.zip",
+      "sha256": "a1782a244203e1b50290de31a741eb501b7e1893613f8546c99fa8dba818424b",
+      "tests": 7,
+      "commit": "8236e3c0ef3e25e68e26a9c2fdebcc1e02b0a065"
     }
   ]
 }
