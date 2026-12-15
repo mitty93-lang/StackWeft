@@ -1,0 +1,3 @@
+# Provenance
+
+UCI [Forest Type Mapping](https://archive.ics.uci.edu/dataset/333/forest%2Btype%2Bmapping) is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite Brian Johnson (2012), Forest type mapping, UCI Machine Learning Repository, [DOI 10.24432/C5QP56](https://doi.org/10.24432/C5QP56). [Source ZIP](https://archive.ics.uci.edu/static/public/333/forest+type+mapping.zip) SHA-256 5859642d8f5b5ad6e423a898eff252171fb9d8559db9a647ea5a203da8537280. The exact 198 training and 325 testing rows came from the source's recorded ASTER feature splits. The example is one real recorded test feature vector with the label omitted. No raw satellite image, exact location, or synthetic training row is included.

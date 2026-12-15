@@ -1,0 +1,1 @@
+{"data_sha256":"5859642d8f5b5ad6e423a898eff252171fb9d8559db9a647ea5a203da8537280","holdout":{"classes":{"d":{"correct":85,"rows":105},"h":{"correct":33,"rows":38},"o":{"correct":34,"rows":46},"s":{"correct":125,"rows":136}},"correct":277,"majority_correct":136,"removed_exact_feature_overlaps":0,"rows":325},"scikit_learn":"1.8.0","train":198}
