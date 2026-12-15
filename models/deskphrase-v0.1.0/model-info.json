@@ -1,0 +1,30 @@
+{
+  "id": "deskphrase-v0.1.0",
+  "name": "DeskPhrase local intent model",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "f2ff60c96e18f4dc642185db2bb5140758546584",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/f2ff60c96e18f4dc642185db2bb5140758546584/releases/deskphrase/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "0bbe9d65ab4e8be4d74ff04d16459cb9362ab2f66c24d7c30b187b2d8126255f",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/f2ff60c96e18f4dc642185db2bb5140758546584/releases/deskphrase/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/f2ff60c96e18f4dc642185db2bb5140758546584/releases/deskphrase/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/f2ff60c96e18f4dc642185db2bb5140758546584/releases/deskphrase/StackWeft-deskphrase-v0.1.0.zip",
+  "archive_sha256": "367671ca0805ef85aa35c1769ae3e6b4a6978ccc877f5fa17ec0139ed49f65d8",
+  "complete_weights": true,
+  "architecture": "Bernoulli classifier with 180 training unigram/bigram features and development-selected margin; separate exact action guard",
+  "held_out_records": 1270,
+  "held_out_accuracy": 0.9614173228346456,
+  "held_out_macro_accuracy": 0.94088983,
+  "always_unsupported_macro_accuracy": 0.25,
+  "held_out_split_sha256": "e2b8a6ee2f7c4646c57f4a612cd4dfcfca0bab059567b2bfe563a1cc6fec16cb",
+  "training_records": 999,
+  "data_source": "https://github.com/clinc/oos-eval/tree/828f8093932c8fe6ca7936c3d2e52903b1c523de",
+  "data_license": "CC BY 3.0 original corpus and derived vocabulary; MIT original software",
+  "data": "CLINC corpus from Larson et al. (2019), human-authored household intent and neighboring/unsupported phrases",
+  "catalogue_ids": [
+    "SW-30-03",
+    "SW-07-02"
+  ],
+  "run": "python deskphrase.py predict verified-run/weights.json verified-run/fixture.json",
+  "holdout_scope": "1,270 final deduplicated official test utterances; deterministic action guard accepts 11/90 supported intents and 0/1,180 unsupported on this corpus."
+}

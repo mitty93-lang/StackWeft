@@ -2,7 +2,9 @@
 
 ## Repository navigation
 
-**Latest indexed addition:** [StreetDesk v0.1.0](releases/streetdesk/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/960b9a18c8037ce1af21339e6abfcf40f1283a44/releases/streetdesk/StackWeft-streetdesk-v0.1.0.zip) · [Model card](models/streetdesk-v0.1.0/MODEL-CARD.md). Forecast aggregate municipal request intake and flag days that exceed your review capacity. No individual service records are used.
+**Latest indexed addition:** [DeskPhrase v0.1.0](releases/deskphrase/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f2ff60c96e18f4dc642185db2bb5140758546584/releases/deskphrase/StackWeft-deskphrase-v0.1.0.zip) · [Model card](models/deskphrase-v0.1.0/MODEL-CARD.md). Type a supported phrase to read the clock or review, save and cancel a timer in a local queue.
+
+**Previous indexed addition:** [StreetDesk v0.1.0](releases/streetdesk/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/960b9a18c8037ce1af21339e6abfcf40f1283a44/releases/streetdesk/StackWeft-streetdesk-v0.1.0.zip) · [Model card](models/streetdesk-v0.1.0/MODEL-CARD.md). Forecast aggregate municipal request intake and flag days that exceed your review capacity. No individual service records are used.
 
 **Previous indexed addition:** [RightsPin v0.1.0](releases/rightspin/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/91f195fbbe737784ed218e6d5217d2d315df3863/releases/rightspin/StackWeft-rightspin-v0.1.0.zip) · [Model card](models/rightspin-v0.1.0/MODEL-CARD.md). Record what a dataset DOI declares about reuse, and enforce your own allowed-license list. The separately evaluated metadata model underperformed the majority baseline and does not affect the gate.
 

@@ -1315,6 +1315,15 @@
       "sha256": "2787b44d6c0a0ef053dba8012cb4409b861b3e5b6f07dc8e7e6b9966b6b1dc65",
       "tests": 9,
       "commit": "960b9a18c8037ce1af21339e6abfcf40f1283a44"
+    },
+    {
+      "id": "deskphrase",
+      "version": "0.1.0",
+      "source": "releases/deskphrase/v0.1.0",
+      "zip": "releases/deskphrase/StackWeft-deskphrase-v0.1.0.zip",
+      "sha256": "367671ca0805ef85aa35c1769ae3e6b4a6978ccc877f5fa17ec0139ed49f65d8",
+      "tests": 9,
+      "commit": "f2ff60c96e18f4dc642185db2bb5140758546584"
     }
   ]
 }

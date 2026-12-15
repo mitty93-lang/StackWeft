@@ -994,6 +994,14 @@
         "cycle": "2026-12-13T23:05:00Z"
       }
     ],
+    "SW-30-03": [
+      {
+        "project": "DeskPhrase",
+        "receipt": "publication/paired-cycle-20261215T0805Z.json",
+        "source": "releases/deskphrase/v0.1.0/README.md",
+        "cycle": "2026-12-15T08:05:00Z"
+      }
+    ],
     "SW-30-04": [
       {
         "project": "RoomLoad",
@@ -1087,7 +1095,6 @@
     "SW-29-03",
     "SW-29-05",
     "SW-30-01",
-    "SW-30-03",
     "SW-30-05",
     "SW-30-06"
   ],
@@ -1099,13 +1106,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 47,
+      "product": 48,
       "resource": 7,
       "service": 16,
       "tool": 25
     },
     "without_increment": {
-      "product": 41,
+      "product": 40,
       "resource": 3,
       "service": 32,
       "tool": 10
@@ -1151,7 +1158,7 @@
       "Cloud and data center infrastructure": 0,
       "Commercial channels and professional services": 2,
       "Compute and silicon": 1,
-      "Consumer devices and embedded products": 2,
+      "Consumer devices and embedded products": 3,
       "Creative media and entertainment": 4,
       "Data processing and stewardship": 6,
       "Data sourcing and rights": 4,
@@ -1183,7 +1190,7 @@
       "Cloud and data center infrastructure": 6,
       "Commercial channels and professional services": 4,
       "Compute and silicon": 5,
-      "Consumer devices and embedded products": 4,
+      "Consumer devices and embedded products": 3,
       "Creative media and entertainment": 2,
       "Data processing and stewardship": 0,
       "Data sourcing and rights": 2,
@@ -1210,5 +1217,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261215T0735Z.json"
+  "last_receipt": "publication/paired-cycle-20261215T0805Z.json"
 }

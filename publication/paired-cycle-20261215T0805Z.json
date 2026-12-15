@@ -1,0 +1,54 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T08:05:00Z",
+  "execution_kind": "regular scheduled paired slot",
+  "base_commit": "e7853d77f1a1b3e3b079c99ad4f827f7c4deb2f1",
+  "artifact_commit": "f2ff60c96e18f4dc642185db2bb5140758546584",
+  "release": {
+    "id": "deskphrase",
+    "version": "0.1.0",
+    "source": "releases/deskphrase/v0.1.0",
+    "zip": "releases/deskphrase/StackWeft-deskphrase-v0.1.0.zip",
+    "sha256": "367671ca0805ef85aa35c1769ae3e6b4a6978ccc877f5fa17ec0139ed49f65d8",
+    "tests": 9,
+    "commit": "f2ff60c96e18f4dc642185db2bb5140758546584"
+  },
+  "archive_bytes": 20151,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://github.com/clinc/oos-eval/tree/828f8093932c8fe6ca7936c3d2e52903b1c523de",
+  "data_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+  "weights_sha256": "0bbe9d65ab4e8be4d74ff04d16459cb9362ab2f66c24d7c30b187b2d8126255f",
+  "holdout": {
+    "correct": 1221,
+    "macro_accuracy": 0.94088983,
+    "per_class": {
+      "date": [
+        28,
+        30
+      ],
+      "time": [
+        27,
+        30
+      ],
+      "timer": [
+        29,
+        30
+      ],
+      "unsupported": [
+        1137,
+        1180
+      ]
+    },
+    "total": 1270,
+    "unsupported_routed": 43
+  },
+  "guarded_holdout_actions": {
+    "date": 3,
+    "time": 1,
+    "timer": 7,
+    "unsupported": 0
+  },
+  "new_qualified_objectives": {
+    "SW-30-03": "SWO-0496 bounded text intent, local clock/date retrieval and persisted timer queue. No appliance control, speech or live scheduler."
+  }
+}
