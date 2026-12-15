@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: Interline v0.1.0.** Verify a declared transfer between two routes using pinned timetable trips, local service dates, and an explicit wait floor. [Quickstart](releases/interline/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7c7ffd03863db50c066066c783bb945c185f44dc/releases/interline/StackWeft-interline-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261215T2205Z.json).
+**Latest indexed release: LicenseWeft v0.1.0.** Match declared package-license branches to a written policy, retaining precise holds for missing metadata and unresolved terms. [Quickstart](releases/licenseweft/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f29d90b1f050000d7e395a4b95a38f28b6dc2e85/releases/licenseweft/StackWeft-licenseweft-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261215T2235Z.json).
+
+**Previous indexed release: Interline v0.1.0.** Verify a declared transfer between two routes using pinned timetable trips, local service dates, and an explicit wait floor. [Quickstart](releases/interline/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7c7ffd03863db50c066066c783bb945c185f44dc/releases/interline/StackWeft-interline-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261215T2205Z.json).
 
 **Latest indexed release: WindowSwitch v0.1.0.** Minimize total padding plus switching cost across an ordered sequence of AI batching workloads. [Quickstart](releases/windowswitch/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/882bb50b37d5e8e2d50be1ee3ab6bd14bdbf3200/releases/windowswitch/StackWeft-windowswitch-v0.1.0.zip) · [Release receipt](publication/windowswitch-v0.1.0.json).
 

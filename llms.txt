@@ -532,3 +532,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [Interline: offline pinned GTFS transfer reconciliation](releases/interline/v0.1.0/README.md)
 - [Interline verification receipt](publication/paired-cycle-20261215T2205Z.json)
+
+- [LicenseWeft: offline declared SPDX policy evidence](releases/licenseweft/v0.1.0/README.md)
+- [LicenseWeft verification receipt](publication/paired-cycle-20261215T2235Z.json)

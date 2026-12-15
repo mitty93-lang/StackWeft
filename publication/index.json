@@ -1603,6 +1603,15 @@
       "sha256": "e12e9a548892f450dc38db18aa5aedee7022a210bf2350b8efbe3432f425c8d5",
       "tests": 5,
       "commit": "7c7ffd03863db50c066066c783bb945c185f44dc"
+    },
+    {
+      "id": "licenseweft",
+      "version": "0.1.0",
+      "source": "releases/licenseweft/v0.1.0",
+      "zip": "releases/licenseweft/StackWeft-licenseweft-v0.1.0.zip",
+      "sha256": "e71b25d96c750fb0477daaeb6219b009c4d2d494230ea60eafc8663b04ccf460",
+      "tests": 6,
+      "commit": "f29d90b1f050000d7e395a4b95a38f28b6dc2e85"
     }
   ]
 }
