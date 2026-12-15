@@ -1,0 +1,65 @@
+{
+  "capacity_total": 1120,
+  "days": [
+    {
+      "daily_capacity": 160,
+      "day": "2020-01-01",
+      "development_reserve": 93,
+      "forecast_intake": 232,
+      "planned_intake": 325,
+      "uncovered_intake": 165
+    },
+    {
+      "daily_capacity": 160,
+      "day": "2020-01-02",
+      "development_reserve": 93,
+      "forecast_intake": 228,
+      "planned_intake": 321,
+      "uncovered_intake": 161
+    },
+    {
+      "daily_capacity": 160,
+      "day": "2020-01-03",
+      "development_reserve": 93,
+      "forecast_intake": 183,
+      "planned_intake": 276,
+      "uncovered_intake": 116
+    },
+    {
+      "daily_capacity": 160,
+      "day": "2020-01-04",
+      "development_reserve": 93,
+      "forecast_intake": 93,
+      "planned_intake": 186,
+      "uncovered_intake": 26
+    },
+    {
+      "daily_capacity": 160,
+      "day": "2020-01-05",
+      "development_reserve": 93,
+      "forecast_intake": 123,
+      "planned_intake": 216,
+      "uncovered_intake": 56
+    },
+    {
+      "daily_capacity": 160,
+      "day": "2020-01-06",
+      "development_reserve": 93,
+      "forecast_intake": 215,
+      "planned_intake": 308,
+      "uncovered_intake": 148
+    },
+    {
+      "daily_capacity": 160,
+      "day": "2020-01-07",
+      "development_reserve": 93,
+      "forecast_intake": 238,
+      "planned_intake": 331,
+      "uncovered_intake": 171
+    }
+  ],
+  "last_observed_day": "2019-12-31",
+  "method": "seasonal-shape",
+  "projected_uncovered_intake": 843,
+  "scope": "aggregate workload only"
+}
