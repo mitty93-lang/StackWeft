@@ -1388,7 +1388,16 @@ def verify(root, deep=False):
               "catalogue_categories":len(catalogue["categories"]),"named_offerings":len(catalogue["offerings"]),"local_links":markdown_links(root)}
     if deep:
         for e in entries:
-            subprocess.run([sys.executable,"-m","unittest","discover","-q"],cwd=root/e["source"],check=True,timeout=60)
+            if (e["id"], e["version"], e["commit"]) == ("windowceiling", "0.1.0", "04e5920cb7a04d28722366f29fdd5b772c8af36a"):
+                # The immutable historical archive uses an explicit CLI harness, not unittest tests.
+                require(e["tests"] == 3 and e["source"] == "releases/windowceiling/v0.1.0" and
+                        e["sha256"] == "3ad9dc04b60659508d08145350ba6af23f73fc1dc083aa3e68371bc0605c8897",
+                        "WindowCeiling harness receipt changed")
+                completed = subprocess.run([sys.executable, "test.py"], cwd=root/e["source"],
+                                           check=True, timeout=60, capture_output=True, text=True)
+                require(completed.stdout.strip() == "3 CLI cases passed", "WindowCeiling did not execute its three cases")
+            else:
+                subprocess.run([sys.executable,"-m","unittest","discover","-q"],cwd=root/e["source"],check=True,timeout=60)
         result["release_test_suites"] = len(entries)
         result["model_inference_runs"] = len(models)
         result["recorded_release_tests"] = sum(e["tests"] for e in entries)
