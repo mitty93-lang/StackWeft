@@ -1,0 +1,38 @@
+{
+  "credit": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "feed_sha256": "92935f9742c813bcebea5b85e637a2d4963143011641c86f6637e27f8056fdb3",
+  "schema": "interline.report.v1",
+  "source_status": "pinned static schedule; not realtime, accessibility or guaranteed connection",
+  "windows": [
+    {
+      "connections": 1,
+      "earliest_five": [
+        {
+          "first": {
+            "alight_sequence": 2,
+            "arrival": "11:52:28",
+            "board_sequence": 1,
+            "departure": "11:50:00",
+            "route_id": "28",
+            "trip_id": "7_2261035"
+          },
+          "required_minimum_seconds": 180,
+          "second": {
+            "alight_sequence": 3,
+            "arrival": "12:02:30",
+            "board_sequence": 2,
+            "departure": "12:02:01",
+            "route_id": "27",
+            "trip_id": "7_2264997"
+          },
+          "wait_seconds": 573
+        }
+      ],
+      "first_legs_in_window": 1,
+      "id": "ccrta-observed-transfer",
+      "second_legs": 17,
+      "service_date": "20261215",
+      "status": "MATCH"
+    }
+  ]
+}

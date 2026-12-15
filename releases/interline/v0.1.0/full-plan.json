@@ -1,0 +1,20 @@
+{
+  "feed_sha256": "92935f9742c813bcebea5b85e637a2d4963143011641c86f6637e27f8056fdb3",
+  "schema": "interline.plan.v1",
+  "windows": [
+    {
+      "destination": "0:1331",
+      "earliest": "11:40:00",
+      "first_route": "28",
+      "id": "ccrta-observed-transfer",
+      "latest": "12:00:00",
+      "maximum_seconds": 1800,
+      "minimum_seconds": 180,
+      "origin": "0:9017",
+      "second_route": "27",
+      "service_date": "20261215",
+      "transfer_from": "0:1329",
+      "transfer_to": "0:1329"
+    }
+  ]
+}
