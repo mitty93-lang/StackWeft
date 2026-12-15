@@ -2,7 +2,9 @@
 
 ## Repository navigation
 
-**Latest indexed addition:** [IntegerLoom v0.1.0](releases/integerloom/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e7a6fd2954028ce2866ad4f68c6f3fc80ead79b2/releases/integerloom/StackWeft-integerloom-v0.1.0.zip) · [Model card](models/integerloom-v0.1.0/MODEL-CARD.md). Run a portable dense classifier offline on CPU; inputs and integer arithmetic bounds are checked before scoring.
+**Latest indexed additions:** [AnchorAccess v0.1.0](releases/anchoraccess/v0.1.0/README.md) · [Tool ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e0cdfe0422f07fcc75f061a03b42ca2a0c5e3b91/releases/anchoraccess/StackWeft-anchoraccess-v0.1.0.zip) checks static web pages for accessibility regressions. [VowelFacet v0.1.0](models/vowelfacet-v0.1.0/MODEL-CARD.md) · [Model ZIP and weights](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b3f19622b4b3d7d7c05d9d71a07e64c0f2a1629b/releases/vowelfacet/StackWeft-vowelfacet-v0.1.0.zip) recognizes eleven archived vowel-feature classes.
+
+**Previous indexed addition:** [IntegerLoom v0.1.0](releases/integerloom/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e7a6fd2954028ce2866ad4f68c6f3fc80ead79b2/releases/integerloom/StackWeft-integerloom-v0.1.0.zip) · [Model card](models/integerloom-v0.1.0/MODEL-CARD.md). Run a portable dense classifier offline on CPU; inputs and integer arithmetic bounds are checked before scoring.
 
 **Previous indexed addition:** [ContextParcel v0.1.0](releases/contextparcel/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0/releases/contextparcel/StackWeft-contextparcel-v0.1.0.zip) · [Model card](models/contextparcel-v0.1.0/MODEL-CARD.md). Packs whole cited evidence records within a byte budget and reports everything it omitted.
 

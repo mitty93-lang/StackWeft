@@ -78,6 +78,13 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("vowelfacet-"):
+        r = weights.parent
+        result = subprocess.check_output([sys.executable, str(release / "vowelfacet.py"),
+            "predict", str(weights), str(r / "fixture.json")], cwd=release)
+        require(result == (r / "fixture-result.json").read_bytes(),
+                "VowelFacet exact prediction replay changed")
+        return
     if case.startswith("integerloom-"):
         result = subprocess.check_output([sys.executable, str(release / "integerloom.py"),
             "predict", str(weights), str(weights.parent / "fixture.json")], cwd=release)

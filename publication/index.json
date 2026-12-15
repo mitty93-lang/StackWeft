@@ -1279,6 +1279,24 @@
       "sha256": "7f79884676b705a85c04238fcb4713627098e2c92ecefb09c1bae6ffe55e48cf",
       "tests": 8,
       "commit": "e7a6fd2954028ce2866ad4f68c6f3fc80ead79b2"
+    },
+    {
+      "id": "anchoraccess",
+      "version": "0.1.0",
+      "source": "releases/anchoraccess/v0.1.0",
+      "zip": "releases/anchoraccess/StackWeft-anchoraccess-v0.1.0.zip",
+      "sha256": "0aeb04022d2079baa6e15ea6d0109d312ba96e55744e509a2419c9272a93ba97",
+      "tests": 10,
+      "commit": "e0cdfe0422f07fcc75f061a03b42ca2a0c5e3b91"
+    },
+    {
+      "id": "vowelfacet",
+      "version": "0.1.0",
+      "source": "releases/vowelfacet/v0.1.0",
+      "zip": "releases/vowelfacet/StackWeft-vowelfacet-v0.1.0.zip",
+      "sha256": "552ce675c857730d113248a77773c6fd397cf8c97b98347794e165818eee04fe",
+      "tests": 7,
+      "commit": "b3f19622b4b3d7d7c05d9d71a07e64c0f2a1629b"
     }
   ]
 }

@@ -3667,6 +3667,35 @@
       ],
       "run": "python integerloom.py predict verified-run/weights.json verified-run/fixture.json",
       "holdout_scope": "43 class-stratified held-out records; not independent vintages or regions"
+    },
+    {
+      "id": "vowelfacet-v0.1.0",
+      "name": "VowelFacet",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "b3f19622b4b3d7d7c05d9d71a07e64c0f2a1629b",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/b3f19622b4b3d7d7c05d9d71a07e64c0f2a1629b/releases/vowelfacet/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "05dedf73cbb9bea8aca60fb3e04456d28c93c9b945be1699e23361f62c6c851d",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/b3f19622b4b3d7d7c05d9d71a07e64c0f2a1629b/releases/vowelfacet/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/b3f19622b4b3d7d7c05d9d71a07e64c0f2a1629b/releases/vowelfacet/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/b3f19622b4b3d7d7c05d9d71a07e64c0f2a1629b/releases/vowelfacet/StackWeft-vowelfacet-v0.1.0.zip",
+      "archive_sha256": "552ce675c857730d113248a77773c6fd397cf8c97b98347794e165818eee04fe",
+      "complete_weights": true,
+      "architecture": "Training-speaker vowel prototypes under fitted within-corpus standardized distances",
+      "held_out_records": 462,
+      "held_out_accuracy": 0.5173160173160173,
+      "centroid_baseline_accuracy": 0.36363636363636365,
+      "fixed_class_baseline_accuracy": 0.09090909090909091,
+      "held_out_split_sha256": "990375c33809a27ffbbd0d96530213203b181c89f2c349f9ac53881c87f0f21e",
+      "training_records": 528,
+      "data_source": "https://archive.ics.uci.edu/dataset/152/connectionist+bench+vowel+recognition+deterding+data",
+      "data_license": "CC BY 4.0 upstream measured data and fixture; MIT original code and weights",
+      "data": "Deterding, Niranjan and Robinson; DOI 10.24432/C58P4S; authentic British English vowel-feature records",
+      "catalogue_ids": [
+        "SW-07-02"
+      ],
+      "run": "python vowelfacet.py predict verified-run/weights.json verified-run/fixture.json",
+      "holdout_scope": "Official 462 utterances from seven training-disjoint speakers; isolated vowel classes only."
     }
   ]
 }

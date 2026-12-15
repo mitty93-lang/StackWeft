@@ -1,0 +1,67 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T06:35:00Z",
+  "execution_kind": "regular scheduled paired slot",
+  "base_commit": "03c5c80937f31e069486b97785289e2e2b860a47",
+  "artifact_commit": "e0cdfe0422f07fcc75f061a03b42ca2a0c5e3b91",
+  "release": {
+    "id": "anchoraccess",
+    "version": "0.1.0",
+    "source": "releases/anchoraccess/v0.1.0",
+    "zip": "releases/anchoraccess/StackWeft-anchoraccess-v0.1.0.zip",
+    "sha256": "0aeb04022d2079baa6e15ea6d0109d312ba96e55744e509a2419c9272a93ba97",
+    "tests": 10,
+    "commit": "e0cdfe0422f07fcc75f061a03b42ca2a0c5e3b91"
+  },
+  "archive_bytes": 10021,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://www.w3.org/WAI/demos/bad/",
+  "tool_evidence": {
+    "after": {},
+    "before": {
+      "missing-image-alt": 24,
+      "missing-input-name": 13,
+      "missing-link-name": 4
+    },
+    "resolved": 41,
+    "reversed_introduced": 41,
+    "source_sha256": [
+      "473d7ab9803d84c47391c02ed56ff8b9e9fca953a905a93c479b8111d0a552ff",
+      "c87b97dd849a16df5345cc0300d2c01bab58fc24f8881951ecdbe1d2211e6aee"
+    ]
+  },
+  "paired_model": {
+    "release": {
+      "id": "vowelfacet",
+      "version": "0.1.0",
+      "source": "releases/vowelfacet/v0.1.0",
+      "zip": "releases/vowelfacet/StackWeft-vowelfacet-v0.1.0.zip",
+      "sha256": "552ce675c857730d113248a77773c6fd397cf8c97b98347794e165818eee04fe",
+      "tests": 7,
+      "commit": "b3f19622b4b3d7d7c05d9d71a07e64c0f2a1629b"
+    },
+    "archive_bytes": 12386,
+    "weights_sha256": "05dedf73cbb9bea8aca60fb3e04456d28c93c9b945be1699e23361f62c6c851d",
+    "data_source": "https://archive.ics.uci.edu/dataset/152/connectionist+bench+vowel+recognition+deterding+data",
+    "data_sha256": "65af0381f52f1805cd0e0c18e84652a95da6bd6e0288337e6642e4b6d5f51018",
+    "holdout": {
+      "centroid_baseline_correct": 168,
+      "chosen": "speaker-prototypes",
+      "fixed_class_baseline_correct": 42,
+      "grouped_cv_correct": {
+        "centroid": 236,
+        "kmeans4": 240,
+        "speaker-prototypes": 256
+      },
+      "holdout_speakers": 7,
+      "test_correct": 239,
+      "test_rows": 462,
+      "test_sha256": "990375c33809a27ffbbd0d96530213203b181c89f2c349f9ac53881c87f0f21e",
+      "train_rows": 528,
+      "training_speakers": 8
+    }
+  },
+  "new_qualified_objectives": {
+    "SW-28-05": "SWO-0494: static HTML label, alternative-text presence and reference checks with failing regression gate"
+  }
+}
