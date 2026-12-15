@@ -1,0 +1,271 @@
+{
+  "fit_clip_count": 5,
+  "fit_participant_count": 2,
+  "fit_rows": 7322,
+  "heldout_clip_count": 2,
+  "heldout_participant_count": 1,
+  "heldout_rows": 2551,
+  "heldout_sha256": "b1af0625c3ac76169dfd9424db6e6abc6df4cb86321b28ff2aa6a33147e7cf3d",
+  "sklearn": "1.8.0",
+  "slices": {
+    "all": {
+      "majority": {
+        "correct": 651,
+        "macro_f1": 0.08132417,
+        "phases": {
+          "D": {
+            "f1": 0.0,
+            "fp": 0,
+            "recall": 0.0,
+            "support": 640,
+            "tp": 0
+          },
+          "H": {
+            "f1": 0.0,
+            "fp": 0,
+            "recall": 0.0,
+            "support": 337,
+            "tp": 0
+          },
+          "P": {
+            "f1": 0.0,
+            "fp": 0,
+            "recall": 0.0,
+            "support": 574,
+            "tp": 0
+          },
+          "R": {
+            "f1": 0.0,
+            "fp": 0,
+            "recall": 0.0,
+            "support": 349,
+            "tp": 0
+          },
+          "S": {
+            "f1": 0.40662086,
+            "fp": 1900,
+            "recall": 1.0,
+            "support": 651,
+            "tp": 651
+          }
+        },
+        "rows": 2551
+      },
+      "model": {
+        "correct": 1207,
+        "macro_f1": 0.44657016,
+        "phases": {
+          "D": {
+            "f1": 0.60443251,
+            "fp": 399,
+            "recall": 0.703125,
+            "support": 640,
+            "tp": 450
+          },
+          "H": {
+            "f1": 0.31740614,
+            "fp": 156,
+            "recall": 0.27596439,
+            "support": 337,
+            "tp": 93
+          },
+          "P": {
+            "f1": 0.44421907,
+            "fp": 193,
+            "recall": 0.3815331,
+            "support": 574,
+            "tp": 219
+          },
+          "R": {
+            "f1": 0.41866029,
+            "fp": 312,
+            "recall": 0.50143266,
+            "support": 349,
+            "tp": 175
+          },
+          "S": {
+            "f1": 0.44813278,
+            "fp": 284,
+            "recall": 0.41474654,
+            "support": 651,
+            "tp": 270
+          }
+        },
+        "rows": 2551
+      }
+    },
+    "heldout-clip-1": {
+      "majority": {
+        "correct": 262,
+        "macro_f1": 0.07655223,
+        "phases": {
+          "D": {
+            "f1": 0.0,
+            "fp": 0,
+            "recall": 0.0,
+            "support": 282,
+            "tp": 0
+          },
+          "H": {
+            "f1": 0.0,
+            "fp": 0,
+            "recall": 0.0,
+            "support": 193,
+            "tp": 0
+          },
+          "P": {
+            "f1": 0.0,
+            "fp": 0,
+            "recall": 0.0,
+            "support": 236,
+            "tp": 0
+          },
+          "R": {
+            "f1": 0.0,
+            "fp": 0,
+            "recall": 0.0,
+            "support": 134,
+            "tp": 0
+          },
+          "S": {
+            "f1": 0.38276114,
+            "fp": 845,
+            "recall": 1.0,
+            "support": 262,
+            "tp": 262
+          }
+        },
+        "rows": 1107
+      },
+      "model": {
+        "correct": 542,
+        "macro_f1": 0.47060486,
+        "phases": {
+          "D": {
+            "f1": 0.59056317,
+            "fp": 181,
+            "recall": 0.68794326,
+            "support": 282,
+            "tp": 194
+          },
+          "H": {
+            "f1": 0.39252336,
+            "fp": 65,
+            "recall": 0.32642487,
+            "support": 193,
+            "tp": 63
+          },
+          "P": {
+            "f1": 0.47775176,
+            "fp": 89,
+            "recall": 0.43220339,
+            "support": 236,
+            "tp": 102
+          },
+          "R": {
+            "f1": 0.40707965,
+            "fp": 136,
+            "recall": 0.51492537,
+            "support": 134,
+            "tp": 69
+          },
+          "S": {
+            "f1": 0.48510638,
+            "fp": 94,
+            "recall": 0.4351145,
+            "support": 262,
+            "tp": 114
+          }
+        },
+        "rows": 1107
+      }
+    },
+    "heldout-clip-2": {
+      "majority": {
+        "correct": 389,
+        "macro_f1": 0.08488816,
+        "phases": {
+          "D": {
+            "f1": 0.0,
+            "fp": 0,
+            "recall": 0.0,
+            "support": 358,
+            "tp": 0
+          },
+          "H": {
+            "f1": 0.0,
+            "fp": 0,
+            "recall": 0.0,
+            "support": 144,
+            "tp": 0
+          },
+          "P": {
+            "f1": 0.0,
+            "fp": 0,
+            "recall": 0.0,
+            "support": 338,
+            "tp": 0
+          },
+          "R": {
+            "f1": 0.0,
+            "fp": 0,
+            "recall": 0.0,
+            "support": 215,
+            "tp": 0
+          },
+          "S": {
+            "f1": 0.42444081,
+            "fp": 1055,
+            "recall": 1.0,
+            "support": 389,
+            "tp": 389
+          }
+        },
+        "rows": 1444
+      },
+      "model": {
+        "correct": 665,
+        "macro_f1": 0.4222907,
+        "phases": {
+          "D": {
+            "f1": 0.61538462,
+            "fp": 218,
+            "recall": 0.7150838,
+            "support": 358,
+            "tp": 256
+          },
+          "H": {
+            "f1": 0.22641509,
+            "fp": 91,
+            "recall": 0.20833333,
+            "support": 144,
+            "tp": 30
+          },
+          "P": {
+            "f1": 0.41860465,
+            "fp": 104,
+            "recall": 0.34615385,
+            "support": 338,
+            "tp": 117
+          },
+          "R": {
+            "f1": 0.42655936,
+            "fp": 176,
+            "recall": 0.49302326,
+            "support": 215,
+            "tp": 106
+          },
+          "S": {
+            "f1": 0.4244898,
+            "fp": 190,
+            "recall": 0.40102828,
+            "support": 389,
+            "tp": 156
+          }
+        },
+        "rows": 1444
+      }
+    }
+  },
+  "source_sha256": "58e7259cf700fa5001ade8983bea853508c529ede030e97e76decb9952352693"
+}

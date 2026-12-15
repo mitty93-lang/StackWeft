@@ -1,0 +1,88 @@
+{
+  "complete": true,
+  "final": {
+    "case-0001": {
+      "phase": "D",
+      "source": "adjudicated"
+    },
+    "case-0002": {
+      "phase": "D",
+      "source": "agreement"
+    },
+    "case-0003": {
+      "phase": "D",
+      "source": "agreement"
+    },
+    "case-0004": {
+      "phase": "P",
+      "source": "agreement"
+    },
+    "case-0005": {
+      "phase": "P",
+      "source": "agreement"
+    },
+    "case-0006": {
+      "phase": "P",
+      "source": "agreement"
+    },
+    "case-0007": {
+      "phase": "S",
+      "source": "agreement"
+    },
+    "case-0008": {
+      "phase": "S",
+      "source": "agreement"
+    },
+    "case-0009": {
+      "phase": "S",
+      "source": "agreement"
+    },
+    "case-0010": {
+      "phase": "S",
+      "source": "agreement"
+    },
+    "case-0011": {
+      "phase": "S",
+      "source": "agreement"
+    },
+    "case-0012": {
+      "phase": "S",
+      "source": "agreement"
+    },
+    "case-0013": {
+      "phase": "S",
+      "source": "agreement"
+    },
+    "case-0014": {
+      "phase": "S",
+      "source": "agreement"
+    },
+    "case-0015": {
+      "phase": "S",
+      "source": "agreement"
+    },
+    "case-0016": {
+      "phase": "H",
+      "source": "agreement"
+    },
+    "case-0017": {
+      "phase": "P",
+      "source": "agreement"
+    },
+    "case-0018": {
+      "phase": "H",
+      "source": "agreement"
+    },
+    "case-0019": {
+      "phase": "H",
+      "source": "agreement"
+    },
+    "case-0020": {
+      "phase": "R",
+      "source": "agreement"
+    }
+  },
+  "missing_second_vote": [],
+  "plan": "31ff229724a0d291a1bc401e87f29a717dfe6b2792adf247cc84be63fd8b604c",
+  "unresolved_conflicts": {}
+}

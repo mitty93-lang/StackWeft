@@ -1,0 +1,26 @@
+{
+  "labels": {
+    "case-0001": "H",
+    "case-0002": "D",
+    "case-0003": "D",
+    "case-0004": "P",
+    "case-0005": "P",
+    "case-0006": "P",
+    "case-0007": "S",
+    "case-0008": "S",
+    "case-0009": "S",
+    "case-0010": "S",
+    "case-0011": "S",
+    "case-0012": "S",
+    "case-0013": "S",
+    "case-0014": "S",
+    "case-0015": "S",
+    "case-0016": "H",
+    "case-0017": "P",
+    "case-0018": "H",
+    "case-0019": "H",
+    "case-0020": "R"
+  },
+  "plan": "31ff229724a0d291a1bc401e87f29a717dfe6b2792adf247cc84be63fd8b604c",
+  "reviewer": "reviewer-b"
+}
