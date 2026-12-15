@@ -1261,6 +1261,15 @@
       "sha256": "154bf26778fec0106392ff1ffdb960560e0068d2b03c203526e986810c0e3555",
       "tests": 7,
       "commit": "7180e706971285c4286152897c436538e25b7ad7"
+    },
+    {
+      "id": "contextparcel",
+      "version": "0.1.0",
+      "source": "releases/contextparcel/v0.1.0",
+      "zip": "releases/contextparcel/StackWeft-contextparcel-v0.1.0.zip",
+      "sha256": "e84e33da311045155a2c8b21ecba7d94225e6073efb251b3bff847ccb9ff3d99",
+      "tests": 7,
+      "commit": "620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0"
     }
   ]
 }

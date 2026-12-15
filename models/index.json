@@ -3608,6 +3608,35 @@
       ],
       "run": "python shiftpanel.py estimate verified-run/weights.json verified-run/example.json estimate.json",
       "holdout_scope": "12 held-out source-order rows after model selection; preceding observations available, calendar dates unavailable."
+    },
+    {
+      "id": "contextparcel-v0.1.0",
+      "name": "ContextParcel",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0/releases/contextparcel/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "d7b9cbbe98e3e76d89635fdc9a2ecc5f8145248f00dc45cb3856b885f0e6f0eb",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0/releases/contextparcel/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0/releases/contextparcel/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0/releases/contextparcel/StackWeft-contextparcel-v0.1.0.zip",
+      "archive_sha256": "e84e33da311045155a2c8b21ecba7d94225e6073efb251b3bff847ccb9ff3d99",
+      "complete_weights": true,
+      "architecture": "Fitted conditional median relative growth by prior-count scale; simple trend baseline default",
+      "held_out_records": 11038,
+      "held_out_mae": 99.1005091,
+      "baseline_mae": 105.6368907,
+      "held_out_split_sha256": "bad37b98e8e28f4cb54c70b3ac88efd38e2cf88225b3dc8f6e62efd93361b712",
+      "training_records": 27200,
+      "data_source": "https://www.ssa.gov/oact/babynames/limits.html",
+      "data_license": "U.S. governmental public aggregate records with attribution",
+      "data": "SSA national names counts, 2000–2019 years from exact government ZIP",
+      "catalogue_ids": [
+        "SW-11-06",
+        "SW-07-02"
+      ],
+      "run": "python contextparcel.py assemble verified-run/fixture.json verified-run/weights.json emma liam --trained",
+      "holdout_scope": "Later 2015–2019 aggregate names; no individual records or attributes."
     }
   ]
 }

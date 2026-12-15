@@ -2,11 +2,13 @@
 
 ## Repository navigation
 
+**Latest indexed addition:** [ContextParcel v0.1.0](releases/contextparcel/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0/releases/contextparcel/StackWeft-contextparcel-v0.1.0.zip) · [Model card](models/contextparcel-v0.1.0/MODEL-CARD.md). Packs whole cited evidence records within a byte budget and reports everything it omitted.
+
 [Release index and checksums](publication/index.json) · [Current capability coverage](publication/implementation-coverage-current.json) · [R&D and release methodology](project/rd-procedure.md) · [Model release standard](project/model-release-standard.md) · [Failure ledger](FAILURE-LEDGER.md)
 
 The release index is the authoritative record of published versions. The historical sections below retain their original headings and anchors, including earlier headings titled “Current release”; those headings describe releases featured at the time, not multiple simultaneous latest releases.
 
-**Latest indexed addition:** [ShiftPanel v0.1.0](releases/shiftpanel/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7180e706971285c4286152897c436538e25b7ad7/releases/shiftpanel/StackWeft-shiftpanel-v0.1.0.zip) · 7 tests recorded. This is a recovered earlier cycle; it does not replace SpotLedger's chronological release position.
+**Earlier recovered addition:** [ShiftPanel v0.1.0](releases/shiftpanel/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7180e706971285c4286152897c436538e25b7ad7/releases/shiftpanel/StackWeft-shiftpanel-v0.1.0.zip) · 7 tests recorded. This is a recovered earlier cycle; it does not replace SpotLedger's chronological release position.
 
 [Model library](#model-library) · [Full release history](#full-release-history)
 

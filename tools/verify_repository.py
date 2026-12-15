@@ -78,6 +78,15 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("contextparcel-"):
+        r=weights.parent
+        cmd=[sys.executable,str(release/"contextparcel.py"),"assemble",str(r/"fixture.json"),str(weights)]
+        names="emma liam olivia noah ava james mia benjamin sophia lucas".split()
+        q=subprocess.check_output([*cmd,*names],cwd=release)
+        require(q==(r/"fixture-result.json").read_bytes(),"ContextParcel exact evidence differs")
+        q=json.loads(subprocess.check_output([*cmd,"emma","--trained"],cwd=release))
+        require(len(q["evidence"])==1 and "archival_reference_next_year_count" in q["evidence"][0],"ContextParcel actual fitted path absent")
+        return
     if case.startswith("canopygate-"):
         result=subprocess.check_output([sys.executable,str(release/"canopygate.py"),
             "predict",str(weights),str(weights.parent/"example.json")],cwd=release)

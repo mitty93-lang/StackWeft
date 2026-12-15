@@ -462,3 +462,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Model card](models/shiftpanel-v0.1.0/MODEL-CARD.md)
 - [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7180e706971285c4286152897c436538e25b7ad7/releases/shiftpanel/StackWeft-shiftpanel-v0.1.0.zip)
 - [Release receipt](publication/paired-cycle-20261214T0505Z.json)
+
+- [ContextParcel](releases/contextparcel/v0.1.0/README.md) · [Model](releases/contextparcel/v0.1.0/verified-run/weights.json) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0/releases/contextparcel/StackWeft-contextparcel-v0.1.0.zip) · [Receipt](publication/paired-cycle-20261215T0535Z.json)

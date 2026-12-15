@@ -1,0 +1,29 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T05:35:00Z",
+  "execution_kind": "regular scheduled slot",
+  "base_commit": "6595db47bfee7da84ac361c208e80f555e6f7785",
+  "artifact_commit": "620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0",
+  "release": {
+    "id": "contextparcel",
+    "version": "0.1.0",
+    "source": "releases/contextparcel/v0.1.0",
+    "zip": "releases/contextparcel/StackWeft-contextparcel-v0.1.0.zip",
+    "sha256": "e84e33da311045155a2c8b21ecba7d94225e6073efb251b3bff847ccb9ff3d99",
+    "tests": 7,
+    "commit": "620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0"
+  },
+  "archive_bytes": 9532,
+  "weights_sha256": "d7b9cbbe98e3e76d89635fdc9a2ecc5f8145248f00dc45cb3856b885f0e6f0eb",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://www.ssa.gov/oact/babynames/limits.html",
+  "data_sha256": "cd78e975ed7bb358e018dd62fbe14ced89295e9581c49172ca4eedcb011b3724",
+  "holdout": {
+    "binned": 99.1005091,
+    "last": 105.6368907,
+    "trend": 98.0920457
+  },
+  "new_qualified_objectives": {
+    "SW-11-06": "SWO-0027 budget-bounded local context packing and exact source-citation receipts"
+  }
+}
