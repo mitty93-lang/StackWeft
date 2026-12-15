@@ -1,0 +1,10 @@
+{
+  "heldout_changes": 272,
+  "heldout_chorales": 5,
+  "heldout_sha256": "42e37f6ad506b5cfaf00967de3f330d4545d162c006a70b0f62be46845273309",
+  "majority": 36,
+  "top1": 79,
+  "top5": 170,
+  "train_changes": 2760,
+  "unseen_predecessors": 1
+}

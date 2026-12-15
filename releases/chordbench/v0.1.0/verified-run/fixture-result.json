@@ -1,0 +1,30 @@
+{
+  "previous": "D_M",
+  "suggestions": [
+    {
+      "chord": "G_M",
+      "share": 0.35983264,
+      "training_count": 86
+    },
+    {
+      "chord": "A_M",
+      "share": 0.14225941,
+      "training_count": 34
+    },
+    {
+      "chord": "G_m",
+      "share": 0.09623431,
+      "training_count": 23
+    },
+    {
+      "chord": "E_m",
+      "share": 0.06276151,
+      "training_count": 15
+    },
+    {
+      "chord": "B_m",
+      "share": 0.05020921,
+      "training_count": 12
+    }
+  ]
+}
