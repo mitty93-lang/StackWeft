@@ -1,0 +1,10 @@
+{
+  "month": 8,
+  "per_kind": 1,
+  "reference_year": 2023,
+  "scenario_year": 2024,
+  "schema": "weatherreplay.plan.v1",
+  "source_reference_sha256": "ffe914ddb6b86363dd4c3e9fc8e20def0dee27395ae4c01c60b436547cdf72d8",
+  "source_scenario_sha256": "63bc272e6ef49a31c5d187589f8d189492ff5cee08f545ed2d69d883da394691",
+  "station": "53877"
+}

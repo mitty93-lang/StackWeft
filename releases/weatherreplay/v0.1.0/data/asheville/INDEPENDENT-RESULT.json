@@ -1,0 +1,18 @@
+{
+  "dates": [
+    {
+      "date": "2024-08-27",
+      "rows_matched": 24
+    },
+    {
+      "date": "2024-08-02",
+      "rows_matched": 24
+    },
+    {
+      "date": "2024-08-29",
+      "rows_matched": 24
+    }
+  ],
+  "matched_hours": 72,
+  "quality_passed_hours": 72
+}

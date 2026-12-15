@@ -1,0 +1,81 @@
+{
+  "author": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "chosen_counts": {
+    "hot-bright": 0,
+    "reference": 2,
+    "warm-humid": 1
+  },
+  "entries": [
+    {
+      "date": "2024-06-04",
+      "kind": "warm-humid",
+      "max_temperature_c": "35.3",
+      "mean_relative_humidity_pct": "71.500",
+      "path": "replay/warm-humid-2024-06-04.csv",
+      "sample_hours": 24,
+      "sha256": "ea35d28a437a85699a953796152dfe9cbb0a9883e4ff8bb6c41d8353b0797203",
+      "solar_hourly_sum_wh_per_m2": "6363"
+    },
+    {
+      "date": "2024-06-27",
+      "kind": "reference",
+      "max_temperature_c": "36.1",
+      "mean_relative_humidity_pct": "63.417",
+      "path": "replay/reference-2024-06-27.csv",
+      "sample_hours": 24,
+      "sha256": "cb89bf2eb4b9c7b946fff1b955523aa37191388218458b7a185903b57d5e8df2",
+      "solar_hourly_sum_wh_per_m2": "7232"
+    },
+    {
+      "date": "2024-06-06",
+      "kind": "reference",
+      "max_temperature_c": "35.0",
+      "mean_relative_humidity_pct": "63.000",
+      "path": "replay/reference-2024-06-06.csv",
+      "sample_hours": 24,
+      "sha256": "7ca7b52a268e6de81fa1d9124b96dd752d071d6deae101dabd26d4e7ed0592d0",
+      "solar_hourly_sum_wh_per_m2": "7616"
+    }
+  ],
+  "heat_only_baseline_counts": {
+    "hot-bright": 0,
+    "reference": 5,
+    "warm-humid": 1
+  },
+  "heat_only_baseline_dates": [
+    "2024-06-27",
+    "2024-06-04",
+    "2024-06-06",
+    "2024-06-30",
+    "2024-06-26",
+    "2024-06-29"
+  ],
+  "plan_sha256": "d2d924253c19fdf6404297404c98ccfe120d2e39d4518b0f8a24c6c77b2981d0",
+  "reference_coverage": {
+    "calendar_days": 30,
+    "complete_qc_days": 30,
+    "excluded_days": 0,
+    "qc_failed_days": 0
+  },
+  "reference_thresholds": {
+    "bright_p75_wh_per_m2": "7255",
+    "hot_p75_c": "37.4",
+    "humid_p75_pct": "66.20833333333333333333333333",
+    "warm_median_c": "35.2"
+  },
+  "scenario_available": {
+    "hot-bright": 0,
+    "reference": 29,
+    "warm-humid": 1
+  },
+  "scenario_coverage": {
+    "calendar_days": 30,
+    "complete_qc_days": 30,
+    "excluded_days": 0,
+    "qc_failed_days": 0
+  },
+  "schema": "weatherreplay.report.v1",
+  "source": "NOAA USCRN hourly02 observational replay, not forecast or synthesized rows",
+  "station": "23907",
+  "status": "HOLD"
+}
