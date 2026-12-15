@@ -4065,6 +4065,31 @@
         "SW-06-04",
         "SW-07-02"
       ]
+    },
+    {
+      "id": "agendacue-v0.1.0",
+      "name": "AgendaCue meeting request classifier",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "b70b918b6fae0ec770f374eeaf202afa903958ff",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/b70b918b6fae0ec770f374eeaf202afa903958ff/releases/agendacue/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "a3af33dd075a72c664b32adfdfb589bec5f5243649fa0b0d0fdbfd1e03ed956a",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/b70b918b6fae0ec770f374eeaf202afa903958ff/releases/agendacue/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/b70b918b6fae0ec770f374eeaf202afa903958ff/releases/agendacue/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/b70b918b6fae0ec770f374eeaf202afa903958ff/releases/agendacue/StackWeft-agendacue-v0.1.0.zip",
+      "archive_sha256": "c89891102ee07d6e15391b1899e73a1ab7744f3e240176a9053eb0f93e5213fe",
+      "complete_weights": true,
+      "architecture": "Bernoulli naive Bayes over fixed English function-word and punctuation features",
+      "training_records": 66519,
+      "held_out_records": 27662,
+      "held_out_f1": 0.72856766,
+      "held_out_split_sha256": "fa38fe7d12a02f6f9a3647fdd72e40a05dcf711ddd3e9214a5c6f9d38923c92a",
+      "data_source": "https://groups.inf.ed.ac.uk/ami/download/",
+      "data_license": "AMI Consortium manual annotations CC BY 4.0; original code and fitted weights MIT",
+      "catalogue_ids": [
+        "SW-16-02",
+        "SW-07-02"
+      ]
     }
   ]
 }

@@ -1,0 +1,75 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T13:35:00Z",
+  "execution_kind": "regular scheduled paired slot",
+  "base_commit": "69d8e5a07a6dd2f8e5557f58df143ab92e9fe495",
+  "artifact_commit": "b70b918b6fae0ec770f374eeaf202afa903958ff",
+  "release": {
+    "id": "agendacue",
+    "version": "0.1.0",
+    "source": "releases/agendacue/v0.1.0",
+    "zip": "releases/agendacue/StackWeft-agendacue-v0.1.0.zip",
+    "sha256": "c89891102ee07d6e15391b1899e73a1ab7744f3e240176a9053eb0f93e5213fe",
+    "tests": 7,
+    "commit": "b70b918b6fae0ec770f374eeaf202afa903958ff"
+  },
+  "archive_bytes": 15459,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://groups.inf.ed.ac.uk/ami/download/",
+  "weights_sha256": "a3af33dd075a72c664b32adfdfb589bec5f5243649fa0b0d0fdbfd1e03ed956a",
+  "holdout": {
+    "always_no": {
+      "f1": 0.0,
+      "fn": 1891,
+      "fp": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tn": 25771,
+      "tp": 0
+    },
+    "families": [
+      "ES2005",
+      "ES2007",
+      "ES2011",
+      "ES2013",
+      "ES2016",
+      "IS1004",
+      "TS3003",
+      "TS3005",
+      "TS3007"
+    ],
+    "model": {
+      "f1": 0.72856766,
+      "fn": 510,
+      "fp": 519,
+      "precision": 0.72684211,
+      "recall": 0.73030143,
+      "tn": 25252,
+      "tp": 1381
+    },
+    "positives": 1891,
+    "punctuation": {
+      "f1": 0.7304538,
+      "fn": 555,
+      "fp": 431,
+      "precision": 0.75608376,
+      "recall": 0.70650449,
+      "tn": 25340,
+      "tp": 1336
+    },
+    "rows": 27662,
+    "split_sha256": "fa38fe7d12a02f6f9a3647fdd72e40a05dcf711ddd3e9214a5c6f9d38923c92a",
+    "stripped_punctuation_model": {
+      "f1": 0.26683717,
+      "fn": 1578,
+      "fp": 142,
+      "precision": 0.68791209,
+      "recall": 0.16552089,
+      "tn": 25629,
+      "tp": 313
+    }
+  },
+  "new_qualified_objectives": {
+    "SW-16-02": "Local timestamped review queue for transcript requests with an optional AMI-trained estimator"
+  }
+}

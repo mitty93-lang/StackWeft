@@ -1423,6 +1423,15 @@
       "sha256": "662dd587ea2c1fe85b24738a4c7fb5282fb08f61fada44b4c57ca5761ec44323",
       "tests": 5,
       "commit": "f0c3d5b983d38af1dc3f193a2da31ca8e05a8065"
+    },
+    {
+      "id": "agendacue",
+      "version": "0.1.0",
+      "source": "releases/agendacue/v0.1.0",
+      "zip": "releases/agendacue/StackWeft-agendacue-v0.1.0.zip",
+      "sha256": "c89891102ee07d6e15391b1899e73a1ab7744f3e240176a9053eb0f93e5213fe",
+      "tests": 7,
+      "commit": "b70b918b6fae0ec770f374eeaf202afa903958ff"
     }
   ]
 }

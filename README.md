@@ -4,7 +4,9 @@
 
 **Recovered 08:35 UTC addition:** [AnnealDesk v0.1.0](releases/annealdesk/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/272eccb06df9b381448947d5948eab2b3b700291/releases/annealdesk/StackWeft-annealdesk-v0.1.0.zip) · [Model card](models/annealdesk-v0.1.0/MODEL-CARD.md). Review historical annealing archive records locally. The model scored 91/96 against 74/96 for majority on an exact-deduplicated holdout.
 
-**Latest indexed addition:** [ShardFacet](releases/shardfacet/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f0c3d5b983d38af1dc3f193a2da31ca8e05a8065/releases/shardfacet/StackWeft-shardfacet-v0.1.0.zip) · [Model card](models/shardfacet-v0.1.0/MODEL-CARD.md). Merge disjoint local training summaries and reject duplicate contributions.
+**Latest indexed addition:** [AgendaCue v0.1.0](releases/agendacue/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b70b918b6fae0ec770f374eeaf202afa903958ff/releases/agendacue/StackWeft-agendacue-v0.1.0.zip) · [Model card](models/agendacue-v0.1.0/MODEL-CARD.md). Turn authorized timed meeting transcripts into an offline question-review queue with source passages and timestamps. Punctuation is the default; a complete optional model is evaluated separately.
+
+**Previous indexed addition:** [ShardFacet](releases/shardfacet/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f0c3d5b983d38af1dc3f193a2da31ca8e05a8065/releases/shardfacet/StackWeft-shardfacet-v0.1.0.zip) · [Model card](models/shardfacet-v0.1.0/MODEL-CARD.md). Merge disjoint local training summaries and reject duplicate contributions.
 
 **Previous indexed addition:** [CashFold](releases/cashfold/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/c2a38f9b426ee0ddb68b54dde082b574035d542d/releases/cashfold/StackWeft-cashfold-v0.1.0.zip) · [Model card](models/cashfold-v0.1.0/MODEL-CARD.md). Reconcile published federal cash statements offline and flag unexpected balance differences.
 

@@ -76,6 +76,11 @@ def import_local(name, file):
 
 
 def model_inference(entry, weights):
+    if entry["id"] == "agendacue-v0.1.0":
+        q = weights.parent
+        result = subprocess.check_output([sys.executable, str(q.parent / "agendacue.py"), "queue", str(q / "example.csv"), "--policy", "model", "--weights", str(weights)], cwd=q.parent)
+        require(result == (q / "example-result.json").read_bytes(), "AgendaCue review output differs")
+        return
     if entry["id"] == "shardfacet-v0.1.0":
         q = weights.parent
         result = subprocess.check_output([sys.executable, str(q.parent / "shardfacet.py"), "predict", str(weights), str(q / "fixture.json")], cwd=q.parent)
