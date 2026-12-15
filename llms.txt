@@ -512,3 +512,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [CustodyRoster verification receipt](publication/paired-cycle-20261215T1935Z.json)
 
 - **WindowRegret v0.1.0**. Choose a batching window that minimizes worst excess padding across measured workloads. [Source](https://github.com/mitty93-lang/StackWeft/tree/82df50bce3fe497deaaa23dd8a229b712648e714/releases/windowregret/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/82df50bce3fe497deaaa23dd8a229b712648e714/releases/windowregret/StackWeft-windowregret-v0.1.0.zip) · [Receipt](publication/windowregret-v0.1.0.json).
+
+- [WeaveRun: restartable local release evidence workflow](releases/weaverun/v0.1.0/README.md)
+- [WeaveRun verification receipt](publication/paired-cycle-20261215T2005Z.json)

@@ -1435,6 +1435,13 @@ def verify(root, deep=False):
                                            check=True, timeout=60, capture_output=True, text=True)
                 require(completed.stdout.strip() == "3 CLI fixtures passed",
                         "WindowBudget did not execute its three CLI fixtures")
+            elif (e["id"], e["version"], e["commit"]) == ("windowregret", "0.1.0", "82df50bce3fe497deaaa23dd8a229b712648e714"):
+                # This immutable existing release runs exactly three CLI fixtures.
+                require(e["tests"] == 3 and e["source"] == "releases/windowregret/v0.1.0" and
+                        e["sha256"] == "59aed9a9a89e60f59da662c6d61f972a3fb9dd9e65886c4ce4f6f2a06207e801", "WindowRegret harness receipt changed")
+                completed = subprocess.run([sys.executable, "test.py"], cwd=root/e["source"],
+                                           check=True, timeout=60, capture_output=True, text=True)
+                require(completed.stdout.strip() == "3 CLI fixtures passed", "WindowRegret fixtures did not run")
             else:
                 subprocess.run([sys.executable,"-m","unittest","discover","-q"],cwd=root/e["source"],check=True,timeout=60)
         result["release_test_suites"] = len(entries)

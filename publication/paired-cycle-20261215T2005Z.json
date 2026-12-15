@@ -1,0 +1,30 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T20:05:00Z",
+  "execution_kind": "regular scheduled product scope; distinct catalogue increment",
+  "base_commit": "1cc399897e6eca2751b249e5610f28376068823b",
+  "artifact_commit": "d091640ef4e03d0bd63f33626b58726f094e596e",
+  "release": {
+    "id": "weaverun",
+    "version": "0.1.0",
+    "source": "releases/weaverun/v0.1.0",
+    "zip": "releases/weaverun/StackWeft-weaverun-v0.1.0.zip",
+    "sha256": "becfaed8d1ac159f63ca84c97f9afba610e6a7d073cf5ac9979a925f2b7b39b2",
+    "tests": 8,
+    "commit": "d091640ef4e03d0bd63f33626b58726f094e596e"
+  },
+  "archive_bytes": 240194,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-10-04": "Local declarative fixed-operation workflow with dependency-scoped holds, restartable receipts and retained journal checks"
+  },
+  "scope": {
+    "category_complete": false,
+    "authentic_exercised_archives": 2,
+    "inner_source_manifest_checks": 34,
+    "workflow_steps": 6,
+    "durable_interrupted_after_steps": 2,
+    "versioned_candidate_rechecked": true
+  }
+}
