@@ -1324,6 +1324,15 @@
       "sha256": "367671ca0805ef85aa35c1769ae3e6b4a6978ccc877f5fa17ec0139ed49f65d8",
       "tests": 9,
       "commit": "f2ff60c96e18f4dc642185db2bb5140758546584"
+    },
+    {
+      "id": "annealdesk",
+      "version": "0.1.0",
+      "source": "releases/annealdesk/v0.1.0",
+      "zip": "releases/annealdesk/StackWeft-annealdesk-v0.1.0.zip",
+      "sha256": "c16a4a7d85fa7519bac2906cd0e5f496e9eddbda325f02309c80ab3b99c62ad2",
+      "tests": 7,
+      "commit": "272eccb06df9b381448947d5948eab2b3b700291"
     }
   ]
 }

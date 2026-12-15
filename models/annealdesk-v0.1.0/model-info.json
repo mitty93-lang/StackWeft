@@ -1,0 +1,30 @@
+{
+  "id": "annealdesk-v0.1.0",
+  "name": "AnnealDesk",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "272eccb06df9b381448947d5948eab2b3b700291",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/272eccb06df9b381448947d5948eab2b3b700291/releases/annealdesk/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "e041783385aa6e7024ace327ed07a068c6f712d87a22b39b0492b8061f91850f",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/272eccb06df9b381448947d5948eab2b3b700291/releases/annealdesk/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/272eccb06df9b381448947d5948eab2b3b700291/releases/annealdesk/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/272eccb06df9b381448947d5948eab2b3b700291/releases/annealdesk/StackWeft-annealdesk-v0.1.0.zip",
+  "archive_sha256": "c16a4a7d85fa7519bac2906cd0e5f496e9eddbda325f02309c80ab3b99c62ad2",
+  "complete_weights": true,
+  "architecture": "Laplace-smoothed categorical Naive Bayes; complete trained vocabulary and counts",
+  "held_out_records": 96,
+  "held_out_accuracy": 0.9479166666666666,
+  "held_out_macro_recall": 0.775,
+  "majority_accuracy": 0.7708333333333334,
+  "majority_macro_recall": 0.25,
+  "training_records": 798,
+  "data_source": "https://doi.org/10.24432/C5RW2F",
+  "data_license": "CC BY 4.0",
+  "data": "Original UCI Annealing laboratory archive",
+  "catalogue_ids": [
+    "SW-26-02",
+    "SW-07-02"
+  ],
+  "run": "python annealdesk.py review verified-run/example.csv",
+  "holdout_scope": "Official test after exact deduplication against training and earlier test rows; not batch-independent."
+}
