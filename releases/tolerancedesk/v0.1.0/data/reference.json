@@ -1,0 +1,56 @@
+{
+  "checks": {
+    "hahn-0": {
+      "absolute": "1e-9",
+      "expected": "0.4963639782854013",
+      "relative": "1e-10"
+    },
+    "hahn-1": {
+      "absolute": "1e-9",
+      "expected": "15.2041280193636762",
+      "relative": "1e-10"
+    },
+    "hahn-2": {
+      "absolute": "1e-9",
+      "expected": "17.7275035532627914",
+      "relative": "1e-10"
+    },
+    "hahn-3": {
+      "absolute": "1e-9",
+      "expected": "11.0710890765819701",
+      "relative": "1e-10"
+    },
+    "hahn-4": {
+      "absolute": "1e-9",
+      "expected": "16.3810845705096021",
+      "relative": "1e-10"
+    },
+    "hahn-5": {
+      "absolute": "1e-9",
+      "expected": "13.1011147700743759",
+      "relative": "1e-10"
+    },
+    "hahn-6": {
+      "absolute": "1e-9",
+      "expected": "1.4495795089829772",
+      "relative": "1e-10"
+    },
+    "hahn-7": {
+      "absolute": "1e-9",
+      "expected": "18.4373276132721489",
+      "relative": "1e-10"
+    },
+    "hahn-8": {
+      "absolute": "1e-9",
+      "expected": "17.154714732895798",
+      "relative": "1e-10"
+    },
+    "hahn-9": {
+      "absolute": "1e-9",
+      "expected": "20.9168432370265779",
+      "relative": "1e-10"
+    }
+  },
+  "provenance": "NIST Hahn1 certified rational coefficients; source 7e885af48e18a222033a66cb22b491f0f5bc761b652142c0d9b28132daf63956",
+  "schema": "tolerancedesk.numeric-case.v1"
+}

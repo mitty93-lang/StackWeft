@@ -1,0 +1,69 @@
+{
+  "checked": 10,
+  "checks": [
+    {
+      "allowed": "1E-9",
+      "deviation": "1.7E-16",
+      "id": "hahn-0",
+      "passed": true
+    },
+    {
+      "allowed": "1.52041280193636762E-9",
+      "deviation": "2E-16",
+      "id": "hahn-1",
+      "passed": true
+    },
+    {
+      "allowed": "1.77275035532627914E-9",
+      "deviation": "4.6E-15",
+      "id": "hahn-2",
+      "passed": true
+    },
+    {
+      "allowed": "1.10710890765819701E-9",
+      "deviation": "1E-16",
+      "id": "hahn-3",
+      "passed": true
+    },
+    {
+      "allowed": "1.63810845705096021E-9",
+      "deviation": "2.1E-15",
+      "id": "hahn-4",
+      "passed": true
+    },
+    {
+      "allowed": "1.31011147700743759E-9",
+      "deviation": "2.9E-15",
+      "id": "hahn-5",
+      "passed": true
+    },
+    {
+      "allowed": "1E-9",
+      "deviation": "6E-16",
+      "id": "hahn-6",
+      "passed": true
+    },
+    {
+      "allowed": "1.84373276132721489E-9",
+      "deviation": "1E-16",
+      "id": "hahn-7",
+      "passed": true
+    },
+    {
+      "allowed": "1.7154714732895798E-9",
+      "deviation": "0",
+      "id": "hahn-8",
+      "passed": true
+    },
+    {
+      "allowed": "2.09168432370265779E-9",
+      "deviation": "1.9E-15",
+      "id": "hahn-9",
+      "passed": true
+    }
+  ],
+  "issues": [],
+  "passed": true,
+  "reference": "NIST Hahn1 certified rational coefficients; source 7e885af48e18a222033a66cb22b491f0f5bc761b652142c0d9b28132daf63956",
+  "schema": "tolerancedesk.result.v1"
+}

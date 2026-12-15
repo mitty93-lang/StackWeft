@@ -1,0 +1,18 @@
+{
+  "chosen_degree": 8,
+  "development_mae": {
+    "2": "1.810335284122",
+    "3": "0.977701404518",
+    "4": "0.437924887336",
+    "6": "0.199793098656",
+    "8": "0.187846121485"
+  },
+  "development_rows": 43,
+  "fit_rows": 158,
+  "heldout_mae": "0.130562341196",
+  "heldout_rows": 35,
+  "holdout_sha256": "f186d5023fc4661f63e43568e8a6bae7f59a72d113dd4ce22093826556f212a9",
+  "mean_baseline_mae": "4.279687522604",
+  "quadratic_baseline_mae": "1.692383466614",
+  "source_sha256": "7e885af48e18a222033a66cb22b491f0f5bc761b652142c0d9b28132daf63956"
+}
