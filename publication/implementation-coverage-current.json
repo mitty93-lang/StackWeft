@@ -968,6 +968,14 @@
         "cycle": "2026-12-14T21:35:00Z"
       }
     ],
+    "SW-23-06": [
+      {
+        "project": "Interline",
+        "receipt": "publication/paired-cycle-20261215T2205Z.json",
+        "source": "releases/interline/v0.1.0/README.md",
+        "cycle": "2026-12-15T22:05:00Z"
+      }
+    ],
     "SW-24-02": [
       {
         "project": "RoomWeave",
@@ -1241,7 +1249,6 @@
     "SW-22-03",
     "SW-22-06",
     "SW-23-05",
-    "SW-23-06",
     "SW-24-01",
     "SW-24-05",
     "SW-27-01",
@@ -1268,13 +1275,13 @@
     "verified_increment": {
       "product": 60,
       "resource": 8,
-      "service": 20,
+      "service": 21,
       "tool": 30
     },
     "without_increment": {
       "product": 28,
       "resource": 2,
-      "service": 28,
+      "service": 27,
       "tool": 5
     }
   },
@@ -1329,7 +1336,7 @@
       "Finance, insurance and legal services": 3,
       "Governance, compliance and legal": 3,
       "Health and life sciences": 1,
-      "Industrial, logistics and mobility": 4,
+      "Industrial, logistics and mobility": 5,
       "Inference and performance": 6,
       "Labeling and synthetic data": 4,
       "Marketing, commerce and sales": 4,
@@ -1361,7 +1368,7 @@
       "Finance, insurance and legal services": 3,
       "Governance, compliance and legal": 3,
       "Health and life sciences": 5,
-      "Industrial, logistics and mobility": 2,
+      "Industrial, logistics and mobility": 1,
       "Inference and performance": 1,
       "Labeling and synthetic data": 2,
       "Marketing, commerce and sales": 2,
@@ -1377,5 +1384,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261215T2135Z.json"
+  "last_receipt": "publication/paired-cycle-20261215T2205Z.json"
 }

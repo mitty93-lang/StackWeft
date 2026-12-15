@@ -529,3 +529,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [PaperVeil verification receipt](publication/paired-cycle-20261215T2135Z.json)
 
 - **WindowSwitch v0.1.0**. Minimize total padding plus switching cost across an ordered sequence of AI batching workloads. [Source](https://github.com/mitty93-lang/StackWeft/tree/882bb50b37d5e8e2d50be1ee3ab6bd14bdbf3200/releases/windowswitch/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/882bb50b37d5e8e2d50be1ee3ab6bd14bdbf3200/releases/windowswitch/StackWeft-windowswitch-v0.1.0.zip) · [Receipt](publication/windowswitch-v0.1.0.json).
+
+- [Interline: offline pinned GTFS transfer reconciliation](releases/interline/v0.1.0/README.md)
+- [Interline verification receipt](publication/paired-cycle-20261215T2205Z.json)

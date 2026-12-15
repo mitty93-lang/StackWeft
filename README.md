@@ -1,5 +1,7 @@
 # StackWeft
 
+**Latest indexed release: Interline v0.1.0.** Verify a declared transfer between two routes using pinned timetable trips, local service dates, and an explicit wait floor. [Quickstart](releases/interline/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7c7ffd03863db50c066066c783bb945c185f44dc/releases/interline/StackWeft-interline-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261215T2205Z.json).
+
 **Latest indexed release: WindowSwitch v0.1.0.** Minimize total padding plus switching cost across an ordered sequence of AI batching workloads. [Quickstart](releases/windowswitch/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/882bb50b37d5e8e2d50be1ee3ab6bd14bdbf3200/releases/windowswitch/StackWeft-windowswitch-v0.1.0.zip) · [Release receipt](publication/windowswitch-v0.1.0.json).
 
 **Previous indexed release: PaperVeil v0.1.0.** Rebuild a manually masked document as a new image-only PDF, without retaining source text, forms or script objects. [Quickstart](releases/paperveil/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b805569ba826d1a329fc47dade45dbd1a1ecb457/releases/paperveil/StackWeft-paperveil-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261215T2135Z.json).

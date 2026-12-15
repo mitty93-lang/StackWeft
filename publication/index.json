@@ -1594,6 +1594,15 @@
       "sha256": "cbdf4042a22e729b766fba8c53b1c78b83f79a4755aeb40ee34981311f31b971",
       "tests": 3,
       "commit": "882bb50b37d5e8e2d50be1ee3ab6bd14bdbf3200"
+    },
+    {
+      "id": "interline",
+      "version": "0.1.0",
+      "source": "releases/interline/v0.1.0",
+      "zip": "releases/interline/StackWeft-interline-v0.1.0.zip",
+      "sha256": "e12e9a548892f450dc38db18aa5aedee7022a210bf2350b8efbe3432f425c8d5",
+      "tests": 5,
+      "commit": "7c7ffd03863db50c066066c783bb945c185f44dc"
     }
   ]
 }

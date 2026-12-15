@@ -1,0 +1,32 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T22:05:00Z",
+  "execution_kind": "regular scheduled product scope; distinct catalogue increment",
+  "base_commit": "1e024712ad97ca90886b7c1e3b36a4983f2f3a07",
+  "artifact_commit": "7c7ffd03863db50c066066c783bb945c185f44dc",
+  "release": {
+    "id": "interline",
+    "version": "0.1.0",
+    "source": "releases/interline/v0.1.0",
+    "zip": "releases/interline/StackWeft-interline-v0.1.0.zip",
+    "sha256": "e12e9a548892f450dc38db18aa5aedee7022a210bf2350b8efbe3432f425c8d5",
+    "tests": 5,
+    "commit": "7c7ffd03863db50c066066c783bb945c185f44dc"
+  },
+  "archive_bytes": 47874,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-23-06": "Offline GTFS static service-day route-to-route connection integration with independently replayed exact trip and stop identities"
+  },
+  "scope": {
+    "category_complete": false,
+    "authentic_operator": "Corpus Christi Regional Transportation Authority",
+    "service_date": "20261215",
+    "qualifying_connections": 1,
+    "wait_seconds": 573,
+    "stricter_minimum_600_result": "NO_SCHEDULED_CONNECTION",
+    "independent_sql_comparison": true,
+    "not_realtime": true
+  }
+}
