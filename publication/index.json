@@ -1576,6 +1576,15 @@
       "sha256": "4951b9ed7b10e0b34ec213923215aff22954ab25ec3ed9cad4374544df41254a",
       "tests": 5,
       "commit": "2707ca4bba6a099d8623dc392e87d06900af426a"
+    },
+    {
+      "id": "paperveil",
+      "version": "0.1.0",
+      "source": "releases/paperveil/v0.1.0",
+      "zip": "releases/paperveil/StackWeft-paperveil-v0.1.0.zip",
+      "sha256": "6e2edd17344bd2aeb5d229761d2ac0c3e41adb896b8dcdbc77229a22c08acf1d",
+      "tests": 6,
+      "commit": "b805569ba826d1a329fc47dade45dbd1a1ecb457"
     }
   ]
 }

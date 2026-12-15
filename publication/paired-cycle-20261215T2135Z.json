@@ -1,0 +1,31 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T21:35:00Z",
+  "execution_kind": "regular scheduled product scope; distinct catalogue increment",
+  "base_commit": "981389e38f8894a5d7c208b79d9762a5f1b80292",
+  "artifact_commit": "b805569ba826d1a329fc47dade45dbd1a1ecb457",
+  "release": {
+    "id": "paperveil",
+    "version": "0.1.0",
+    "source": "releases/paperveil/v0.1.0",
+    "zip": "releases/paperveil/StackWeft-paperveil-v0.1.0.zip",
+    "sha256": "6e2edd17344bd2aeb5d229761d2ac0c3e41adb896b8dcdbc77229a22c08acf1d",
+    "tests": 6,
+    "commit": "b805569ba826d1a329fc47dade45dbd1a1ecb457"
+  },
+  "archive_bytes": 292456,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-14-04": "Manual raster redaction export with image-only reconstruction and independently witnessed changed and preserved pixels"
+  },
+  "scope": {
+    "category_complete": false,
+    "authentic_full_source_pages": 6,
+    "packaged_fixture_pages": 2,
+    "pixels_covered": 91512,
+    "pixels_changed": 88211,
+    "independently_decoded_every_pixel": true,
+    "retained_forms_scripts_metadata_or_extractable_text": false
+  }
+}

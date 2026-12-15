@@ -698,6 +698,14 @@
         "catalogue_version": "0.1.24"
       }
     ],
+    "SW-14-04": [
+      {
+        "project": "PaperVeil",
+        "receipt": "publication/paired-cycle-20261215T2135Z.json",
+        "source": "releases/paperveil/v0.1.0/README.md",
+        "cycle": "2026-12-15T21:35:00Z"
+      }
+    ],
     "SW-15-01": [
       {
         "project": "CustodyRoster",
@@ -1211,7 +1219,6 @@
     "SW-14-01",
     "SW-14-02",
     "SW-14-03",
-    "SW-14-04",
     "SW-14-05",
     "SW-14-06",
     "SW-15-03",
@@ -1262,13 +1269,13 @@
       "product": 60,
       "resource": 8,
       "service": 20,
-      "tool": 29
+      "tool": 30
     },
     "without_increment": {
       "product": 28,
       "resource": 2,
       "service": 28,
-      "tool": 6
+      "tool": 5
     }
   },
   "counts_by_domain": {
@@ -1333,7 +1340,7 @@
       "Retrieval and enterprise knowledge": 6,
       "Robotics, edge and physical automation": 4,
       "Science, engineering and public services": 6,
-      "Security, safety and privacy": 0,
+      "Security, safety and privacy": 1,
       "Software engineering and IT": 3
     },
     "without_increment": {
@@ -1365,10 +1372,10 @@
       "Retrieval and enterprise knowledge": 0,
       "Robotics, edge and physical automation": 2,
       "Science, engineering and public services": 0,
-      "Security, safety and privacy": 6,
+      "Security, safety and privacy": 5,
       "Software engineering and IT": 3
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261215T2105Z.json"
+  "last_receipt": "publication/paired-cycle-20261215T2135Z.json"
 }

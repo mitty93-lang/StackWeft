@@ -524,3 +524,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [CohortProof: historical aggregate model-risk audit](releases/cohortproof/v0.1.0/README.md)
 - [CohortProof model card](models/cohortproof-v0.1.0/MODEL-CARD.md)
 - [CohortProof verification receipt](publication/paired-cycle-20261215T2105Z.json)
+
+- [PaperVeil: offline manually masked raster document release](releases/paperveil/v0.1.0/README.md)
+- [PaperVeil verification receipt](publication/paired-cycle-20261215T2135Z.json)
