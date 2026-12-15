@@ -1,0 +1,42 @@
+[
+  [
+    [
+      [
+        {
+          "window_size": 2,
+          "batch_count": 3,
+          "padding_tokens": 4
+        },
+        {
+          "window_size": 4,
+          "batch_count": 2,
+          "padding_tokens": 0
+        }
+      ],
+      2
+    ],
+    {
+      "selected": {
+        "window_size": 2,
+        "batch_count": 3,
+        "padding_tokens": 4
+      }
+    }
+  ],
+  [
+    [
+      [],
+      true
+    ],
+    null
+  ],
+  [
+    [
+      [],
+      0
+    ],
+    {
+      "selected": null
+    }
+  ]
+]
