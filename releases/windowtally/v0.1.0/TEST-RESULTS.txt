@@ -1,0 +1,8 @@
+test_cli_and_attribution (test_window_tally.WindowTallyTests.test_cli_and_attribution) ... ok
+test_duplicate_and_zero_empty_output (test_window_tally.WindowTallyTests.test_duplicate_and_zero_empty_output) ... ok
+test_regression_against_planner (test_window_tally.WindowTallyTests.test_regression_against_planner) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.159s
+
+OK

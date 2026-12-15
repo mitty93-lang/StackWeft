@@ -1,0 +1,4 @@
+{"id":"a","model":"fixture","input_tokens":10,"output_limit":0}
+{"id":"b","model":"fixture","input_tokens":1,"output_limit":0}
+{"id":"c","model":"fixture","input_tokens":10,"output_limit":0}
+{"id":"d","model":"fixture","input_tokens":1,"output_limit":0}
