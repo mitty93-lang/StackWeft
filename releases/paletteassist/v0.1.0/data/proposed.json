@@ -1,0 +1,327 @@
+{
+  "checks": [
+    {
+      "background": "primary-default-bg",
+      "foreground": "primary-label",
+      "id": "primary-default",
+      "rule": "text-aa"
+    },
+    {
+      "background": "primary-hover-bg",
+      "foreground": "primary-label",
+      "id": "primary-hover",
+      "rule": "text-aa"
+    },
+    {
+      "background": "primary-active-bg",
+      "foreground": "primary-label",
+      "id": "primary-active",
+      "rule": "text-aa"
+    },
+    {
+      "background": "secondary-default-bg",
+      "foreground": "secondary-label",
+      "id": "secondary-default",
+      "rule": "text-aa"
+    },
+    {
+      "background": "secondary-hover-bg",
+      "foreground": "secondary-label",
+      "id": "secondary-hover",
+      "rule": "text-aa"
+    },
+    {
+      "background": "secondary-active-bg",
+      "foreground": "secondary-label",
+      "id": "secondary-active",
+      "rule": "text-aa"
+    },
+    {
+      "background": "success-default-bg",
+      "foreground": "success-label",
+      "id": "success-default",
+      "rule": "text-aa"
+    },
+    {
+      "background": "success-hover-bg",
+      "foreground": "success-label",
+      "id": "success-hover",
+      "rule": "text-aa"
+    },
+    {
+      "background": "success-active-bg",
+      "foreground": "success-label",
+      "id": "success-active",
+      "rule": "text-aa"
+    },
+    {
+      "background": "danger-default-bg",
+      "foreground": "danger-label",
+      "id": "danger-default",
+      "rule": "text-aa"
+    },
+    {
+      "background": "danger-hover-bg",
+      "foreground": "danger-label",
+      "id": "danger-hover",
+      "rule": "text-aa"
+    },
+    {
+      "background": "danger-active-bg",
+      "foreground": "danger-label",
+      "id": "danger-active",
+      "rule": "text-aa"
+    },
+    {
+      "background": "warning-default-bg",
+      "foreground": "warning-label",
+      "id": "warning-default",
+      "rule": "text-aa"
+    },
+    {
+      "background": "warning-hover-bg",
+      "foreground": "warning-label",
+      "id": "warning-hover",
+      "rule": "text-aa"
+    },
+    {
+      "background": "warning-active-bg",
+      "foreground": "warning-label",
+      "id": "warning-active",
+      "rule": "text-aa"
+    },
+    {
+      "background": "info-default-bg",
+      "foreground": "info-label",
+      "id": "info-default",
+      "rule": "text-aa"
+    },
+    {
+      "background": "info-hover-bg",
+      "foreground": "info-label",
+      "id": "info-hover",
+      "rule": "text-aa"
+    },
+    {
+      "background": "info-active-bg",
+      "foreground": "info-label",
+      "id": "info-active",
+      "rule": "text-aa"
+    },
+    {
+      "background": "light-default-bg",
+      "foreground": "light-label",
+      "id": "light-default",
+      "rule": "text-aa"
+    },
+    {
+      "background": "light-hover-bg",
+      "foreground": "light-label",
+      "id": "light-hover",
+      "rule": "text-aa"
+    },
+    {
+      "background": "light-active-bg",
+      "foreground": "light-label",
+      "id": "light-active",
+      "rule": "text-aa"
+    },
+    {
+      "background": "dark-default-bg",
+      "foreground": "dark-label",
+      "id": "dark-default",
+      "rule": "text-aa"
+    },
+    {
+      "background": "dark-hover-bg",
+      "foreground": "dark-label",
+      "id": "dark-hover",
+      "rule": "text-aa"
+    },
+    {
+      "background": "dark-active-bg",
+      "foreground": "dark-label",
+      "id": "dark-active",
+      "rule": "text-aa"
+    }
+  ],
+  "schema": "paletteassist.plan.v1",
+  "tokens": {
+    "danger-active-bg": {
+      "alternatives": [],
+      "current": "#b02a37",
+      "importance": 1
+    },
+    "danger-default-bg": {
+      "alternatives": [],
+      "current": "#dc3545",
+      "importance": 1
+    },
+    "danger-hover-bg": {
+      "alternatives": [],
+      "current": "#bb2d3b",
+      "importance": 1
+    },
+    "danger-label": {
+      "alternatives": [
+        "#000000"
+      ],
+      "current": "#ffffff",
+      "importance": 1
+    },
+    "dark-active-bg": {
+      "alternatives": [],
+      "current": "#4d5154",
+      "importance": 1
+    },
+    "dark-default-bg": {
+      "alternatives": [],
+      "current": "#212529",
+      "importance": 1
+    },
+    "dark-hover-bg": {
+      "alternatives": [],
+      "current": "#424649",
+      "importance": 1
+    },
+    "dark-label": {
+      "alternatives": [
+        "#000000"
+      ],
+      "current": "#ffffff",
+      "importance": 1
+    },
+    "info-active-bg": {
+      "alternatives": [],
+      "current": "#3dd5f3",
+      "importance": 1
+    },
+    "info-default-bg": {
+      "alternatives": [],
+      "current": "#0dcaf0",
+      "importance": 1
+    },
+    "info-hover-bg": {
+      "alternatives": [],
+      "current": "#31d2f2",
+      "importance": 1
+    },
+    "info-label": {
+      "alternatives": [
+        "#000000"
+      ],
+      "current": "#ffffff",
+      "importance": 1
+    },
+    "light-active-bg": {
+      "alternatives": [],
+      "current": "#c6c7c8",
+      "importance": 1
+    },
+    "light-default-bg": {
+      "alternatives": [],
+      "current": "#f8f9fa",
+      "importance": 1
+    },
+    "light-hover-bg": {
+      "alternatives": [],
+      "current": "#d3d4d5",
+      "importance": 1
+    },
+    "light-label": {
+      "alternatives": [
+        "#000000"
+      ],
+      "current": "#ffffff",
+      "importance": 1
+    },
+    "primary-active-bg": {
+      "alternatives": [],
+      "current": "#0a58ca",
+      "importance": 1
+    },
+    "primary-default-bg": {
+      "alternatives": [],
+      "current": "#0d6efd",
+      "importance": 1
+    },
+    "primary-hover-bg": {
+      "alternatives": [],
+      "current": "#0b5ed7",
+      "importance": 1
+    },
+    "primary-label": {
+      "alternatives": [
+        "#000000"
+      ],
+      "current": "#ffffff",
+      "importance": 1
+    },
+    "secondary-active-bg": {
+      "alternatives": [],
+      "current": "#565e64",
+      "importance": 1
+    },
+    "secondary-default-bg": {
+      "alternatives": [],
+      "current": "#6c757d",
+      "importance": 1
+    },
+    "secondary-hover-bg": {
+      "alternatives": [],
+      "current": "#5c636a",
+      "importance": 1
+    },
+    "secondary-label": {
+      "alternatives": [
+        "#000000"
+      ],
+      "current": "#ffffff",
+      "importance": 1
+    },
+    "success-active-bg": {
+      "alternatives": [],
+      "current": "#146c43",
+      "importance": 1
+    },
+    "success-default-bg": {
+      "alternatives": [],
+      "current": "#198754",
+      "importance": 1
+    },
+    "success-hover-bg": {
+      "alternatives": [],
+      "current": "#157347",
+      "importance": 1
+    },
+    "success-label": {
+      "alternatives": [
+        "#000000"
+      ],
+      "current": "#ffffff",
+      "importance": 1
+    },
+    "warning-active-bg": {
+      "alternatives": [],
+      "current": "#ffcd39",
+      "importance": 1
+    },
+    "warning-default-bg": {
+      "alternatives": [],
+      "current": "#ffc107",
+      "importance": 1
+    },
+    "warning-hover-bg": {
+      "alternatives": [],
+      "current": "#ffca2c",
+      "importance": 1
+    },
+    "warning-label": {
+      "alternatives": [
+        "#000000"
+      ],
+      "current": "#ffffff",
+      "importance": 1
+    }
+  }
+}
