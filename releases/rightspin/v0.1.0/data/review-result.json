@@ -1,0 +1,57 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "counts": {
+    "explicit": 1,
+    "missing": 1,
+    "unrecognized": 1
+  },
+  "policy": {
+    "allow": [],
+    "needs_review": [
+      "10.15482/usda.adc/28586066.v1",
+      "10.18150/cn0tpj"
+    ]
+  },
+  "records": [
+    {
+      "declarations": [
+        {
+          "disagrees": false,
+          "identifier": "cc0-1.0",
+          "literal": "Creative Commons Zero v1.0 Universal",
+          "normalized": [
+            "CC0-1.0"
+          ],
+          "unrecognized": false,
+          "uri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+        }
+      ],
+      "doi": "10.14469/hpc/15320",
+      "evidence_sha256": "520f33154cc2e466690fa717b48d950ac248a421e740d2c62275b1ea9d6e6052",
+      "status": "explicit"
+    },
+    {
+      "declarations": [
+        {
+          "disagrees": false,
+          "identifier": "",
+          "literal": "U.S. Public Domain",
+          "normalized": [],
+          "unrecognized": true,
+          "uri": "https://www.usa.gov/publicdomain/label/1.0/"
+        }
+      ],
+      "doi": "10.15482/usda.adc/28586066.v1",
+      "evidence_sha256": "746331fd972ece0eb67e813cfdd92de41fff3591be13561e6e64d7a2160fd2e8",
+      "status": "unrecognized"
+    },
+    {
+      "declarations": [],
+      "doi": "10.18150/cn0tpj",
+      "evidence_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "status": "missing"
+    }
+  ],
+  "schema": "rightspin.rights.v1",
+  "source_sha256": "accefdba69c798aaac5e08981a0aaf05594eb862cebb44c02bac83707b9bccfc"
+}

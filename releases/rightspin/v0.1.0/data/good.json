@@ -1,0 +1,18 @@
+{
+  "data": [
+    {
+      "attributes": {
+        "doi": "10.14469/hpc/15320",
+        "rightsList": [
+          {
+            "rights": "Creative Commons Zero v1.0 Universal",
+            "rightsIdentifier": "cc0-1.0",
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "predictions": [
+    {
+      "likely_explicit": true,
+      "log_odds": 1.442178112
+    },
+    {
+      "likely_explicit": true,
+      "log_odds": 1.442178112
+    },
+    {
+      "likely_explicit": true,
+      "log_odds": 0.127097365
+    },
+    {
+      "likely_explicit": true,
+      "log_odds": 0.127097365
+    },
+    {
+      "likely_explicit": true,
+      "log_odds": 1.137204542
+    },
+    {
+      "likely_explicit": false,
+      "log_odds": -0.527072494
+    }
+  ]
+}

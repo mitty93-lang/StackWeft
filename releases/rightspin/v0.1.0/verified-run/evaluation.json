@@ -1,0 +1,16 @@
+{
+  "confusion": {
+    "00": 50,
+    "01": 36,
+    "10": 52,
+    "11": 22
+  },
+  "correct": 72,
+  "heldout_groups": 4,
+  "heldout_rows": 160,
+  "heldout_sha256": "22f3fb318c2418470dbd0fb95b7079c70004cace82cca9177a0f6cd3fc3775b2",
+  "majority_correct": 86,
+  "snapshot_sha256": "f59e3fa57b5b77d9681b5f63019aa6fbeeb0d6226f3c5a9163b7aa4885b7b48b",
+  "train_groups": 12,
+  "train_rows": 480
+}
