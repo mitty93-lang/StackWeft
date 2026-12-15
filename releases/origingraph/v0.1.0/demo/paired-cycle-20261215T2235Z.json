@@ -1,0 +1,32 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T22:35:00Z",
+  "execution_kind": "regular scheduled product scope; distinct catalogue increment",
+  "base_commit": "af4a7201bdc2de2d212355a900db29f9a138aa55",
+  "artifact_commit": "f29d90b1f050000d7e395a4b95a38f28b6dc2e85",
+  "release": {
+    "id": "licenseweft",
+    "version": "0.1.0",
+    "source": "releases/licenseweft/v0.1.0",
+    "zip": "releases/licenseweft/StackWeft-licenseweft-v0.1.0.zip",
+    "sha256": "e71b25d96c750fb0477daaeb6219b009c4d2d494230ea60eafc8663b04ccf460",
+    "tests": 6,
+    "commit": "f29d90b1f050000d7e395a4b95a38f28b6dc2e85"
+  },
+  "archive_bytes": 21390,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-15-04": "Offline release-policy triage of versioned package SPDX declaration branches with pinned genuine metadata"
+  },
+  "scope": {
+    "category_complete": false,
+    "pypi_versioned_declarations": 16,
+    "explicit_authoritative_expressions": 11,
+    "missing_declarations_held": 5,
+    "constrained_eligible": 9,
+    "broadened_eligible": 11,
+    "independently_normalized_expressions": 11,
+    "automated_legal_determination": false
+  }
+}

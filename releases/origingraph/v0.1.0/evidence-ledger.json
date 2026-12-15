@@ -1,0 +1,44 @@
+{
+  "cohortproof": {
+    "archive": "4951b9ed7b10e0b34ec213923215aff22954ab25ec3ed9cad4374544df41254a",
+    "artifact": "2707ca4bba6a099d8623dc392e87d06900af426a",
+    "receipt": "e91e44517f55ff5058cba2b1479c454da6854bac88cac85be53482e92af35c2e",
+    "slot": "20261215T2105Z"
+  },
+  "interline": {
+    "archive": "e12e9a548892f450dc38db18aa5aedee7022a210bf2350b8efbe3432f425c8d5",
+    "artifact": "7c7ffd03863db50c066066c783bb945c185f44dc",
+    "receipt": "639100efd51c9dd6f9241f517af02f3a6262fcf08b5be8b1a31fa99976e2ef47",
+    "slot": "20261215T2205Z"
+  },
+  "licenseweft": {
+    "archive": "e71b25d96c750fb0477daaeb6219b009c4d2d494230ea60eafc8663b04ccf460",
+    "artifact": "f29d90b1f050000d7e395a4b95a38f28b6dc2e85",
+    "receipt": "cfdb5f2532fd079beb77cda5b73a737b50482b21eea49d989aee6922a0d4b4b7",
+    "slot": "20261215T2235Z"
+  },
+  "paletteassist": {
+    "archive": "27f5ae614b8f9ad12739e9bb48cbfce2b68a97111e95f4f5a4c095b55ae7c2e2",
+    "artifact": "4f368a9c0b534cb72b3ccd884bfb04423459a305",
+    "receipt": "4bf9d6568edb4e29c5d83a8c29d078d8de5511939e26d9cd19f2a3aed1783273",
+    "slot": "20261215T2035Z"
+  },
+  "paperveil": {
+    "archive": "6e2edd17344bd2aeb5d229761d2ac0c3e41adb896b8dcdbc77229a22c08acf1d",
+    "artifact": "b805569ba826d1a329fc47dade45dbd1a1ecb457",
+    "receipt": "b411b7c3f8320ed6f062210a40ee89abf8dece05c28410ff9200883d5539138b",
+    "slot": "20261215T2135Z"
+  },
+  "weatherreplay": {
+    "archive": "bc31fafbdcf2d61e6ad193da2eb02a94fda66aa51bd13cf489c54a2c6d9c7d7e",
+    "artifact": "744c9eaadddd25a14babe442a41f2aa084cc267b",
+    "receipt": "9ceba0a37f71eaa80e242255c232d9056f019b46cc8cba894d816850a8a39ce8",
+    "slot": "20261215T2305Z"
+  },
+  "weaverun": {
+    "archive": "becfaed8d1ac159f63ca84c97f9afba610e6a7d073cf5ac9979a925f2b7b39b2",
+    "artifact": "d091640ef4e03d0bd63f33626b58726f094e596e",
+    "receipt": "56b95e4bdfc5f60d5cad9cbb15c9ea4ed3afae407c8e6e331ee000e3c65467aa",
+    "slot": "20261215T2005Z"
+  }
+}

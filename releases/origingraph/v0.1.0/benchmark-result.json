@@ -1,0 +1,13 @@
+{
+  "controls_are_not_real_public_receipts": true,
+  "genuine_anonymous_evidence": {
+    "anchored_lineage_accepted": 7,
+    "checksum_baseline_accepted": 7,
+    "examined": 7
+  },
+  "relabelled_receipt_controls": {
+    "anchored_lineage_accepted": 0,
+    "checksum_baseline_accepted": 7,
+    "examined": 7
+  }
+}
