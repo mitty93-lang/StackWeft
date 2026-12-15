@@ -1,0 +1,47 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T10:35:00Z",
+  "execution_kind": "regular scheduled paired slot",
+  "base_commit": "0f4e77b797535370441c6b4b13e0f73fa3a0d73e",
+  "artifact_commit": "f974c46f382f371a34e7d4ac1415e7d264ba1516",
+  "release": {
+    "id": "tolerancedesk",
+    "version": "0.1.0",
+    "source": "releases/tolerancedesk/v0.1.0",
+    "zip": "releases/tolerancedesk/StackWeft-tolerancedesk-v0.1.0.zip",
+    "sha256": "c364a50ef11053286ff27b9057ab6ceb5b3b38ae8ecb2cb1dfb86b0215b6a5ea",
+    "tests": 10,
+    "commit": "f974c46f382f371a34e7d4ac1415e7d264ba1516"
+  },
+  "archive_bytes": 15629,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://itl.nist.gov/div898/strd/nls/data/LINKS/i-hahn1.shtml",
+  "data_sha256": "7e885af48e18a222033a66cb22b491f0f5bc761b652142c0d9b28132daf63956",
+  "weights_sha256": "bd5ad0ea0eac358c2494c4374d2e9236d737e6cff24a90961683b4250d04db30",
+  "holdout": {
+    "chosen_degree": 8,
+    "development_mae": {
+      "2": "1.810335284122",
+      "3": "0.977701404518",
+      "4": "0.437924887336",
+      "6": "0.199793098656",
+      "8": "0.187846121485"
+    },
+    "development_rows": 43,
+    "fit_rows": 158,
+    "heldout_mae": "0.130562341196",
+    "heldout_rows": 35,
+    "holdout_sha256": "f186d5023fc4661f63e43568e8a6bae7f59a72d113dd4ce22093826556f212a9",
+    "mean_baseline_mae": "4.279687522604",
+    "quadratic_baseline_mae": "1.692383466614",
+    "source_sha256": "7e885af48e18a222033a66cb22b491f0f5bc761b652142c0d9b28132daf63956"
+  },
+  "official_rational_reference": {
+    "observed_temperatures": 10,
+    "correct_pass": true,
+    "changed_candidate_rejected": true
+  },
+  "new_qualified_objectives": {
+    "SW-17-02": "SWO-0183 local numeric regression checking, pinned expected outputs, per-field tolerances and failure receipts only"
+  }
+}

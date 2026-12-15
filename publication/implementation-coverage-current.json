@@ -680,6 +680,14 @@
         "cycle": "2026-12-14T06:05:00Z"
       }
     ],
+    "SW-17-02": [
+      {
+        "project": "ToleranceDesk",
+        "receipt": "publication/paired-cycle-20261215T1035Z.json",
+        "source": "releases/tolerancedesk/v0.1.0/README.md",
+        "cycle": "2026-12-15T10:35:00Z"
+      }
+    ],
     "SW-17-04": [
       {
         "project": "GalleryRoute",
@@ -1085,7 +1093,6 @@
     "SW-16-02",
     "SW-16-06",
     "SW-17-01",
-    "SW-17-02",
     "SW-17-03",
     "SW-17-05",
     "SW-17-06",
@@ -1133,13 +1140,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 50,
+      "product": 51,
       "resource": 8,
       "service": 16,
       "tool": 25
     },
     "without_increment": {
-      "product": 38,
+      "product": 37,
       "resource": 2,
       "service": 32,
       "tool": 10
@@ -1208,7 +1215,7 @@
       "Robotics, edge and physical automation": 4,
       "Science, engineering and public services": 6,
       "Security, safety and privacy": 0,
-      "Software engineering and IT": 1
+      "Software engineering and IT": 2
     },
     "without_increment": {
       "AI operations and reliability": 2,
@@ -1240,9 +1247,9 @@
       "Robotics, edge and physical automation": 2,
       "Science, engineering and public services": 0,
       "Security, safety and privacy": 6,
-      "Software engineering and IT": 5
+      "Software engineering and IT": 4
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261215T1005Z.json"
+  "last_receipt": "publication/paired-cycle-20261215T1035Z.json"
 }

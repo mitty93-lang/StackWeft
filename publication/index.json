@@ -1360,6 +1360,15 @@
       "sha256": "b44900f6dc046bc152bcdb23bf6affe573aa0e5d36cc064b21ba673800a906ef",
       "tests": 9,
       "commit": "b77c2b6967baff89cbf4e17786c88b4bff086024"
+    },
+    {
+      "id": "tolerancedesk",
+      "version": "0.1.0",
+      "source": "releases/tolerancedesk/v0.1.0",
+      "zip": "releases/tolerancedesk/StackWeft-tolerancedesk-v0.1.0.zip",
+      "sha256": "c364a50ef11053286ff27b9057ab6ceb5b3b38ae8ecb2cb1dfb86b0215b6a5ea",
+      "tests": 10,
+      "commit": "f974c46f382f371a34e7d4ac1415e7d264ba1516"
     }
   ]
 }

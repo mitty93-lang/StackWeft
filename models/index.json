@@ -3903,6 +3903,36 @@
       ],
       "run": "python gramsshift.py plan data/neso-snapshot.json.gz verified-run/weights.json verified-run/fixture.json --method fitted",
       "holdout_scope": "February–March 2023 forward day-by-day. Fitted recipe underperforms prior day; prior-day baseline is the software default."
+    },
+    {
+      "id": "tolerancedesk-v0.1.0",
+      "name": "ToleranceDesk Hahn1 model",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "f974c46f382f371a34e7d4ac1415e7d264ba1516",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/f974c46f382f371a34e7d4ac1415e7d264ba1516/releases/tolerancedesk/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "bd5ad0ea0eac358c2494c4374d2e9236d737e6cff24a90961683b4250d04db30",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/f974c46f382f371a34e7d4ac1415e7d264ba1516/releases/tolerancedesk/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/f974c46f382f371a34e7d4ac1415e7d264ba1516/releases/tolerancedesk/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/f974c46f382f371a34e7d4ac1415e7d264ba1516/releases/tolerancedesk/StackWeft-tolerancedesk-v0.1.0.zip",
+      "archive_sha256": "c364a50ef11053286ff27b9057ab6ceb5b3b38ae8ecb2cb1dfb86b0215b6a5ea",
+      "complete_weights": true,
+      "architecture": "Centered/scaled degree-eight Chebyshev least squares coefficients; fixed Decimal evaluation",
+      "held_out_records": 35,
+      "held_out_mae": 0.130562341196,
+      "quadratic_baseline_mae": 1.692383466614,
+      "mean_baseline_mae": 4.279687522604,
+      "held_out_split_sha256": "f186d5023fc4661f63e43568e8a6bae7f59a72d113dd4ce22093826556f212a9",
+      "training_records": 158,
+      "data_source": "https://itl.nist.gov/div898/strd/nls/data/LINKS/i-hahn1.shtml",
+      "data_license": "Attributed NIST government study benchmark data; MIT original utility and fitted model weights",
+      "data": "236 authentic published Hahn1 measured copper expansion response vs temperature observations",
+      "catalogue_ids": [
+        "SW-17-02",
+        "SW-07-02"
+      ],
+      "run": "python tolerancedesk.py predict verified-run/weights.json verified-run/fixture.json",
+      "holdout_scope": "Temperature group-disjoint interpolation only; endpoints belong to fitting partition by definition."
     }
   ]
 }
