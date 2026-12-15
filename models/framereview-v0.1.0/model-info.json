@@ -1,0 +1,26 @@
+{
+  "id": "framereview-v0.1.0",
+  "name": "FrameReview numerical duration",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "c09535f1b64b4ff07ffde40e5d7e4874a39e57eb",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/c09535f1b64b4ff07ffde40e5d7e4874a39e57eb/releases/framereview/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "9c77ac4b145aff659346b022c2fb8f2256fad95e1be074aede800b64a02a881e",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/c09535f1b64b4ff07ffde40e5d7e4874a39e57eb/releases/framereview/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/c09535f1b64b4ff07ffde40e5d7e4874a39e57eb/releases/framereview/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/c09535f1b64b4ff07ffde40e5d7e4874a39e57eb/releases/framereview/StackWeft-framereview-v0.1.0.zip",
+  "archive_sha256": "c66e559eb1e82d1220bc17cfc44c9b2e0f1e74903af8bd92c8ebe49d44377974",
+  "complete_weights": true,
+  "architecture": "Regularized single early-frame motion feature",
+  "training_records": 435,
+  "held_out_records": 205,
+  "held_out_mae": 4.05306,
+  "baseline_mae": 4.4341463,
+  "held_out_split_sha256": "d593340ca94601a3d428346ed4985ff3a111a94e6519080eeb8ab2078951342f",
+  "data_source": "https://doi.org/10.24432/C5NS47",
+  "data_license": "CC BY 4.0 upstream; original code and fitted weights MIT",
+  "catalogue_ids": [
+    "SW-05-03",
+    "SW-07-02"
+  ]
+}

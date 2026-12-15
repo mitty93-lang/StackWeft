@@ -1,0 +1,31 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T12:05:00Z",
+  "execution_kind": "regular scheduled paired slot",
+  "base_commit": "d7826143ad3225b25ca8bb65a1a6dfd254b34a51",
+  "artifact_commit": "c09535f1b64b4ff07ffde40e5d7e4874a39e57eb",
+  "release": {
+    "id": "framereview",
+    "version": "0.1.0",
+    "source": "releases/framereview/v0.1.0",
+    "zip": "releases/framereview/StackWeft-framereview-v0.1.0.zip",
+    "sha256": "c66e559eb1e82d1220bc17cfc44c9b2e0f1e74903af8bd92c8ebe49d44377974",
+    "tests": 5,
+    "commit": "c09535f1b64b4ff07ffde40e5d7e4874a39e57eb"
+  },
+  "archive_bytes": 8085,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://doi.org/10.24432/C5NS47",
+  "weights_sha256": "9c77ac4b145aff659346b022c2fb8f2256fad95e1be074aede800b64a02a881e",
+  "holdout": {
+    "heldout_framesets": 205,
+    "heldout_sha256": "d593340ca94601a3d428346ed4985ff3a111a94e6519080eeb8ab2078951342f",
+    "heldout_speakers": 3,
+    "mae_frames": 4.05306,
+    "median_baseline_mae": 4.4341463,
+    "train_framesets": 435
+  },
+  "new_qualified_objectives": {
+    "SW-05-03": "Numerical review queue hint and immutable reviewer disposition subset"
+  }
+}

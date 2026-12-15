@@ -1396,6 +1396,15 @@
       "sha256": "306f335bf80670a583de3ff1e8a8ffd837b714d5ae61b2cf468d203f1564bc49",
       "tests": 6,
       "commit": "65c9d406caa3b786e83257fac9aa8c83e3abc77c"
+    },
+    {
+      "id": "framereview",
+      "version": "0.1.0",
+      "source": "releases/framereview/v0.1.0",
+      "zip": "releases/framereview/StackWeft-framereview-v0.1.0.zip",
+      "sha256": "c66e559eb1e82d1220bc17cfc44c9b2e0f1e74903af8bd92c8ebe49d44377974",
+      "tests": 5,
+      "commit": "c09535f1b64b4ff07ffde40e5d7e4874a39e57eb"
     }
   ]
 }
