@@ -1351,6 +1351,15 @@
       "sha256": "d6c3cf4cb7b04a9fead676c0183d2977f25d20a681f89c33401f620e4493e9dc",
       "tests": 10,
       "commit": "bc0b216ac9618f62ec94dddc59af0a0e3f846059"
+    },
+    {
+      "id": "gramsshift",
+      "version": "0.1.0",
+      "source": "releases/gramsshift/v0.1.0",
+      "zip": "releases/gramsshift/StackWeft-gramsshift-v0.1.0.zip",
+      "sha256": "b44900f6dc046bc152bcdb23bf6affe573aa0e5d36cc064b21ba673800a906ef",
+      "tests": 9,
+      "commit": "b77c2b6967baff89cbf4e17786c88b4bff086024"
     }
   ]
 }

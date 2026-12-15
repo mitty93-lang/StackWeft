@@ -1,0 +1,30 @@
+{
+  "id": "gramsshift-v0.1.0",
+  "name": "GramsShift fitted intensity profile",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "b77c2b6967baff89cbf4e17786c88b4bff086024",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/b77c2b6967baff89cbf4e17786c88b4bff086024/releases/gramsshift/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "d4660c8606e5a7bf8882c4cd85e1a4639cc8a42d0b2a3129f67640db06d0ff4a",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/b77c2b6967baff89cbf4e17786c88b4bff086024/releases/gramsshift/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/b77c2b6967baff89cbf4e17786c88b4bff086024/releases/gramsshift/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/b77c2b6967baff89cbf4e17786c88b4bff086024/releases/gramsshift/StackWeft-gramsshift-v0.1.0.zip",
+  "archive_sha256": "b44900f6dc046bc152bcdb23bf6affe573aa0e5d36cc064b21ba673800a906ef",
+  "complete_weights": true,
+  "architecture": "Two learned robust day-type profiles and an adaptive median recent error correction",
+  "held_out_records": 2832,
+  "held_out_mae_g_per_kwh": 54.57238701,
+  "previous_day_baseline_mae_g_per_kwh": 43.52542373,
+  "previous_week_baseline_mae_g_per_kwh": 71.73163842,
+  "held_out_split_sha256": "e4b19aadc989d9fbb0919656babb14514fdce4e39d0152c31dad552d4dd5195f",
+  "training_records": 2928,
+  "data_source": "https://www.neso.energy/data-portal/historic-generation-mix",
+  "data_license": "National Energy SO Open Data Licence v1.0 for data. Supported by National Energy SO Open Data. Original code/weights MIT.",
+  "data": "7,248 published Great Britain half-hour generation-intensity observations from NESO, November 2022 through March 2023",
+  "catalogue_ids": [
+    "SW-02-06",
+    "SW-07-02"
+  ],
+  "run": "python gramsshift.py plan data/neso-snapshot.json.gz verified-run/weights.json verified-run/fixture.json --method fitted",
+  "holdout_scope": "February–March 2023 forward day-by-day. Fitted recipe underperforms prior day; prior-day baseline is the software default."
+}
