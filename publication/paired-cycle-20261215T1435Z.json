@@ -1,0 +1,38 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T14:35:00Z",
+  "execution_kind": "regular scheduled paired slot",
+  "base_commit": "6f003fe112c090f37d403ababca2fe7d24458383",
+  "artifact_commit": "da7152c24dfd90b772288cfd72ecb8ca1fe99f15",
+  "release": {
+    "id": "pairfoundry",
+    "version": "0.1.0",
+    "source": "releases/pairfoundry/v0.1.0",
+    "zip": "releases/pairfoundry/StackWeft-pairfoundry-v0.1.0.zip",
+    "sha256": "57352e250cc090cb4597593300c63d3821fc153ebc4e21347cdcff065cda6fd0",
+    "tests": 9,
+    "commit": "da7152c24dfd90b772288cfd72ecb8ca1fe99f15"
+  },
+  "archive_bytes": 12495,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/484/travel+reviews",
+  "weights_sha256": "0a0ce411b8653a665c2bf1e3c718493d66f54151b264eaabcf0d5aaf1fe0ee49",
+  "holdout": {
+    "category_mean_correct": 1467,
+    "category_mean_mae": 0.22307224,
+    "distinct_profiles": 941,
+    "exact_duplicate_rows_removed": 39,
+    "fit_profiles": 756,
+    "fit_sha256": "8c957e2811ca6b1eb2d3f90d4aa65e24a42c61010d3e75ca11bc6e9ac17b1641",
+    "fitted_correct": 1492,
+    "fitted_mae": 0.19204959,
+    "heldout_informative_pairs": 1562,
+    "holdout_profiles": 185,
+    "holdout_sha256": "a0a4d289607fca403019003b35d494cbb7e9defb8e6513d2fa0e60d1ad1b1d40",
+    "margin_thousandths": 250,
+    "source_rows": 980
+  },
+  "new_qualified_objectives": {
+    "SW-05-06": "Produce margin-qualified within-profile preference pairs from user-authorized rating CSV, deduplicate identical vectors and keep pairs in stable joint fit/holdout groups"
+  }
+}

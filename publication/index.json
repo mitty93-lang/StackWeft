@@ -1450,6 +1450,15 @@
       "sha256": "281299407f4b1d6ac286ffe4c25a4b1a77306215090a8628173d1a212d1ac803",
       "tests": 9,
       "commit": "073be34c4ba4d99abee7defa0b189e7c096c8ac3"
+    },
+    {
+      "id": "pairfoundry",
+      "version": "0.1.0",
+      "source": "releases/pairfoundry/v0.1.0",
+      "zip": "releases/pairfoundry/StackWeft-pairfoundry-v0.1.0.zip",
+      "sha256": "57352e250cc090cb4597593300c63d3821fc153ebc4e21347cdcff065cda6fd0",
+      "tests": 9,
+      "commit": "da7152c24dfd90b772288cfd72ecb8ca1fe99f15"
     }
   ]
 }

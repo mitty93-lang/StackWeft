@@ -1,0 +1,26 @@
+{
+  "id": "pairfoundry-v0.1.0",
+  "name": "PairFoundry profile ranker",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "da7152c24dfd90b772288cfd72ecb8ca1fe99f15",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/da7152c24dfd90b772288cfd72ecb8ca1fe99f15/releases/pairfoundry/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "0a0ce411b8653a665c2bf1e3c718493d66f54151b264eaabcf0d5aaf1fe0ee49",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/da7152c24dfd90b772288cfd72ecb8ca1fe99f15/releases/pairfoundry/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/da7152c24dfd90b772288cfd72ecb8ca1fe99f15/releases/pairfoundry/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/da7152c24dfd90b772288cfd72ecb8ca1fe99f15/releases/pairfoundry/StackWeft-pairfoundry-v0.1.0.zip",
+  "archive_sha256": "57352e250cc090cb4597593300c63d3821fc153ebc4e21347cdcff065cda6fd0",
+  "complete_weights": true,
+  "architecture": "Five independent ridge regressions on exact numeric anchor characteristics",
+  "training_records": 756,
+  "held_out_records": 185,
+  "held_out_split_sha256": "a0a4d289607fca403019003b35d494cbb7e9defb8e6513d2fa0e60d1ad1b1d40",
+  "held_out_pairs": 1562,
+  "held_out_pair_orders_correct": 1492,
+  "data_source": "https://archive.ics.uci.edu/dataset/484/travel+reviews",
+  "data_license": "UCI source numeric aggregates CC BY 4.0; original implementation and fitted weights MIT",
+  "catalogue_ids": [
+    "SW-05-06",
+    "SW-07-02"
+  ]
+}

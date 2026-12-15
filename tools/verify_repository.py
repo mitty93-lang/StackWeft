@@ -76,6 +76,11 @@ def import_local(name, file):
 
 
 def model_inference(entry, weights):
+    if entry["id"] == "pairfoundry-v0.1.0":
+        q = weights.parent
+        result = subprocess.check_output([sys.executable, str(q.parent / "pairfoundry.py"), "score", str(weights), str(q / "example.json")], cwd=q.parent)
+        require(result == (q / "example-result.json").read_bytes(), "PairFoundry predictions differ")
+        return
     if entry["id"] == "agendacue-v0.1.0":
         q = weights.parent
         result = subprocess.check_output([sys.executable, str(q.parent / "agendacue.py"), "queue", str(q / "example.csv"), "--policy", "model", "--weights", str(weights)], cwd=q.parent)
