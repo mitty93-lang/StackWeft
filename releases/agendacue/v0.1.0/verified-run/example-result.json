@@ -1,0 +1,34 @@
+{
+  "policy": "model",
+  "review_count": 3,
+  "review_queue": [
+    {
+      "end": 142.72,
+      "id": "ES2005a.A.dialog-act.vkaraisk.13",
+      "margin": 14.65099681,
+      "review": true,
+      "speaker": "A",
+      "start": 139.89,
+      "text": "What do we think a good size would be for this ?"
+    },
+    {
+      "end": 37.42,
+      "id": "ES2005a.C.dialog-act.vkaraisk.12",
+      "margin": 4.4869087,
+      "review": true,
+      "speaker": "C",
+      "start": 31.86,
+      "text": "Uh 'cause I mean , what uh twenty five Euros , that's about I dunno , fifteen Pounds or so ?"
+    },
+    {
+      "end": 240.89,
+      "id": "ES2005a.A.dialog-act.vkaraisk.20",
+      "margin": 2.66191927,
+      "review": true,
+      "speaker": "A",
+      "start": 239.96,
+      "text": "Wait for emails ?"
+    }
+  ],
+  "rows": 6
+}

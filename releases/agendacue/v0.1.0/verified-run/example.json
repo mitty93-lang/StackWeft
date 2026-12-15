@@ -1,0 +1,44 @@
+[
+  {
+    "end": "142.72",
+    "id": "ES2005a.A.dialog-act.vkaraisk.13",
+    "speaker": "A",
+    "start": "139.89",
+    "text": "What do we think a good size would be for this ?"
+  },
+  {
+    "end": "240.89",
+    "id": "ES2005a.A.dialog-act.vkaraisk.20",
+    "speaker": "A",
+    "start": "239.96",
+    "text": "Wait for emails ?"
+  },
+  {
+    "end": "37.42",
+    "id": "ES2005a.C.dialog-act.vkaraisk.12",
+    "speaker": "C",
+    "start": "31.86",
+    "text": "Uh 'cause I mean , what uh twenty five Euros , that's about I dunno , fifteen Pounds or so ?"
+  },
+  {
+    "end": "0.95",
+    "id": "ES2005a.A.dialog-act.vkaraisk.1",
+    "speaker": "A",
+    "start": "0.75",
+    "text": "Alright"
+  },
+  {
+    "end": "1.61",
+    "id": "ES2005a.A.dialog-act.vkaraisk.2",
+    "speaker": "A",
+    "start": "0.95",
+    "text": "so twenty five ."
+  },
+  {
+    "end": "5.69",
+    "id": "ES2005a.A.dialog-act.vkaraisk.3",
+    "speaker": "A",
+    "start": "5.43",
+    "text": "So yeah ,"
+  }
+]

@@ -1,0 +1,166 @@
+{
+  "test": {
+    "always_no": {
+      "f1": 0.0,
+      "fn": 1891,
+      "fp": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tn": 25771,
+      "tp": 0
+    },
+    "families": [
+      "ES2005",
+      "ES2007",
+      "ES2011",
+      "ES2013",
+      "ES2016",
+      "IS1004",
+      "TS3003",
+      "TS3005",
+      "TS3007"
+    ],
+    "model": {
+      "f1": 0.72856766,
+      "fn": 510,
+      "fp": 519,
+      "precision": 0.72684211,
+      "recall": 0.73030143,
+      "tn": 25252,
+      "tp": 1381
+    },
+    "positives": 1891,
+    "punctuation": {
+      "f1": 0.7304538,
+      "fn": 555,
+      "fp": 431,
+      "precision": 0.75608376,
+      "recall": 0.70650449,
+      "tn": 25340,
+      "tp": 1336
+    },
+    "rows": 27662,
+    "split_sha256": "fa38fe7d12a02f6f9a3647fdd72e40a05dcf711ddd3e9214a5c6f9d38923c92a",
+    "stripped_punctuation_model": {
+      "f1": 0.26683717,
+      "fn": 1578,
+      "fp": 142,
+      "precision": 0.68791209,
+      "recall": 0.16552089,
+      "tn": 25629,
+      "tp": 313
+    }
+  },
+  "train": {
+    "always_no": {
+      "f1": 0.0,
+      "fn": 4374,
+      "fp": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tn": 62145,
+      "tp": 0
+    },
+    "families": [
+      "ES2002",
+      "ES2003",
+      "ES2004",
+      "ES2006",
+      "ES2009",
+      "ES2010",
+      "ES2012",
+      "ES2014",
+      "IS1001",
+      "IS1002",
+      "IS1003",
+      "IS1005",
+      "IS1006",
+      "IS1007",
+      "IS1008",
+      "IS1009",
+      "TS3006",
+      "TS3008",
+      "TS3009",
+      "TS3010",
+      "TS3011",
+      "TS3012"
+    ],
+    "model": {
+      "f1": 0.7074574,
+      "fn": 1177,
+      "fp": 1467,
+      "precision": 0.68546312,
+      "recall": 0.73090992,
+      "tn": 60678,
+      "tp": 3197
+    },
+    "positives": 4374,
+    "punctuation": {
+      "f1": 0.70801153,
+      "fn": 1303,
+      "fp": 1230,
+      "precision": 0.71402,
+      "recall": 0.70210334,
+      "tn": 60915,
+      "tp": 3071
+    },
+    "rows": 66519,
+    "split_sha256": "4dd63f2fbfafa01a5a1d32a46952e34879c602fbe87df5a366e9af677c6ff827",
+    "stripped_punctuation_model": {
+      "f1": 0.29373882,
+      "fn": 3553,
+      "fp": 395,
+      "precision": 0.67516447,
+      "recall": 0.18770005,
+      "tn": 61750,
+      "tp": 821
+    }
+  },
+  "validation": {
+    "always_no": {
+      "f1": 0.0,
+      "fn": 1075,
+      "fp": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tn": 14421,
+      "tp": 0
+    },
+    "families": [
+      "ES2008",
+      "ES2015",
+      "IS1000",
+      "TS3004"
+    ],
+    "model": {
+      "f1": 0.72869736,
+      "fn": 331,
+      "fp": 223,
+      "precision": 0.76938987,
+      "recall": 0.69209302,
+      "tn": 14198,
+      "tp": 744
+    },
+    "positives": 1075,
+    "punctuation": {
+      "f1": 0.7185567,
+      "fn": 378,
+      "fp": 168,
+      "precision": 0.80578035,
+      "recall": 0.64837209,
+      "tn": 14253,
+      "tp": 697
+    },
+    "rows": 15496,
+    "split_sha256": "6e7fae4899cf36695e2b2799526940838c166f21610fd837e0a8fa2d4110700b",
+    "stripped_punctuation_model": {
+      "f1": 0.30633284,
+      "fn": 867,
+      "fp": 75,
+      "precision": 0.73498233,
+      "recall": 0.19348837,
+      "tn": 14346,
+      "tp": 208
+    }
+  }
+}
