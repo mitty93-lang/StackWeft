@@ -78,6 +78,13 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("rightspin-"):
+        r = weights.parent
+        result = subprocess.check_output([sys.executable, str(release / "rightspin.py"),
+            "predict", str(weights), str(r / "fixture.json")], cwd=release)
+        require(result == (r / "fixture-result.json").read_bytes(),
+                "RightsPin exact model fixture changed")
+        return
     if case.startswith("vowelfacet-"):
         r = weights.parent
         result = subprocess.check_output([sys.executable, str(release / "vowelfacet.py"),

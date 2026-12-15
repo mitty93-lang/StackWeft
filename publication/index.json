@@ -1297,6 +1297,15 @@
       "sha256": "552ce675c857730d113248a77773c6fd397cf8c97b98347794e165818eee04fe",
       "tests": 7,
       "commit": "b3f19622b4b3d7d7c05d9d71a07e64c0f2a1629b"
+    },
+    {
+      "id": "rightspin",
+      "version": "0.1.0",
+      "source": "releases/rightspin/v0.1.0",
+      "zip": "releases/rightspin/StackWeft-rightspin-v0.1.0.zip",
+      "sha256": "e2c82526897058a329e020a32c0decf6e416e945711201062e0cfac3e49449c9",
+      "tests": 10,
+      "commit": "91f195fbbe737784ed218e6d5217d2d315df3863"
     }
   ]
 }

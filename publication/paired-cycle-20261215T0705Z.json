@@ -1,0 +1,50 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T07:05:00Z",
+  "execution_kind": "regular scheduled paired slot",
+  "base_commit": "3358bbffd51a6cc8b4fe92155d2d3d0181d37915",
+  "artifact_commit": "91f195fbbe737784ed218e6d5217d2d315df3863",
+  "release": {
+    "id": "rightspin",
+    "version": "0.1.0",
+    "source": "releases/rightspin/v0.1.0",
+    "zip": "releases/rightspin/StackWeft-rightspin-v0.1.0.zip",
+    "sha256": "e2c82526897058a329e020a32c0decf6e416e945711201062e0cfac3e49449c9",
+    "tests": 10,
+    "commit": "91f195fbbe737784ed218e6d5217d2d315df3863"
+  },
+  "archive_bytes": 17823,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://support.datacite.org/docs/datacite-public-data-file",
+  "snapshot_sha256": "f59e3fa57b5b77d9681b5f63019aa6fbeeb0d6226f3c5a9163b7aa4885b7b48b",
+  "weights_sha256": "8f9fd9e5f9840b3aebc329f75f437a7e091745b1e28a51b4379e049c4af2ca74",
+  "holdout": {
+    "confusion": {
+      "00": 50,
+      "01": 36,
+      "10": 52,
+      "11": 22
+    },
+    "correct": 72,
+    "heldout_groups": 4,
+    "heldout_rows": 160,
+    "heldout_sha256": "22f3fb318c2418470dbd0fb95b7079c70004cace82cca9177a0f6cd3fc3775b2",
+    "majority_correct": 86,
+    "snapshot_sha256": "f59e3fa57b5b77d9681b5f63019aa6fbeeb0d6226f3c5a9163b7aa4885b7b48b",
+    "train_groups": 12,
+    "train_rows": 480
+  },
+  "audit_examples": {
+    "positive": {
+      "explicit": 1
+    },
+    "negative": {
+      "explicit": 1,
+      "missing": 1,
+      "unrecognized": 1
+    }
+  },
+  "new_qualified_objectives": {
+    "SW-03-04": "DataCite dataset rights register and pinned license-declaration intake with organization-controlled allowed-license policy; no person-based consent workflows"
+  }
+}

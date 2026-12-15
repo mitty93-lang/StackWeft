@@ -3696,6 +3696,35 @@
       ],
       "run": "python vowelfacet.py predict verified-run/weights.json verified-run/fixture.json",
       "holdout_scope": "Official 462 utterances from seven training-disjoint speakers; isolated vowel classes only."
+    },
+    {
+      "id": "rightspin-v0.1.0",
+      "name": "RightsPin metadata triage",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "91f195fbbe737784ed218e6d5217d2d315df3863",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/91f195fbbe737784ed218e6d5217d2d315df3863/releases/rightspin/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "8f9fd9e5f9840b3aebc329f75f437a7e091745b1e28a51b4379e049c4af2ca74",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/91f195fbbe737784ed218e6d5217d2d315df3863/releases/rightspin/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/91f195fbbe737784ed218e6d5217d2d315df3863/releases/rightspin/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/91f195fbbe737784ed218e6d5217d2d315df3863/releases/rightspin/StackWeft-rightspin-v0.1.0.zip",
+      "archive_sha256": "e2c82526897058a329e020a32c0decf6e416e945711201062e0cfac3e49449c9",
+      "complete_weights": true,
+      "architecture": "Categorical Laplace-smoothed count model",
+      "held_out_records": 160,
+      "held_out_accuracy": 0.45,
+      "majority_baseline_accuracy": 0.5375,
+      "held_out_split_sha256": "22f3fb318c2418470dbd0fb95b7079c70004cace82cca9177a0f6cd3fc3775b2",
+      "training_records": 480,
+      "data_source": "https://support.datacite.org/docs/datacite-public-data-file",
+      "data_license": "CC0 DataCite metadata and numeric snapshot; MIT original software and weights",
+      "data": "640 actual public DataCite dataset DOI metadata observations with rights used only for labels",
+      "catalogue_ids": [
+        "SW-03-04",
+        "SW-07-02"
+      ],
+      "run": "python rightspin.py predict verified-run/weights.json verified-run/fixture.json",
+      "holdout_scope": "Four entirely training-disjoint DOI prefixes. The declared-rights model underperformed majority and is excluded from deterministic release gates."
     }
   ]
 }
