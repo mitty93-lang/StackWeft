@@ -1,0 +1,62 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T14:05:00Z",
+  "execution_kind": "regular scheduled slot with verified software and nonqualifying fitted experiment",
+  "cycle_result": "software_verified; paired deployable model not qualified",
+  "base_commit": "caa37deba5d328c12ed8e3c9b55fd3abba6b9f8b",
+  "artifact_commit": "073be34c4ba4d99abee7defa0b189e7c096c8ac3",
+  "release": {
+    "id": "citeddesk",
+    "version": "0.1.0",
+    "source": "releases/citeddesk/v0.1.0",
+    "zip": "releases/citeddesk/StackWeft-citeddesk-v0.1.0.zip",
+    "sha256": "281299407f4b1d6ac286ffe4c25a4b1a77306215090a8628173d1a212d1ac803",
+    "tests": 9,
+    "commit": "073be34c4ba4d99abee7defa0b189e7c096c8ac3"
+  },
+  "archive_bytes": 17197,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://legaldb.creativecommons.org/",
+  "experimental_model": {
+    "weights": "releases/citeddesk/v0.1.0/verified-run/weights.json",
+    "weights_sha256": "7be7a3184b5b4eac8dd0cd4c68c743d4822859212dc5ca9ab7814e79da77bb60",
+    "model_card": "releases/citeddesk/v0.1.0/MODEL-CARD.md",
+    "holdout": {
+      "fit_majority": {
+        "f1": 0.97435897,
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.95,
+        "recall": 1.0,
+        "tn": 0,
+        "tp": 19
+      },
+      "fitted": {
+        "f1": 0.0,
+        "fn": 19,
+        "fp": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tn": 0,
+        "tp": 0
+      },
+      "literal_attribution": {
+        "f1": 0.0,
+        "fn": 19,
+        "fp": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tn": 0,
+        "tp": 0
+      },
+      "positive": 19,
+      "rows": 20,
+      "split_sha256": "43d17687e9f058320cbe9adcbe19164c955fde5b2fb7c59e4550668d7772d52b"
+    },
+    "counted_in_release_model_registry": false,
+    "default_in_user_workflow": false
+  },
+  "new_qualified_objectives": {
+    "SW-22-05": "Offline curated case browsing and neutral-citation indexing with source passages (57 Creative Commons case pages; four Australian reporters)"
+  }
+}

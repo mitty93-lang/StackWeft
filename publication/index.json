@@ -1441,6 +1441,15 @@
       "sha256": "3ad9dc04b60659508d08145350ba6af23f73fc1dc083aa3e68371bc0605c8897",
       "tests": 3,
       "commit": "04e5920cb7a04d28722366f29fdd5b772c8af36a"
+    },
+    {
+      "id": "citeddesk",
+      "version": "0.1.0",
+      "source": "releases/citeddesk/v0.1.0",
+      "zip": "releases/citeddesk/StackWeft-citeddesk-v0.1.0.zip",
+      "sha256": "281299407f4b1d6ac286ffe4c25a4b1a77306215090a8628173d1a212d1ac803",
+      "tests": 9,
+      "commit": "073be34c4ba4d99abee7defa0b189e7c096c8ac3"
     }
   ]
 }

@@ -487,3 +487,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [AgendaCue](releases/agendacue/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b70b918b6fae0ec770f374eeaf202afa903958ff/releases/agendacue/StackWeft-agendacue-v0.1.0.zip) · [Model card](models/agendacue-v0.1.0/MODEL-CARD.md) · [Receipt](publication/paired-cycle-20261215T1335Z.json)
 
 - **WindowCeiling v0.1.0**. Select the measured batching plan within a reorder ceiling. [Source](https://github.com/mitty93-lang/StackWeft/tree/04e5920cb7a04d28722366f29fdd5b772c8af36a/releases/windowceiling/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/04e5920cb7a04d28722366f29fdd5b772c8af36a/releases/windowceiling/StackWeft-windowceiling-v0.1.0.zip) · [Receipt](publication/windowceiling-v0.1.0.json).
+
+- [CitedDesk](releases/citeddesk/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/073be34c4ba4d99abee7defa0b189e7c096c8ac3/releases/citeddesk/StackWeft-citeddesk-v0.1.0.zip) · [Research model result](releases/citeddesk/v0.1.0/MODEL-CARD.md) · [Receipt](publication/paired-cycle-20261215T1405Z.json)
