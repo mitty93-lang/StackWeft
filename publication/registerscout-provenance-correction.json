@@ -1,0 +1,8 @@
+{
+  "release": "RegisterScout v0.1.0",
+  "archive": "releases/registerscout/StackWeft-registerscout-v0.1.0.zip",
+  "historical_index_commit": "1e95ee73756709f16993f7b45fcc495ffbccbae3",
+  "verified_artifact_commit": "d87031ad265a7387f5f84c1f15274215e94ba6b8",
+  "sha256": "13077bd7952866454e74840490a36c79127d2893ec1611510669d9006bf755fa",
+  "evidence": "Archive at verified artifact commit and audited main has the recorded SHA-256. The historical pin did not resolve to the ZIP in the fetched history."
+}
