@@ -1,0 +1,78 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "classes": [
+    "1",
+    "2",
+    "3"
+  ],
+  "coefficients": [
+    [
+      41624592,
+      3028032,
+      69285003,
+      2764298,
+      929998,
+      13702760,
+      5867244,
+      35013266,
+      11082957,
+      2105793,
+      41043679,
+      12420199,
+      22857
+    ],
+    [
+      37206765,
+      2978486,
+      64370972,
+      3436003,
+      833750,
+      11146444,
+      4251163,
+      44185348,
+      10227770,
+      1184578,
+      41049373,
+      11096464,
+      10618
+    ],
+    [
+      39750188,
+      5246342,
+      69169707,
+      3595763,
+      861010,
+      7926090,
+      1516384,
+      55956035,
+      6594059,
+      2814822,
+      26516984,
+      6588185,
+      12452
+    ]
+  ],
+  "features": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols",
+    "proanthocyanins",
+    "color_intensity",
+    "hue",
+    "od280_od315",
+    "proline"
+  ],
+  "input_scale": 1000000,
+  "offsets": [
+    -549079835389471,
+    -455528791676770,
+    -487082810318380
+  ],
+  "schema": "integerloom.dense.v1",
+  "source_sha256": "2bae62c4481220623579d4c4fb36b55652b6b75e06e49fa1981b8198362dfdab"
+}

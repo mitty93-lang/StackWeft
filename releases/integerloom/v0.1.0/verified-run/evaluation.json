@@ -1,0 +1,28 @@
+{
+  "correct": {
+    "integer": 41,
+    "majority": 17,
+    "raw_centroid": 31
+  },
+  "holdout_rows": 43,
+  "holdout_sha256": "59d3a424f4d381309172bc7931ef4d71b74a78fd4d03aa61c370fd97cd8d9996",
+  "integer_confusion": {
+    "1": {
+      "1": 14,
+      "2": 0,
+      "3": 0
+    },
+    "2": {
+      "1": 0,
+      "2": 15,
+      "3": 2
+    },
+    "3": {
+      "1": 0,
+      "2": 0,
+      "3": 12
+    }
+  },
+  "rational_vs_integer_disagreements": 0,
+  "train_rows": 135
+}
