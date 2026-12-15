@@ -1,0 +1,34 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T15:05:00Z",
+  "execution_kind": "regular scheduled paired slot",
+  "base_commit": "60b5dc991f61f6724f0851d7fa72345114559621",
+  "artifact_commit": "c0b2e89379ca4851cd1d39e091b67c5683554b7c",
+  "release": {
+    "id": "bedwindow",
+    "version": "0.1.0",
+    "source": "releases/bedwindow/v0.1.0",
+    "zip": "releases/bedwindow/StackWeft-bedwindow-v0.1.0.zip",
+    "sha256": "5cf38fa52da006a35f032931a757d4274422c958c8e03ccd826b27fc3215d1f4",
+    "tests": 9,
+    "commit": "c0b2e89379ca4851cd1d39e091b67c5683554b7c"
+  },
+  "archive_bytes": 25483,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://data.cdc.gov/Public-Health-Surveillance/Weekly-United-States-Hospitalization-Metrics-by-Ju/aemt-mg7g/about_data",
+  "weights_sha256": "c8be9913ed1118419a8b4e28e19e54ec9d0b7f14428bb97540e45a5648e85c92",
+  "holdout": {
+    "count": 308,
+    "first": "2023-07-01",
+    "last": "2024-04-27",
+    "mae_percentage_points": {
+      "historical_model_percent": 0.94115195,
+      "last_four_week_mean_percent": 0.97010366,
+      "previous_week_percent": 0.99128689
+    },
+    "sha256": "11faf086d2f893ebea993567b8400b954813cd57e730d51279875f66478f6bd0"
+  },
+  "new_qualified_objectives": {
+    "SW-21-03": "Historical state-week completeness and bed-weighted occupancy audit with explicit missing-state exclusion; offline forward benchmark"
+  }
+}

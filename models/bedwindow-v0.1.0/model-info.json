@@ -1,0 +1,25 @@
+{
+  "id": "bedwindow-v0.1.0",
+  "name": "BedWindow historical occupancy model",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "c0b2e89379ca4851cd1d39e091b67c5683554b7c",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/c0b2e89379ca4851cd1d39e091b67c5683554b7c/releases/bedwindow/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "c8be9913ed1118419a8b4e28e19e54ec9d0b7f14428bb97540e45a5648e85c92",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/c0b2e89379ca4851cd1d39e091b67c5683554b7c/releases/bedwindow/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/c0b2e89379ca4851cd1d39e091b67c5683554b7c/releases/bedwindow/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/c0b2e89379ca4851cd1d39e091b67c5683554b7c/releases/bedwindow/StackWeft-bedwindow-v0.1.0.zip",
+  "archive_sha256": "5cf38fa52da006a35f032931a757d4274422c958c8e03ccd826b27fc3215d1f4",
+  "complete_weights": true,
+  "architecture": "State-specific five-coefficient residual ridge fitted to lagged aggregate occupancy",
+  "training_records": 707,
+  "held_out_records": 308,
+  "held_out_split_sha256": "11faf086d2f893ebea993567b8400b954813cd57e730d51279875f66478f6bd0",
+  "held_out_mae": 0.94115195,
+  "data_source": "https://data.cdc.gov/Public-Health-Surveillance/Weekly-United-States-Hospitalization-Metrics-by-Ju/aemt-mg7g/about_data",
+  "data_license": "U.S. federal public CDC aggregate data; original code and weights MIT",
+  "catalogue_ids": [
+    "SW-21-03",
+    "SW-07-02"
+  ]
+}

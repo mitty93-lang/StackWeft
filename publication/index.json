@@ -1459,6 +1459,15 @@
       "sha256": "57352e250cc090cb4597593300c63d3821fc153ebc4e21347cdcff065cda6fd0",
       "tests": 9,
       "commit": "da7152c24dfd90b772288cfd72ecb8ca1fe99f15"
+    },
+    {
+      "id": "bedwindow",
+      "version": "0.1.0",
+      "source": "releases/bedwindow/v0.1.0",
+      "zip": "releases/bedwindow/StackWeft-bedwindow-v0.1.0.zip",
+      "sha256": "5cf38fa52da006a35f032931a757d4274422c958c8e03ccd826b27fc3215d1f4",
+      "tests": 9,
+      "commit": "c0b2e89379ca4851cd1d39e091b67c5683554b7c"
     }
   ]
 }
