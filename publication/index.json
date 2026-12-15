@@ -1477,6 +1477,15 @@
       "sha256": "24de2c320c986ec34b2484674fb8430b962b52cf1dc950a8ab40a6a490bb8c1b",
       "tests": 9,
       "commit": "de96610c5c18bd2579c85b3e35bd871a8e341891"
+    },
+    {
+      "id": "windowsensitivity",
+      "version": "0.1.0",
+      "source": "releases/windowsensitivity/v0.1.0",
+      "zip": "releases/windowsensitivity/StackWeft-windowsensitivity-v0.1.0.zip",
+      "sha256": "a8d65fe94f29b07129d05c63c86bc53f9ec77f940c7b7d0c380a451280c12c1d",
+      "tests": 3,
+      "commit": "4042a0f885e4ef0c0e9d346fa6c53860ba9fcf84"
     }
   ]
 }
