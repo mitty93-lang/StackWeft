@@ -1,0 +1,12 @@
+{
+  "id": "windowtally",
+  "version": "0.1.0",
+  "source": "releases/windowtally/v0.1.0",
+  "zip": "releases/windowtally/StackWeft-windowtally-v0.1.0.zip",
+  "sha256": "d317be3a0f19469e0e2658ff83912b950fa8a4bdf67e5b50df39af9ec62fc4d4",
+  "tests": 3,
+  "commit": "9a1d95e94109826b0c4d3bf4c2eafac72510ed48",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/9a1d95e94109826b0c4d3bf4c2eafac72510ed48/releases/windowtally/StackWeft-windowtally-v0.1.0.zip",
+  "catalogue_id": "SW-09-03",
+  "derived_from": "08ad9e6d61ae68c89bb0775a7f6c36fb393fe2f5"
+}

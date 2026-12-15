@@ -1074,3 +1074,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 [Model card](models/meterbend-v0.1.0/MODEL-CARD.md) · [Complete weights](https://github.com/mitty93-lang/StackWeft/blob/da98f8cfecc906c2032e2588766e009fd46bf6f9/releases/meterbend/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/da98f8cfecc906c2032e2588766e009fd46bf6f9/releases/meterbend/v0.1.0/verified-run/evaluation.json) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/da98f8cfecc906c2032e2588766e009fd46bf6f9/releases/meterbend/StackWeft-meterbend-v0.1.0.zip).
 
 </details>
+
+- **WindowTally v0.1.0**. Compare batching windows on saved jobs. [Quick start](releases/windowtally/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9a1d95e94109826b0c4d3bf4c2eafac72510ed48/releases/windowtally/StackWeft-windowtally-v0.1.0.zip) · [Receipt](publication/windowtally-v0.1.0.json).

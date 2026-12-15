@@ -1369,6 +1369,15 @@
       "sha256": "c364a50ef11053286ff27b9057ab6ceb5b3b38ae8ecb2cb1dfb86b0215b6a5ea",
       "tests": 10,
       "commit": "f974c46f382f371a34e7d4ac1415e7d264ba1516"
+    },
+    {
+      "id": "windowtally",
+      "version": "0.1.0",
+      "source": "releases/windowtally/v0.1.0",
+      "zip": "releases/windowtally/StackWeft-windowtally-v0.1.0.zip",
+      "sha256": "d317be3a0f19469e0e2658ff83912b950fa8a4bdf67e5b50df39af9ec62fc4d4",
+      "tests": 3,
+      "commit": "9a1d95e94109826b0c4d3bf4c2eafac72510ed48"
     }
   ]
 }
