@@ -2,7 +2,9 @@
 
 ## Repository navigation
 
-**Latest indexed addition:** [RightsPin v0.1.0](releases/rightspin/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/91f195fbbe737784ed218e6d5217d2d315df3863/releases/rightspin/StackWeft-rightspin-v0.1.0.zip) · [Model card](models/rightspin-v0.1.0/MODEL-CARD.md). Record what a dataset DOI declares about reuse, and enforce your own allowed-license list. The separately evaluated metadata model underperformed the majority baseline and does not affect the gate.
+**Latest indexed addition:** [StreetDesk v0.1.0](releases/streetdesk/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/960b9a18c8037ce1af21339e6abfcf40f1283a44/releases/streetdesk/StackWeft-streetdesk-v0.1.0.zip) · [Model card](models/streetdesk-v0.1.0/MODEL-CARD.md). Forecast aggregate municipal request intake and flag days that exceed your review capacity. No individual service records are used.
+
+**Previous indexed addition:** [RightsPin v0.1.0](releases/rightspin/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/91f195fbbe737784ed218e6d5217d2d315df3863/releases/rightspin/StackWeft-rightspin-v0.1.0.zip) · [Model card](models/rightspin-v0.1.0/MODEL-CARD.md). Record what a dataset DOI declares about reuse, and enforce your own allowed-license list. The separately evaluated metadata model underperformed the majority baseline and does not affect the gate.
 
 **Previous indexed additions:** [AnchorAccess v0.1.0](releases/anchoraccess/v0.1.0/README.md) · [Tool ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e0cdfe0422f07fcc75f061a03b42ca2a0c5e3b91/releases/anchoraccess/StackWeft-anchoraccess-v0.1.0.zip) checks static web pages for accessibility regressions. [VowelFacet v0.1.0](models/vowelfacet-v0.1.0/MODEL-CARD.md) · [Model ZIP and weights](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b3f19622b4b3d7d7c05d9d71a07e64c0f2a1629b/releases/vowelfacet/StackWeft-vowelfacet-v0.1.0.zip) recognizes eleven archived vowel-feature classes.
 

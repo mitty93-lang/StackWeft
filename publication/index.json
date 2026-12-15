@@ -1306,6 +1306,15 @@
       "sha256": "e2c82526897058a329e020a32c0decf6e416e945711201062e0cfac3e49449c9",
       "tests": 10,
       "commit": "91f195fbbe737784ed218e6d5217d2d315df3863"
+    },
+    {
+      "id": "streetdesk",
+      "version": "0.1.0",
+      "source": "releases/streetdesk/v0.1.0",
+      "zip": "releases/streetdesk/StackWeft-streetdesk-v0.1.0.zip",
+      "sha256": "2787b44d6c0a0ef053dba8012cb4409b861b3e5b6f07dc8e7e6b9966b6b1dc65",
+      "tests": 9,
+      "commit": "960b9a18c8037ce1af21339e6abfcf40f1283a44"
     }
   ]
 }

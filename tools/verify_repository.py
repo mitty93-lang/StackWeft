@@ -78,6 +78,13 @@ def import_local(name, file):
 def model_inference(entry, weights):
     case = entry["id"]
     release = weights.parent.parent
+    if case.startswith("streetdesk-"):
+        r = weights.parent
+        result = subprocess.check_output([sys.executable, str(release / "streetdesk.py"),
+            "plan", str(r / "fixture.csv"), str(weights), "--capacity", "160"], cwd=release)
+        require(result == (r / "fixture-result.json").read_bytes(),
+                "StreetDesk exact capacity forecast changed")
+        return
     if case.startswith("rightspin-"):
         r = weights.parent
         result = subprocess.check_output([sys.executable, str(release / "rightspin.py"),

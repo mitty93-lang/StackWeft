@@ -1,0 +1,30 @@
+{
+  "id": "streetdesk-v0.1.0",
+  "name": "StreetDesk workload model",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "960b9a18c8037ce1af21339e6abfcf40f1283a44",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/960b9a18c8037ce1af21339e6abfcf40f1283a44/releases/streetdesk/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "8be58a8e6eb242b7a5321c3a1a7481255ceaa16e87e494e43c34b54f5f4ff270",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/960b9a18c8037ce1af21339e6abfcf40f1283a44/releases/streetdesk/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/960b9a18c8037ce1af21339e6abfcf40f1283a44/releases/streetdesk/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/960b9a18c8037ce1af21339e6abfcf40f1283a44/releases/streetdesk/StackWeft-streetdesk-v0.1.0.zip",
+  "archive_sha256": "2787b44d6c0a0ef053dba8012cb4409b861b3e5b6f07dc8e7e6b9966b6b1dc65",
+  "complete_weights": true,
+  "architecture": "Robust fitted weekday profile with monthly level correction and development reserve",
+  "held_out_records": 357,
+  "held_out_mae": 42.3277311,
+  "same_weekday_baseline_mae": 48.2689076,
+  "weekday_median_baseline_mae": 44.1092437,
+  "held_out_split_sha256": "2adf9f541e5e420e3a689c56a1f0ee36585e5819b3f424bedad59618bfa25a18",
+  "training_records": 1461,
+  "data_source": "https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2010-to-2019/76ig-c548",
+  "data_license": "NYC Open Data terms and use FAQ; MIT original software and model weights",
+  "data": "NYC Open Data 311 Street Condition aggregated daily citywide creation counts, 2014–2019; no individual records",
+  "catalogue_ids": [
+    "SW-26-04",
+    "SW-07-02"
+  ],
+  "run": "python streetdesk.py plan verified-run/fixture.csv verified-run/weights.json --capacity 160",
+  "holdout_scope": "357 days from complete 2019 calendar weeks; fixed historical forecasts issued with past data only."
+}

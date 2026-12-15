@@ -1,0 +1,86 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T07:35:00Z",
+  "execution_kind": "regular scheduled paired slot",
+  "base_commit": "9b4f60b878cf6edda68d2954881bd64abf744fdb",
+  "artifact_commit": "960b9a18c8037ce1af21339e6abfcf40f1283a44",
+  "release": {
+    "id": "streetdesk",
+    "version": "0.1.0",
+    "source": "releases/streetdesk/v0.1.0",
+    "zip": "releases/streetdesk/StackWeft-streetdesk-v0.1.0.zip",
+    "sha256": "2787b44d6c0a0ef053dba8012cb4409b861b3e5b6f07dc8e7e6b9966b6b1dc65",
+    "tests": 9,
+    "commit": "960b9a18c8037ce1af21339e6abfcf40f1283a44"
+  },
+  "archive_bytes": 21542,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2010-to-2019/76ig-c548",
+  "snapshot_sha256": "9ee6d6a3b235c4612db7f135381b01c036188bb7b60d45aa6dd3929d80c2c013",
+  "weights_sha256": "8be58a8e6eb242b7a5321c3a1a7481255ceaa16e87e494e43c34b54f5f4ff270",
+  "holdout": {
+    "development": {
+      "blend": {
+        "bias": -5.2692308,
+        "mae": 55.2472527,
+        "rmse": 80.8212993,
+        "rows": 364
+      },
+      "seasonal-shape": {
+        "bias": -9.9148352,
+        "mae": 54.8214286,
+        "rmse": 78.1417597,
+        "rows": 364
+      },
+      "weekly-shape": {
+        "bias": -18.7197802,
+        "mae": 58.8241758,
+        "rmse": 86.1581092,
+        "rows": 364
+      }
+    },
+    "fit_days": 1461,
+    "heldout": {
+      "blend": {
+        "bias": -2.9159664,
+        "mae": 40.8151261,
+        "rmse": 56.5855491,
+        "rows": 357
+      },
+      "same-weekday": {
+        "bias": 2.1344538,
+        "mae": 48.2689076,
+        "rmse": 67.6213299,
+        "rows": 357
+      },
+      "seasonal-shape": {
+        "bias": -6.5406162,
+        "mae": 42.3277311,
+        "rmse": 58.0862153,
+        "rows": 357
+      },
+      "weekday-median": {
+        "bias": 0.719888,
+        "mae": 44.1092437,
+        "rmse": 60.1949447,
+        "rows": 357
+      },
+      "weekly-shape": {
+        "bias": -12.6638655,
+        "mae": 44.9271709,
+        "rmse": 62.6743171,
+        "rows": 357
+      }
+    },
+    "heldout_end": "2019-12-29",
+    "heldout_sha256": "2adf9f541e5e420e3a689c56a1f0ee36585e5819b3f424bedad59618bfa25a18",
+    "heldout_start": "2019-01-07",
+    "heldout_within_planning_reserve": 331,
+    "reserve": 93,
+    "selected": "seasonal-shape",
+    "snapshot_sha256": "9ee6d6a3b235c4612db7f135381b01c036188bb7b60d45aa6dd3929d80c2c013"
+  },
+  "new_qualified_objectives": {
+    "SW-26-04": "Aggregate public-service incoming workload forecasts and explicit staffing-capacity shortfall gate; no individual service decisions"
+  }
+}

@@ -908,6 +908,14 @@
         "cycle": "2026-12-13T19:05:00Z"
       }
     ],
+    "SW-26-04": [
+      {
+        "project": "StreetDesk",
+        "receipt": "publication/paired-cycle-20261215T0735Z.json",
+        "source": "releases/streetdesk/v0.1.0/README.md",
+        "cycle": "2026-12-15T07:35:00Z"
+      }
+    ],
     "SW-26-05": [
       {
         "project": "TransitBench",
@@ -1067,7 +1075,6 @@
     "SW-23-06",
     "SW-24-01",
     "SW-24-05",
-    "SW-26-04",
     "SW-27-01",
     "SW-27-02",
     "SW-27-03",
@@ -1092,13 +1099,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 46,
+      "product": 47,
       "resource": 7,
       "service": 16,
       "tool": 25
     },
     "without_increment": {
-      "product": 42,
+      "product": 41,
       "resource": 3,
       "service": 32,
       "tool": 10
@@ -1165,7 +1172,7 @@
       "Research and model development": 3,
       "Retrieval and enterprise knowledge": 5,
       "Robotics, edge and physical automation": 4,
-      "Science, engineering and public services": 5,
+      "Science, engineering and public services": 6,
       "Security, safety and privacy": 0,
       "Software engineering and IT": 1
     },
@@ -1197,11 +1204,11 @@
       "Research and model development": 3,
       "Retrieval and enterprise knowledge": 1,
       "Robotics, edge and physical automation": 2,
-      "Science, engineering and public services": 1,
+      "Science, engineering and public services": 0,
       "Security, safety and privacy": 6,
       "Software engineering and IT": 5
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261215T0705Z.json"
+  "last_receipt": "publication/paired-cycle-20261215T0735Z.json"
 }
