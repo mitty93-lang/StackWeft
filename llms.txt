@@ -501,3 +501,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [LocalBatch](releases/localbatch/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0b06375483d33ca2ddc90c5273ac53a1ac9b8eda/releases/localbatch/StackWeft-localbatch-v0.1.0.zip) · [Existing model reuse](releases/localbatch/v0.1.0/MODEL-REUSE.md) · [Receipt](publication/paired-cycle-20261215T1605Z.json)
 
 - [ReleaseGate](releases/releasegate/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/4ac912249b462dcb64c692aa9ff27dc2b7636e9d/releases/releasegate/StackWeft-releasegate-v0.1.0.zip) · [Receipt](publication/paired-cycle-20261215T1705Z.json)
+
+- **WindowBudget v0.1.0**. Evaluate batching windows against a measured budget. [Source](https://github.com/mitty93-lang/StackWeft/tree/7f6c990801815afd032be40420516e2f4c92b795/releases/windowbudget/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7f6c990801815afd032be40420516e2f4c92b795/releases/windowbudget/StackWeft-windowbudget-v0.1.0.zip) · [Receipt](publication/windowbudget-v0.1.0.json).

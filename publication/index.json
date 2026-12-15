@@ -1504,6 +1504,15 @@
       "sha256": "b9ef8997cc90c7e62872f50f6551ef4955435042f6cf6fdcc7e946eadc575113",
       "tests": 6,
       "commit": "4ac912249b462dcb64c692aa9ff27dc2b7636e9d"
+    },
+    {
+      "id": "windowbudget",
+      "version": "0.1.0",
+      "source": "releases/windowbudget/v0.1.0",
+      "zip": "releases/windowbudget/StackWeft-windowbudget-v0.1.0.zip",
+      "sha256": "57fb3ec29c68b485a8e5fae925994225223110377a42b89be94be1cf93724ff1",
+      "tests": 3,
+      "commit": "7f6c990801815afd032be40420516e2f4c92b795"
     }
   ]
 }
