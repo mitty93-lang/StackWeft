@@ -534,6 +534,14 @@
         "cycle": "2026-12-14T17:35:00Z"
       }
     ],
+    "SW-11-04": [
+      {
+        "project": "RegisterScout",
+        "receipt": "publication/paired-cycle-20261215T0905Z.json",
+        "source": "releases/registerscout/v0.1.0/README.md",
+        "cycle": "2026-12-15T09:05:00Z"
+      }
+    ],
     "SW-11-05": [
       {
         "project": "IndicatorGraph",
@@ -1046,7 +1054,6 @@
     "SW-10-04",
     "SW-10-05",
     "SW-10-06",
-    "SW-11-04",
     "SW-12-05",
     "SW-12-06",
     "SW-14-01",
@@ -1112,13 +1119,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 48,
+      "product": 49,
       "resource": 7,
       "service": 16,
       "tool": 25
     },
     "without_increment": {
-      "product": 40,
+      "product": 39,
       "resource": 3,
       "service": 32,
       "tool": 10
@@ -1183,7 +1190,7 @@
       "Personal and workplace productivity": 3,
       "Predictive and decision intelligence": 6,
       "Research and model development": 3,
-      "Retrieval and enterprise knowledge": 5,
+      "Retrieval and enterprise knowledge": 6,
       "Robotics, edge and physical automation": 4,
       "Science, engineering and public services": 6,
       "Security, safety and privacy": 0,
@@ -1215,7 +1222,7 @@
       "Personal and workplace productivity": 3,
       "Predictive and decision intelligence": 0,
       "Research and model development": 3,
-      "Retrieval and enterprise knowledge": 1,
+      "Retrieval and enterprise knowledge": 0,
       "Robotics, edge and physical automation": 2,
       "Science, engineering and public services": 0,
       "Security, safety and privacy": 6,
@@ -1223,5 +1230,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261215T0835Z.json"
+  "last_receipt": "publication/paired-cycle-20261215T0905Z.json"
 }

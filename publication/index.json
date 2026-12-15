@@ -1333,6 +1333,15 @@
       "sha256": "c16a4a7d85fa7519bac2906cd0e5f496e9eddbda325f02309c80ab3b99c62ad2",
       "tests": 7,
       "commit": "272eccb06df9b381448947d5948eab2b3b700291"
+    },
+    {
+      "id": "registerscout",
+      "version": "0.1.0",
+      "source": "releases/registerscout/v0.1.0",
+      "zip": "releases/registerscout/StackWeft-registerscout-v0.1.0.zip",
+      "sha256": "13077bd7952866454e74840490a36c79127d2893ec1611510669d9006bf755fa",
+      "tests": 9,
+      "commit": "1e95ee73756709f16993f7b45fcc495ffbccbae3"
     }
   ]
 }

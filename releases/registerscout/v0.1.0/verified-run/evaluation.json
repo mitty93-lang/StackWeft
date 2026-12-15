@@ -1,0 +1,15 @@
+{
+  "development_correct": {
+    "120": 124,
+    "240": 132,
+    "400": 129
+  },
+  "development_records": 159,
+  "heldout_correct": 118,
+  "holdout_records": 141,
+  "holdout_sha256": "41438210f0fdcc167db12553af058f9d64170acdcd7680823f810d8cff93908a",
+  "majority_correct": 37,
+  "selected_vocabulary": 240,
+  "snapshot_sha256": "7f72c8f09b1e2b25ec70be454487c184e184d63225e103d4df6b0befb6a86ead",
+  "train_records": 372
+}

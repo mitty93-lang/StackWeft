@@ -1,0 +1,29 @@
+{
+  "predictions": [
+    {
+      "known_terms": 8,
+      "next_score_gap": 3.56985202,
+      "suggestion": "energy-department"
+    },
+    {
+      "known_terms": 3,
+      "next_score_gap": 7.62469305,
+      "suggestion": "environmental-protection-agency"
+    },
+    {
+      "known_terms": 2,
+      "next_score_gap": 10.15526628,
+      "suggestion": "federal-aviation-administration"
+    },
+    {
+      "known_terms": 16,
+      "next_score_gap": 11.05106375,
+      "suggestion": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "known_terms": 10,
+      "next_score_gap": 11.04256079,
+      "suggestion": "fish-and-wildlife-service"
+    }
+  ]
+}

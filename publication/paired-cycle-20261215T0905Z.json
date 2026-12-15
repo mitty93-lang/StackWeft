@@ -1,0 +1,39 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T09:05:00Z",
+  "execution_kind": "regular scheduled paired slot",
+  "base_commit": "80161b584ee07f91097386e50e96903db8257a02",
+  "artifact_commit": "1e95ee73756709f16993f7b45fcc495ffbccbae3",
+  "release": {
+    "id": "registerscout",
+    "version": "0.1.0",
+    "source": "releases/registerscout/v0.1.0",
+    "zip": "releases/registerscout/StackWeft-registerscout-v0.1.0.zip",
+    "sha256": "13077bd7952866454e74840490a36c79127d2893ec1611510669d9006bf755fa",
+    "tests": 9,
+    "commit": "1e95ee73756709f16993f7b45fcc495ffbccbae3"
+  },
+  "archive_bytes": 70370,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://www.federalregister.gov/developers/documentation/api/v1",
+  "data_sha256": "7f72c8f09b1e2b25ec70be454487c184e184d63225e103d4df6b0befb6a86ead",
+  "weights_sha256": "682c35c828812e961a2208825d6d15986759d3f19927c093d4dfba2f517a488a",
+  "holdout": {
+    "development_correct": {
+      "120": 124,
+      "240": 132,
+      "400": 129
+    },
+    "development_records": 159,
+    "heldout_correct": 118,
+    "holdout_records": 141,
+    "holdout_sha256": "41438210f0fdcc167db12553af058f9d64170acdcd7680823f810d8cff93908a",
+    "majority_correct": 37,
+    "selected_vocabulary": 240,
+    "snapshot_sha256": "7f72c8f09b1e2b25ec70be454487c184e184d63225e103d4df6b0befb6a86ead",
+    "train_records": 372
+  },
+  "new_qualified_objectives": {
+    "SW-11-04": "SWO-0026 local full-text metadata search, agency facets and original official source citations; no Elastic API equivalence"
+  }
+}
