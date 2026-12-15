@@ -1,0 +1,56 @@
+{
+  "dpi": 75,
+  "pages": [
+    {
+      "file": "page-1.ppm",
+      "masks": [
+        [
+          0,
+          0,
+          638,
+          95
+        ],
+        [
+          30,
+          90,
+          300,
+          112
+        ]
+      ],
+      "sha256": "8be7cb60f70208bd23d0702eafc0cfab13a9880cd93045ce43aa47a703104b6b"
+    },
+    {
+      "file": "page-2.ppm",
+      "masks": [
+        [
+          20,
+          14,
+          618,
+          58
+        ]
+      ],
+      "sha256": "a7f28830652ef481882cb96b92121cd21bd61afbdf927672f6f53ab7f31fa3c2"
+    },
+    {
+      "file": "page-3.ppm",
+      "masks": [],
+      "sha256": "7db0786c83001b574af1f12c539bd9678d08a0e98fafca5a9a8e175f6126fcf4"
+    },
+    {
+      "file": "page-4.ppm",
+      "masks": [],
+      "sha256": "dace966636acd7304f540b4bded1b09dacdbaf12e3247c6e42074e983d336ebe"
+    },
+    {
+      "file": "page-5.ppm",
+      "masks": [],
+      "sha256": "159e65e15c0ec9a96b9e181eee3c8fe3c1ee272e7cf6f599b65de3b87031e645"
+    },
+    {
+      "file": "page-6.ppm",
+      "masks": [],
+      "sha256": "ba43ee49665c47bb42b188aefe7a37b65d85014a17d0ba8bc78e1c86661c4a2e"
+    }
+  ],
+  "schema": "paperveil.plan.v1"
+}

@@ -1,0 +1,62 @@
+{
+  "creator": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "details": [
+    {
+      "changed_pixels": 63031,
+      "final_rgb_sha256": "29c627c9420f6021d88928bc3c9ff543fde68375b8adc5a741a36d89c475f81e",
+      "height": 825,
+      "masked_pixels": 65200,
+      "page": 1,
+      "source_ppm_sha256": "8be7cb60f70208bd23d0702eafc0cfab13a9880cd93045ce43aa47a703104b6b",
+      "width": 638
+    },
+    {
+      "changed_pixels": 25180,
+      "final_rgb_sha256": "570072efd2f81fd385e7c564ba843a188a78282cf3077391387700b80d4babcb",
+      "height": 825,
+      "masked_pixels": 26312,
+      "page": 2,
+      "source_ppm_sha256": "a7f28830652ef481882cb96b92121cd21bd61afbdf927672f6f53ab7f31fa3c2",
+      "width": 638
+    },
+    {
+      "changed_pixels": 0,
+      "final_rgb_sha256": "aa1101a70764d63d9ca7a2b648386950c334dd9c15add215b44fd1fe72b51fdb",
+      "height": 825,
+      "masked_pixels": 0,
+      "page": 3,
+      "source_ppm_sha256": "7db0786c83001b574af1f12c539bd9678d08a0e98fafca5a9a8e175f6126fcf4",
+      "width": 638
+    },
+    {
+      "changed_pixels": 0,
+      "final_rgb_sha256": "47ffff805c39a5a56e610d4de8608f4ab24208eb6a268780d8eedbb445d9f8a7",
+      "height": 825,
+      "masked_pixels": 0,
+      "page": 4,
+      "source_ppm_sha256": "dace966636acd7304f540b4bded1b09dacdbaf12e3247c6e42074e983d336ebe",
+      "width": 638
+    },
+    {
+      "changed_pixels": 0,
+      "final_rgb_sha256": "5c6d81eaa9bc4bd291932bb5191944bd18fe9acaa2898bfa4371a4888f655df3",
+      "height": 825,
+      "masked_pixels": 0,
+      "page": 5,
+      "source_ppm_sha256": "159e65e15c0ec9a96b9e181eee3c8fe3c1ee272e7cf6f599b65de3b87031e645",
+      "width": 638
+    },
+    {
+      "changed_pixels": 0,
+      "final_rgb_sha256": "9ad2d1c005bb3ebd991632897bcf7b34ac9d3db7cf0620213df85795c91abea2",
+      "height": 825,
+      "masked_pixels": 0,
+      "page": 6,
+      "source_ppm_sha256": "ba43ee49665c47bb42b188aefe7a37b65d85014a17d0ba8bc78e1c86661c4a2e",
+      "width": 638
+    }
+  ],
+  "plan_sha256": "c568869ae5a4820a7d78568e7f6ffdd4106bbd14011c0c3e079688540a45de50",
+  "raster_only_pdf_sha256": "11b75732be77628a6e9537d063f1797bcae74629b3aa72102145fe6f542a545f",
+  "schema": "paperveil.receipt.v1"
+}

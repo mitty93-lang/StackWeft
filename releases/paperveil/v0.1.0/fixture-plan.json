@@ -1,0 +1,36 @@
+{
+  "dpi": 75,
+  "pages": [
+    {
+      "file": "page-1.ppm.gz",
+      "masks": [
+        [
+          0,
+          0,
+          638,
+          95
+        ],
+        [
+          30,
+          90,
+          300,
+          112
+        ]
+      ],
+      "sha256": "8be7cb60f70208bd23d0702eafc0cfab13a9880cd93045ce43aa47a703104b6b"
+    },
+    {
+      "file": "page-2.ppm.gz",
+      "masks": [
+        [
+          20,
+          14,
+          618,
+          58
+        ]
+      ],
+      "sha256": "a7f28830652ef481882cb96b92121cd21bd61afbdf927672f6f53ab7f31fa3c2"
+    }
+  ],
+  "schema": "paperveil.plan.v1"
+}

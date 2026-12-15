@@ -1,0 +1,26 @@
+{
+  "creator": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "details": [
+    {
+      "changed_pixels": 63031,
+      "final_rgb_sha256": "29c627c9420f6021d88928bc3c9ff543fde68375b8adc5a741a36d89c475f81e",
+      "height": 825,
+      "masked_pixels": 65200,
+      "page": 1,
+      "source_ppm_sha256": "8be7cb60f70208bd23d0702eafc0cfab13a9880cd93045ce43aa47a703104b6b",
+      "width": 638
+    },
+    {
+      "changed_pixels": 25180,
+      "final_rgb_sha256": "570072efd2f81fd385e7c564ba843a188a78282cf3077391387700b80d4babcb",
+      "height": 825,
+      "masked_pixels": 26312,
+      "page": 2,
+      "source_ppm_sha256": "a7f28830652ef481882cb96b92121cd21bd61afbdf927672f6f53ab7f31fa3c2",
+      "width": 638
+    }
+  ],
+  "plan_sha256": "4e3a86b02c945171e22d744b3b3e75a9b804cb4821e994cdf1d762f8bd55b8af",
+  "raster_only_pdf_sha256": "de8d80514bf989c6d1c3bea30a80662e4b68318485fbafad7abd8ff44f59ef9a",
+  "schema": "paperveil.receipt.v1"
+}
