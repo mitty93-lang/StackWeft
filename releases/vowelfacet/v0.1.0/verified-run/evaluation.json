@@ -1,0 +1,16 @@
+{
+  "centroid_baseline_correct": 168,
+  "chosen": "speaker-prototypes",
+  "fixed_class_baseline_correct": 42,
+  "grouped_cv_correct": {
+    "centroid": 236,
+    "kmeans4": 240,
+    "speaker-prototypes": 256
+  },
+  "holdout_speakers": 7,
+  "test_correct": 239,
+  "test_rows": 462,
+  "test_sha256": "990375c33809a27ffbbd0d96530213203b181c89f2c349f9ac53881c87f0f21e",
+  "train_rows": 528,
+  "training_speakers": 8
+}

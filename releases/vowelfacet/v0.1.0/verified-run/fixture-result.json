@@ -1,0 +1,20 @@
+{
+  "predictions": [
+    {
+      "class": 0,
+      "distance": 2.007175315
+    },
+    {
+      "class": 1,
+      "distance": 4.55808994
+    },
+    {
+      "class": 2,
+      "distance": 1.997307764
+    },
+    {
+      "class": 3,
+      "distance": 1.645072206
+    }
+  ]
+}
