@@ -1,0 +1,236 @@
+{
+  "baselines": {
+    "always_unsupported": {
+      "correct": 1180,
+      "macro_accuracy": 0.25,
+      "total": 1270
+    }
+  },
+  "development": {
+    "0": {
+      "correct": 266,
+      "macro_accuracy": 0.97272727,
+      "per_class": {
+        "date": [
+          20,
+          20
+        ],
+        "time": [
+          19,
+          20
+        ],
+        "timer": [
+          20,
+          20
+        ],
+        "unsupported": [
+          207,
+          220
+        ]
+      },
+      "total": 280,
+      "unsupported_routed": 13
+    },
+    "0.5": {
+      "correct": 268,
+      "macro_accuracy": 0.975,
+      "per_class": {
+        "date": [
+          20,
+          20
+        ],
+        "time": [
+          19,
+          20
+        ],
+        "timer": [
+          20,
+          20
+        ],
+        "unsupported": [
+          209,
+          220
+        ]
+      },
+      "total": 280,
+      "unsupported_routed": 11
+    },
+    "1.0": {
+      "correct": 268,
+      "macro_accuracy": 0.96363636,
+      "per_class": {
+        "date": [
+          19,
+          20
+        ],
+        "time": [
+          19,
+          20
+        ],
+        "timer": [
+          20,
+          20
+        ],
+        "unsupported": [
+          210,
+          220
+        ]
+      },
+      "total": 280,
+      "unsupported_routed": 10
+    },
+    "2.0": {
+      "correct": 272,
+      "macro_accuracy": 0.96818182,
+      "per_class": {
+        "date": [
+          19,
+          20
+        ],
+        "time": [
+          19,
+          20
+        ],
+        "timer": [
+          20,
+          20
+        ],
+        "unsupported": [
+          214,
+          220
+        ]
+      },
+      "total": 280,
+      "unsupported_routed": 6
+    },
+    "3.0": {
+      "correct": 273,
+      "macro_accuracy": 0.95795455,
+      "per_class": {
+        "date": [
+          19,
+          20
+        ],
+        "time": [
+          18,
+          20
+        ],
+        "timer": [
+          20,
+          20
+        ],
+        "unsupported": [
+          216,
+          220
+        ]
+      },
+      "total": 280,
+      "unsupported_routed": 4
+    },
+    "4.0": {
+      "correct": 272,
+      "macro_accuracy": 0.94545455,
+      "per_class": {
+        "date": [
+          18,
+          20
+        ],
+        "time": [
+          18,
+          20
+        ],
+        "timer": [
+          20,
+          20
+        ],
+        "unsupported": [
+          216,
+          220
+        ]
+      },
+      "total": 280,
+      "unsupported_routed": 4
+    },
+    "6.0": {
+      "correct": 268,
+      "macro_accuracy": 0.88409091,
+      "per_class": {
+        "date": [
+          17,
+          20
+        ],
+        "time": [
+          16,
+          20
+        ],
+        "timer": [
+          18,
+          20
+        ],
+        "unsupported": [
+          217,
+          220
+        ]
+      },
+      "total": 280,
+      "unsupported_routed": 3
+    },
+    "8.0": {
+      "correct": 269,
+      "macro_accuracy": 0.8625,
+      "per_class": {
+        "date": [
+          17,
+          20
+        ],
+        "time": [
+          14,
+          20
+        ],
+        "timer": [
+          18,
+          20
+        ],
+        "unsupported": [
+          220,
+          220
+        ]
+      },
+      "total": 280,
+      "unsupported_routed": 0
+    }
+  },
+  "guarded_holdout_actions": {
+    "date": 3,
+    "time": 1,
+    "timer": 7,
+    "unsupported": 0
+  },
+  "holdout": {
+    "correct": 1221,
+    "macro_accuracy": 0.94088983,
+    "per_class": {
+      "date": [
+        28,
+        30
+      ],
+      "time": [
+        27,
+        30
+      ],
+      "timer": [
+        29,
+        30
+      ],
+      "unsupported": [
+        1137,
+        1180
+      ]
+    },
+    "total": 1270,
+    "unsupported_routed": 43
+  },
+  "selected_margin": 0.5,
+  "test_sha256": "e2b8a6ee2f7c4646c57f4a612cd4dfcfca0bab059567b2bfe563a1cc6fec16cb",
+  "training_records": 999
+}

@@ -1,0 +1,20 @@
+{
+  "predictions": [
+    {
+      "intent": "date",
+      "margin": 0.65481481
+    },
+    {
+      "intent": "time",
+      "margin": 12.30157855
+    },
+    {
+      "intent": "timer",
+      "margin": 30.68770531
+    },
+    {
+      "intent": "unsupported",
+      "margin": 7.03941985
+    }
+  ]
+}
