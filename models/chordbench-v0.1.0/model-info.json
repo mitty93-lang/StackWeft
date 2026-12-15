@@ -1,0 +1,25 @@
+{
+  "id": "chordbench-v0.1.0",
+  "name": "ChordBench harmony transitions",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "65c9d406caa3b786e83257fac9aa8c83e3abc77c",
+  "weights": "https://github.com/mitty93-lang/StackWeft/blob/65c9d406caa3b786e83257fac9aa8c83e3abc77c/releases/chordbench/v0.1.0/verified-run/weights.json",
+  "weights_sha256": "69150c6752aa99764d0a7997c48a496527ab526dde68cfe1004043a378f2d790",
+  "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/65c9d406caa3b786e83257fac9aa8c83e3abc77c/releases/chordbench/v0.1.0/verified-run/evaluation.json",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/65c9d406caa3b786e83257fac9aa8c83e3abc77c/releases/chordbench/v0.1.0",
+  "zip": "https://github.com/mitty93-lang/StackWeft/blob/65c9d406caa3b786e83257fac9aa8c83e3abc77c/releases/chordbench/StackWeft-chordbench-v0.1.0.zip",
+  "archive_sha256": "306f335bf80670a583de3ff1e8a8ffd837b714d5ae61b2cf468d203f1564bc49",
+  "complete_weights": true,
+  "architecture": "First-order empirical transition counts",
+  "training_records": 2760,
+  "held_out_records": 272,
+  "held_out_accuracy": 0.29044117647058826,
+  "held_out_split_sha256": "42e37f6ad506b5cfaf00967de3f330d4545d162c006a70b0f62be46845273309",
+  "data_source": "https://archive.ics.uci.edu/dataset/298/bach+choral+harmony",
+  "data_license": "CC BY 4.0 upstream; original code and fitted model MIT",
+  "catalogue_ids": [
+    "SW-19-06",
+    "SW-07-02"
+  ]
+}

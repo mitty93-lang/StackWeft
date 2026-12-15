@@ -1,0 +1,33 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-15T11:35:00Z",
+  "execution_kind": "regular scheduled paired slot",
+  "base_commit": "2ebe67e7033ac15b8abb1ea508eb74e1db46d2d0",
+  "artifact_commit": "65c9d406caa3b786e83257fac9aa8c83e3abc77c",
+  "release": {
+    "id": "chordbench",
+    "version": "0.1.0",
+    "source": "releases/chordbench/v0.1.0",
+    "zip": "releases/chordbench/StackWeft-chordbench-v0.1.0.zip",
+    "sha256": "306f335bf80670a583de3ff1e8a8ffd837b714d5ae61b2cf468d203f1564bc49",
+    "tests": 6,
+    "commit": "65c9d406caa3b786e83257fac9aa8c83e3abc77c"
+  },
+  "archive_bytes": 9125,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "data_source": "https://archive.ics.uci.edu/dataset/298/bach+choral+harmony",
+  "weights_sha256": "69150c6752aa99764d0a7997c48a496527ab526dde68cfe1004043a378f2d790",
+  "holdout": {
+    "heldout_changes": 272,
+    "heldout_chorales": 5,
+    "heldout_sha256": "42e37f6ad506b5cfaf00967de3f330d4545d162c006a70b0f62be46845273309",
+    "majority": 36,
+    "top1": 79,
+    "top5": 170,
+    "train_changes": 2760,
+    "unseen_predecessors": 1
+  },
+  "new_qualified_objectives": {
+    "SW-19-06": "Local harmony reference and triad audition subset"
+  }
+}

@@ -1387,6 +1387,15 @@
       "sha256": "e07d5da6dbabd760d4b414915e2ce9f0a22c9482349758fc6df164a97e1c6fe7",
       "tests": 10,
       "commit": "1469a9a5e576bc1d3bfdf61e829eb1fcfb4eb6ed"
+    },
+    {
+      "id": "chordbench",
+      "version": "0.1.0",
+      "source": "releases/chordbench/v0.1.0",
+      "zip": "releases/chordbench/StackWeft-chordbench-v0.1.0.zip",
+      "sha256": "306f335bf80670a583de3ff1e8a8ffd837b714d5ae61b2cf468d203f1564bc49",
+      "tests": 6,
+      "commit": "65c9d406caa3b786e83257fac9aa8c83e3abc77c"
     }
   ]
 }
