@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" role="img" aria-labelledby="title description">
+<title id="title">Honolulu observed sea level time-lapse</title>
+<desc id="description">Observed NOAA heights and historical fit for 2023-04-15 UTC. Heights in metres relative to MLLW. A marker advances across one historical day, not a current tide forecast.</desc>
+<rect width="960" height="400" fill="#0d1a29"/>
+<text x="32" y="40" fill="#f7f7ff" font-size="22">Honolulu NOAA 1612340 • 2023-04-15 UTC</text>
+<text x="32" y="64" fill="#f7f7ff" font-size="15">metres relative to MLLW • verified hourly observations</text>
+<text x="18" y="91" fill="#f7f7ff" font-size="13">0.600</text>
+<text x="18" y="324" fill="#f7f7ff" font-size="13">-0.022</text>
+<path d="M 96 85 V 320 H 876" fill="none" stroke="#aabbd0"/>
+<text x="92" y="350" fill="#f7f7ff" font-size="14">00:00</text><text x="852" y="350" fill="#f7f7ff" font-size="14">23:00</text>
+<polyline points="96.0,252.371 129.913,259.55 163.826,268.24 197.739,270.129 231.652,268.24 265.565,245.571 299.478,225.169 333.391,191.543 367.304,153.384 401.217,119.759 435.13,104.268 469.043,116.359 502.957,131.093 536.87,162.83 570.783,205.145 604.696,244.059 638.609,279.952 672.522,300.732 706.435,304.887 740.348,294.686 774.261,277.685 808.174,245.949 842.087,223.28 876.0,205.523" fill="none" stroke="#67e8f9" stroke-width="2"/>
+<polyline points="96.0,241.415 129.913,250.86 163.826,259.172 197.739,261.439 231.652,253.883 265.565,234.992 299.478,206.656 333.391,173.031 367.304,139.783 401.217,113.714 435.13,100.113 469.043,102.379 502.957,121.648 536.87,154.518 570.783,195.699 604.696,236.881 638.609,270.884 672.522,291.664 706.435,297.331 740.348,288.641 774.261,269.373 808.174,245.949 842.087,224.791 876.0,210.812" fill="none" stroke="#fbbf24" stroke-width="2"/>
+<text x="510" y="377" fill="#fbbf24" font-size="14">historical fitted line (yellow)</text>
+<circle cx="96.0" cy="252.371" r="6" fill="#ffffff"><animate attributeName="cx" values="96.0;129.913;163.826;197.739;231.652;265.565;299.478;333.391;367.304;401.217;435.13;469.043;502.957;536.87;570.783;604.696;638.609;672.522;706.435;740.348;774.261;808.174;842.087;876.0" dur="8s" repeatCount="indefinite"/><animate attributeName="cy" values="252.371;259.55;268.24;270.129;268.24;245.571;225.169;191.543;153.384;119.759;104.268;116.359;131.093;162.83;205.145;244.059;279.952;300.732;304.887;294.686;277.685;245.949;223.28;205.523" dur="8s" repeatCount="indefinite"/></circle>
+<text x="96" y="377" fill="#67e8f9" font-size="14">verified observed line (cyan)</text>
+</svg>
