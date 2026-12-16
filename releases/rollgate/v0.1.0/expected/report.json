@@ -1,0 +1,10 @@
+{
+  "early_promotion_rejected": true,
+  "genuine_candidate_planning_pass": true,
+  "genuine_candidate_tamper_rejected": true,
+  "hypothetical_failure_control_held": true,
+  "nonempty_badge_baseline_would_start_without_observations": true,
+  "qualified_fallback_restored": true,
+  "stale_receipt_rejected": true,
+  "wrong_rollback_artifact_rejected": true
+}

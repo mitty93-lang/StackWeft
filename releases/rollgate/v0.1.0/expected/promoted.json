@@ -1,0 +1,20 @@
+{
+  "active_sha": "2948198b2cff7e67b631aef8592838999deb9d8305155659a1dd7d18fdd55126",
+  "candidate_sha": "2948198b2cff7e67b631aef8592838999deb9d8305155659a1dd7d18fdd55126",
+  "fallback_sha": "7aee03e27c7d5e658a6674314651da8705ecbcbb182915f403fd39959e7dcb96",
+  "generation": 4,
+  "observations": {
+    "planning": {
+      "receipt_sha256": "a5b7ce20ed282a08855ed4ebe5a5ee60aa1b1ba0316040ae21ab3643ea769423",
+      "reviewer": "role-planning",
+      "status": "pass"
+    },
+    "tamper-rejection": {
+      "receipt_sha256": "008c5101b60d3e20ed4cc2f56b55a43d873e05ba510d32b102186624f1d6d38a",
+      "reviewer": "role-boundary",
+      "status": "pass"
+    }
+  },
+  "phase": "promoted",
+  "schema": "stackweft.rollgate.v1"
+}

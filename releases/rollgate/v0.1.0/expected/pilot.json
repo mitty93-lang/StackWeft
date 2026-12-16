@@ -1,0 +1,9 @@
+{
+  "active_sha": "7aee03e27c7d5e658a6674314651da8705ecbcbb182915f403fd39959e7dcb96",
+  "candidate_sha": "2948198b2cff7e67b631aef8592838999deb9d8305155659a1dd7d18fdd55126",
+  "fallback_sha": "7aee03e27c7d5e658a6674314651da8705ecbcbb182915f403fd39959e7dcb96",
+  "generation": 1,
+  "observations": {},
+  "phase": "pilot",
+  "schema": "stackweft.rollgate.v1"
+}
