@@ -1,0 +1,23 @@
+{
+  "development": 802,
+  "development_from": "2016-12-21",
+  "development_mae": {
+    "global": 125.13840399,
+    "hour": 186.52805486,
+    "type": 187.8553616,
+    "weekend": 158.71072319
+  },
+  "heldout": 3976,
+  "heldout_mae": {
+    "global": 149.91876258,
+    "hour": 152.96856137,
+    "type": 152.64763581,
+    "weekend": 155.74195171
+  },
+  "holdout_from": "2017-09-16",
+  "holdout_sha256": "64e143be276cd34deaa5cc7f81156ecbf4752a38ba56a6101b715b0b983b18f7",
+  "member_sha256": "ea6a31aab095b15d3fd0c24a63d5d59822f1dd34922b09295179ea9c464a8d5b",
+  "selected": "global",
+  "source_sha256": "b8166d06d0376775a026eeee1a929836948bd4e7f84c03f3b1b08a0543df97b1",
+  "train": 2218
+}
