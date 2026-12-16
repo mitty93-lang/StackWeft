@@ -10,6 +10,6 @@ The local model suggests one of five issuing agencies from a Federal Register ti
     python registerscout.py train data/public-snapshot.json.gz replay
     diff -r verified-run replay
 
-[Data and exact reproduction](https://github.com/mitty93-lang/StackWeft/blob/1e95ee73756709f16993f7b45fcc495ffbccbae3/releases/registerscout/v0.1.0/PROVENANCE.md)
+[Data and exact reproduction](https://github.com/mitty93-lang/StackWeft/blob/d87031ad265a7387f5f84c1f15274215e94ba6b8/releases/registerscout/v0.1.0/PROVENANCE.md)
 
-[Complete source](https://github.com/mitty93-lang/StackWeft/tree/1e95ee73756709f16993f7b45fcc495ffbccbae3/releases/registerscout/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/1e95ee73756709f16993f7b45fcc495ffbccbae3/releases/registerscout/StackWeft-registerscout-v0.1.0.zip) · [Weights](https://github.com/mitty93-lang/StackWeft/blob/1e95ee73756709f16993f7b45fcc495ffbccbae3/releases/registerscout/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/1e95ee73756709f16993f7b45fcc495ffbccbae3/releases/registerscout/v0.1.0/verified-run/evaluation.json)
+[Complete source](https://github.com/mitty93-lang/StackWeft/tree/d87031ad265a7387f5f84c1f15274215e94ba6b8/releases/registerscout/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d87031ad265a7387f5f84c1f15274215e94ba6b8/releases/registerscout/StackWeft-registerscout-v0.1.0.zip) · [Weights](https://github.com/mitty93-lang/StackWeft/blob/d87031ad265a7387f5f84c1f15274215e94ba6b8/releases/registerscout/v0.1.0/verified-run/weights.json) · [Evaluation](https://github.com/mitty93-lang/StackWeft/blob/d87031ad265a7387f5f84c1f15274215e94ba6b8/releases/registerscout/v0.1.0/verified-run/evaluation.json)
