@@ -557,3 +557,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [AssuranceDocket: offline assurance evidence readiness](releases/assurancedocket/v0.1.0/README.md)
 - [AssuranceDocket verification receipt](publication/paired-cycle-20261216T0105Z.json)
+
+- [ChecksDesk: offline CI incident triage](releases/checksdesk/v0.1.0/README.md)
+- [ChecksDesk verification receipt](publication/paired-cycle-20261216T0135Z.json)

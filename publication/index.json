@@ -1684,6 +1684,15 @@
       "sha256": "b874ab830bcee0762f8663f0f9fb02411e150de857c2012f0f334000b2d691a8",
       "tests": 7,
       "commit": "7383fb12cef1a7cd183f5d8bda8420c1cc731e61"
+    },
+    {
+      "id": "checksdesk",
+      "version": "0.1.0",
+      "source": "releases/checksdesk/v0.1.0",
+      "zip": "releases/checksdesk/StackWeft-checksdesk-v0.1.0.zip",
+      "sha256": "43f2d9231f7c82a92fecc9aa6bbaf6d215b5fe86fcda6d1f52de909aca385969",
+      "tests": 5,
+      "commit": "700987fbd07a1742d35b2a9851647765668a5091"
     }
   ]
 }

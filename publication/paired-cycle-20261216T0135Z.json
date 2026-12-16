@@ -1,0 +1,31 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-16T01:35:00Z",
+  "execution_kind": "regular scheduled product scope; distinct catalogue increment",
+  "base_commit": "009c40d15d3ba40e2adbde43366891e8e95f5e34",
+  "artifact_commit": "700987fbd07a1742d35b2a9851647765668a5091",
+  "release": {
+    "id": "checksdesk",
+    "version": "0.1.0",
+    "source": "releases/checksdesk/v0.1.0",
+    "zip": "releases/checksdesk/StackWeft-checksdesk-v0.1.0.zip",
+    "sha256": "43f2d9231f7c82a92fecc9aa6bbaf6d215b5fe86fcda6d1f52de909aca385969",
+    "tests": 5,
+    "commit": "700987fbd07a1742d35b2a9851647765668a5091"
+  },
+  "archive_bytes": 12674,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-12-06": "Offline CI incident triage and evidence handoff preserving exact run attempts and same-commit recovery"
+  },
+  "scope": {
+    "category_complete": false,
+    "public_completed_attempts": 102,
+    "observed_terminal_failures": 11,
+    "exact_failed_steps_observed": 11,
+    "without_same_commit_recovery_in_capture": 11,
+    "model_hold_reason": "single workflow and eleven negative examples",
+    "no_live_outage_claim": true
+  }
+}
