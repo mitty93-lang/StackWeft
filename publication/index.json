@@ -1837,6 +1837,15 @@
       "sha256": "f6a7e432bb7a068f6170e44f4bf3e0d7edef6513dbcd235072caac0dd4dbb169",
       "tests": 3,
       "commit": "cc6f0e9029d4f52baeab220f3c75dcc46442105e"
+    },
+    {
+      "id": "batchbarrier",
+      "version": "0.1.0",
+      "source": "releases/batchbarrier/v0.1.0",
+      "zip": "releases/batchbarrier/StackWeft-batchbarrier-v0.1.0.zip",
+      "sha256": "274efeb247695855ae3f70d982608df5a58eb5ae2bc3c41c56427d459058710c",
+      "tests": 3,
+      "commit": "9c17ca155c9c276d1612dec76ab1b1761f0ae493"
     }
   ]
 }
