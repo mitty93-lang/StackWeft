@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchShapes v0.1.0.** Choose ordered inference batches from an explicit menu of compiled sequence widths. [Quickstart](releases/batchshapes/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/1b7f5e09d89b4fa1c0209f6fdc5f2f0164603778/releases/batchshapes/StackWeft-batchshapes-v0.1.0.zip) · [Release receipt](publication/batchshapes-v0.1.0.json).
+**Latest indexed release: ServeRecovery v0.1.0.** Verify a local inference backup before resuming queued work. The restored workspace preserved 237 completed rows and matched the original runner on 1,000 resumed rows. [Quickstart](releases/serverecovery/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3105ce1f588c5a0f8e6ba5be6100b9fce28f05a6/releases/serverecovery/StackWeft-serverecovery-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0605Z.json).
+
+**Previous indexed release: BatchShapes v0.1.0.** Choose ordered inference batches from an explicit menu of compiled sequence widths. [Quickstart](releases/batchshapes/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/1b7f5e09d89b4fa1c0209f6fdc5f2f0164603778/releases/batchshapes/StackWeft-batchshapes-v0.1.0.zip) · [Release receipt](publication/batchshapes-v0.1.0.json).
 
 **Previous indexed release: ServeBudget v0.1.0.** Run a bounded offline inference queue that defers oversized jobs and reopens cleanly between passes. Outputs matched both native runners on 4,213 original held-out rows. [Quickstart](releases/servebudget/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/06789e909ced3be84d626268447795bf9703d583/releases/servebudget/StackWeft-servebudget-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0535Z.json).
 

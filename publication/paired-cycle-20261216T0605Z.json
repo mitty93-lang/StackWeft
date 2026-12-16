@@ -1,0 +1,29 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-16T06:05:00Z",
+  "execution_kind": "scheduled product increment",
+  "base_commit": "3f0a8a65a5d342ae3fdf87bd24cde6418f56760e",
+  "artifact_commit": "3105ce1f588c5a0f8e6ba5be6100b9fce28f05a6",
+  "release": {
+    "id": "serverecovery",
+    "version": "0.1.0",
+    "source": "releases/serverecovery/v0.1.0",
+    "zip": "releases/serverecovery/StackWeft-serverecovery-v0.1.0.zip",
+    "sha256": "01e517ba9011c06faf66ffca22142be4813962edbaaa145051ffa0f443df4f78",
+    "tests": 4,
+    "commit": "3105ce1f588c5a0f8e6ba5be6100b9fce28f05a6"
+  },
+  "archive_bytes": 59858,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-12-05": "Pinned offline backup, verified restore, and resumed inference"
+  },
+  "scope": {
+    "category_complete": false,
+    "local_operator_only": true,
+    "completed_rows_preserved": 237,
+    "queued_rows_resumed": 1000,
+    "wal_held": true
+  }
+}

@@ -1774,6 +1774,15 @@
       "sha256": "5a7eb5b16a77fff0f6ee4d834f9412335ab348cbc6dc03779d9d76140691dc8c",
       "tests": 3,
       "commit": "1b7f5e09d89b4fa1c0209f6fdc5f2f0164603778"
+    },
+    {
+      "id": "serverecovery",
+      "version": "0.1.0",
+      "source": "releases/serverecovery/v0.1.0",
+      "zip": "releases/serverecovery/StackWeft-serverecovery-v0.1.0.zip",
+      "sha256": "01e517ba9011c06faf66ffca22142be4813962edbaaa145051ffa0f443df4f78",
+      "tests": 4,
+      "commit": "3105ce1f588c5a0f8e6ba5be6100b9fce28f05a6"
     }
   ]
 }
