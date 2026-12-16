@@ -545,3 +545,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [OriginGraph verification receipt](publication/paired-cycle-20261215T2335Z.json)
 
 - **WindowDwell v0.1.0**. Minimize ordered batch padding while keeping every window active for a minimum run length. [Source](https://github.com/mitty93-lang/StackWeft/tree/3cadd8ec60f244ec9b7314f5fadb9c13216b4de4/releases/windowdwell/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3cadd8ec60f244ec9b7314f5fadb9c13216b4de4/releases/windowdwell/StackWeft-windowdwell-v0.1.0.zip) · [Receipt](publication/windowdwell-v0.1.0.json).
+
+- [RegistryIntake: offline exact-version connector review](releases/registryintake/v0.1.0/README.md)
+- [RegistryIntake verification receipt](publication/paired-cycle-20261216T0005Z.json)

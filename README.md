@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: WindowDwell v0.1.0.** Minimize ordered batch padding while keeping every window active for a minimum run length. [Quickstart](releases/windowdwell/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3cadd8ec60f244ec9b7314f5fadb9c13216b4de4/releases/windowdwell/StackWeft-windowdwell-v0.1.0.zip) · [Release receipt](publication/windowdwell-v0.1.0.json).
+**Latest indexed release: RegistryIntake v0.1.0.** Review saved tool and connector metadata by exact version and delivery class before listing it in an internal catalogue. [Quickstart](releases/registryintake/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/6f9623bd7fd18d06ce5b2990212eba9045dcc7c7/releases/registryintake/StackWeft-registryintake-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0005Z.json).
+
+**Previous indexed release: WindowDwell v0.1.0.** Minimize ordered batch padding while keeping every window active for a minimum run length. [Quickstart](releases/windowdwell/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3cadd8ec60f244ec9b7314f5fadb9c13216b4de4/releases/windowdwell/StackWeft-windowdwell-v0.1.0.zip) · [Release receipt](publication/windowdwell-v0.1.0.json).
 
 **Previous indexed release: OriginGraph v0.1.0.** Check whether an exact public ZIP belongs to the scheduled release and Git artifact its receipt names. An independent digest anchor and receipt cross-checks catch wrong-slot records a ZIP checksum alone misses. [Quickstart](releases/origingraph/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/8236e3c0ef3e25e68e26a9c2fdebcc1e02b0a065/releases/origingraph/StackWeft-origingraph-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261215T2335Z.json).
 

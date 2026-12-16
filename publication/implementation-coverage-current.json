@@ -582,6 +582,14 @@
         "cycle": "2026-12-15T20:05:00Z"
       }
     ],
+    "SW-10-05": [
+      {
+        "project": "RegistryIntake",
+        "receipt": "publication/paired-cycle-20261216T0005Z.json",
+        "source": "releases/registryintake/v0.1.0/README.md",
+        "cycle": "2026-12-16T00:05:00Z"
+      }
+    ],
     "SW-11-01": [
       {
         "project": "VectorDock",
@@ -1243,7 +1251,6 @@
     "SW-07-01",
     "SW-07-04",
     "SW-09-05",
-    "SW-10-05",
     "SW-10-06",
     "SW-12-05",
     "SW-12-06",
@@ -1297,13 +1304,13 @@
       "product": 61,
       "resource": 8,
       "service": 22,
-      "tool": 31
+      "tool": 32
     },
     "without_increment": {
       "product": 27,
       "resource": 2,
       "service": 26,
-      "tool": 4
+      "tool": 3
     }
   },
   "counts_by_domain": {
@@ -1351,7 +1358,7 @@
       "Data processing and stewardship": 6,
       "Data sourcing and rights": 4,
       "Defense and emergency response market": 0,
-      "Developer platforms and integration": 4,
+      "Developer platforms and integration": 5,
       "Education and labor development": 5,
       "Evaluation, verification and assurance": 6,
       "Finance, insurance and legal services": 3,
@@ -1383,7 +1390,7 @@
       "Data processing and stewardship": 0,
       "Data sourcing and rights": 2,
       "Defense and emergency response market": 6,
-      "Developer platforms and integration": 2,
+      "Developer platforms and integration": 1,
       "Education and labor development": 1,
       "Evaluation, verification and assurance": 0,
       "Finance, insurance and legal services": 3,
@@ -1405,5 +1412,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261215T2335Z.json"
+  "last_receipt": "publication/paired-cycle-20261216T0005Z.json"
 }

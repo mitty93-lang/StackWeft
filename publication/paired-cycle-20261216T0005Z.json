@@ -1,0 +1,31 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-16T00:05:00Z",
+  "execution_kind": "regular scheduled product scope; distinct catalogue increment",
+  "base_commit": "82b42cf6b91ffbf44a39140c99949732216d0436",
+  "artifact_commit": "6f9623bd7fd18d06ce5b2990212eba9045dcc7c7",
+  "release": {
+    "id": "registryintake",
+    "version": "0.1.0",
+    "source": "releases/registryintake/v0.1.0",
+    "zip": "releases/registryintake/StackWeft-registryintake-v0.1.0.zip",
+    "sha256": "a785636e44a81aeccb40eae9d0b88919c55e0b770d40ecd5e65f4d0d7aae7f69",
+    "tests": 8,
+    "commit": "6f9623bd7fd18d06ce5b2990212eba9045dcc7c7"
+  },
+  "archive_bytes": 13884,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-10-05": "Offline public connector metadata ingestion, exact-version lifecycle review and approved discovery catalogue"
+  },
+  "scope": {
+    "category_complete": false,
+    "official_registry_observed_rows": 100,
+    "genuine_inactive_rows": 2,
+    "latest_by_name_baseline": 3,
+    "hardened_exact_reviewed": 1,
+    "held_rows": 99,
+    "no_connection_installation_or_execution": true
+  }
+}

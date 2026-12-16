@@ -1648,6 +1648,15 @@
       "sha256": "8f074d54ed378511f790e34f498862d431053af5310d5ea5f1de919546236e27",
       "tests": 3,
       "commit": "3cadd8ec60f244ec9b7314f5fadb9c13216b4de4"
+    },
+    {
+      "id": "registryintake",
+      "version": "0.1.0",
+      "source": "releases/registryintake/v0.1.0",
+      "zip": "releases/registryintake/StackWeft-registryintake-v0.1.0.zip",
+      "sha256": "a785636e44a81aeccb40eae9d0b88919c55e0b770d40ecd5e65f4d0d7aae7f69",
+      "tests": 8,
+      "commit": "6f9623bd7fd18d06ce5b2990212eba9045dcc7c7"
     }
   ]
 }
