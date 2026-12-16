@@ -1516,6 +1516,12 @@ def verify(root, deep=False):
                 completed = subprocess.run([sys.executable, "test.py"], cwd=root/e["source"],
                                            check=True, timeout=60, capture_output=True, text=True)
                 require(completed.stdout.strip() == "3 CLI fixtures passed", "BatchAlign fixtures did not run")
+            elif (e["id"], e["version"], e["commit"]) == ("batchshapes", "0.1.0", "1b7f5e09d89b4fa1c0209f6fdc5f2f0164603778"):
+                require(e["tests"] == 3 and e["source"] == "releases/batchshapes/v0.1.0" and
+                        e["sha256"] == "5a7eb5b16a77fff0f6ee4d834f9412335ab348cbc6dc03779d9d76140691dc8c", "BatchShapes harness receipt changed")
+                completed = subprocess.run([sys.executable, "test.py"], cwd=root/e["source"],
+                                           check=True, timeout=60, capture_output=True, text=True)
+                require(completed.stdout.strip() == "3 CLI fixtures passed", "BatchShapes fixtures did not run")
             else:
                 subprocess.run([sys.executable,"-m","unittest","discover","-q"],cwd=root/e["source"],check=True,timeout=60)
         result["release_test_suites"] = len(entries)
