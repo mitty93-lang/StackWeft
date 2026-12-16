@@ -1666,6 +1666,15 @@
       "sha256": "0bc61e2a34e2a54360cf43d9a9db91e2c9cc3dc9c37f18e0aaca1bf57d007997",
       "tests": 9,
       "commit": "097b077a77d8ad192d1b609dfb6371a5f936f950"
+    },
+    {
+      "id": "windowfrontier",
+      "version": "0.1.0",
+      "source": "releases/windowfrontier/v0.1.0",
+      "zip": "releases/windowfrontier/StackWeft-windowfrontier-v0.1.0.zip",
+      "sha256": "449a700615f0294f4bb9e5f747aaee836130e408701eb8bf700ed1f12ebfe639",
+      "tests": 3,
+      "commit": "b101ec28284dc2732a7a2579240cb68f90481f5c"
     }
   ]
 }

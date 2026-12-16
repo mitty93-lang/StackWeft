@@ -552,3 +552,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [FlowLesson: offline blind historical forecasting education](releases/flowlesson/v0.1.0/README.md)
 - [FlowLesson complete fitted model card](models/flowlesson-v0.1.0/MODEL-CARD.md)
 - [FlowLesson verification receipt](publication/paired-cycle-20261216T0035Z.json)
+
+- **WindowFrontier v0.1.0**. Enumerate the trade-off between total batch padding and window changes for ordered AI workloads. [Source](https://github.com/mitty93-lang/StackWeft/tree/b101ec28284dc2732a7a2579240cb68f90481f5c/releases/windowfrontier/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b101ec28284dc2732a7a2579240cb68f90481f5c/releases/windowfrontier/StackWeft-windowfrontier-v0.1.0.zip) · [Receipt](publication/windowfrontier-v0.1.0.json).
