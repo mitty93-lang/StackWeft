@@ -1,0 +1,124 @@
+{
+  "blackouts": [
+    [
+      80,
+      115,
+      1
+    ]
+  ],
+  "capacity": 2,
+  "jobs": [
+    {
+      "after": [],
+      "arrival": 0,
+      "deadline": 1400,
+      "duration": 118,
+      "id": "run-49598949098",
+      "slots": 1
+    },
+    {
+      "after": [],
+      "arrival": 0,
+      "deadline": 1400,
+      "duration": 113,
+      "id": "run-49612808008",
+      "slots": 1
+    },
+    {
+      "after": [],
+      "arrival": 0,
+      "deadline": 1400,
+      "duration": 143,
+      "id": "run-49630438292",
+      "slots": 1
+    },
+    {
+      "after": [],
+      "arrival": 0,
+      "deadline": 1400,
+      "duration": 187,
+      "id": "run-49636642798",
+      "slots": 1
+    },
+    {
+      "after": [],
+      "arrival": 0,
+      "deadline": 1400,
+      "duration": 172,
+      "id": "run-49642711350",
+      "slots": 1
+    },
+    {
+      "after": [],
+      "arrival": 0,
+      "deadline": 1400,
+      "duration": 173,
+      "id": "run-49648538305",
+      "slots": 1
+    },
+    {
+      "after": [],
+      "arrival": 0,
+      "deadline": 1400,
+      "duration": 171,
+      "id": "run-49655184323",
+      "slots": 1
+    },
+    {
+      "after": [],
+      "arrival": 0,
+      "deadline": 260,
+      "duration": 119,
+      "id": "run-49660452674",
+      "slots": 1
+    },
+    {
+      "after": [],
+      "arrival": 0,
+      "deadline": 260,
+      "duration": 155,
+      "id": "run-49665937924",
+      "slots": 1
+    },
+    {
+      "after": [],
+      "arrival": 0,
+      "deadline": 260,
+      "duration": 146,
+      "id": "run-49671233813",
+      "slots": 1
+    },
+    {
+      "after": [],
+      "arrival": 0,
+      "deadline": 260,
+      "duration": 126,
+      "id": "run-49676427796",
+      "slots": 1
+    },
+    {
+      "after": [],
+      "arrival": 0,
+      "deadline": 260,
+      "duration": 178,
+      "id": "run-49680976724",
+      "slots": 1
+    },
+    {
+      "after": [],
+      "arrival": 0,
+      "deadline": 260,
+      "duration": 147,
+      "id": "run-49686020114",
+      "slots": 1
+    },
+    {
+      "after": [],
+      "arrival": 0,
+      "deadline": 260,
+      "duration": 154,
+      "id": "run-49690055099",
+      "slots": 1
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "candidate": {
+    "held": [
+      {
+        "id": "run-49660452674",
+        "reason": "no-capacity-before-deadline"
+      },
+      {
+        "id": "run-49665937924",
+        "reason": "no-capacity-before-deadline"
+      },
+      {
+        "id": "run-49671233813",
+        "reason": "no-capacity-before-deadline"
+      },
+      {
+        "id": "run-49686020114",
+        "reason": "no-capacity-before-deadline"
+      },
+      {
+        "id": "run-49690055099",
+        "reason": "no-capacity-before-deadline"
+      }
+    ],
+    "mode": "least-slack",
+    "placed": [
+      {
+        "end": 178,
+        "id": "run-49680976724",
+        "start": 0
+      },
+      {
+        "end": 241,
+        "id": "run-49676427796",
+        "start": 115
+      },
+      {
+        "end": 365,
+        "id": "run-49636642798",
+        "start": 178
+      },
+      {
+        "end": 414,
+        "id": "run-49648538305",
+        "start": 241
+      },
+      {
+        "end": 537,
+        "id": "run-49642711350",
+        "start": 365
+      },
+      {
+        "end": 585,
+        "id": "run-49655184323",
+        "start": 414
+      },
+      {
+        "end": 680,
+        "id": "run-49630438292",
+        "start": 537
+      },
+      {
+        "end": 703,
+        "id": "run-49598949098",
+        "start": 585
+      },
+      {
+        "end": 793,
+        "id": "run-49612808008",
+        "start": 680
+      }
+    ],
+    "summary": {
+      "assigned": 9,
+      "held": 5
+    }
+  },
+  "fifo_baseline": {
+    "held": [
+      {
+        "id": "run-49660452674",
+        "reason": "no-capacity-before-deadline"
+      },
+      {
+        "id": "run-49665937924",
+        "reason": "no-capacity-before-deadline"
+      },
+      {
+        "id": "run-49671233813",
+        "reason": "no-capacity-before-deadline"
+      },
+      {
+        "id": "run-49676427796",
+        "reason": "no-capacity-before-deadline"
+      },
+      {
+        "id": "run-49680976724",
+        "reason": "no-capacity-before-deadline"
+      },
+      {
+        "id": "run-49686020114",
+        "reason": "no-capacity-before-deadline"
+      },
+      {
+        "id": "run-49690055099",
+        "reason": "no-capacity-before-deadline"
+      }
+    ],
+    "mode": "fifo",
+    "placed": [
+      {
+        "end": 118,
+        "id": "run-49598949098",
+        "start": 0
+      },
+      {
+        "end": 228,
+        "id": "run-49612808008",
+        "start": 115
+      },
+      {
+        "end": 261,
+        "id": "run-49630438292",
+        "start": 118
+      },
+      {
+        "end": 415,
+        "id": "run-49636642798",
+        "start": 228
+      },
+      {
+        "end": 433,
+        "id": "run-49642711350",
+        "start": 261
+      },
+      {
+        "end": 588,
+        "id": "run-49648538305",
+        "start": 415
+      },
+      {
+        "end": 604,
+        "id": "run-49655184323",
+        "start": 433
+      }
+    ],
+    "summary": {
+      "assigned": 7,
+      "held": 7
+    }
+  }
+}
