@@ -560,3 +560,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [ChecksDesk: offline CI incident triage](releases/checksdesk/v0.1.0/README.md)
 - [ChecksDesk verification receipt](publication/paired-cycle-20261216T0135Z.json)
+
+- **WindowTransit v0.1.0**. Optimize AI batch padding with directional transition costs and forbidden window changes. [Source](https://github.com/mitty93-lang/StackWeft/tree/a1709ec42332cc29c8c81ab984106562e1bbb0da/releases/windowtransit/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/a1709ec42332cc29c8c81ab984106562e1bbb0da/releases/windowtransit/StackWeft-windowtransit-v0.1.0.zip) · [Receipt](publication/windowtransit-v0.1.0.json).

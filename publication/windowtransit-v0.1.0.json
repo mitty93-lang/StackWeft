@@ -1,0 +1,10 @@
+{
+  "id": "windowtransit",
+  "version": "0.1.0",
+  "source": "releases/windowtransit/v0.1.0",
+  "zip": "releases/windowtransit/StackWeft-windowtransit-v0.1.0.zip",
+  "sha256": "7089297b321c4fad10dfdcf043c0d2ab84f23bb736205b703863767beaa843a2",
+  "tests": 3,
+  "commit": "a1709ec42332cc29c8c81ab984106562e1bbb0da",
+  "archive_bytes": 8118
+}
