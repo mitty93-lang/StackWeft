@@ -1828,6 +1828,15 @@
       "sha256": "f415af422b474fa1bced251e7e0c5033e86020719897fbafa4d73029059bffba",
       "tests": 3,
       "commit": "9f9e575f6c5ff6c9733aea40b13f33b4245fd2f3"
+    },
+    {
+      "id": "batchsequence",
+      "version": "0.1.0",
+      "source": "releases/batchsequence/v0.1.0",
+      "zip": "releases/batchsequence/StackWeft-batchsequence-v0.1.0.zip",
+      "sha256": "f6a7e432bb7a068f6170e44f4bf3e0d7edef6513dbcd235072caac0dd4dbb169",
+      "tests": 3,
+      "commit": "cc6f0e9029d4f52baeab220f3c75dcc46442105e"
     }
   ]
 }

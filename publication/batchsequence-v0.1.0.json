@@ -1,0 +1,10 @@
+{
+  "id": "batchsequence",
+  "version": "0.1.0",
+  "source": "releases/batchsequence/v0.1.0",
+  "zip": "releases/batchsequence/StackWeft-batchsequence-v0.1.0.zip",
+  "sha256": "f6a7e432bb7a068f6170e44f4bf3e0d7edef6513dbcd235072caac0dd4dbb169",
+  "tests": 3,
+  "commit": "cc6f0e9029d4f52baeab220f3c75dcc46442105e",
+  "archive_bytes": 9670
+}
