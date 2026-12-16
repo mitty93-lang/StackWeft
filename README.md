@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: ServeRecovery v0.1.0.** Verify a local inference backup before resuming queued work. The restored workspace preserved 237 completed rows and matched the original runner on 1,000 resumed rows. [Quickstart](releases/serverecovery/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3105ce1f588c5a0f8e6ba5be6100b9fce28f05a6/releases/serverecovery/StackWeft-serverecovery-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0605Z.json).
+**Latest indexed release: ImportPilot v0.1.0.** Review a pinned Python import change without running the source. The migrated LocalBatch workflow matched the original native results on 237 held-out inputs. [Quickstart](releases/importpilot/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/86323f1858ac34c060857704c3fbfae726ceb250/releases/importpilot/StackWeft-importpilot-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0635Z.json).
+
+**Previous indexed release: ServeRecovery v0.1.0.** Verify a local inference backup before resuming queued work. The restored workspace preserved 237 completed rows and matched the original runner on 1,000 resumed rows. [Quickstart](releases/serverecovery/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3105ce1f588c5a0f8e6ba5be6100b9fce28f05a6/releases/serverecovery/StackWeft-serverecovery-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0605Z.json).
 
 **Previous indexed release: BatchShapes v0.1.0.** Choose ordered inference batches from an explicit menu of compiled sequence widths. [Quickstart](releases/batchshapes/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/1b7f5e09d89b4fa1c0209f6fdc5f2f0164603778/releases/batchshapes/StackWeft-batchshapes-v0.1.0.zip) · [Release receipt](publication/batchshapes-v0.1.0.json).
 
