@@ -1,0 +1,27 @@
+{
+  "adapter": "weightvault-f64-v1",
+  "files": {
+    "evaluation.json": {
+      "bytes": 682,
+      "sha256": "e75aa1ef4c1d2ad8ae470e0c64abfed4a5d449ee8bc913938a925b44ee8b9cf0"
+    },
+    "manifest.json": {
+      "bytes": 672,
+      "sha256": "ae95b0811b2fa729a37cff71a3674ee6f867c6b029524555b8261f8321f45613"
+    },
+    "model.safetensors": {
+      "bytes": 272,
+      "sha256": "42a08f99d261d183195949c467660b91dadf9d80926172a09299de630a00b1e7"
+    },
+    "schema.json": {
+      "bytes": 623,
+      "sha256": "a2e924814c93943d8db2b218551b2e75923b4294ccc0de270d57f601cdc90867"
+    },
+    "weights.json": {
+      "bytes": 828,
+      "sha256": "0a762058bbef9efacbbb1881059a0cdb3a3b403cc64a7337b474ee2223d2aaca"
+    }
+  },
+  "provenance_sha256": "b8166d06d0376775a026eeee1a929836948bd4e7f84c03f3b1b08a0543df97b1",
+  "schema": "stackweft.localbatch.manifest.v1"
+}

@@ -1,0 +1,86 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "machine": "x86_64",
+  "models": {
+    "sparseloom": {
+      "cold_localbatch_two_cli_processes": {
+        "p50_ms": 156.55056,
+        "p95_ms": 222.63847,
+        "rows_per_sample": 237,
+        "rows_per_second": 1434.89,
+        "samples": 11
+      },
+      "cold_native_cli": {
+        "p50_ms": 52.75667,
+        "p95_ms": 84.78888,
+        "rows_per_sample": 237,
+        "rows_per_second": 4275.27,
+        "samples": 11
+      },
+      "cold_peak_single_process_rss_kib_linux": {
+        "localbatch-cold": 21652,
+        "native-cold": 21652
+      },
+      "warm_localbatch_submit_run": {
+        "p50_ms": 14.57546,
+        "p95_ms": 19.83978,
+        "rows_per_sample": 237,
+        "rows_per_second": 15647.45,
+        "samples": 11
+      },
+      "warm_peak_python_allocated_bytes": {
+        "localbatch_warm": 882734,
+        "native_resident": 151192
+      },
+      "warm_resident_native": {
+        "p50_ms": 4.62184,
+        "p95_ms": 5.06195,
+        "rows_per_sample": 237,
+        "rows_per_second": 51658.08,
+        "samples": 11
+      }
+    },
+    "weightvault": {
+      "cold_localbatch_two_cli_processes": {
+        "p50_ms": 146.88363,
+        "p95_ms": 158.9262,
+        "rows_per_sample": 1000,
+        "rows_per_second": 6753.37,
+        "samples": 11
+      },
+      "cold_native_cli": {
+        "p50_ms": 56.54378,
+        "p95_ms": 65.62524,
+        "rows_per_sample": 1000,
+        "rows_per_second": 17352.8,
+        "samples": 11
+      },
+      "cold_peak_single_process_rss_kib_linux": {
+        "localbatch-cold": 21652,
+        "native-cold": 21652
+      },
+      "warm_localbatch_submit_run": {
+        "p50_ms": 6.90704,
+        "p95_ms": 8.08236,
+        "rows_per_sample": 1000,
+        "rows_per_second": 142149.75,
+        "samples": 11
+      },
+      "warm_peak_python_allocated_bytes": {
+        "localbatch_warm": 638756,
+        "native_resident": 178384
+      },
+      "warm_resident_native": {
+        "p50_ms": 0.26327,
+        "p95_ms": 0.34355,
+        "rows_per_sample": 1000,
+        "rows_per_second": 3660580.34,
+        "samples": 11
+      }
+    }
+  },
+  "os": "Linux",
+  "python": "3.12.16",
+  "scope": "same measured carrier rows; localbatch includes persist/verify/queue/score/receipt; native benchmark reports its direct baseline; no network",
+  "sqlite": "3.55.0"
+}
