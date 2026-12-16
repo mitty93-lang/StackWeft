@@ -1,0 +1,9 @@
+{
+  "allowed_weight_licenses": [
+    "MIT",
+    "CC BY 4.0"
+  ],
+  "max_archive_bytes": 2000000,
+  "min_heldout_rows": 10,
+  "task": "scientific-regression"
+}

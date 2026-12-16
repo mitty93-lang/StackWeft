@@ -1,0 +1,77 @@
+{
+  "offers": [
+    {
+      "archive_bytes": 28870,
+      "archive_sha256": "6fe520ef31b4a3f07d5b387874724a72a9663a50b2838656ca0492f28c3279ae",
+      "artifact_commit": "b5015a6cef430f48d6901ca94b5dd13e957fd6f0",
+      "heldout_rows": 180,
+      "id": "raisin-morph",
+      "task": "visual-tabular",
+      "weight_license": null,
+      "weights_member": "verified-run/weights.json",
+      "weights_sha256": "5f2e0feaad88dc18b2c6935415fef51b0fd75361aead477b94151f47fef0dae3",
+      "zip_path": "releases/raisin-morph/StackWeft-raisin-morph-v0.1.0.zip"
+    },
+    {
+      "archive_bytes": 45967,
+      "archive_sha256": "f00a57c15453deb064a80a245653a03f530f5c33d6f28be276dd8d0ef949391c",
+      "artifact_commit": "be3e106d639a8a58878bd75cbcc82eeb9d8f4d88",
+      "heldout_rows": 3265,
+      "id": "critical-temperature",
+      "task": "scientific-regression",
+      "weight_license": null,
+      "weights_member": "verified-run/weights.json",
+      "weights_sha256": "1afe873d8d2fc57fb2419e15be02393369d8df1d95c7ff08e1594399f067fc63",
+      "zip_path": "releases/critical-temperature/StackWeft-critical-temperature-v0.1.0.zip"
+    },
+    {
+      "archive_bytes": 9246,
+      "archive_sha256": "5a0d0c1d90b632b0e3e509075b56dbe67a9783c9d690d479d9c7a40acb17e2ea",
+      "artifact_commit": "34add6777ce325780bcc1a6fed8a45133104a693",
+      "heldout_rows": 54,
+      "id": "cyclemark",
+      "task": "scientific-regression",
+      "weight_license": null,
+      "weights_member": "verified-run/weights.json",
+      "weights_sha256": "149e8780d3e61bfa543037d3ac31d003143c04352b1c6a6c0b05d3cdfc71f81e",
+      "zip_path": "releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip"
+    },
+    {
+      "archive_bytes": 155072,
+      "archive_sha256": "5ce5f2e33893caf24a68c0f507fdbaed1c3b38f6b3307d51f5d1c936f058843d",
+      "artifact_commit": "4abd2c132a97ae1e45b18df4e7d315e1db59dac5",
+      "heldout_rows": 2551,
+      "id": "phasedesk",
+      "task": "gesture-phase",
+      "weight_license": "CC BY 4.0",
+      "weights_member": "out/weights.json",
+      "weights_sha256": "a79531ff460363c9bdf95301860b961ebb0b98c4b157c97c8775f7cd9f4cb22a",
+      "zip_path": "releases/phasedesk/StackWeft-phasedesk-v0.1.0.zip"
+    },
+    {
+      "archive_bytes": 12757,
+      "archive_sha256": "4951b9ed7b10e0b34ec213923215aff22954ab25ec3ed9cad4374544df41254a",
+      "artifact_commit": "2707ca4bba6a099d8623dc392e87d06900af426a",
+      "heldout_rows": 5955,
+      "id": "cohortproof",
+      "task": "historical-review",
+      "weight_license": "CC BY 4.0",
+      "weights_member": "out/weights.json",
+      "weights_sha256": "8ab0a6eefee8092d3659ba7b7e2cce286f48eb296b17a2a3ae4fb31bb0fb160e",
+      "zip_path": "releases/cohortproof/StackWeft-cohortproof-v0.1.0.zip"
+    },
+    {
+      "archive_bytes": 15685,
+      "archive_sha256": "0bc61e2a34e2a54360cf43d9a9db91e2c9cc3dc9c37f18e0aaca1bf57d007997",
+      "artifact_commit": "097b077a77d8ad192d1b609dfb6371a5f936f950",
+      "heldout_rows": 1851,
+      "id": "flowlesson",
+      "task": "historical-forecast",
+      "weight_license": "MIT",
+      "weights_member": "verified-run/weights.json",
+      "weights_sha256": "dee9c92fd959f798f3ec9f953199db49e6cc74be4cc3818f61a4634016ce3b59",
+      "zip_path": "releases/flowlesson/StackWeft-flowlesson-v0.1.0.zip"
+    }
+  ],
+  "schema": "stackweft.offline-shelf.v1"
+}
