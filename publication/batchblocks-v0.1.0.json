@@ -1,0 +1,10 @@
+{
+  "id": "batchblocks",
+  "version": "0.1.0",
+  "source": "releases/batchblocks/v0.1.0",
+  "zip": "releases/batchblocks/StackWeft-batchblocks-v0.1.0.zip",
+  "sha256": "beaa7ac418ecfeec9f73f0c43cc702afe571eb1a631e3237a133a724779fb013",
+  "tests": 3,
+  "commit": "2645b1bceee0492390d5d15fd4ff0d3fd9f9c5bd",
+  "archive_bytes": 12678
+}
