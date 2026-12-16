@@ -1,0 +1,29 @@
+{
+  "beta": [
+    1.047201195402,
+    0.882121484987,
+    0.309813663807,
+    0.064786611585,
+    -0.001764310909,
+    -0.091848502101,
+    0.03182080775,
+    0.078568125517,
+    0.119240335278,
+    -0.046726720127,
+    -0.067851634059,
+    -0.298230863863,
+    -0.129834098634,
+    -0.439647762515,
+    -0.245027052226,
+    -0.224567756541
+  ],
+  "credit": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "expected_site_only": true,
+  "family": "hinges",
+  "history_days": 14,
+  "lead_days": 3,
+  "regularization": 0.2,
+  "schema": "stackweft.flowlesson.model.v1",
+  "site": "01646500",
+  "source_sha256": "29c5c831542055f91d2f22ab8d9c1b1c9d2f57a4a6e6db5279d83f955898e20b"
+}

@@ -1,0 +1,122 @@
+{
+  "credit": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "qualified": true,
+  "schema": "stackweft.flowlesson.evaluation.v1",
+  "slices": {
+    "lower_observed_flow": {
+      "fit": {
+        "mae_cfs": 2440.409159,
+        "rmse_cfs": 3740.53529,
+        "rows": 1637
+      },
+      "persistence": {
+        "mae_cfs": 3185.204643,
+        "rmse_cfs": 5984.718434,
+        "rows": 1637
+      },
+      "seasonal_median": {
+        "mae_cfs": 4225.870495,
+        "rmse_cfs": 6109.231921,
+        "rows": 1637
+      }
+    },
+    "upper_training_decile": {
+      "fit": {
+        "mae_cfs": 22706.480941,
+        "rmse_cfs": 32167.020697,
+        "rows": 214
+      },
+      "persistence": {
+        "mae_cfs": 27057.429907,
+        "rmse_cfs": 35909.805035,
+        "rows": 214
+      },
+      "seasonal_median": {
+        "mae_cfs": 38104.813084,
+        "rmse_cfs": 44560.55494,
+        "rows": 214
+      }
+    }
+  },
+  "splits": {
+    "test": {
+      "digest": "2a8ba2e300ce8200c05a73dec0000d0630de95c5e607ee134dd1d21cffc3cea9",
+      "end": "2022-12-31",
+      "rows": 1851,
+      "start": "2017-01-04"
+    },
+    "train": {
+      "digest": "12cc854bec78990ac21ab343a0a47bb458230dabba103c4e40c593d49744e5ae",
+      "end": "2010-12-31",
+      "rows": 7388,
+      "start": "1990-01-20"
+    },
+    "validation": {
+      "digest": "eb97c2340e217c65b6c9c146fe4188bef8e3f58b108ed1f12907a28b325da65f",
+      "end": "2016-12-20",
+      "rows": 1990,
+      "start": "2011-01-01"
+    }
+  },
+  "test": {
+    "fit": {
+      "mae_cfs": 4783.434205,
+      "rmse_cfs": 11489.166235,
+      "rows": 1851
+    },
+    "persistence": {
+      "mae_cfs": 5945.148568,
+      "rmse_cfs": 13444.730653,
+      "rows": 1851
+    },
+    "seasonal_median": {
+      "mae_cfs": 8142.722853,
+      "rmse_cfs": 16204.142343,
+      "rows": 1851
+    }
+  },
+  "training_high_decile_cfs": 28030.0,
+  "training_input_sha256": "29c5c831542055f91d2f22ab8d9c1b1c9d2f57a4a6e6db5279d83f955898e20b",
+  "validation_selection": [
+    {
+      "family": "hinges",
+      "mae_cfs": 4230.094426,
+      "regularization": 0.2
+    },
+    {
+      "family": "hinges",
+      "mae_cfs": 4230.637433,
+      "regularization": 2.0
+    },
+    {
+      "family": "hinges",
+      "mae_cfs": 4236.038452,
+      "regularization": 20.0
+    },
+    {
+      "family": "hinges",
+      "mae_cfs": 4275.730036,
+      "regularization": 200.0
+    },
+    {
+      "family": "linear",
+      "mae_cfs": 4385.67592,
+      "regularization": 200.0
+    },
+    {
+      "family": "linear",
+      "mae_cfs": 4422.482451,
+      "regularization": 20.0
+    },
+    {
+      "family": "linear",
+      "mae_cfs": 4431.688166,
+      "regularization": 2.0
+    },
+    {
+      "family": "linear",
+      "mae_cfs": 4432.905784,
+      "regularization": 0.2
+    }
+  ]
+}
