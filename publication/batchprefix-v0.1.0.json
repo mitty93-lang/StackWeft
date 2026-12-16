@@ -1,0 +1,10 @@
+{
+  "id": "batchprefix",
+  "version": "0.1.0",
+  "source": "releases/batchprefix/v0.1.0",
+  "zip": "releases/batchprefix/StackWeft-batchprefix-v0.1.0.zip",
+  "sha256": "bd659c5559b77de9e37ea356f44e600aea996eb822731d1a925c04ddacb64b3c",
+  "tests": 3,
+  "commit": "66d66be2e4d267530e4f4ade2866408c59ce4566",
+  "archive_bytes": 12899
+}

@@ -1891,6 +1891,15 @@
       "sha256": "beaa7ac418ecfeec9f73f0c43cc702afe571eb1a631e3237a133a724779fb013",
       "tests": 3,
       "commit": "2645b1bceee0492390d5d15fd4ff0d3fd9f9c5bd"
+    },
+    {
+      "id": "batchprefix",
+      "version": "0.1.0",
+      "source": "releases/batchprefix/v0.1.0",
+      "zip": "releases/batchprefix/StackWeft-batchprefix-v0.1.0.zip",
+      "sha256": "bd659c5559b77de9e37ea356f44e600aea996eb822731d1a925c04ddacb64b3c",
+      "tests": 3,
+      "commit": "66d66be2e4d267530e4f4ade2866408c59ce4566"
     }
   ]
 }
