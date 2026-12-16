@@ -1,0 +1,10 @@
+{
+  "id": "batchcap",
+  "version": "0.1.0",
+  "source": "releases/batchcap/v0.1.0",
+  "zip": "releases/batchcap/StackWeft-batchcap-v0.1.0.zip",
+  "sha256": "a4719761ffa4f05a9b73e8148d8298f5123efd42846dbed68792237e1c2290ec",
+  "tests": 3,
+  "commit": "b3f473fd390e550fa11ed13da33c20869310394d",
+  "archive_bytes": 8850
+}

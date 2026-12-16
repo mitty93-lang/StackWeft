@@ -1810,6 +1810,15 @@
       "sha256": "7e3949f8e53f311e7be8df12d05faf1447d018af76f2d5bc51938f80ca11c081",
       "tests": 3,
       "commit": "06fd06b335c1a4b7fb0efd656b05dbaabf2fe350"
+    },
+    {
+      "id": "batchcap",
+      "version": "0.1.0",
+      "source": "releases/batchcap/v0.1.0",
+      "zip": "releases/batchcap/StackWeft-batchcap-v0.1.0.zip",
+      "sha256": "a4719761ffa4f05a9b73e8148d8298f5123efd42846dbed68792237e1c2290ec",
+      "tests": 3,
+      "commit": "b3f473fd390e550fa11ed13da33c20869310394d"
     }
   ]
 }
