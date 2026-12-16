@@ -1,0 +1,31 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-16T05:35:00Z",
+  "execution_kind": "scheduled product increment",
+  "base_commit": "5bc6a747da53750a18fb3dcf01b21c7c69513ee3",
+  "artifact_commit": "06789e909ced3be84d626268447795bf9703d583",
+  "release": {
+    "id": "servebudget",
+    "version": "0.1.0",
+    "source": "releases/servebudget/v0.1.0",
+    "zip": "releases/servebudget/StackWeft-servebudget-v0.1.0.zip",
+    "sha256": "b4f1ead5d6240a7f2f48641c69455983020314a7acf746fffb571fdf79b8f44e",
+    "tests": 3,
+    "commit": "06789e909ced3be84d626268447795bf9703d583"
+  },
+  "archive_bytes": 58829,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-09-05": "Bounded local queue operator using two pinned native inference engines"
+  },
+  "scope": {
+    "category_complete": false,
+    "local_operator_only": true,
+    "original_models": 2,
+    "existing_heldout_rows_replayed": 4213,
+    "first_pass": 237,
+    "second_pass": 3976,
+    "held_until_restart": 4
+  }
+}

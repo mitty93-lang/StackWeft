@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchAlign v0.1.0.** Partition ordered model inputs with per-sequence alignment and a hard padded-token limit. [Quickstart](releases/batchalign/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d7040fc023807c05cee5d8bf58b5d191b4ce15e4/releases/batchalign/StackWeft-batchalign-v0.1.0.zip) · [Release receipt](publication/batchalign-v0.1.0.json).
+**Latest indexed release: ServeBudget v0.1.0.** Run a bounded offline inference queue that defers oversized jobs and reopens cleanly between passes. Outputs matched both native runners on 4,213 original held-out rows. [Quickstart](releases/servebudget/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/06789e909ced3be84d626268447795bf9703d583/releases/servebudget/StackWeft-servebudget-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0535Z.json).
+
+**Previous indexed release: BatchAlign v0.1.0.** Partition ordered model inputs with per-sequence alignment and a hard padded-token limit. [Quickstart](releases/batchalign/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d7040fc023807c05cee5d8bf58b5d191b4ce15e4/releases/batchalign/StackWeft-batchalign-v0.1.0.zip) · [Release receipt](publication/batchalign-v0.1.0.json).
 
 **Previous indexed release: ModelShelf v0.1.0.** Shortlist registered models by task, size, evidence and declared weight license, then verify the selected local archive without loading the model. [Quickstart](releases/modelshelf/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/dd6d8909f919b1ba0be5b1aae3aa262b93c22fce/releases/modelshelf/StackWeft-modelshelf-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0335Z.json).
 

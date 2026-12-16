@@ -1756,6 +1756,15 @@
       "sha256": "61c6a8f0238deba6569d590b8ef147a4f129fee0cc43e7b1824385af64015d6c",
       "tests": 3,
       "commit": "d7040fc023807c05cee5d8bf58b5d191b4ce15e4"
+    },
+    {
+      "id": "servebudget",
+      "version": "0.1.0",
+      "source": "releases/servebudget/v0.1.0",
+      "zip": "releases/servebudget/StackWeft-servebudget-v0.1.0.zip",
+      "sha256": "b4f1ead5d6240a7f2f48641c69455983020314a7acf746fffb571fdf79b8f44e",
+      "tests": 3,
+      "commit": "06789e909ced3be84d626268447795bf9703d583"
     }
   ]
 }
