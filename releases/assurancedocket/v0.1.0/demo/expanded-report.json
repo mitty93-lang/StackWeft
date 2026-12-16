@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "disclosed_scope": {
+      "file": "MODEL-CARD.md",
+      "state": "checked"
+    },
+    "external_validation": {
+      "state": "missing"
+    },
+    "heldout_report": {
+      "file": "evaluation.json",
+      "state": "checked"
+    },
+    "monitor_plan": {
+      "state": "missing"
+    },
+    "provenance": {
+      "file": "SOURCE.md",
+      "state": "checked"
+    },
+    "source_reconciliation": {
+      "file": "source-reconciliation.json",
+      "state": "checked"
+    }
+  },
+  "decision": "hold",
+  "identity_attested": false,
+  "inventory_baseline_exists": true,
+  "profile": "expanded-pilot",
+  "subject": "flowlesson-v0.1.0"
+}

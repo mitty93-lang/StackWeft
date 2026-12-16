@@ -1,0 +1,34 @@
+{
+  "claims": {
+    "disclosed_scope": {
+      "author": "release-owner-role",
+      "file": "MODEL-CARD.md",
+      "finding": "accept",
+      "reviewer": "local-demonstration-role",
+      "sha256": "a036ea1870b7528c70e9b8167bbe48514bbf5813f2ba830987d018820fcfc864"
+    },
+    "heldout_report": {
+      "author": "release-owner-role",
+      "file": "evaluation.json",
+      "finding": "accept",
+      "reviewer": "local-demonstration-role",
+      "sha256": "4a76626251dbe77e5662d7f691e8cb77936de5b8ae813b8744bba364e60f57e5"
+    },
+    "provenance": {
+      "author": "release-owner-role",
+      "file": "SOURCE.md",
+      "finding": "accept",
+      "reviewer": "local-demonstration-role",
+      "sha256": "b6c7cefdd05bf05fa9b6bbb241abda9aea52fec2ddcee5b652a0e2cfcac31187"
+    },
+    "source_reconciliation": {
+      "author": "release-owner-role",
+      "file": "source-reconciliation.json",
+      "finding": "accept",
+      "reviewer": "local-demonstration-role",
+      "sha256": "6a361652a4ee29fbe4350c2973469850a3f9b44b57df5f6a1d58ed1929a86650"
+    }
+  },
+  "schema": "stackweft.docket.v1",
+  "subject": "flowlesson-v0.1.0"
+}

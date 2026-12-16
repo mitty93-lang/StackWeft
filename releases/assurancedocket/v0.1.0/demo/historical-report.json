@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "disclosed_scope": {
+      "file": "MODEL-CARD.md",
+      "state": "checked"
+    },
+    "heldout_report": {
+      "file": "evaluation.json",
+      "state": "checked"
+    },
+    "provenance": {
+      "file": "SOURCE.md",
+      "state": "checked"
+    },
+    "source_reconciliation": {
+      "file": "source-reconciliation.json",
+      "state": "checked"
+    }
+  },
+  "decision": "ready-for-review",
+  "identity_attested": false,
+  "inventory_baseline_exists": true,
+  "profile": "historical-study",
+  "subject": "flowlesson-v0.1.0"
+}

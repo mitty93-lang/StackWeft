@@ -1,0 +1,13 @@
+{
+  "matched_genuine_approved_daily_rows": 11801,
+  "split_target_digests": [
+    "12cc854bec78990ac21ab343a0a47bb458230dabba103c4e40c593d49744e5ae",
+    "eb97c2340e217c65b6c9c146fe4188bef8e3f58b108ed1f12907a28b325da65f",
+    "2a8ba2e300ce8200c05a73dec0000d0630de95c5e607ee134dd1d21cffc3cea9"
+  ],
+  "train_validation_test_counts": [
+    7388,
+    1990,
+    1851
+  ]
+}
