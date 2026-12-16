@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchCap v0.1.0.** Find the lowest priced allocation of reorderable inference requests under a hard dispatch limit. [Quickstart](releases/batchcap/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b3f473fd390e550fa11ed13da33c20869310394d/releases/batchcap/StackWeft-batchcap-v0.1.0.zip) · [Release receipt](publication/batchcap-v0.1.0.json).
+**Latest indexed release: BatchFrontier v0.1.0.** Return every nondominated call-count and price combination with an executable inference grouping. [Quickstart](releases/batchfrontier/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9f9e575f6c5ff6c9733aea40b13f33b4245fd2f3/releases/batchfrontier/StackWeft-batchfrontier-v0.1.0.zip) · [Release receipt](publication/batchfrontier-v0.1.0.json).
+
+**Previous indexed release: BatchCap v0.1.0.** Find the lowest priced allocation of reorderable inference requests under a hard dispatch limit. [Quickstart](releases/batchcap/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b3f473fd390e550fa11ed13da33c20869310394d/releases/batchcap/StackWeft-batchcap-v0.1.0.zip) · [Release receipt](publication/batchcap-v0.1.0.json).
 
 **Previous indexed release: BatchRates v0.1.0.** Select a minimum-cost inference plan using measured or quoted costs for each batch shape. [Quickstart](releases/batchrates/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/06fd06b335c1a4b7fb0efd656b05dbaabf2fe350/releases/batchrates/StackWeft-batchrates-v0.1.0.zip) · [Release receipt](publication/batchrates-v0.1.0.json).
 
@@ -1211,3 +1213,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 - **BatchRates v0.1.0**. Select a minimum-cost inference plan using measured or quoted costs for each batch shape. [Source](https://github.com/mitty93-lang/StackWeft/tree/06fd06b335c1a4b7fb0efd656b05dbaabf2fe350/releases/batchrates/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/06fd06b335c1a4b7fb0efd656b05dbaabf2fe350/releases/batchrates/StackWeft-batchrates-v0.1.0.zip) · [Receipt](publication/batchrates-v0.1.0.json).
 
 - **BatchCap v0.1.0**. Find the lowest priced allocation of reorderable inference requests under a hard dispatch limit. [Source](https://github.com/mitty93-lang/StackWeft/tree/b3f473fd390e550fa11ed13da33c20869310394d/releases/batchcap/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b3f473fd390e550fa11ed13da33c20869310394d/releases/batchcap/StackWeft-batchcap-v0.1.0.zip) · [Receipt](publication/batchcap-v0.1.0.json).
+
+- **BatchFrontier v0.1.0**. Return every nondominated call-count and price combination with an executable inference grouping. [Source](https://github.com/mitty93-lang/StackWeft/tree/9f9e575f6c5ff6c9733aea40b13f33b4245fd2f3/releases/batchfrontier/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9f9e575f6c5ff6c9733aea40b13f33b4245fd2f3/releases/batchfrontier/StackWeft-batchfrontier-v0.1.0.zip) · [Receipt](publication/batchfrontier-v0.1.0.json).

@@ -1,0 +1,10 @@
+{
+  "id": "batchfrontier",
+  "version": "0.1.0",
+  "source": "releases/batchfrontier/v0.1.0",
+  "zip": "releases/batchfrontier/StackWeft-batchfrontier-v0.1.0.zip",
+  "sha256": "f415af422b474fa1bced251e7e0c5033e86020719897fbafa4d73029059bffba",
+  "tests": 3,
+  "commit": "9f9e575f6c5ff6c9733aea40b13f33b4245fd2f3",
+  "archive_bytes": 9693
+}
