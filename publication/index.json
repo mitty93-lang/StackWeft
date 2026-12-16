@@ -1801,6 +1801,15 @@
       "sha256": "96553f6fcef2317a0d2244b58d3307325ac872bfd994d2d615c4770ddddc9799",
       "tests": 3,
       "commit": "271828aa47546da7159eaa563c53d787322199be"
+    },
+    {
+      "id": "batchrates",
+      "version": "0.1.0",
+      "source": "releases/batchrates/v0.1.0",
+      "zip": "releases/batchrates/StackWeft-batchrates-v0.1.0.zip",
+      "sha256": "7e3949f8e53f311e7be8df12d05faf1447d018af76f2d5bc51938f80ca11c081",
+      "tests": 3,
+      "commit": "06fd06b335c1a4b7fb0efd656b05dbaabf2fe350"
     }
   ]
 }
