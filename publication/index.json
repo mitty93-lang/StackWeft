@@ -1720,6 +1720,15 @@
       "sha256": "2948198b2cff7e67b631aef8592838999deb9d8305155659a1dd7d18fdd55126",
       "tests": 8,
       "commit": "2ffea70240fd6f3432c6f333b781d3efc263bdd5"
+    },
+    {
+      "id": "batchcuts",
+      "version": "0.1.0",
+      "source": "releases/batchcuts/v0.1.0",
+      "zip": "releases/batchcuts/StackWeft-batchcuts-v0.1.0.zip",
+      "sha256": "6f0bfa5f706a2e2133194be9bd42b84cf266e73ca73d3605115d0d1d0498b813",
+      "tests": 3,
+      "commit": "2b5fcbdbc4c4e0b7851512922cf027380467bf20"
     }
   ]
 }

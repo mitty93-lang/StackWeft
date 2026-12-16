@@ -1,0 +1,10 @@
+{
+  "id": "batchcuts",
+  "version": "0.1.0",
+  "source": "releases/batchcuts/v0.1.0",
+  "zip": "releases/batchcuts/StackWeft-batchcuts-v0.1.0.zip",
+  "sha256": "6f0bfa5f706a2e2133194be9bd42b84cf266e73ca73d3605115d0d1d0498b813",
+  "tests": 3,
+  "commit": "2b5fcbdbc4c4e0b7851512922cf027380467bf20",
+  "archive_bytes": 7493
+}
