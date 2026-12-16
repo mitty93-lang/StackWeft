@@ -1,0 +1,159 @@
+{
+  "requests": [
+    {
+      "asof": "2026-12-16",
+      "completed": [
+        "source-credit"
+      ],
+      "dataset": "usgs-flow",
+      "id": "request-1",
+      "purpose": {
+        "audience": "team",
+        "operation": "collect"
+      },
+      "revision": "v0.1.0"
+    },
+    {
+      "asof": "2026-12-16",
+      "completed": [
+        "source-credit"
+      ],
+      "dataset": "usgs-flow",
+      "id": "request-2",
+      "purpose": {
+        "audience": "public",
+        "operation": "export-aggregates"
+      },
+      "revision": "v0.1.0"
+    },
+    {
+      "asof": "2026-12-16",
+      "completed": [
+        "source-credit"
+      ],
+      "dataset": "noaa-weather",
+      "id": "request-3",
+      "purpose": {
+        "audience": "team",
+        "operation": "collect"
+      },
+      "revision": "v0.1.0"
+    },
+    {
+      "asof": "2026-12-16",
+      "completed": [
+        "source-credit"
+      ],
+      "dataset": "noaa-weather",
+      "id": "request-4",
+      "purpose": {
+        "audience": "public",
+        "operation": "export-rows"
+      },
+      "revision": "v0.1.0"
+    },
+    {
+      "asof": "2026-12-16",
+      "completed": [
+        "source-credit"
+      ],
+      "dataset": "pypi-metadata",
+      "id": "request-5",
+      "purpose": {
+        "audience": "public",
+        "operation": "export-aggregates"
+      },
+      "revision": "v0.1.0"
+    },
+    {
+      "asof": "2026-12-16",
+      "completed": [
+        "source-credit"
+      ],
+      "dataset": "pypi-metadata",
+      "id": "request-6",
+      "purpose": {
+        "audience": "team",
+        "operation": "train"
+      },
+      "revision": "v0.1.0"
+    },
+    {
+      "asof": "2026-12-16",
+      "completed": [
+        "source-credit"
+      ],
+      "dataset": "uci-cohort",
+      "id": "request-7",
+      "purpose": {
+        "audience": "public",
+        "operation": "export-aggregates"
+      },
+      "revision": "v0.1.0"
+    },
+    {
+      "asof": "2026-12-16",
+      "completed": [
+        "source-credit"
+      ],
+      "dataset": "uci-cohort",
+      "id": "request-8",
+      "purpose": {
+        "audience": "public",
+        "operation": "export-rows"
+      },
+      "revision": "v0.1.0"
+    },
+    {
+      "asof": "2026-12-16",
+      "completed": [
+        "source-credit"
+      ],
+      "dataset": "usgs-flow",
+      "id": "request-9",
+      "purpose": {
+        "audience": "team",
+        "operation": "collect"
+      },
+      "revision": "v9.9.9"
+    },
+    {
+      "asof": "2026-12-16",
+      "completed": [],
+      "dataset": "usgs-flow",
+      "id": "request-10",
+      "purpose": {
+        "audience": "public",
+        "operation": "export-aggregates"
+      },
+      "revision": "v0.1.0"
+    },
+    {
+      "asof": "2027-02-01",
+      "completed": [
+        "source-credit"
+      ],
+      "dataset": "usgs-flow",
+      "id": "request-11",
+      "purpose": {
+        "audience": "team",
+        "operation": "collect"
+      },
+      "revision": "v0.1.0"
+    },
+    {
+      "asof": "2026-12-16",
+      "completed": [
+        "source-credit"
+      ],
+      "dataset": "usgs-flow",
+      "id": "request-12",
+      "purpose": {
+        "audience": "public",
+        "operation": "collect"
+      },
+      "revision": "v0.1.0"
+    }
+  ],
+  "schema": "stackweft.collection-request.v1"
+}

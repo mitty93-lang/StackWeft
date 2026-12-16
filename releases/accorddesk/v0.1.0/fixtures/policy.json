@@ -1,0 +1,106 @@
+{
+  "agreements": [
+    {
+      "approve": {
+        "collect": [
+          "team"
+        ],
+        "export-aggregates": [
+          "public"
+        ],
+        "export-rows": [
+          "public"
+        ],
+        "retain": [
+          "team"
+        ],
+        "train": [
+          "team"
+        ]
+      },
+      "dataset": "usgs-flow",
+      "effective": "2026-12-16",
+      "evidence_file": "usgs-flow.md",
+      "evidence_sha256": "b6c7cefdd05bf05fa9b6bbb241abda9aea52fec2ddcee5b652a0e2cfcac31187",
+      "expires": "2027-01-16",
+      "obligations": [
+        "source-credit"
+      ],
+      "revision": "v0.1.0",
+      "withdrawn": null
+    },
+    {
+      "approve": {
+        "collect": [
+          "team"
+        ],
+        "export-aggregates": [
+          "public"
+        ],
+        "retain": [
+          "team"
+        ],
+        "train": [
+          "team"
+        ]
+      },
+      "dataset": "noaa-weather",
+      "effective": "2026-12-16",
+      "evidence_file": "noaa-weather.md",
+      "evidence_sha256": "ec8752c4dbc3a0223a5ff6937f2b05bd7372b2151ffb8d00d2224a78adfd6d34",
+      "expires": "2027-01-16",
+      "obligations": [
+        "source-credit"
+      ],
+      "revision": "v0.1.0",
+      "withdrawn": null
+    },
+    {
+      "approve": {
+        "collect": [
+          "team"
+        ],
+        "export-aggregates": [
+          "public"
+        ],
+        "retain": [
+          "team"
+        ]
+      },
+      "dataset": "pypi-metadata",
+      "effective": "2026-12-16",
+      "evidence_file": "pypi-metadata.md",
+      "evidence_sha256": "fd5417c067ed6b742d68b2548b88dfa3f077b7fc515ddd73936fc1107cc75c73",
+      "expires": "2027-01-16",
+      "obligations": [
+        "source-credit"
+      ],
+      "revision": "v0.1.0",
+      "withdrawn": null
+    },
+    {
+      "approve": {
+        "collect": [
+          "team"
+        ],
+        "export-aggregates": [
+          "public"
+        ],
+        "retain": [
+          "team"
+        ]
+      },
+      "dataset": "uci-cohort",
+      "effective": "2026-12-16",
+      "evidence_file": "uci-cohort.md",
+      "evidence_sha256": "a683bbc94cc26f2a2a889a6857a737c948bf60bdbef40390053f00a70414fb9b",
+      "expires": "2027-01-16",
+      "obligations": [
+        "source-credit"
+      ],
+      "revision": "v0.1.0",
+      "withdrawn": null
+    }
+  ],
+  "schema": "stackweft.collection-agreement.v1"
+}

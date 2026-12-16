@@ -1,0 +1,95 @@
+{
+  "results": [
+    {
+      "baseline_dataset_listed": true,
+      "eligible_under_local_policy": true,
+      "holds": [],
+      "id": "request-1"
+    },
+    {
+      "baseline_dataset_listed": true,
+      "eligible_under_local_policy": true,
+      "holds": [],
+      "id": "request-2"
+    },
+    {
+      "baseline_dataset_listed": true,
+      "eligible_under_local_policy": true,
+      "holds": [],
+      "id": "request-3"
+    },
+    {
+      "baseline_dataset_listed": true,
+      "eligible_under_local_policy": false,
+      "holds": [
+        "operation-or-audience-absent"
+      ],
+      "id": "request-4"
+    },
+    {
+      "baseline_dataset_listed": true,
+      "eligible_under_local_policy": true,
+      "holds": [],
+      "id": "request-5"
+    },
+    {
+      "baseline_dataset_listed": true,
+      "eligible_under_local_policy": false,
+      "holds": [
+        "operation-or-audience-absent"
+      ],
+      "id": "request-6"
+    },
+    {
+      "baseline_dataset_listed": true,
+      "eligible_under_local_policy": true,
+      "holds": [],
+      "id": "request-7"
+    },
+    {
+      "baseline_dataset_listed": true,
+      "eligible_under_local_policy": false,
+      "holds": [
+        "operation-or-audience-absent"
+      ],
+      "id": "request-8"
+    },
+    {
+      "baseline_dataset_listed": true,
+      "eligible_under_local_policy": false,
+      "holds": [
+        "exact-revision-not-reviewed"
+      ],
+      "id": "request-9"
+    },
+    {
+      "baseline_dataset_listed": true,
+      "eligible_under_local_policy": false,
+      "holds": [
+        "missing-obligation:source-credit"
+      ],
+      "id": "request-10"
+    },
+    {
+      "baseline_dataset_listed": true,
+      "eligible_under_local_policy": false,
+      "holds": [
+        "outside-effective-window"
+      ],
+      "id": "request-11"
+    },
+    {
+      "baseline_dataset_listed": true,
+      "eligible_under_local_policy": false,
+      "holds": [
+        "operation-or-audience-absent"
+      ],
+      "id": "request-12"
+    }
+  ],
+  "summary": {
+    "dataset_list_baseline": 12,
+    "eligible": 5,
+    "requests": 12
+  }
+}
