@@ -1765,6 +1765,15 @@
       "sha256": "b4f1ead5d6240a7f2f48641c69455983020314a7acf746fffb571fdf79b8f44e",
       "tests": 3,
       "commit": "06789e909ced3be84d626268447795bf9703d583"
+    },
+    {
+      "id": "batchshapes",
+      "version": "0.1.0",
+      "source": "releases/batchshapes/v0.1.0",
+      "zip": "releases/batchshapes/StackWeft-batchshapes-v0.1.0.zip",
+      "sha256": "5a7eb5b16a77fff0f6ee4d834f9412335ab348cbc6dc03779d9d76140691dc8c",
+      "tests": 3,
+      "commit": "1b7f5e09d89b4fa1c0209f6fdc5f2f0164603778"
     }
   ]
 }

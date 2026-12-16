@@ -578,3 +578,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [ModelShelf verification receipt](publication/paired-cycle-20261216T0335Z.json)
 
 - **BatchAlign v0.1.0**. Partition ordered model inputs with per-sequence alignment and a hard padded-token limit. [Source](https://github.com/mitty93-lang/StackWeft/tree/d7040fc023807c05cee5d8bf58b5d191b4ce15e4/releases/batchalign/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d7040fc023807c05cee5d8bf58b5d191b4ce15e4/releases/batchalign/StackWeft-batchalign-v0.1.0.zip) · [Receipt](publication/batchalign-v0.1.0.json).
+
+- **BatchShapes v0.1.0**. Choose ordered inference batches from an explicit menu of compiled sequence widths. [Source](https://github.com/mitty93-lang/StackWeft/tree/1b7f5e09d89b4fa1c0209f6fdc5f2f0164603778/releases/batchshapes/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/1b7f5e09d89b4fa1c0209f6fdc5f2f0164603778/releases/batchshapes/StackWeft-batchshapes-v0.1.0.zip) · [Receipt](publication/batchshapes-v0.1.0.json).
