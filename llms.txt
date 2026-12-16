@@ -570,3 +570,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [ComputeWeave verification receipt](publication/paired-cycle-20261216T0235Z.json)
 
 - **BatchCuts v0.1.0**. Partition ordered model inputs into contiguous batches under item and padded-token limits. [Source](https://github.com/mitty93-lang/StackWeft/tree/2b5fcbdbc4c4e0b7851512922cf027380467bf20/releases/batchcuts/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2b5fcbdbc4c4e0b7851512922cf027380467bf20/releases/batchcuts/StackWeft-batchcuts-v0.1.0.zip) · [Receipt](publication/batchcuts-v0.1.0.json).
+
+- [RollGate: offline engineering rollout](releases/rollgate/v0.1.0/README.md)
+- [RollGate verification receipt](publication/paired-cycle-20261216T0305Z.json)

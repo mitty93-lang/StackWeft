@@ -1,0 +1,31 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-16T03:05:00Z",
+  "execution_kind": "regular scheduled product scope; distinct catalogue increment",
+  "base_commit": "3e8a1e80be8de8f4f2d8cad21b7a21d0ce520226",
+  "artifact_commit": "0fe06d1416f878f1c82e69ef1dcd4eb69e0b57b8",
+  "release": {
+    "id": "rollgate",
+    "version": "0.1.0",
+    "source": "releases/rollgate/v0.1.0",
+    "zip": "releases/rollgate/StackWeft-rollgate-v0.1.0.zip",
+    "sha256": "b7cd2f399d857a6b784f07ca84bf2d5e49951ff296c3834d9d848d986eb6ed92",
+    "tests": 4,
+    "commit": "0fe06d1416f878f1c82e69ef1dcd4eb69e0b57b8"
+  },
+  "archive_bytes": 36043,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-17-06": "Engineering rollout pilot, pin-bound dual evidence, exact promotion and verified fallback"
+  },
+  "scope": {
+    "category_complete": false,
+    "exact_existing_artifacts": 2,
+    "genuine_packaged_pilot_checks": 2,
+    "hypothetical_failed_cohort_held": true,
+    "early_and_stale_promotions_rejected": true,
+    "exact_fallback_verified": true,
+    "no_remote_control_or_release_model": true
+  }
+}

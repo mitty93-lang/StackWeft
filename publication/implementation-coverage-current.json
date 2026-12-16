@@ -848,6 +848,14 @@
         "receipt": "publication/paired-cycle-20261215T1535Z.json"
       }
     ],
+    "SW-17-06": [
+      {
+        "project": "RollGate",
+        "receipt": "publication/paired-cycle-20261216T0305Z.json",
+        "source": "releases/rollgate/v0.1.0/README.md",
+        "cycle": "2026-12-16T03:05:00Z"
+      }
+    ],
     "SW-18-03": [
       {
         "project": "ShelfPair",
@@ -1300,7 +1308,6 @@
     "SW-16-06",
     "SW-17-01",
     "SW-17-03",
-    "SW-17-06",
     "SW-18-01",
     "SW-18-02",
     "SW-21-01",
@@ -1338,13 +1345,13 @@
     "verified_increment": {
       "product": 62,
       "resource": 8,
-      "service": 25,
+      "service": 26,
       "tool": 33
     },
     "without_increment": {
       "product": 26,
       "resource": 2,
-      "service": 23,
+      "service": 22,
       "tool": 2
     }
   },
@@ -1411,7 +1418,7 @@
       "Robotics, edge and physical automation": 4,
       "Science, engineering and public services": 6,
       "Security, safety and privacy": 2,
-      "Software engineering and IT": 3
+      "Software engineering and IT": 4
     },
     "without_increment": {
       "AI operations and reliability": 1,
@@ -1443,9 +1450,9 @@
       "Robotics, edge and physical automation": 2,
       "Science, engineering and public services": 0,
       "Security, safety and privacy": 4,
-      "Software engineering and IT": 3
+      "Software engineering and IT": 2
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261216T0235Z.json"
+  "last_receipt": "publication/paired-cycle-20261216T0305Z.json"
 }

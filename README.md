@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchCuts v0.1.0.** Partition ordered model inputs into contiguous batches under item and padded-token limits. [Quickstart](releases/batchcuts/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2b5fcbdbc4c4e0b7851512922cf027380467bf20/releases/batchcuts/StackWeft-batchcuts-v0.1.0.zip) · [Release receipt](publication/batchcuts-v0.1.0.json).
+**Latest indexed release: RollGate v0.1.0.** Run a staged engineering rollout with exact candidate and fallback hashes, distinct pilot evidence, and a verified rollback. [Quickstart](releases/rollgate/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0fe06d1416f878f1c82e69ef1dcd4eb69e0b57b8/releases/rollgate/StackWeft-rollgate-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0305Z.json).
+
+**Previous indexed release: BatchCuts v0.1.0.** Partition ordered model inputs into contiguous batches under item and padded-token limits. [Quickstart](releases/batchcuts/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2b5fcbdbc4c4e0b7851512922cf027380467bf20/releases/batchcuts/StackWeft-batchcuts-v0.1.0.zip) · [Release receipt](publication/batchcuts-v0.1.0.json).
 
 **Previous indexed release: ComputeWeave v0.1.0.** Plan batch jobs against worker capacity, maintenance, prerequisites and deadlines, then independently verify the result. [Quickstart](releases/computeweave/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2ffea70240fd6f3432c6f333b781d3efc263bdd5/releases/computeweave/StackWeft-computeweave-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0235Z.json).
 
