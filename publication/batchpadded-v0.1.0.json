@@ -1,0 +1,10 @@
+{
+  "id": "batchpadded",
+  "version": "0.1.0",
+  "source": "releases/batchpadded/v0.1.0",
+  "zip": "releases/batchpadded/StackWeft-batchpadded-v0.1.0.zip",
+  "sha256": "2a7eec6677f6f74e2c93bebad7794a15da5acb408b1fadf6f1f1d10e82ee836d",
+  "tests": 3,
+  "commit": "5db386e282f6f8c4c247df7575babadefe7987b6",
+  "archive_bytes": 12057
+}

@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchVolume v0.1.0.** Plan ordered inference calls under joint token, row, group and deadline constraints. [Quickstart](releases/batchvolume/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/944687a3cd4311ba8e1ed818a797540a9ebc8006/releases/batchvolume/StackWeft-batchvolume-v0.1.0.zip) · [Release receipt](publication/batchvolume-v0.1.0.json).
+**Latest indexed release: BatchPadded v0.1.0.** Optimize ordered inference calls when every sequence is padded to its batch maximum. [Quickstart](releases/batchpadded/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/5db386e282f6f8c4c247df7575babadefe7987b6/releases/batchpadded/StackWeft-batchpadded-v0.1.0.zip) · [Release receipt](publication/batchpadded-v0.1.0.json).
+
+**Previous indexed release: BatchVolume v0.1.0.** Plan ordered inference calls under joint token, row, group and deadline constraints. [Quickstart](releases/batchvolume/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/944687a3cd4311ba8e1ed818a797540a9ebc8006/releases/batchvolume/StackWeft-batchvolume-v0.1.0.zip) · [Release receipt](publication/batchvolume-v0.1.0.json).
 
 **Previous indexed release: BatchDeadline v0.1.0.** Minimize ordered inference batch costs with individual inclusive dispatch deadlines. [Quickstart](releases/batchdeadline/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9b31231ea536870bb49ec87ae665003e2717426f/releases/batchdeadline/StackWeft-batchdeadline-v0.1.0.zip) · [Release receipt](publication/batchdeadline-v0.1.0.json).
 
@@ -1231,3 +1233,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 - **BatchDeadline v0.1.0**. Minimize ordered inference batch costs with individual inclusive dispatch deadlines. [Source](https://github.com/mitty93-lang/StackWeft/tree/9b31231ea536870bb49ec87ae665003e2717426f/releases/batchdeadline/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9b31231ea536870bb49ec87ae665003e2717426f/releases/batchdeadline/StackWeft-batchdeadline-v0.1.0.zip) · [Receipt](publication/batchdeadline-v0.1.0.json).
 
 - **BatchVolume v0.1.0**. Plan ordered inference calls under joint token, row, group and deadline constraints. [Source](https://github.com/mitty93-lang/StackWeft/tree/944687a3cd4311ba8e1ed818a797540a9ebc8006/releases/batchvolume/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/944687a3cd4311ba8e1ed818a797540a9ebc8006/releases/batchvolume/StackWeft-batchvolume-v0.1.0.zip) · [Receipt](publication/batchvolume-v0.1.0.json).
+
+- **BatchPadded v0.1.0**. Optimize ordered inference calls when every sequence is padded to its batch maximum. [Source](https://github.com/mitty93-lang/StackWeft/tree/5db386e282f6f8c4c247df7575babadefe7987b6/releases/batchpadded/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/5db386e282f6f8c4c247df7575babadefe7987b6/releases/batchpadded/StackWeft-batchpadded-v0.1.0.zip) · [Receipt](publication/batchpadded-v0.1.0.json).
