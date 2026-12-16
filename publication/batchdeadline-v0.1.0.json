@@ -1,0 +1,10 @@
+{
+  "id": "batchdeadline",
+  "version": "0.1.0",
+  "source": "releases/batchdeadline/v0.1.0",
+  "zip": "releases/batchdeadline/StackWeft-batchdeadline-v0.1.0.zip",
+  "sha256": "0e15e08e37f74fc6a07bfc21a7ad69e565b8bf4573cae0a602fd4d1a5c3a9f03",
+  "tests": 3,
+  "commit": "9b31231ea536870bb49ec87ae665003e2717426f",
+  "archive_bytes": 11267
+}

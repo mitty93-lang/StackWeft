@@ -1846,6 +1846,15 @@
       "sha256": "274efeb247695855ae3f70d982608df5a58eb5ae2bc3c41c56427d459058710c",
       "tests": 3,
       "commit": "9c17ca155c9c276d1612dec76ab1b1761f0ae493"
+    },
+    {
+      "id": "batchdeadline",
+      "version": "0.1.0",
+      "source": "releases/batchdeadline/v0.1.0",
+      "zip": "releases/batchdeadline/StackWeft-batchdeadline-v0.1.0.zip",
+      "sha256": "0e15e08e37f74fc6a07bfc21a7ad69e565b8bf4573cae0a602fd4d1a5c3a9f03",
+      "tests": 3,
+      "commit": "9b31231ea536870bb49ec87ae665003e2717426f"
     }
   ]
 }
