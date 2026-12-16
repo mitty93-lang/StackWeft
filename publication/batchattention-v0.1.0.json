@@ -1,0 +1,10 @@
+{
+  "id": "batchattention",
+  "version": "0.1.0",
+  "source": "releases/batchattention/v0.1.0",
+  "zip": "releases/batchattention/StackWeft-batchattention-v0.1.0.zip",
+  "sha256": "c45871bc0b215e628f9c37a96bb6ba375ca23d46177ae768a09748843e928eab",
+  "tests": 3,
+  "commit": "2a7aaa9fbe0d388734950ef87a5932bbd29b6452",
+  "archive_bytes": 12490
+}

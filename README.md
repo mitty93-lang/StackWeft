@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchPadded v0.1.0.** Optimize ordered inference calls when every sequence is padded to its batch maximum. [Quickstart](releases/batchpadded/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/5db386e282f6f8c4c247df7575babadefe7987b6/releases/batchpadded/StackWeft-batchpadded-v0.1.0.zip) · [Release receipt](publication/batchpadded-v0.1.0.json).
+**Latest indexed release: BatchAttention v0.1.0.** Plan ordered inference under both padded token limits and quadratic attention budgets. [Quickstart](releases/batchattention/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2a7aaa9fbe0d388734950ef87a5932bbd29b6452/releases/batchattention/StackWeft-batchattention-v0.1.0.zip) · [Release receipt](publication/batchattention-v0.1.0.json).
+
+**Previous indexed release: BatchPadded v0.1.0.** Optimize ordered inference calls when every sequence is padded to its batch maximum. [Quickstart](releases/batchpadded/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/5db386e282f6f8c4c247df7575babadefe7987b6/releases/batchpadded/StackWeft-batchpadded-v0.1.0.zip) · [Release receipt](publication/batchpadded-v0.1.0.json).
 
 **Previous indexed release: BatchVolume v0.1.0.** Plan ordered inference calls under joint token, row, group and deadline constraints. [Quickstart](releases/batchvolume/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/944687a3cd4311ba8e1ed818a797540a9ebc8006/releases/batchvolume/StackWeft-batchvolume-v0.1.0.zip) · [Release receipt](publication/batchvolume-v0.1.0.json).
 
@@ -1235,3 +1237,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 - **BatchVolume v0.1.0**. Plan ordered inference calls under joint token, row, group and deadline constraints. [Source](https://github.com/mitty93-lang/StackWeft/tree/944687a3cd4311ba8e1ed818a797540a9ebc8006/releases/batchvolume/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/944687a3cd4311ba8e1ed818a797540a9ebc8006/releases/batchvolume/StackWeft-batchvolume-v0.1.0.zip) · [Receipt](publication/batchvolume-v0.1.0.json).
 
 - **BatchPadded v0.1.0**. Optimize ordered inference calls when every sequence is padded to its batch maximum. [Source](https://github.com/mitty93-lang/StackWeft/tree/5db386e282f6f8c4c247df7575babadefe7987b6/releases/batchpadded/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/5db386e282f6f8c4c247df7575babadefe7987b6/releases/batchpadded/StackWeft-batchpadded-v0.1.0.zip) · [Receipt](publication/batchpadded-v0.1.0.json).
+
+- **BatchAttention v0.1.0**. Plan ordered inference under both padded token limits and quadratic attention budgets. [Source](https://github.com/mitty93-lang/StackWeft/tree/2a7aaa9fbe0d388734950ef87a5932bbd29b6452/releases/batchattention/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2a7aaa9fbe0d388734950ef87a5932bbd29b6452/releases/batchattention/StackWeft-batchattention-v0.1.0.zip) · [Receipt](publication/batchattention-v0.1.0.json).
