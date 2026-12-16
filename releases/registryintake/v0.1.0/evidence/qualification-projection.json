@@ -1,0 +1,905 @@
+{
+  "rows": [
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "ac.compare/air-conditioners",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "ac.compare/air-conditioners",
+      "status": "active",
+      "version": "1.1.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "ac.compare/air-conditioners",
+      "status": "active",
+      "version": "1.2.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "ac.inference.sh/mcp",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "ac.inference.sh/mcp",
+      "status": "active",
+      "version": "1.0.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "ac.inference.sh/mcp",
+      "status": "active",
+      "version": "2.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "ac.inference.sh/mcp",
+      "status": "active",
+      "version": "2.0.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-d6c920bda70249e529f0a0bdd38f1e6b99f861162ce75e881455028277a570af/connector",
+      "status": "active",
+      "version": "1.2.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-7bc6d7aec3c3f0ab240be0c26f9139a0ec65ac5a309e1f62e72a3180fd3235c7/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "ac.tandem/docs-mcp",
+      "status": "active",
+      "version": "0.3.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "ac.tandem/docs-mcp",
+      "status": "active",
+      "version": "0.3.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "ac.tandem/docs-mcp",
+      "status": "active",
+      "version": "0.3.2"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-7a2798afe975a3309fdcf0d84e65023e78d1e1c802ddd602a5af4edc5d8c6a2b/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-7a2798afe975a3309fdcf0d84e65023e78d1e1c802ddd602a5af4edc5d8c6a2b/connector",
+      "status": "active",
+      "version": "1.0.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-7a2798afe975a3309fdcf0d84e65023e78d1e1c802ddd602a5af4edc5d8c6a2b/connector",
+      "status": "active",
+      "version": "1.0.2"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-2a77a8b8177d0088ac507d6cc8f791fc3965a5345a721640305303543c60420a/connector",
+      "status": "active",
+      "version": "2026.4.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-6b23b912d152614cb4e2135a253f603aea75677274323fed389487dced3f406b/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-4c1e7a688431029d01dbcd1be00d5ac4634c8381c235712fe7196023b2bff96b/connector",
+      "status": "active",
+      "version": "0.1.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-07d1350787581c7ebc8aac8fe5077ad08d747d41c72c8bd9d21a94931bc12462/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-07d1350787581c7ebc8aac8fe5077ad08d747d41c72c8bd9d21a94931bc12462/connector",
+      "status": "active",
+      "version": "1.0.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-dd45e8561b3810b313a337b1742f4856e5a863c22c8635ab7f18ca0a7e9c4593/connector",
+      "status": "active",
+      "version": "1.1.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-dd45e8561b3810b313a337b1742f4856e5a863c22c8635ab7f18ca0a7e9c4593/connector",
+      "status": "active",
+      "version": "1.2.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-8924af1829b80fe91f895da5b4137d0d13fcb1f0234c4faab4774c3d2ad71615/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-8924af1829b80fe91f895da5b4137d0d13fcb1f0234c4faab4774c3d2ad71615/connector",
+      "status": "active",
+      "version": "1.0.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-2890e7fa64ae1f01f01ab5fc8cffe14f6a217354bba8618b6768073e752f1fa2/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-7d5b467fd82bb2c3e7d0506f5cf8d9b030b69b03816d91e6894bf6dd3926aa6f/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-f4ac98f7ace9be89637c56b39addd87dd2febaf3b52fa59db682422a76901df8/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-f4ac98f7ace9be89637c56b39addd87dd2febaf3b52fa59db682422a76901df8/connector",
+      "status": "active",
+      "version": "1.0.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-4f2f106bfabf3259fe952fa27cfb8a6d30ed3a40a4e0cc6d1a96cb2be1561161/connector",
+      "status": "active",
+      "version": "2.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-cffd60db33c86ff9d4fba0cb068dad2e16616285c2869d9f0baaab1087b02359/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-7ae354fca3ec9debc3c29b3a280f40c828819ab9a0d9e908dab0e2dabda55c75/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-7ae354fca3ec9debc3c29b3a280f40c828819ab9a0d9e908dab0e2dabda55c75/connector",
+      "status": "active",
+      "version": "1.0.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-38d746a60d1b38e004882f855bd7783c6baa1c2f1cd703bf2e81c2e76cb9d7c4/connector",
+      "status": "active",
+      "version": "0.2.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-38d746a60d1b38e004882f855bd7783c6baa1c2f1cd703bf2e81c2e76cb9d7c4/connector",
+      "status": "active",
+      "version": "0.3.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-38d746a60d1b38e004882f855bd7783c6baa1c2f1cd703bf2e81c2e76cb9d7c4/connector",
+      "status": "active",
+      "version": "0.3.3"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-508ee2d31e7a69a5a916f86213444431eed1087544b7b718eba945f0b6c42e04/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-471fa87f6fb97ea8c312e13a745d7029396e2c3ec0ea96c8f75b212a889b62f3/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-3dc36d7a5a1576fc48d56014e8be1b003f29c1e879d5e9646a69fd04afc3880c/connector",
+      "status": "active",
+      "version": "0.1.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-91277f2470e5a8411d52a64ac9b4e1b2e3260490e8d8a31dd69b43757c303e09/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-91277f2470e5a8411d52a64ac9b4e1b2e3260490e8d8a31dd69b43757c303e09/connector",
+      "status": "active",
+      "version": "1.0.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-4ad59a7478df1f2465ea85a4b12268845fa0d3544df9d1ee67fdfd3480bbdef9/connector",
+      "status": "active",
+      "version": "0.1.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-4ad59a7478df1f2465ea85a4b12268845fa0d3544df9d1ee67fdfd3480bbdef9/connector",
+      "status": "active",
+      "version": "0.2.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-4ad59a7478df1f2465ea85a4b12268845fa0d3544df9d1ee67fdfd3480bbdef9/connector",
+      "status": "active",
+      "version": "0.3.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-4ad59a7478df1f2465ea85a4b12268845fa0d3544df9d1ee67fdfd3480bbdef9/connector",
+      "status": "active",
+      "version": "0.4.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-694afcc053a8c98464fb3fb8df62ea00e893655856fb265f24f1a86ed4e8a833/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-694afcc053a8c98464fb3fb8df62ea00e893655856fb265f24f1a86ed4e8a833/connector",
+      "status": "active",
+      "version": "1.1.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-694afcc053a8c98464fb3fb8df62ea00e893655856fb265f24f1a86ed4e8a833/connector",
+      "status": "active",
+      "version": "2.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-bf6ad8188c90fc0bf706a4901c8b8c2a2b685668b3aa7ee9283cd3c02516b6f4/connector",
+      "status": "active",
+      "version": "1.1.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-bf6ad8188c90fc0bf706a4901c8b8c2a2b685668b3aa7ee9283cd3c02516b6f4/connector",
+      "status": "active",
+      "version": "1.1.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-0cc5e05d053e838254f28d873307171c1fcd1451395853b7cf52032fdf51bf20/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-0cc5e05d053e838254f28d873307171c1fcd1451395853b7cf52032fdf51bf20/connector",
+      "status": "active",
+      "version": "1.1.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-54daaf0d83f3a3e300e8ba1eee4421c9630f29e0389c9ce0e736ea06308fa73b/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-d6398d26a5e5fc04ca2058aa9262c347eb62eced47e8a6176da672ce270940fc/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-bf94c195f06c7e2a599e5f686dc6793a64b2b6d4a12035b1020dac43ba3e5615/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-82006fd921514a1fd7cde1f5621106352d8233f5e421bf6643d2c0e1c7abf8aa/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-46609cd6bf68802e3d2f72b0351c34f5885930ab23f1d715a346d7fd08dcfa1d/connector",
+      "status": "active",
+      "version": "1.1.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-46609cd6bf68802e3d2f72b0351c34f5885930ab23f1d715a346d7fd08dcfa1d/connector",
+      "status": "active",
+      "version": "1.2.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-48bd83fe55ca58354a58fdafe305f030e270842a7e227ad765f30644a8c48607/connector",
+      "status": "active",
+      "version": "1.2.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-48bd83fe55ca58354a58fdafe305f030e270842a7e227ad765f30644a8c48607/connector",
+      "status": "active",
+      "version": "1.3.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-0e736d00de0141d6c10735bffdf455f97be781dd9db36585cebde2f65892a6fb/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-d93d5742db12b0c56b9febdd45a97de1104a74eef042030a62045cef4ceff773/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-d93d5742db12b0c56b9febdd45a97de1104a74eef042030a62045cef4ceff773/connector",
+      "status": "active",
+      "version": "1.0.2"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-cd302f3d32d4a650a40878a96fb688df16ef966377f036ddd068df98ac75a089/connector",
+      "status": "active",
+      "version": "2.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-4ceafb128357e1ead5c431438f49dc68a526035dc567dd7886d313ee5dc9660a/connector",
+      "status": "active",
+      "version": "0.1.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-3af0e6357fb9fb82d1c551821dad0d3ffef3559115d961e1343ee0d52a9ada8e/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-3af0e6357fb9fb82d1c551821dad0d3ffef3559115d961e1343ee0d52a9ada8e/connector",
+      "status": "active",
+      "version": "1.1.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-fc4dbde4be5d6c4d44f0fddfb47221740fb3370ebce4f3a241bb9e9a4c07ac12/connector",
+      "status": "active",
+      "version": "0.6.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-fc4dbde4be5d6c4d44f0fddfb47221740fb3370ebce4f3a241bb9e9a4c07ac12/connector",
+      "status": "active",
+      "version": "0.7.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-fc4dbde4be5d6c4d44f0fddfb47221740fb3370ebce4f3a241bb9e9a4c07ac12/connector",
+      "status": "active",
+      "version": "0.8.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-6862973c52050bd5ccd56533290cdb2083ef484da61da82fc06b27b78a5f3e79/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-a9a57f9efb24616334034d5a0bea2b0129168dd91c8004997db28b65c8d2229e/connector",
+      "status": "active",
+      "version": "0.3.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-450cf1a781ba9c15b18ea714508a7e7cbed6bfd14c5fa611e00ddef062072279/connector",
+      "status": "active",
+      "version": "0.1.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-450cf1a781ba9c15b18ea714508a7e7cbed6bfd14c5fa611e00ddef062072279/connector",
+      "status": "active",
+      "version": "0.2.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-2d54febbf37eeb4b5c38bbbc7b97b96ff8a828af058dd956927aea053a9a19fe/connector",
+      "status": "deprecated",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-2d54febbf37eeb4b5c38bbbc7b97b96ff8a828af058dd956927aea053a9a19fe/connector",
+      "status": "active",
+      "version": "2.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-e7cebe9f0871b3482825006316bc2af161b18c3fc99d69487ac9ad3aebcb3ec1/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-2152481f99bf9c48245807a32fd69fd414856f79c6e8d773ca3c581a0e344702/connector",
+      "status": "active",
+      "version": "26.11.20.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-2152481f99bf9c48245807a32fd69fd414856f79c6e8d773ca3c581a0e344702/connector",
+      "status": "active",
+      "version": "26.12.6.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-c17a5842a8bca5c650c3eefe815a0b83536070332d74c42fac115714343be126/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-058bc59553ab9586d8a89cdf2405b275823623860d4439d27d05322f30ac1e97/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-0d5b8d09dda66d4970fe1e958770284c16b9b526d2faf2668524bef45f564a0b/connector",
+      "status": "active",
+      "version": "1.2.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-b9dea2c997b9cddbffe0c3f9a2e3dfeb165784e68faeae95c5887a05160e7de6/connector",
+      "status": "active",
+      "version": "1.1.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-f19ee3c7158bbcfd4548e7a7f9aceac56041709168c7f8ca888d081f500d8582/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-fd6ebc8d3fc1b9d5ef9d9295562e73e2f16ace09455c3c4e1a474f7d95f01cbe/connector",
+      "status": "active",
+      "version": "0.1.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-575a9547fb18ea113f612972a118d0939097855fa624c90f0facd4311f8b24e2/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-73980b0d0c78b8b5f50f2ccdc7c55c0b0141ea6dbcf95108d66769f043f09e5b/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-633ed97bf6da7773d6b35bc32aa60df66bd5f6bfc7a905450bb97db1970bf2a5/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "local_package"
+      ],
+      "latest": false,
+      "name": "fact-3a8c0884f516bdbc2c7ba373ecfe73f4674a31a1c77055c017065285cda58f8a/connector",
+      "status": "active",
+      "version": "0.1.0"
+    },
+    {
+      "classes": [
+        "local_package"
+      ],
+      "latest": true,
+      "name": "fact-3a8c0884f516bdbc2c7ba373ecfe73f4674a31a1c77055c017065285cda58f8a/connector",
+      "status": "active",
+      "version": "0.1.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-49f9e5ce8d8a630c77995c05c26db7640ef2eadaebe109a996d271ec04fd743c/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-49f9e5ce8d8a630c77995c05c26db7640ef2eadaebe109a996d271ec04fd743c/connector",
+      "status": "active",
+      "version": "1.0.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-119ed0664a32f905c9a02685e8e24dc5171bb8ac4cd67664d45b317a7663f673/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-b1761369cb5f60dbf0ca870bbb0021db72f16f8a8cc441a01dac92b1fad44aa6/connector",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-b1761369cb5f60dbf0ca870bbb0021db72f16f8a8cc441a01dac92b1fad44aa6/connector",
+      "status": "active",
+      "version": "1.1.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-b1761369cb5f60dbf0ca870bbb0021db72f16f8a8cc441a01dac92b1fad44aa6/connector",
+      "status": "active",
+      "version": "1.2.0"
+    },
+    {
+      "classes": [
+        "local_package"
+      ],
+      "latest": true,
+      "name": "fact-ca7b5a9adc70e93b84fab40c35d09dbe6990f58c2649c10e2eda0af0b0aecea9/connector",
+      "status": "active",
+      "version": "1.0.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "fact-3a30fd80f5909d735b272b4c6e233824b856f2e9a24c649e0184cd2f04a1fba5/connector",
+      "status": "deprecated",
+      "version": "2.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-3a30fd80f5909d735b272b4c6e233824b856f2e9a24c649e0184cd2f04a1fba5/connector",
+      "status": "active",
+      "version": "2.4.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-4508ab0b55588fe5a419d0ef2958ca639277f99f27b0ec0e92b275c17c1d45da/connector",
+      "status": "active",
+      "version": "1.0.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "fact-b13d9e9102d1d6c953f3dea917ffecb71fda925210c8cc5848a70aeabb034d82/connector",
+      "status": "active",
+      "version": "0.2.0"
+    }
+  ],
+  "schema": "stackweft.metadata-registry.v1"
+}

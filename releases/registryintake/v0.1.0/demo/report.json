@@ -1,0 +1,67 @@
+{
+  "catalogue": [
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "ac.tandem/docs-mcp",
+      "status": "active",
+      "version": "0.3.2"
+    }
+  ],
+  "holds": [
+    {
+      "name": "ac.compare/air-conditioners",
+      "reason": "not-latest",
+      "version": "1.0.0"
+    },
+    {
+      "name": "ac.compare/air-conditioners",
+      "reason": "not-latest",
+      "version": "1.1.0"
+    },
+    {
+      "name": "ac.compare/air-conditioners",
+      "reason": "awaiting-exact-review",
+      "version": "1.2.0"
+    },
+    {
+      "name": "ac.inference.sh/mcp",
+      "reason": "not-latest",
+      "version": "1.0.0"
+    },
+    {
+      "name": "ac.inference.sh/mcp",
+      "reason": "not-latest",
+      "version": "1.0.1"
+    },
+    {
+      "name": "ac.inference.sh/mcp",
+      "reason": "not-latest",
+      "version": "2.0.0"
+    },
+    {
+      "name": "ac.inference.sh/mcp",
+      "reason": "delivery-class-outside-review",
+      "version": "2.0.1"
+    },
+    {
+      "name": "ac.tandem/docs-mcp",
+      "reason": "not-latest",
+      "version": "0.3.0"
+    },
+    {
+      "name": "ac.tandem/docs-mcp",
+      "reason": "not-latest",
+      "version": "0.3.1"
+    }
+  ],
+  "schema": "stackweft.registry-catalogue.v1",
+  "summary": {
+    "held_rows": 9,
+    "latest_name_baseline": 3,
+    "observed": 10,
+    "reviewed_catalogue": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "approvals": [
+    {
+      "allowed_classes": [
+        "remote_transport"
+      ],
+      "name": "ac.compare/air-conditioners",
+      "record_sha256": "f53bd3a231ec148f30f81dfa09f35380ee9d438d1a8742361dfdb5f7490fa4d2",
+      "version": "1.1.0"
+    },
+    {
+      "allowed_classes": [
+        "remote_transport"
+      ],
+      "name": "ac.tandem/docs-mcp",
+      "record_sha256": "2b672df75e266f88a0fbc1ba02e9b6bbcfdc18a352731fe35db317b79f661708",
+      "version": "0.3.2"
+    },
+    {
+      "allowed_classes": [
+        "local_package"
+      ],
+      "name": "ac.inference.sh/mcp",
+      "record_sha256": "49d11d911359c6a6819d67189a362ecfbc02e0a26938b0c382176e28dd414ae1",
+      "version": "2.0.1"
+    }
+  ],
+  "schema": "stackweft.registry-review.v1"
+}

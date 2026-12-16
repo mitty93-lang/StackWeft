@@ -1,0 +1,95 @@
+{
+  "rows": [
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "ac.compare/air-conditioners",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "ac.compare/air-conditioners",
+      "status": "active",
+      "version": "1.1.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "ac.compare/air-conditioners",
+      "status": "active",
+      "version": "1.2.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "ac.inference.sh/mcp",
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "ac.inference.sh/mcp",
+      "status": "active",
+      "version": "1.0.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "ac.inference.sh/mcp",
+      "status": "active",
+      "version": "2.0.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "ac.inference.sh/mcp",
+      "status": "active",
+      "version": "2.0.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "ac.tandem/docs-mcp",
+      "status": "active",
+      "version": "0.3.0"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": false,
+      "name": "ac.tandem/docs-mcp",
+      "status": "active",
+      "version": "0.3.1"
+    },
+    {
+      "classes": [
+        "remote_transport"
+      ],
+      "latest": true,
+      "name": "ac.tandem/docs-mcp",
+      "status": "active",
+      "version": "0.3.2"
+    }
+  ],
+  "schema": "stackweft.metadata-registry.v1"
+}
