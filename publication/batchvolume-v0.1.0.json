@@ -1,0 +1,10 @@
+{
+  "id": "batchvolume",
+  "version": "0.1.0",
+  "source": "releases/batchvolume/v0.1.0",
+  "zip": "releases/batchvolume/StackWeft-batchvolume-v0.1.0.zip",
+  "sha256": "f6116836c2672dfb88ed296427d1a68c49d6e9669d2a3f1d6d9ff416bb0cf8d4",
+  "tests": 3,
+  "commit": "944687a3cd4311ba8e1ed818a797540a9ebc8006",
+  "archive_bytes": 11702
+}

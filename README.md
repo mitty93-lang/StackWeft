@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchDeadline v0.1.0.** Minimize ordered inference batch costs with individual inclusive dispatch deadlines. [Quickstart](releases/batchdeadline/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9b31231ea536870bb49ec87ae665003e2717426f/releases/batchdeadline/StackWeft-batchdeadline-v0.1.0.zip) · [Release receipt](publication/batchdeadline-v0.1.0.json).
+**Latest indexed release: BatchVolume v0.1.0.** Plan ordered inference calls under joint token, row, group and deadline constraints. [Quickstart](releases/batchvolume/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/944687a3cd4311ba8e1ed818a797540a9ebc8006/releases/batchvolume/StackWeft-batchvolume-v0.1.0.zip) · [Release receipt](publication/batchvolume-v0.1.0.json).
+
+**Previous indexed release: BatchDeadline v0.1.0.** Minimize ordered inference batch costs with individual inclusive dispatch deadlines. [Quickstart](releases/batchdeadline/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9b31231ea536870bb49ec87ae665003e2717426f/releases/batchdeadline/StackWeft-batchdeadline-v0.1.0.zip) · [Release receipt](publication/batchdeadline-v0.1.0.json).
 
 **Previous indexed release: BatchBarrier v0.1.0.** Plan ordered inference batches with group isolation and a hard limit on arrival spread. [Quickstart](releases/batchbarrier/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9c17ca155c9c276d1612dec76ab1b1761f0ae493/releases/batchbarrier/StackWeft-batchbarrier-v0.1.0.zip) · [Release receipt](publication/batchbarrier-v0.1.0.json).
 
@@ -1227,3 +1229,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 - **BatchBarrier v0.1.0**. Plan ordered inference batches with group isolation and a hard limit on arrival spread. [Source](https://github.com/mitty93-lang/StackWeft/tree/9c17ca155c9c276d1612dec76ab1b1761f0ae493/releases/batchbarrier/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9c17ca155c9c276d1612dec76ab1b1761f0ae493/releases/batchbarrier/StackWeft-batchbarrier-v0.1.0.zip) · [Receipt](publication/batchbarrier-v0.1.0.json).
 
 - **BatchDeadline v0.1.0**. Minimize ordered inference batch costs with individual inclusive dispatch deadlines. [Source](https://github.com/mitty93-lang/StackWeft/tree/9b31231ea536870bb49ec87ae665003e2717426f/releases/batchdeadline/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9b31231ea536870bb49ec87ae665003e2717426f/releases/batchdeadline/StackWeft-batchdeadline-v0.1.0.zip) · [Receipt](publication/batchdeadline-v0.1.0.json).
+
+- **BatchVolume v0.1.0**. Plan ordered inference calls under joint token, row, group and deadline constraints. [Source](https://github.com/mitty93-lang/StackWeft/tree/944687a3cd4311ba8e1ed818a797540a9ebc8006/releases/batchvolume/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/944687a3cd4311ba8e1ed818a797540a9ebc8006/releases/batchvolume/StackWeft-batchvolume-v0.1.0.zip) · [Receipt](publication/batchvolume-v0.1.0.json).
