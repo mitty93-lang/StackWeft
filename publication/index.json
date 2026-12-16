@@ -1657,6 +1657,15 @@
       "sha256": "a785636e44a81aeccb40eae9d0b88919c55e0b770d40ecd5e65f4d0d7aae7f69",
       "tests": 8,
       "commit": "6f9623bd7fd18d06ce5b2990212eba9045dcc7c7"
+    },
+    {
+      "id": "flowlesson",
+      "version": "0.1.0",
+      "source": "releases/flowlesson/v0.1.0",
+      "zip": "releases/flowlesson/StackWeft-flowlesson-v0.1.0.zip",
+      "sha256": "0bc61e2a34e2a54360cf43d9a9db91e2c9cc3dc9c37f18e0aaca1bf57d007997",
+      "tests": 9,
+      "commit": "097b077a77d8ad192d1b609dfb6371a5f936f950"
     }
   ]
 }

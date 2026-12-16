@@ -1,0 +1,33 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-16T00:35:00Z",
+  "execution_kind": "regular scheduled product scope and complete original fitted model",
+  "base_commit": "d317900d7d4d2f0bf97789e62579b37e978de606",
+  "artifact_commit": "097b077a77d8ad192d1b609dfb6371a5f936f950",
+  "release": {
+    "id": "flowlesson",
+    "version": "0.1.0",
+    "source": "releases/flowlesson/v0.1.0",
+    "zip": "releases/flowlesson/StackWeft-flowlesson-v0.1.0.zip",
+    "sha256": "0bc61e2a34e2a54360cf43d9a9db91e2c9cc3dc9c37f18e0aaca1bf57d007997",
+    "tests": 9,
+    "commit": "097b077a77d8ad192d1b609dfb6371a5f936f950"
+  },
+  "archive_bytes": 15685,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 1,
+  "new_qualified_objectives": {
+    "SW-20-03": "Offline historical forecasting training workflow with genuine blind exercise, instructor-only answer stage and complete separately verified fitted comparator"
+  },
+  "scope": {
+    "category_complete": false,
+    "operationally_qualified": false,
+    "matched_two_carrier_daily_rows": 11801,
+    "training_rows": 7388,
+    "heldout_rows": 1851,
+    "candidate_mae_cfs": 4783.434205,
+    "persistence_mae_cfs": 5945.148568,
+    "seasonal_baseline_mae_cfs": 8142.722853,
+    "weights_sha256": "dee9c92fd959f798f3ec9f953199db49e6cc74be4cc3818f61a4634016ce3b59"
+  }
+}

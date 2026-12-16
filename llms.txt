@@ -548,3 +548,7 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [RegistryIntake: offline exact-version connector review](releases/registryintake/v0.1.0/README.md)
 - [RegistryIntake verification receipt](publication/paired-cycle-20261216T0005Z.json)
+
+- [FlowLesson: offline blind historical forecasting education](releases/flowlesson/v0.1.0/README.md)
+- [FlowLesson complete fitted model card](models/flowlesson-v0.1.0/MODEL-CARD.md)
+- [FlowLesson verification receipt](publication/paired-cycle-20261216T0035Z.json)

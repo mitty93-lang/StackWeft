@@ -912,6 +912,14 @@
         "cycle": "2026-12-13T21:35:00Z"
       }
     ],
+    "SW-20-03": [
+      {
+        "project": "FlowLesson",
+        "receipt": "publication/paired-cycle-20261216T0035Z.json",
+        "source": "releases/flowlesson/v0.1.0/README.md",
+        "cycle": "2026-12-16T00:35:00Z"
+      }
+    ],
     "SW-20-04": [
       {
         "project": "StrokeAtlas",
@@ -1267,7 +1275,6 @@
     "SW-17-06",
     "SW-18-01",
     "SW-18-02",
-    "SW-20-03",
     "SW-21-01",
     "SW-21-02",
     "SW-21-04",
@@ -1301,13 +1308,13 @@
       "tool": 35
     },
     "verified_increment": {
-      "product": 61,
+      "product": 62,
       "resource": 8,
       "service": 22,
       "tool": 32
     },
     "without_increment": {
-      "product": 27,
+      "product": 26,
       "resource": 2,
       "service": 26,
       "tool": 3
@@ -1359,7 +1366,7 @@
       "Data sourcing and rights": 4,
       "Defense and emergency response market": 0,
       "Developer platforms and integration": 5,
-      "Education and labor development": 5,
+      "Education and labor development": 6,
       "Evaluation, verification and assurance": 6,
       "Finance, insurance and legal services": 3,
       "Governance, compliance and legal": 4,
@@ -1391,7 +1398,7 @@
       "Data sourcing and rights": 2,
       "Defense and emergency response market": 6,
       "Developer platforms and integration": 1,
-      "Education and labor development": 1,
+      "Education and labor development": 0,
       "Evaluation, verification and assurance": 0,
       "Finance, insurance and legal services": 3,
       "Governance, compliance and legal": 2,
@@ -1412,5 +1419,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261216T0005Z.json"
+  "last_receipt": "publication/paired-cycle-20261216T0035Z.json"
 }

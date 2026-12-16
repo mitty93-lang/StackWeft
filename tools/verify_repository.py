@@ -76,6 +76,19 @@ def import_local(name, file):
 
 
 def model_inference(entry, weights):
+    if entry["id"] == "flowlesson-v0.1.0":
+        run = weights.parent
+        lesson = run.parent / "flowlesson.py"
+        args = [sys.executable, str(lesson), "forecast", str(weights), "--weights-sha256", entry["weights_sha256"], str(run / "exercise.json")]
+        res = subprocess.check_output(args, cwd=run.parent)
+        require(res == (run / "forecast.json").read_bytes(), "FlowLesson portable blind forecast pose changed")
+        e = json.loads((run / "evaluation.json").read_bytes())
+        q = e["splits"]["test"]
+        t = e["test"]
+        require(e["qualified"] and q["rows"] == entry["held_out_records"] and q["digest"] == entry["held_out_split_sha256"]
+                and t["fit"]["mae_cfs"] == entry["held_out_mae"] and t["persistence"]["mae_cfs"] == entry["baseline_mae"]
+                and t["seasonal_median"]["mae_cfs"] == entry["seasonal_baseline_mae"], "FlowLesson held-out evidence changed")
+        return
     if entry["id"] == "cohortproof-v0.1.0":
         q = weights.parent
         result = subprocess.check_output([sys.executable, str(q.parent / "verify.py"), "--weights", str(weights)], cwd=q.parent)

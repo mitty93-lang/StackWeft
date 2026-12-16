@@ -4233,6 +4233,39 @@
       "run": "python -B benchmark.py replay source.zip out/weights.json; python -B verify.py checks the pinned cohort numerical fixture",
       "holdout_scope": "5955 unique historical account records kept out of fitting and model selection; same historical source window, not an external time or lender split",
       "use": "Aggregate retrospective model-risk education and audit; no lending decisions, individual scores, or operational deployment"
+    },
+    {
+      "id": "flowlesson-v0.1.0",
+      "name": "FlowLesson historical three-day univariate forecast",
+      "version": "0.1.0",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "097b077a77d8ad192d1b609dfb6371a5f936f950",
+      "status": "Complete local fitted historical lesson model; not live or safety-qualified",
+      "architecture": "Log-discharge regularized regression, 16 data-only coefficients, validated hinge family and penalty",
+      "weights": "https://github.com/mitty93-lang/StackWeft/blob/097b077a77d8ad192d1b609dfb6371a5f936f950/releases/flowlesson/v0.1.0/verified-run/weights.json",
+      "weights_sha256": "dee9c92fd959f798f3ec9f953199db49e6cc74be4cc3818f61a4634016ce3b59",
+      "evaluation": "https://github.com/mitty93-lang/StackWeft/blob/097b077a77d8ad192d1b609dfb6371a5f936f950/releases/flowlesson/v0.1.0/verified-run/evaluation.json",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/097b077a77d8ad192d1b609dfb6371a5f936f950/releases/flowlesson/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/StackWeft/blob/097b077a77d8ad192d1b609dfb6371a5f936f950/releases/flowlesson/StackWeft-flowlesson-v0.1.0.zip",
+      "archive_sha256": "0bc61e2a34e2a54360cf43d9a9db91e2c9cc3dc9c37f18e0aaca1bf57d007997",
+      "held_out_records": 1851,
+      "held_out_split_sha256": "2a8ba2e300ce8200c05a73dec0000d0630de95c5e607ee134dd1d21cffc3cea9",
+      "held_out_mae": 4783.434205,
+      "baseline_mae": 5945.148568,
+      "seasonal_baseline_mae": 8142.722853,
+      "training_records": 7388,
+      "complete_weights": true,
+      "source_license": "MIT",
+      "data_license": "USGS public domain",
+      "weights_license": "MIT",
+      "data": "USGS historical mean daily discharge, site 01646500, approved alone only",
+      "data_source": "https://waterdata.usgs.gov/monitoring-location/USGS-01646500/",
+      "catalogue_ids": [
+        "SW-20-03"
+      ],
+      "run": "python -B flowlesson.py forecast verified-run/weights.json --weights-sha256 dee9c92fd959f798f3ec9f953199db49e6cc74be4cc3818f61a4634016ce3b59 verified-run/exercise.json",
+      "holdout_scope": "2017-2022 1,851 eligible historical targets after 1990–2010 fit and 2011–2016 validation, same site only",
+      "use": "Historical educational researcher/classroom exercise; no flood or water operations decisions"
     }
   ]
 }

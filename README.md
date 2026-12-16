@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: RegistryIntake v0.1.0.** Review saved tool and connector metadata by exact version and delivery class before listing it in an internal catalogue. [Quickstart](releases/registryintake/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/6f9623bd7fd18d06ce5b2990212eba9045dcc7c7/releases/registryintake/StackWeft-registryintake-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0005Z.json).
+**Latest indexed release: FlowLesson v0.1.0.** Run a blind classroom forecast on real historical river measurements, then score the learner, local fitted model and simplest baseline against the actual reading. [Quickstart](releases/flowlesson/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/097b077a77d8ad192d1b609dfb6371a5f936f950/releases/flowlesson/StackWeft-flowlesson-v0.1.0.zip) · [Model card](models/flowlesson-v0.1.0/MODEL-CARD.md) · [Receipt](publication/paired-cycle-20261216T0035Z.json).
+
+**Previous indexed release: RegistryIntake v0.1.0.** Review saved tool and connector metadata by exact version and delivery class before listing it in an internal catalogue. [Quickstart](releases/registryintake/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/6f9623bd7fd18d06ce5b2990212eba9045dcc7c7/releases/registryintake/StackWeft-registryintake-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0005Z.json).
 
 **Previous indexed release: WindowDwell v0.1.0.** Minimize ordered batch padding while keeping every window active for a minimum run length. [Quickstart](releases/windowdwell/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3cadd8ec60f244ec9b7314f5fadb9c13216b4de4/releases/windowdwell/StackWeft-windowdwell-v0.1.0.zip) · [Release receipt](publication/windowdwell-v0.1.0.json).
 
