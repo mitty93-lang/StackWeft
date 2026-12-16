@@ -1,0 +1,33 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-16T02:35:00Z",
+  "execution_kind": "regular scheduled product scope; distinct catalogue increment",
+  "base_commit": "18be751e406f42ec965171160b9d958bf74280fe",
+  "artifact_commit": "2ffea70240fd6f3432c6f333b781d3efc263bdd5",
+  "release": {
+    "id": "computeweave",
+    "version": "0.1.0",
+    "source": "releases/computeweave/v0.1.0",
+    "zip": "releases/computeweave/StackWeft-computeweave-v0.1.0.zip",
+    "sha256": "2948198b2cff7e67b631aef8592838999deb9d8305155659a1dd7d18fdd55126",
+    "tests": 8,
+    "commit": "2ffea70240fd6f3432c6f333b781d3efc263bdd5"
+  },
+  "archive_bytes": 10326,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-02-05": "Offline cluster batch planning under capacity, dependencies, deadlines and maintenance"
+  },
+  "scope": {
+    "category_complete": false,
+    "actual_job_duration_rows": 14,
+    "authored_cluster_simulation": true,
+    "planned_eligible_jobs": 9,
+    "fifo_baseline_jobs": 7,
+    "planned_urgent_jobs": 2,
+    "fifo_urgent_jobs": 0,
+    "no_live_cluster_deployment": true,
+    "no_new_model_credit": true
+  }
+}

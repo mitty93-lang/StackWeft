@@ -1711,6 +1711,15 @@
       "sha256": "7aee03e27c7d5e658a6674314651da8705ecbcbb182915f403fd39959e7dcb96",
       "tests": 7,
       "commit": "d3d720bb0a28147578e1db9d918c7e34eb3e9755"
+    },
+    {
+      "id": "computeweave",
+      "version": "0.1.0",
+      "source": "releases/computeweave/v0.1.0",
+      "zip": "releases/computeweave/StackWeft-computeweave-v0.1.0.zip",
+      "sha256": "2948198b2cff7e67b631aef8592838999deb9d8305155659a1dd7d18fdd55126",
+      "tests": 8,
+      "commit": "2ffea70240fd6f3432c6f333b781d3efc263bdd5"
     }
   ]
 }

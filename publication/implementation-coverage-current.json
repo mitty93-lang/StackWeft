@@ -197,6 +197,14 @@
         "cycle": "2026-12-15T06:05:00Z"
       }
     ],
+    "SW-02-05": [
+      {
+        "project": "ComputeWeave",
+        "receipt": "publication/paired-cycle-20261216T0235Z.json",
+        "source": "releases/computeweave/v0.1.0/README.md",
+        "cycle": "2026-12-16T02:35:00Z"
+      }
+    ],
     "SW-02-06": [
       {
         "project": "GramsShift",
@@ -1275,7 +1283,6 @@
     "SW-02-02",
     "SW-02-03",
     "SW-02-04",
-    "SW-02-05",
     "SW-03-03",
     "SW-05-04",
     "SW-06-06",
@@ -1332,13 +1339,13 @@
       "product": 62,
       "resource": 8,
       "service": 25,
-      "tool": 32
+      "tool": 33
     },
     "without_increment": {
       "product": 26,
       "resource": 2,
       "service": 23,
-      "tool": 3
+      "tool": 2
     }
   },
   "counts_by_domain": {
@@ -1378,7 +1385,7 @@
       "AI operations and reliability": 5,
       "Accessibility and inclusion": 6,
       "Agriculture, energy and environment": 6,
-      "Cloud and data center infrastructure": 1,
+      "Cloud and data center infrastructure": 2,
       "Commercial channels and professional services": 2,
       "Compute and silicon": 1,
       "Consumer devices and embedded products": 3,
@@ -1410,7 +1417,7 @@
       "AI operations and reliability": 1,
       "Accessibility and inclusion": 0,
       "Agriculture, energy and environment": 0,
-      "Cloud and data center infrastructure": 5,
+      "Cloud and data center infrastructure": 4,
       "Commercial channels and professional services": 4,
       "Compute and silicon": 5,
       "Consumer devices and embedded products": 3,
@@ -1440,5 +1447,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261216T0205Z.json"
+  "last_receipt": "publication/paired-cycle-20261216T0235Z.json"
 }

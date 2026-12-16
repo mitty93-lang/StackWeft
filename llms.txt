@@ -565,3 +565,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [AccordDesk: offline collection agreement intake](releases/accorddesk/v0.1.0/README.md)
 - [AccordDesk verification receipt](publication/paired-cycle-20261216T0205Z.json)
+
+- [ComputeWeave: offline cluster admission and planning](releases/computeweave/v0.1.0/README.md)
+- [ComputeWeave verification receipt](publication/paired-cycle-20261216T0235Z.json)

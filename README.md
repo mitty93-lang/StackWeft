@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: AccordDesk v0.1.0.** Check a dataset request against an approved agreement for exact revision, action, audience, evidence and dates. [Quickstart](releases/accorddesk/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d3d720bb0a28147578e1db9d918c7e34eb3e9755/releases/accorddesk/StackWeft-accorddesk-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0205Z.json).
+**Latest indexed release: ComputeWeave v0.1.0.** Plan batch jobs against worker capacity, maintenance, prerequisites and deadlines, then independently verify the result. [Quickstart](releases/computeweave/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2ffea70240fd6f3432c6f333b781d3efc263bdd5/releases/computeweave/StackWeft-computeweave-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0235Z.json).
+
+**Previous indexed release: AccordDesk v0.1.0.** Check a dataset request against an approved agreement for exact revision, action, audience, evidence and dates. [Quickstart](releases/accorddesk/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d3d720bb0a28147578e1db9d918c7e34eb3e9755/releases/accorddesk/StackWeft-accorddesk-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0205Z.json).
 
 **Previous indexed release: WindowTransit v0.1.0.** Optimize AI batch padding with directional transition costs and forbidden window changes. [Quickstart](releases/windowtransit/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/a1709ec42332cc29c8c81ab984106562e1bbb0da/releases/windowtransit/StackWeft-windowtransit-v0.1.0.zip) · [Release receipt](publication/windowtransit-v0.1.0.json).
 
