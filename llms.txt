@@ -576,3 +576,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [ModelShelf: offline model discovery](releases/modelshelf/v0.1.0/README.md)
 - [ModelShelf verification receipt](publication/paired-cycle-20261216T0335Z.json)
+
+- **BatchAlign v0.1.0**. Partition ordered model inputs with per-sequence alignment and a hard padded-token limit. [Source](https://github.com/mitty93-lang/StackWeft/tree/d7040fc023807c05cee5d8bf58b5d191b4ce15e4/releases/batchalign/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d7040fc023807c05cee5d8bf58b5d191b4ce15e4/releases/batchalign/StackWeft-batchalign-v0.1.0.zip) · [Receipt](publication/batchalign-v0.1.0.json).
