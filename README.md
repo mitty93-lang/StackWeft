@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: WindowTransit v0.1.0.** Optimize AI batch padding with directional transition costs and forbidden window changes. [Quickstart](releases/windowtransit/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/a1709ec42332cc29c8c81ab984106562e1bbb0da/releases/windowtransit/StackWeft-windowtransit-v0.1.0.zip) · [Release receipt](publication/windowtransit-v0.1.0.json).
+**Latest indexed release: AccordDesk v0.1.0.** Check a dataset request against an approved agreement for exact revision, action, audience, evidence and dates. [Quickstart](releases/accorddesk/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d3d720bb0a28147578e1db9d918c7e34eb3e9755/releases/accorddesk/StackWeft-accorddesk-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0205Z.json).
+
+**Previous indexed release: WindowTransit v0.1.0.** Optimize AI batch padding with directional transition costs and forbidden window changes. [Quickstart](releases/windowtransit/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/a1709ec42332cc29c8c81ab984106562e1bbb0da/releases/windowtransit/StackWeft-windowtransit-v0.1.0.zip) · [Release receipt](publication/windowtransit-v0.1.0.json).
 
 **Previous indexed release: ChecksDesk v0.1.0.** Open a CI follow-up queue that separates proven recovery of the same revision from a later green run on different code. [Quickstart](releases/checksdesk/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/700987fbd07a1742d35b2a9851647765668a5091/releases/checksdesk/StackWeft-checksdesk-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0135Z.json).
 

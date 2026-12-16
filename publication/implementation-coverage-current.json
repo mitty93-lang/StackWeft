@@ -237,6 +237,14 @@
         "cycle": "2026-12-14T13:35:00Z"
       }
     ],
+    "SW-03-06": [
+      {
+        "project": "AccordDesk",
+        "receipt": "publication/paired-cycle-20261216T0205Z.json",
+        "source": "releases/accorddesk/v0.1.0/README.md",
+        "cycle": "2026-12-16T02:05:00Z"
+      }
+    ],
     "SW-04-01": [
       {
         "project": "MeterIntake",
@@ -1269,7 +1277,6 @@
     "SW-02-04",
     "SW-02-05",
     "SW-03-03",
-    "SW-03-06",
     "SW-05-04",
     "SW-06-06",
     "SW-07-01",
@@ -1324,13 +1331,13 @@
     "verified_increment": {
       "product": 62,
       "resource": 8,
-      "service": 24,
+      "service": 25,
       "tool": 32
     },
     "without_increment": {
       "product": 26,
       "resource": 2,
-      "service": 24,
+      "service": 23,
       "tool": 3
     }
   },
@@ -1377,7 +1384,7 @@
       "Consumer devices and embedded products": 3,
       "Creative media and entertainment": 6,
       "Data processing and stewardship": 6,
-      "Data sourcing and rights": 4,
+      "Data sourcing and rights": 5,
       "Defense and emergency response market": 0,
       "Developer platforms and integration": 5,
       "Education and labor development": 6,
@@ -1409,7 +1416,7 @@
       "Consumer devices and embedded products": 3,
       "Creative media and entertainment": 0,
       "Data processing and stewardship": 0,
-      "Data sourcing and rights": 2,
+      "Data sourcing and rights": 1,
       "Defense and emergency response market": 6,
       "Developer platforms and integration": 1,
       "Education and labor development": 0,
@@ -1433,5 +1440,5 @@
     }
   },
   "derived_from": "releases/catalogue/v0.1.29/implementation-coverage.json",
-  "last_receipt": "publication/paired-cycle-20261216T0135Z.json"
+  "last_receipt": "publication/paired-cycle-20261216T0205Z.json"
 }

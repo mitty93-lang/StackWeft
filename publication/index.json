@@ -1702,6 +1702,15 @@
       "sha256": "7089297b321c4fad10dfdcf043c0d2ab84f23bb736205b703863767beaa843a2",
       "tests": 3,
       "commit": "a1709ec42332cc29c8c81ab984106562e1bbb0da"
+    },
+    {
+      "id": "accorddesk",
+      "version": "0.1.0",
+      "source": "releases/accorddesk/v0.1.0",
+      "zip": "releases/accorddesk/StackWeft-accorddesk-v0.1.0.zip",
+      "sha256": "7aee03e27c7d5e658a6674314651da8705ecbcbb182915f403fd39959e7dcb96",
+      "tests": 7,
+      "commit": "d3d720bb0a28147578e1db9d918c7e34eb3e9755"
     }
   ]
 }

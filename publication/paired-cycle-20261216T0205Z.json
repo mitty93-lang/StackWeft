@@ -1,0 +1,32 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-16T02:05:00Z",
+  "execution_kind": "regular scheduled product scope; distinct catalogue increment",
+  "base_commit": "b23faaa5d063d02dcc7e30b4459d63a2d1ff72b0",
+  "artifact_commit": "d3d720bb0a28147578e1db9d918c7e34eb3e9755",
+  "release": {
+    "id": "accorddesk",
+    "version": "0.1.0",
+    "source": "releases/accorddesk/v0.1.0",
+    "zip": "releases/accorddesk/StackWeft-accorddesk-v0.1.0.zip",
+    "sha256": "7aee03e27c7d5e658a6674314651da8705ecbcbb182915f403fd39959e7dcb96",
+    "tests": 7,
+    "commit": "d3d720bb0a28147578e1db9d918c7e34eb3e9755"
+  },
+  "archive_bytes": 15449,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-03-06": "Dataset collection agreement intake and exact-scope change control"
+  },
+  "scope": {
+    "category_complete": false,
+    "public_exact_source_evidence_files": 4,
+    "authored_policy_test_requests": 12,
+    "dataset_only_baseline_accepted": 12,
+    "exact_policy_accepted": 5,
+    "exact_policy_held": 7,
+    "no_new_permissions_attested": true,
+    "no_separate_model_credit": true
+  }
+}

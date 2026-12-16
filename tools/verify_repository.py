@@ -1498,6 +1498,12 @@ def verify(root, deep=False):
                 completed = subprocess.run([sys.executable, "test.py"], cwd=root/e["source"],
                                            check=True, timeout=60, capture_output=True, text=True)
                 require(completed.stdout.strip() == "3 CLI fixtures passed", "WindowFrontier fixtures did not run")
+            elif (e["id"], e["version"], e["commit"]) == ("windowtransit", "0.1.0", "a1709ec42332cc29c8c81ab984106562e1bbb0da"):
+                require(e["tests"] == 3 and e["source"] == "releases/windowtransit/v0.1.0" and
+                        e["sha256"] == "7089297b321c4fad10dfdcf043c0d2ab84f23bb736205b703863767beaa843a2", "WindowTransit harness receipt changed")
+                completed = subprocess.run([sys.executable, "test.py"], cwd=root/e["source"],
+                                           check=True, timeout=60, capture_output=True, text=True)
+                require(completed.stdout.strip() == "3 CLI fixtures passed", "WindowTransit fixtures did not run")
             else:
                 subprocess.run([sys.executable,"-m","unittest","discover","-q"],cwd=root/e["source"],check=True,timeout=60)
         result["release_test_suites"] = len(entries)
