@@ -1,0 +1,31 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-16T03:35:00Z",
+  "execution_kind": "regular scheduled product scope with same-slot recovery",
+  "base_commit": "a2827a6a00f366f8802e2d7e29e38f110458f326",
+  "artifact_commit": "dd6d8909f919b1ba0be5b1aae3aa262b93c22fce",
+  "release": {
+    "id": "modelshelf",
+    "version": "0.1.0",
+    "source": "releases/modelshelf/v0.1.0",
+    "zip": "releases/modelshelf/StackWeft-modelshelf-v0.1.0.zip",
+    "sha256": "64fa5f4da3702b4bad0e23091aafad55b8a5892b0e09b5315b5ade3fe7c6cf97",
+    "tests": 6,
+    "commit": "dd6d8909f919b1ba0be5b1aae3aa262b93c22fce"
+  },
+  "archive_bytes": 22472,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-29-01": "Offline model discovery and exact local archive intake"
+  },
+  "scope": {
+    "category_complete": false,
+    "verified_registered_artifacts": 6,
+    "forecast_task_candidates_verified": 1,
+    "science_task_only_candidates": 2,
+    "science_missing_license_holds": 2,
+    "model_loading_or_payments": false
+  },
+  "recovery": "The first worker could read but not persist the candidate. The same slot was resumed without overlapping writers in an authorized writable environment; all inputs and results were verified from exact bytes."
+}

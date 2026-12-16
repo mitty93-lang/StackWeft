@@ -573,3 +573,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [RollGate: offline engineering rollout](releases/rollgate/v0.1.0/README.md)
 - [RollGate verification receipt](publication/paired-cycle-20261216T0305Z.json)
+
+- [ModelShelf: offline model discovery](releases/modelshelf/v0.1.0/README.md)
+- [ModelShelf verification receipt](publication/paired-cycle-20261216T0335Z.json)

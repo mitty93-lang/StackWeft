@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: RollGate v0.1.0.** Run a staged engineering rollout with exact candidate and fallback hashes, distinct pilot evidence, and a verified rollback. [Quickstart](releases/rollgate/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0fe06d1416f878f1c82e69ef1dcd4eb69e0b57b8/releases/rollgate/StackWeft-rollgate-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0305Z.json).
+**Latest indexed release: ModelShelf v0.1.0.** Shortlist registered models by task, size, evidence and declared weight license, then verify the selected local archive without loading the model. [Quickstart](releases/modelshelf/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/dd6d8909f919b1ba0be5b1aae3aa262b93c22fce/releases/modelshelf/StackWeft-modelshelf-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0335Z.json).
+
+**Previous indexed release: RollGate v0.1.0.** Run a staged engineering rollout with exact candidate and fallback hashes, distinct pilot evidence, and a verified rollback. [Quickstart](releases/rollgate/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0fe06d1416f878f1c82e69ef1dcd4eb69e0b57b8/releases/rollgate/StackWeft-rollgate-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0305Z.json).
 
 **Previous indexed release: BatchCuts v0.1.0.** Partition ordered model inputs into contiguous batches under item and padded-token limits. [Quickstart](releases/batchcuts/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2b5fcbdbc4c4e0b7851512922cf027380467bf20/releases/batchcuts/StackWeft-batchcuts-v0.1.0.zip) · [Release receipt](publication/batchcuts-v0.1.0.json).
 
