@@ -1,0 +1,30 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-16T01:05:00Z",
+  "execution_kind": "regular scheduled product scope; distinct catalogue increment",
+  "base_commit": "d5f9da4632a85966bbeca11cf0c2d9d96343fc8b",
+  "artifact_commit": "7383fb12cef1a7cd183f5d8bda8420c1cc731e61",
+  "release": {
+    "id": "assurancedocket",
+    "version": "0.1.0",
+    "source": "releases/assurancedocket/v0.1.0",
+    "zip": "releases/assurancedocket/StackWeft-assurancedocket-v0.1.0.zip",
+    "sha256": "b874ab830bcee0762f8663f0f9fb02411e150de857c2012f0f334000b2d691a8",
+    "tests": 7,
+    "commit": "7383fb12cef1a7cd183f5d8bda8420c1cc731e61"
+  },
+  "archive_bytes": 10999,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "new_registered_models": 0,
+  "new_qualified_objectives": {
+    "SW-15-05": "Offline certification-readiness evidence assembly with historically scoped approval and explicit expansion hold"
+  },
+  "scope": {
+    "category_complete": false,
+    "genuine_public_evidence_files": 4,
+    "historical_checks_passed": 4,
+    "expanded_checks_missing": 2,
+    "inventory_only_baseline_missed_hold": true,
+    "no_certification_or_attestation": true
+  }
+}

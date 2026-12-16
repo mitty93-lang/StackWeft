@@ -1675,6 +1675,15 @@
       "sha256": "449a700615f0294f4bb9e5f747aaee836130e408701eb8bf700ed1f12ebfe639",
       "tests": 3,
       "commit": "b101ec28284dc2732a7a2579240cb68f90481f5c"
+    },
+    {
+      "id": "assurancedocket",
+      "version": "0.1.0",
+      "source": "releases/assurancedocket/v0.1.0",
+      "zip": "releases/assurancedocket/StackWeft-assurancedocket-v0.1.0.zip",
+      "sha256": "b874ab830bcee0762f8663f0f9fb02411e150de857c2012f0f334000b2d691a8",
+      "tests": 7,
+      "commit": "7383fb12cef1a7cd183f5d8bda8420c1cc731e61"
     }
   ]
 }

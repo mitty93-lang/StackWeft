@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: WindowFrontier v0.1.0.** Enumerate the trade-off between total batch padding and window changes for ordered AI workloads. [Quickstart](releases/windowfrontier/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b101ec28284dc2732a7a2579240cb68f90481f5c/releases/windowfrontier/StackWeft-windowfrontier-v0.1.0.zip) · [Release receipt](publication/windowfrontier-v0.1.0.json).
+**Latest indexed release: AssuranceDocket v0.1.0.** Assemble a pinned evidence docket and identify missing requirements before expanding a historical study into a pilot. [Quickstart](releases/assurancedocket/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7383fb12cef1a7cd183f5d8bda8420c1cc731e61/releases/assurancedocket/StackWeft-assurancedocket-v0.1.0.zip) · [Release receipt](publication/paired-cycle-20261216T0105Z.json).
+
+**Previous indexed release: WindowFrontier v0.1.0.** Enumerate the trade-off between total batch padding and window changes for ordered AI workloads. [Quickstart](releases/windowfrontier/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b101ec28284dc2732a7a2579240cb68f90481f5c/releases/windowfrontier/StackWeft-windowfrontier-v0.1.0.zip) · [Release receipt](publication/windowfrontier-v0.1.0.json).
 
 **Previous indexed release: FlowLesson v0.1.0.** Run a blind classroom forecast on real historical river measurements, then score the learner, local fitted model and simplest baseline against the actual reading. [Quickstart](releases/flowlesson/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/097b077a77d8ad192d1b609dfb6371a5f936f950/releases/flowlesson/StackWeft-flowlesson-v0.1.0.zip) · [Model card](models/flowlesson-v0.1.0/MODEL-CARD.md) · [Receipt](publication/paired-cycle-20261216T0035Z.json).
 
