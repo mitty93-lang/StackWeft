@@ -1792,6 +1792,15 @@
       "sha256": "eb36c13ea167237e210911b4139b06b315d983e8a481943fae4a1748955dd417",
       "tests": 4,
       "commit": "86323f1858ac34c060857704c3fbfae726ceb250"
+    },
+    {
+      "id": "batchprofiles",
+      "version": "0.1.0",
+      "source": "releases/batchprofiles/v0.1.0",
+      "zip": "releases/batchprofiles/StackWeft-batchprofiles-v0.1.0.zip",
+      "sha256": "96553f6fcef2317a0d2244b58d3307325ac872bfd994d2d615c4770ddddc9799",
+      "tests": 3,
+      "commit": "271828aa47546da7159eaa563c53d787322199be"
     }
   ]
 }
