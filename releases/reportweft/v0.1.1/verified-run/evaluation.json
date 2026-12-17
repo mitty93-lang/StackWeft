@@ -1,0 +1,24 @@
+{
+  "countries": 215,
+  "development": {
+    "annual_trend": 0.88976744,
+    "binned": 0.60085271,
+    "persistence": 0.75689922,
+    "trend": 0.66844961
+  },
+  "development_rows": 645,
+  "fit_rows": 2357,
+  "heldout": {
+    "annual_trend": 0.84883721,
+    "binned": 0.64883721,
+    "persistence": 0.75023256,
+    "trend": 0.72197674
+  },
+  "selected": "binned",
+  "source": {
+    "countries": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce",
+    "indicator": "bd5afef65487085bb3e572619960bdea466af79f54a0b959233aa428ca6b5e2e"
+  },
+  "test_rows": 430,
+  "test_sha256": "642d11652cd906e14e6f507fbf4216d3a45b28b931ff81269ab9410de27db9fa"
+}
