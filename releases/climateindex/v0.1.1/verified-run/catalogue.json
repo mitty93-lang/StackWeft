@@ -1,0 +1,20 @@
+{
+  "coverage": {
+    "end": "2024-12",
+    "maximum_gap_months": 0,
+    "rows": 1560,
+    "start": "1895-01"
+  },
+  "frequency": "monthly",
+  "maintainer": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "schema": "climateindex.catalogue.v1",
+  "source": {
+    "attribution": "NOAA National Centers for Environmental Information",
+    "doi": "https://doi.org/10.7289/V5M32STR",
+    "download": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/0/1895-2024.csv",
+    "name": "NOAA NCEI Climate at a Glance monthly average temperature, contiguous US",
+    "sha256": "04b45e47780a71d53d84e67aa1f6bb7629a4bbb5344972236bbba519f5578bf2"
+  },
+  "unit": "degF",
+  "variable": "area-averaged monthly air temperature"
+}

@@ -1,0 +1,208 @@
+{
+  "doi": "https://doi.org/10.7289/V5M32STR",
+  "frozen": {
+    "default_changed": false,
+    "fit_through_year": 2009,
+    "original_holdout_through_year": 2024,
+    "refit_performed": false,
+    "selected_method": "pooled",
+    "weights_sha256": "737e51917e09776667e769853ba016f342d1015a75727bc02aa1825f1edda495"
+  },
+  "later": {
+    "archive_independent_query_same_source_verified": true,
+    "metrics": {
+      "mae_f": {
+        "linear": 2.25980652,
+        "linear20": 2.06576128,
+        "linear40": 1.9457955,
+        "pooled": 1.97895513,
+        "recent30": 2.38152778,
+        "seasonal": 2.72498551
+      },
+      "rows": 12,
+      "sha256": "56cafda492086d01a8e6b97baf317109af02d8a982df8d949cbfceb72752ff4c"
+    },
+    "period": [
+      "2025-01",
+      "2025-12"
+    ],
+    "pooled_minus_linear40_mae_f": 0.03315963,
+    "rows": [
+      {
+        "month": "2025-01",
+        "observed_f": 29.14,
+        "reference_f": {
+          "linear": 31.36776652,
+          "linear20": 33.17650376,
+          "linear40": 35.73396529,
+          "pooled": 31.21445384,
+          "recent30": 31.81733333,
+          "seasonal": 30.31921739
+        }
+      },
+      {
+        "month": "2025-02",
+        "observed_f": 34.72,
+        "reference_f": {
+          "linear": 36.25179562,
+          "linear20": 33.17040602,
+          "linear40": 37.10153002,
+          "pooled": 34.65210601,
+          "recent30": 35.42866667,
+          "seasonal": 33.75686957
+        }
+      },
+      {
+        "month": "2025-03",
+        "observed_f": 46.81,
+        "reference_f": {
+          "linear": 42.98281946,
+          "linear20": 43.53953383,
+          "linear40": 44.67969606,
+          "pooled": 42.42019297,
+          "recent30": 42.97066667,
+          "seasonal": 41.52495652
+        }
+      },
+      {
+        "month": "2025-04",
+        "observed_f": 53.56,
+        "reference_f": {
+          "linear": 51.75205934,
+          "linear20": 52.4786015,
+          "linear40": 52.92516979,
+          "pooled": 52.05897558,
+          "recent30": 51.692,
+          "seasonal": 51.16373913
+        }
+      },
+      {
+        "month": "2025-05",
+        "observed_f": 61.7,
+        "reference_f": {
+          "linear": 60.9299517,
+          "linear20": 62.14264662,
+          "linear40": 62.00209474,
+          "pooled": 61.19010601,
+          "recent30": 60.79233333,
+          "seasonal": 60.29486956
+        }
+      },
+      {
+        "month": "2025-06",
+        "observed_f": 71.2,
+        "reference_f": {
+          "linear": 69.05134435,
+          "linear20": 69.93116541,
+          "linear40": 69.54338275,
+          "pooled": 69.45680167,
+          "recent30": 68.93233333,
+          "seasonal": 68.56156522
+        }
+      },
+      {
+        "month": "2025-07",
+        "observed_f": 75.42,
+        "reference_f": {
+          "linear": 74.22127926,
+          "linear20": 76.54663158,
+          "linear40": 74.910106,
+          "pooled": 74.52949732,
+          "recent30": 73.97266667,
+          "seasonal": 73.63426087
+        }
+      },
+      {
+        "month": "2025-08",
+        "observed_f": 73.38,
+        "reference_f": {
+          "linear": 72.75534602,
+          "linear20": 74.0947218,
+          "linear40": 73.73665948,
+          "pooled": 73.04680166,
+          "recent30": 72.67066667,
+          "seasonal": 72.15156522
+        }
+      },
+      {
+        "month": "2025-09",
+        "observed_f": 67.93,
+        "reference_f": {
+          "linear": 65.20874244,
+          "linear20": 66.41718797,
+          "linear40": 66.60643245,
+          "pooled": 65.81567123,
+          "recent30": 65.16033333,
+          "seasonal": 64.92043478
+        }
+      },
+      {
+        "month": "2025-10",
+        "observed_f": 56.95,
+        "reference_f": {
+          "linear": 54.42565059,
+          "linear20": 53.78546617,
+          "linear40": 54.65048498,
+          "pooled": 54.95427993,
+          "recent30": 54.02133333,
+          "seasonal": 54.05904348
+        }
+      },
+      {
+        "month": "2025-11",
+        "observed_f": 46.69,
+        "reference_f": {
+          "linear": 42.88093885,
+          "linear20": 48.32151879,
+          "linear40": 45.12174203,
+          "pooled": 42.72601906,
+          "recent30": 42.733,
+          "seasonal": 41.83078261
+        }
+      },
+      {
+        "month": "2025-12",
+        "observed_f": 37.81,
+        "reference_f": {
+          "linear": 33.88375191,
+          "linear20": 32.82052632,
+          "linear40": 34.21768949,
+          "pooled": 33.6465408,
+          "recent30": 33.31233333,
+          "seasonal": 32.75130435
+        }
+      }
+    ]
+  },
+  "maintainer": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "overlap": {
+    "changes": [],
+    "months": 1560,
+    "recorded_values_changed": 0
+  },
+  "schema": "climateindex.vintage-audit.v1",
+  "scope": "one retrospective year of monthly national CONUS observations; not a forecast or agency endorsement",
+  "series": "NOAA NCEI Climate at a Glance monthly average temperature, contiguous US",
+  "source_provider": "NOAA National Centers for Environmental Information",
+  "sources": [
+    {
+      "role": "prior",
+      "rows": 1560,
+      "sha256": "04b45e47780a71d53d84e67aa1f6bb7629a4bbb5344972236bbba519f5578bf2",
+      "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/0/1895-2024.csv"
+    },
+    {
+      "role": "extended",
+      "rows": 1572,
+      "sha256": "6e64337822c03dd2ef01c8039eba2ce88240d1b0ebc7eecd41baf34939137e6d",
+      "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/0/1895-2025.csv"
+    },
+    {
+      "role": "separate_query_same_provider",
+      "rows": 12,
+      "sha256": "2827a1e5e1f53220024ff863cf6b230c9e93a4307d8ff26042f54bc5c0c0039e",
+      "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/1/0/2025-2025.csv"
+    }
+  ],
+  "unit": "degF"
+}
