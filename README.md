@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: TransitBench v0.1.4.** Resume a saved local review plan with a separately pinned, expiring progress receipt. No label changes or dispatch. [Quickstart](releases/transitbench/v0.1.4/README.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b7bb5b0deb1037eef13404a2e6913d319a796391/releases/transitbench/StackWeft-transitbench-v0.1.4.zip) · [Release receipt](publication/transitbench-v0.1.4.json).
+**Latest indexed release: BatchLeaseLadder v0.1.0.** Optimize standby leases when each additional unit in a profile carries a rising surcharge. [Quickstart](releases/batchleaseladder/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/02cf2322e7b710aa636c9a5b88a6f5e30c3f3481/releases/batchleaseladder/StackWeft-batchleaseladder-v0.1.0.zip) · [Release receipt](publication/batchleaseladder-v0.1.0.json).
+
+**Previous indexed release: TransitBench v0.1.4.** Resume a saved local review plan with a separately pinned, expiring progress receipt. No label changes or dispatch. [Quickstart](releases/transitbench/v0.1.4/README.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b7bb5b0deb1037eef13404a2e6913d319a796391/releases/transitbench/StackWeft-transitbench-v0.1.4.zip) · [Release receipt](publication/transitbench-v0.1.4.json).
 
 **Previous indexed release: BatchLeaseQuota v0.1.0.** Allocate inference standby slots under individual profile quotas and a pooled charge ceiling. [Quickstart](releases/batchleasequota/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d0f20dc113f54ed4eccdb302141a885b8a6debdc/releases/batchleasequota/StackWeft-batchleasequota-v0.1.0.zip) · [Release receipt](publication/batchleasequota-v0.1.0.json).
 
@@ -1335,3 +1337,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 - [TransitBench v0.1.1 opt-in tree model card](models/transitbench-v0.1.1/MODEL-CARD.md)
 
 - **BatchLeaseQuota v0.1.0**. Allocate inference standby slots under individual profile quotas and a pooled charge ceiling. [Source](https://github.com/mitty93-lang/StackWeft/tree/d0f20dc113f54ed4eccdb302141a885b8a6debdc/releases/batchleasequota/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d0f20dc113f54ed4eccdb302141a885b8a6debdc/releases/batchleasequota/StackWeft-batchleasequota-v0.1.0.zip) · [Receipt](publication/batchleasequota-v0.1.0.json).
+
+- **BatchLeaseLadder v0.1.0**. Optimize standby leases when each additional unit in a profile carries a rising surcharge. [Source](https://github.com/mitty93-lang/StackWeft/tree/02cf2322e7b710aa636c9a5b88a6f5e30c3f3481/releases/batchleaseladder/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/02cf2322e7b710aa636c9a5b88a6f5e30c3f3481/releases/batchleaseladder/StackWeft-batchleaseladder-v0.1.0.zip) · [Receipt](publication/batchleaseladder-v0.1.0.json).

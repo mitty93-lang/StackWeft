@@ -1,0 +1,10 @@
+{
+  "id": "batchleaseladder",
+  "version": "0.1.0",
+  "source": "releases/batchleaseladder/v0.1.0",
+  "zip": "releases/batchleaseladder/StackWeft-batchleaseladder-v0.1.0.zip",
+  "sha256": "47d85c40c8becbff0c00a88d570c68c33c1aefc3b174d637780bffd5e315d29f",
+  "tests": 3,
+  "commit": "02cf2322e7b710aa636c9a5b88a6f5e30c3f3481",
+  "archive_bytes": 38753
+}
