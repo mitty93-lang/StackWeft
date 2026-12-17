@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: TransitBench v0.1.3.** Plan a bounded human review pass across distinct archived host stars, while preserving the prior queue and proposed labels. [Quickstart](releases/transitbench/v0.1.3/README.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/102046b56de64465f098405dc3ae87369f411ca0/releases/transitbench/StackWeft-transitbench-v0.1.3.zip) · [Release receipt](publication/transitbench-v0.1.3.json).
+**Latest indexed release: BatchLeaseQuota v0.1.0.** Allocate inference standby slots under individual profile quotas and a pooled charge ceiling. [Quickstart](releases/batchleasequota/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d0f20dc113f54ed4eccdb302141a885b8a6debdc/releases/batchleasequota/StackWeft-batchleasequota-v0.1.0.zip) · [Release receipt](publication/batchleasequota-v0.1.0.json).
+
+**Previous indexed release: TransitBench v0.1.3.** Plan a bounded human review pass across distinct archived host stars, while preserving the prior queue and proposed labels. [Quickstart](releases/transitbench/v0.1.3/README.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/102046b56de64465f098405dc3ae87369f411ca0/releases/transitbench/StackWeft-transitbench-v0.1.3.zip) · [Release receipt](publication/transitbench-v0.1.3.json).
 
 **Previous indexed release: ThermoLite v0.1.2.** Review consecutive sampled excursions in the exact archived forecast audit without filling gaps. No model, weights, or default change. [Quickstart](releases/thermolite/v0.1.2/README.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2a6338bc9a0802012fa011a94754c9a2d093da9b/releases/thermolite/StackWeft-thermolite-v0.1.2.zip) · [Release receipt](publication/thermolite-v0.1.2.json).
 
@@ -1329,3 +1331,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 - **BatchLeaseFloor v0.1.0**. Size an inference standby pool to meet a metered plus fixed charge target. [Source](https://github.com/mitty93-lang/StackWeft/tree/800b0b35c2863fc1099a3feee9bb384ec67b3696/releases/batchleasefloor/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/800b0b35c2863fc1099a3feee9bb384ec67b3696/releases/batchleasefloor/StackWeft-batchleasefloor-v0.1.0.zip) · [Receipt](publication/batchleasefloor-v0.1.0.json).
 
 - [TransitBench v0.1.1 opt-in tree model card](models/transitbench-v0.1.1/MODEL-CARD.md)
+
+- **BatchLeaseQuota v0.1.0**. Allocate inference standby slots under individual profile quotas and a pooled charge ceiling. [Source](https://github.com/mitty93-lang/StackWeft/tree/d0f20dc113f54ed4eccdb302141a885b8a6debdc/releases/batchleasequota/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d0f20dc113f54ed4eccdb302141a885b8a6debdc/releases/batchleasequota/StackWeft-batchleasequota-v0.1.0.zip) · [Receipt](publication/batchleasequota-v0.1.0.json).

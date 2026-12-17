@@ -2107,6 +2107,15 @@
       "sha256": "16a9108d57bf6311532a79039df554b3f1a9cab2fd9f3d89c835c90b4a4bf383",
       "tests": 3,
       "commit": "102046b56de64465f098405dc3ae87369f411ca0"
+    },
+    {
+      "id": "batchleasequota",
+      "version": "0.1.0",
+      "source": "releases/batchleasequota/v0.1.0",
+      "zip": "releases/batchleasequota/StackWeft-batchleasequota-v0.1.0.zip",
+      "sha256": "4b74ec3041baea90cf05b7e4e995797b83ee52b07da1703dbd25952891911a7f",
+      "tests": 3,
+      "commit": "d0f20dc113f54ed4eccdb302141a885b8a6debdc"
     }
   ]
 }
