@@ -4266,6 +4266,37 @@
       "run": "python -B flowlesson.py forecast verified-run/weights.json --weights-sha256 dee9c92fd959f798f3ec9f953199db49e6cc74be4cc3818f61a4634016ce3b59 verified-run/exercise.json",
       "holdout_scope": "2017-2022 1,851 eligible historical targets after 1990–2010 fit and 2011–2016 validation, same site only",
       "use": "Historical educational researcher/classroom exercise; no flood or water operations decisions"
+    },
+    {
+      "id": "transitbench-v0.1.1",
+      "name": "TransitBench Shallow Tree",
+      "version": "0.1.1",
+      "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+      "release_commit": "55c463ff9df174cc8f7dabadf91582e9d2136dac",
+      "weights": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/55c463ff9df174cc8f7dabadf91582e9d2136dac/releases/transitbench/v0.1.1/evidence/tree-weights.json",
+      "weights_sha256": "6750c5fead905f53dc57e3c5c289075dd77855c5a15366a3f5dd2d29bd01700d",
+      "evaluation": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/55c463ff9df174cc8f7dabadf91582e9d2136dac/releases/transitbench/v0.1.1/evidence/tree-evaluation.json",
+      "model_card": "https://github.com/mitty93-lang/StackWeft/blob/55c463ff9df174cc8f7dabadf91582e9d2136dac/releases/transitbench/v0.1.1/MODEL-CARD.md",
+      "source": "https://github.com/mitty93-lang/StackWeft/tree/55c463ff9df174cc8f7dabadf91582e9d2136dac/releases/transitbench/v0.1.1",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/55c463ff9df174cc8f7dabadf91582e9d2136dac/releases/transitbench/StackWeft-transitbench-v0.1.1.zip",
+      "archive_sha256": "0878c14b617c70191a9144c889375eb895404383bed5afe2285dedfa17794c8c",
+      "complete_weights": true,
+      "default": false,
+      "state": "opt_in_historical_evaluation",
+      "architecture": "Depth-five decision tree with full typed local weights and an explicit upper bound on traversal",
+      "held_out_records": 1578,
+      "held_out_correct": 1328,
+      "held_out_balanced_accuracy": 0.84332269,
+      "baseline_logistic_balanced_accuracy": 0.767947,
+      "source_snapshot_sha256": "39594ef046e93c7a8f8a046077ec0a42ec5207d92642ad33bf76ce69bfbd110b",
+      "training_records": 4747,
+      "data_source": "https://exoplanetarchive.ipac.caltech.edu/docs/PurposeOfKOITable.html",
+      "data_license": "NASA Exoplanet Archive data origin and conditions preserved; bulk table not redistributed",
+      "catalogue_ids": [
+        "SW-26-05"
+      ],
+      "holdout_scope": "Archived label agreement on stars held out from training and selection; not confirmed exoplanets.",
+      "run": "python transitbench.py tree-review verified-run/example.json 6750c5fead905f53dc57e3c5c289075dd77855c5a15366a3f5dd2d29bd01700d"
     }
   ]
 }

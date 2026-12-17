@@ -1,0 +1,28 @@
+{
+  "id": "transitbench",
+  "version": "0.1.1",
+  "source": "releases/transitbench/v0.1.1",
+  "zip": "releases/transitbench/StackWeft-transitbench-v0.1.1.zip",
+  "sha256": "0878c14b617c70191a9144c889375eb895404383bed5afe2285dedfa17794c8c",
+  "tests": 16,
+  "commit": "55c463ff9df174cc8f7dabadf91582e9d2136dac",
+  "schema": "stackweft.release-verification.v1",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_id": "SW-26-05",
+  "software_license": "MIT",
+  "archive_bytes": 24885,
+  "immutable_zip": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/55c463ff9df174cc8f7dabadf91582e9d2136dac/releases/transitbench/StackWeft-transitbench-v0.1.1.zip",
+  "model_card": "https://github.com/mitty93-lang/StackWeft/blob/55c463ff9df174cc8f7dabadf91582e9d2136dac/releases/transitbench/v0.1.1/MODEL-CARD.md",
+  "weights_sha256": "6750c5fead905f53dc57e3c5c289075dd77855c5a15366a3f5dd2d29bd01700d",
+  "evidence_sha256": "317d2bea2f243998b8ea0a45394e392a4258955bf534e72ad338518c13ddf69d",
+  "benchmark": {
+    "holdout": 1578,
+    "tree_correct": 1328,
+    "logistic_correct": 1208,
+    "radius_correct": 1159,
+    "tree_balanced_accuracy": 0.84332269,
+    "logistic_balanced_accuracy": 0.767947,
+    "default_changed": false,
+    "physical_discovery_claim": false
+  }
+}
