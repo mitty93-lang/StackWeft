@@ -638,3 +638,9 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - **BatchLeasePool v0.1.0**. Allocate a shared limit on standby leases across overlapping inference profiles by marginal savings. [Source](https://github.com/mitty93-lang/StackWeft/tree/0e35b3cd524919d704dc0d594446ef578bfd302f/releases/batchleasepool/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/0e35b3cd524919d704dc0d594446ef578bfd302f/releases/batchleasepool/StackWeft-batchleasepool-v0.1.0.zip) · [Receipt](publication/batchleasepool-v0.1.0.json).
 
 - **BatchLeaseFloor v0.1.0**. Size an inference standby pool to meet a metered plus fixed charge target. [Source](https://github.com/mitty93-lang/StackWeft/tree/800b0b35c2863fc1099a3feee9bb384ec67b3696/releases/batchleasefloor/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/800b0b35c2863fc1099a3feee9bb384ec67b3696/releases/batchleasefloor/StackWeft-batchleasefloor-v0.1.0.zip) · [Receipt](publication/batchleasefloor-v0.1.0.json).
+
+## ThermoLite v0.1.1 empirical error-band audit
+
+- [Offline walkthrough](releases/thermolite/v0.1.1/README.md)
+- [Exact archive](https://raw.githubusercontent.com/mitty93-lang/StackWeft/ef4bedc16019861cd171cc3f8ba92ddbad916dcb/releases/thermolite/StackWeft-thermolite-v0.1.1.zip)
+- [Release receipt](publication/thermolite-v0.1.1.json)
