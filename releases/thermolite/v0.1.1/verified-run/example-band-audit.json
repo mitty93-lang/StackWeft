@@ -1,0 +1,359 @@
+{
+  "band_study_sha256": "6e788835634b8bf73ed025f971eb484238c3b29f68f9115b349075da16afa480",
+  "bands_sha256": "10122ccffe3709eb04cc91cc873addbc894d1875c89c329647518f7af0407bbf",
+  "input_sha256": "11a5d64cf65d57ddbe5b14194bf87e30a4690070ddf48f307f925e8633f7779a",
+  "outcomes_sha256": "1f7f20a3ca6c9410b7b8f6eadcc9227c2a5a532fa025064ef2f1274f3abfeeb5",
+  "records": [
+    {
+      "bands_micro_c": {},
+      "inside": {},
+      "measured_micro_c": null,
+      "origin_utc": "2012-04-18T09:00:00Z",
+      "status": "missing_exact_previous_hour"
+    },
+    {
+      "bands_micro_c": {},
+      "inside": {},
+      "measured_micro_c": null,
+      "origin_utc": "2012-04-18T09:15:00Z",
+      "status": "missing_exact_previous_hour"
+    },
+    {
+      "bands_micro_c": {},
+      "inside": {},
+      "measured_micro_c": null,
+      "origin_utc": "2012-04-18T09:30:00Z",
+      "status": "missing_exact_previous_hour"
+    },
+    {
+      "bands_micro_c": {},
+      "inside": {},
+      "measured_micro_c": null,
+      "origin_utc": "2012-04-18T09:45:00Z",
+      "status": "missing_exact_previous_hour"
+    },
+    {
+      "bands_micro_c": {
+        "drift_c": [
+          21283400,
+          22003400
+        ],
+        "estimate_c": [
+          21212037,
+          21897437
+        ]
+      },
+      "inside": {
+        "drift_c": true,
+        "estimate_c": true
+      },
+      "measured_micro_c": 21806700,
+      "origin_utc": "2012-04-18T10:00:00Z",
+      "status": "model",
+      "target_utc": "2012-04-18T11:00:00Z"
+    },
+    {
+      "bands_micro_c": {
+        "drift_c": [
+          21538000,
+          22258000
+        ],
+        "estimate_c": [
+          21463713,
+          22149113
+        ]
+      },
+      "inside": {
+        "drift_c": true,
+        "estimate_c": true
+      },
+      "measured_micro_c": 22045300,
+      "origin_utc": "2012-04-18T10:15:00Z",
+      "status": "model",
+      "target_utc": "2012-04-18T11:15:00Z"
+    },
+    {
+      "bands_micro_c": {
+        "drift_c": [
+          21830700,
+          22550700
+        ],
+        "estimate_c": [
+          21753150,
+          22438550
+        ]
+      },
+      "inside": {
+        "drift_c": true,
+        "estimate_c": true
+      },
+      "measured_micro_c": 22228000,
+      "origin_utc": "2012-04-18T10:30:00Z",
+      "status": "model",
+      "target_utc": "2012-04-18T11:30:00Z"
+    },
+    {
+      "bands_micro_c": {
+        "drift_c": [
+          22186700,
+          22906700
+        ],
+        "estimate_c": [
+          22103162,
+          22788562
+        ]
+      },
+      "inside": {
+        "drift_c": true,
+        "estimate_c": true
+      },
+      "measured_micro_c": 22393300,
+      "origin_utc": "2012-04-18T10:45:00Z",
+      "status": "model",
+      "target_utc": "2012-04-18T11:45:00Z"
+    },
+    {
+      "bands_micro_c": {
+        "drift_c": [
+          22502700,
+          23222700
+        ],
+        "estimate_c": [
+          22415041,
+          23100441
+        ]
+      },
+      "inside": {
+        "drift_c": true,
+        "estimate_c": true
+      },
+      "measured_micro_c": 22517300,
+      "origin_utc": "2012-04-18T11:00:00Z",
+      "status": "model",
+      "target_utc": "2012-04-18T12:00:00Z"
+    },
+    {
+      "bands_micro_c": {
+        "drift_c": [
+          22754600,
+          23474600
+        ],
+        "estimate_c": [
+          22665614,
+          23351014
+        ]
+      },
+      "inside": {
+        "drift_c": false,
+        "estimate_c": false
+      },
+      "measured_micro_c": 22581300,
+      "origin_utc": "2012-04-18T11:15:00Z",
+      "status": "model",
+      "target_utc": "2012-04-18T12:15:00Z"
+    },
+    {
+      "bands_micro_c": {
+        "drift_c": [
+          22860000,
+          23580000
+        ],
+        "estimate_c": [
+          22778727,
+          23464127
+        ]
+      },
+      "inside": {
+        "drift_c": false,
+        "estimate_c": true
+      },
+      "measured_micro_c": 22789300,
+      "origin_utc": "2012-04-18T11:30:00Z",
+      "status": "model",
+      "target_utc": "2012-04-18T12:30:00Z"
+    },
+    {
+      "bands_micro_c": {
+        "drift_c": [
+          22894600,
+          23614600
+        ],
+        "estimate_c": [
+          22826370,
+          23511770
+        ]
+      },
+      "inside": {
+        "drift_c": true,
+        "estimate_c": true
+      },
+      "measured_micro_c": 22982700,
+      "origin_utc": "2012-04-18T11:45:00Z",
+      "status": "model",
+      "target_utc": "2012-04-18T12:45:00Z"
+    },
+    {
+      "bands_micro_c": {
+        "drift_c": [
+          22867900,
+          23587900
+        ],
+        "estimate_c": [
+          22814709,
+          23500109
+        ]
+      },
+      "inside": {
+        "drift_c": true,
+        "estimate_c": true
+      },
+      "measured_micro_c": 23202700,
+      "origin_utc": "2012-04-18T12:00:00Z",
+      "status": "model",
+      "target_utc": "2012-04-18T13:00:00Z"
+    },
+    {
+      "bands_micro_c": {
+        "drift_c": [
+          22757300,
+          23477300
+        ],
+        "estimate_c": [
+          22721532,
+          23406932
+        ]
+      },
+      "inside": {
+        "drift_c": true,
+        "estimate_c": true
+      },
+      "measured_micro_c": 23386700,
+      "origin_utc": "2012-04-18T12:15:00Z",
+      "status": "model",
+      "target_utc": "2012-04-18T13:15:00Z"
+    },
+    {
+      "bands_micro_c": {
+        "drift_c": [
+          22990600,
+          23710600
+        ],
+        "estimate_c": [
+          22952308,
+          23637708
+        ]
+      },
+      "inside": {
+        "drift_c": true,
+        "estimate_c": true
+      },
+      "measured_micro_c": 23572000,
+      "origin_utc": "2012-04-18T12:30:00Z",
+      "status": "model",
+      "target_utc": "2012-04-18T13:30:00Z"
+    },
+    {
+      "bands_micro_c": {
+        "drift_c": [
+          23212100,
+          23932100
+        ],
+        "estimate_c": [
+          23171003,
+          23856403
+        ]
+      },
+      "inside": {
+        "drift_c": true,
+        "estimate_c": true
+      },
+      "measured_micro_c": 23757300,
+      "origin_utc": "2012-04-18T12:45:00Z",
+      "status": "model",
+      "target_utc": "2012-04-18T13:45:00Z"
+    },
+    {
+      "bands_micro_c": {
+        "drift_c": [
+          23528100,
+          24248100
+        ],
+        "estimate_c": [
+          23477423,
+          24162823
+        ]
+      },
+      "inside": {
+        "drift_c": true,
+        "estimate_c": true
+      },
+      "measured_micro_c": 23933300,
+      "origin_utc": "2012-04-18T13:00:00Z",
+      "status": "model",
+      "target_utc": "2012-04-18T14:00:00Z"
+    },
+    {
+      "bands_micro_c": {
+        "drift_c": [
+          23832100,
+          24552100
+        ],
+        "estimate_c": [
+          23769448,
+          24454848
+        ]
+      },
+      "inside": {
+        "drift_c": true,
+        "estimate_c": true
+      },
+      "measured_micro_c": 24112000,
+      "origin_utc": "2012-04-18T13:15:00Z",
+      "status": "model",
+      "target_utc": "2012-04-18T14:15:00Z"
+    },
+    {
+      "bands_micro_c": {
+        "drift_c": [
+          23994700,
+          24714700
+        ],
+        "estimate_c": [
+          23934314,
+          24619714
+        ]
+      },
+      "inside": {
+        "drift_c": true,
+        "estimate_c": true
+      },
+      "measured_micro_c": 24281300,
+      "origin_utc": "2012-04-18T13:30:00Z",
+      "status": "model",
+      "target_utc": "2012-04-18T14:30:00Z"
+    },
+    {
+      "bands_micro_c": {
+        "drift_c": [
+          24171900,
+          24891900
+        ],
+        "estimate_c": [
+          24112322,
+          24797722
+        ]
+      },
+      "inside": {
+        "drift_c": true,
+        "estimate_c": true
+      },
+      "measured_micro_c": 24428000,
+      "origin_utc": "2012-04-18T13:45:00Z",
+      "status": "model",
+      "target_utc": "2012-04-18T14:45:00Z"
+    }
+  ],
+  "schema": "thermolite.band-review.v1",
+  "scope": "empirical_one_home_not_a_coverage_guarantee",
+  "weights_sha256": "e7cca776f415d3a7faf0a71eeaf60b9dd2b72f32563e19d852a45c93210fc928"
+}

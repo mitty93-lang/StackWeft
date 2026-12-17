@@ -1,0 +1,41 @@
+{
+  "calibration": {
+    "all_available_rows_inside_day": [
+      1,
+      1
+    ],
+    "days": 8,
+    "inside_rows": [
+      563,
+      564
+    ],
+    "rows": 625
+  },
+  "calibration_first_date": "2012-04-04",
+  "calibration_outside_support": 10,
+  "later": {
+    "all_available_rows_inside_day": [
+      2,
+      2
+    ],
+    "days": 15,
+    "inside_rows": [
+      1082,
+      1096
+    ],
+    "rows": 1200
+  },
+  "later_outside_support": 49,
+  "methods": [
+    "estimate_c",
+    "drift_c"
+  ],
+  "radius_micro_c": [
+    342700,
+    360000
+  ],
+  "schema": "thermolite.empirical-bands.v1",
+  "source_sha256": "c270da7bca968dba4c117c3580b56d49a5031afea5cbf483951aa21f174545fa",
+  "target_percentile_nearest_rank": 90,
+  "weights_sha256": "e7cca776f415d3a7faf0a71eeaf60b9dd2b72f32563e19d852a45c93210fc928"
+}

@@ -1,0 +1,152 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "input_sha256": "11a5d64cf65d57ddbe5b14194bf87e30a4690070ddf48f307f925e8633f7779a",
+  "samples": [
+    {
+      "origin_utc": "2012-04-18T09:00:00Z",
+      "status": "missing_exact_previous_hour"
+    },
+    {
+      "origin_utc": "2012-04-18T09:15:00Z",
+      "status": "missing_exact_previous_hour"
+    },
+    {
+      "origin_utc": "2012-04-18T09:30:00Z",
+      "status": "missing_exact_previous_hour"
+    },
+    {
+      "origin_utc": "2012-04-18T09:45:00Z",
+      "status": "missing_exact_previous_hour"
+    },
+    {
+      "drift_c": 21.6434,
+      "estimate_c": 21.554737,
+      "origin_utc": "2012-04-18T10:00:00Z",
+      "persistence_c": 20.7507,
+      "status": "model",
+      "target_utc": "2012-04-18T11:00:00Z"
+    },
+    {
+      "drift_c": 21.898,
+      "estimate_c": 21.806413,
+      "origin_utc": "2012-04-18T10:15:00Z",
+      "persistence_c": 20.976,
+      "status": "model",
+      "target_utc": "2012-04-18T11:15:00Z"
+    },
+    {
+      "drift_c": 22.1907,
+      "estimate_c": 22.09585,
+      "origin_utc": "2012-04-18T10:30:00Z",
+      "persistence_c": 21.236,
+      "status": "model",
+      "target_utc": "2012-04-18T11:30:00Z"
+    },
+    {
+      "drift_c": 22.5467,
+      "estimate_c": 22.445862,
+      "origin_utc": "2012-04-18T10:45:00Z",
+      "persistence_c": 21.532,
+      "status": "model",
+      "target_utc": "2012-04-18T11:45:00Z"
+    },
+    {
+      "drift_c": 22.8627,
+      "estimate_c": 22.757741,
+      "origin_utc": "2012-04-18T11:00:00Z",
+      "persistence_c": 21.8067,
+      "status": "model",
+      "target_utc": "2012-04-18T12:00:00Z"
+    },
+    {
+      "drift_c": 23.1146,
+      "estimate_c": 23.008314,
+      "origin_utc": "2012-04-18T11:15:00Z",
+      "persistence_c": 22.0453,
+      "status": "model",
+      "target_utc": "2012-04-18T12:15:00Z"
+    },
+    {
+      "drift_c": 23.22,
+      "estimate_c": 23.121427,
+      "origin_utc": "2012-04-18T11:30:00Z",
+      "persistence_c": 22.228,
+      "status": "model",
+      "target_utc": "2012-04-18T12:30:00Z"
+    },
+    {
+      "drift_c": 23.2546,
+      "estimate_c": 23.16907,
+      "origin_utc": "2012-04-18T11:45:00Z",
+      "persistence_c": 22.3933,
+      "status": "model",
+      "target_utc": "2012-04-18T12:45:00Z"
+    },
+    {
+      "drift_c": 23.2279,
+      "estimate_c": 23.157409,
+      "origin_utc": "2012-04-18T12:00:00Z",
+      "persistence_c": 22.5173,
+      "status": "model",
+      "target_utc": "2012-04-18T13:00:00Z"
+    },
+    {
+      "drift_c": 23.1173,
+      "estimate_c": 23.064232,
+      "origin_utc": "2012-04-18T12:15:00Z",
+      "persistence_c": 22.5813,
+      "status": "model",
+      "target_utc": "2012-04-18T13:15:00Z"
+    },
+    {
+      "drift_c": 23.3506,
+      "estimate_c": 23.295008,
+      "origin_utc": "2012-04-18T12:30:00Z",
+      "persistence_c": 22.7893,
+      "status": "model",
+      "target_utc": "2012-04-18T13:30:00Z"
+    },
+    {
+      "drift_c": 23.5721,
+      "estimate_c": 23.513703,
+      "origin_utc": "2012-04-18T12:45:00Z",
+      "persistence_c": 22.9827,
+      "status": "model",
+      "target_utc": "2012-04-18T13:45:00Z"
+    },
+    {
+      "drift_c": 23.8881,
+      "estimate_c": 23.820123,
+      "origin_utc": "2012-04-18T13:00:00Z",
+      "persistence_c": 23.2027,
+      "status": "model",
+      "target_utc": "2012-04-18T14:00:00Z"
+    },
+    {
+      "drift_c": 24.1921,
+      "estimate_c": 24.112148,
+      "origin_utc": "2012-04-18T13:15:00Z",
+      "persistence_c": 23.3867,
+      "status": "model",
+      "target_utc": "2012-04-18T14:15:00Z"
+    },
+    {
+      "drift_c": 24.3547,
+      "estimate_c": 24.277014,
+      "origin_utc": "2012-04-18T13:30:00Z",
+      "persistence_c": 23.572,
+      "status": "model",
+      "target_utc": "2012-04-18T14:30:00Z"
+    },
+    {
+      "drift_c": 24.5319,
+      "estimate_c": 24.455022,
+      "origin_utc": "2012-04-18T13:45:00Z",
+      "persistence_c": 23.7573,
+      "status": "model",
+      "target_utc": "2012-04-18T14:45:00Z"
+    }
+  ],
+  "schema": "thermolite.forecast.v1",
+  "weights_sha256": "e7cca776f415d3a7faf0a71eeaf60b9dd2b72f32563e19d852a45c93210fc928"
+}
