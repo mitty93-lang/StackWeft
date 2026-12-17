@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: ThermoLite v0.1.2.** Review consecutive sampled excursions in the exact archived forecast audit without filling gaps. No model, weights, or default change. [Quickstart](releases/thermolite/v0.1.2/README.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2a6338bc9a0802012fa011a94754c9a2d093da9b/releases/thermolite/StackWeft-thermolite-v0.1.2.zip) · [Release receipt](publication/thermolite-v0.1.2.json).
+**Latest indexed release: TransitBench v0.1.3.** Plan a bounded human review pass across distinct archived host stars, while preserving the prior queue and proposed labels. [Quickstart](releases/transitbench/v0.1.3/README.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/102046b56de64465f098405dc3ae87369f411ca0/releases/transitbench/StackWeft-transitbench-v0.1.3.zip) · [Release receipt](publication/transitbench-v0.1.3.json).
+
+**Previous indexed release: ThermoLite v0.1.2.** Review consecutive sampled excursions in the exact archived forecast audit without filling gaps. No model, weights, or default change. [Quickstart](releases/thermolite/v0.1.2/README.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2a6338bc9a0802012fa011a94754c9a2d093da9b/releases/thermolite/StackWeft-thermolite-v0.1.2.zip) · [Release receipt](publication/thermolite-v0.1.2.json).
 
 **Previous indexed release: ThermoLite v0.1.1.** Save one-hour error bands for an indoor temperature forecast, then audit how often later readings fell inside them. No device control or default change. [Quickstart](releases/thermolite/v0.1.1/README.md) · [Model card](releases/thermolite/v0.1.1/MODEL-CARD.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/ef4bedc16019861cd171cc3f8ba92ddbad916dcb/releases/thermolite/StackWeft-thermolite-v0.1.1.zip) · [Release receipt](publication/thermolite-v0.1.1.json).
 

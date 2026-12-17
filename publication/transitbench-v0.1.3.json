@@ -1,0 +1,29 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-17T21:05:00Z",
+  "base_commit": "57736bb738bf744c47dd03dbdb11318b3aea6ea9",
+  "artifact_commit": "102046b56de64465f098405dc3ae87369f411ca0",
+  "release": {
+    "id": "transitbench",
+    "version": "0.1.3",
+    "source": "releases/transitbench/v0.1.3",
+    "zip": "releases/transitbench/StackWeft-transitbench-v0.1.3.zip",
+    "sha256": "16a9108d57bf6311532a79039df554b3f1a9cab2fd9f3d89c835c90b4a4bf383",
+    "tests": 3,
+    "commit": "102046b56de64465f098405dc3ae87369f411ca0"
+  },
+  "archive_bytes": 21294,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "source_sha256": "39594ef046e93c7a8f8a046077ec0a42ec5207d92642ad33bf76ce69bfbd110b",
+  "ancestor_archive_sha256": "b4ee8667a42907dadbd81a194cb1290207257557bdf0035a2982e1495b52d559",
+  "held_supported": 1578,
+  "review_queue": 1010,
+  "capacity": 200,
+  "prior_order_distinct_hosts": 131,
+  "new_order_distinct_hosts": 200,
+  "unchanged_weights": true,
+  "default_unchanged": true,
+  "new_model_registry_entry": false,
+  "no_dispatch": true,
+  "hosted_execution": "not asserted by this receipt"
+}
