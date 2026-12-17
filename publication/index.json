@@ -1945,6 +1945,15 @@
       "sha256": "716f18f23d1e6495f94714e5cc579040d1b01f6744646eedf12147bad027c910",
       "tests": 3,
       "commit": "cb90b81000abcfc9ddc67445788bfbe117123ed7"
+    },
+    {
+      "id": "batchpages",
+      "version": "0.1.0",
+      "source": "releases/batchpages/v0.1.0",
+      "zip": "releases/batchpages/StackWeft-batchpages-v0.1.0.zip",
+      "sha256": "47a35711ad78bcc827b94b2654933ad19d3e3c4d69759cf9d959ad806b50ca87",
+      "tests": 3,
+      "commit": "e2a25b69b5e9b1fc690d35b62a0b0b78e88e77fd"
     }
   ]
 }

@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchKV v0.1.0.** Plan grouped-query inference batches under key and value cache limits. [Quickstart](releases/batchkv/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cb90b81000abcfc9ddc67445788bfbe117123ed7/releases/batchkv/StackWeft-batchkv-v0.1.0.zip) · [Release receipt](publication/batchkv-v0.1.0.json).
+**Latest indexed release: BatchPages v0.1.0.** Plan AI inference calls with whole cache pages reserved separately for each sequence. [Quickstart](releases/batchpages/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e2a25b69b5e9b1fc690d35b62a0b0b78e88e77fd/releases/batchpages/StackWeft-batchpages-v0.1.0.zip) · [Release receipt](publication/batchpages-v0.1.0.json).
+
+**Previous indexed release: BatchKV v0.1.0.** Plan grouped-query inference batches under key and value cache limits. [Quickstart](releases/batchkv/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cb90b81000abcfc9ddc67445788bfbe117123ed7/releases/batchkv/StackWeft-batchkv-v0.1.0.zip) · [Release receipt](publication/batchkv-v0.1.0.json).
 
 **Previous indexed release: BatchHeads v0.1.0.** Plan inference batches against joint attention budgets across multiple query heads. [Quickstart](releases/batchheads/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/60935013f78f5028cd1a44e2ec42563213cbbc1a/releases/batchheads/StackWeft-batchheads-v0.1.0.zip) · [Release receipt](publication/batchheads-v0.1.0.json).
 
@@ -1267,3 +1269,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 - **BatchHeads v0.1.0**. Plan inference batches against joint attention budgets across multiple query heads. [Source](https://github.com/mitty93-lang/StackWeft/tree/60935013f78f5028cd1a44e2ec42563213cbbc1a/releases/batchheads/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/60935013f78f5028cd1a44e2ec42563213cbbc1a/releases/batchheads/StackWeft-batchheads-v0.1.0.zip) · [Receipt](publication/batchheads-v0.1.0.json).
 
 - **BatchKV v0.1.0**. Plan grouped-query inference batches under key and value cache limits. [Source](https://github.com/mitty93-lang/StackWeft/tree/cb90b81000abcfc9ddc67445788bfbe117123ed7/releases/batchkv/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cb90b81000abcfc9ddc67445788bfbe117123ed7/releases/batchkv/StackWeft-batchkv-v0.1.0.zip) · [Receipt](publication/batchkv-v0.1.0.json).
+
+- **BatchPages v0.1.0**. Plan AI inference calls with whole cache pages reserved separately for each sequence. [Source](https://github.com/mitty93-lang/StackWeft/tree/e2a25b69b5e9b1fc690d35b62a0b0b78e88e77fd/releases/batchpages/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e2a25b69b5e9b1fc690d35b62a0b0b78e88e77fd/releases/batchpages/StackWeft-batchpages-v0.1.0.zip) · [Receipt](publication/batchpages-v0.1.0.json).
