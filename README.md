@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchLease v0.1.0.** Optimize fixed standby leases and metered overflow for overlapping inference workloads. [Quickstart](releases/batchlease/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d69fd88d94112fdbf4833861b35ed92208217887/releases/batchlease/StackWeft-batchlease-v0.1.0.zip) · [Release receipt](publication/batchlease-v0.1.0.json).
+**Latest indexed release: ClimateIndex v0.1.1.** Compare two releases of NOAA’s historical temperature series and check your comparison against the original data. [Quickstart](releases/climateindex/v0.1.1/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/8571aff2a18d054a267f56d2bda0a7d73c427dcf/releases/climateindex/StackWeft-climateindex-v0.1.1.zip) · [Release receipt](publication/climateindex-v0.1.1.json).
+
+**Previous indexed release: BatchLease v0.1.0.** Optimize fixed standby leases and metered overflow for overlapping inference workloads. [Quickstart](releases/batchlease/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d69fd88d94112fdbf4833861b35ed92208217887/releases/batchlease/StackWeft-batchlease-v0.1.0.zip) · [Release receipt](publication/batchlease-v0.1.0.json).
 
 **Previous indexed release: BatchOverlap v0.1.0.** Size reusable standby capacity for overlapping AI inference service windows. [Quickstart](releases/batchoverlap/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/af3d3637a64a15487575a689a149ec88ceae6060/releases/batchoverlap/StackWeft-batchoverlap-v0.1.0.zip) · [Release receipt](publication/batchoverlap-v0.1.0.json).
 

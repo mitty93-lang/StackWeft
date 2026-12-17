@@ -1,0 +1,27 @@
+{
+  "id": "climateindex",
+  "version": "0.1.1",
+  "source": "releases/climateindex/v0.1.1",
+  "zip": "releases/climateindex/StackWeft-climateindex-v0.1.1.zip",
+  "sha256": "69d5294201517162ebe7a83095fe915d000964597e85aed812baa18789a4fef0",
+  "tests": 18,
+  "commit": "8571aff2a18d054a267f56d2bda0a7d73c427dcf",
+  "schema": "stackweft.release-verification.v1",
+  "catalogue_id": "SW-03-02",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "software_license": "MIT",
+  "upstream_source": "NOAA National Centers for Environmental Information",
+  "upstream_doi": "10.7289/V5M32STR",
+  "zip_bytes": 35419,
+  "zip_url": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/8571aff2a18d054a267f56d2bda0a7d73c427dcf/releases/climateindex/StackWeft-climateindex-v0.1.1.zip",
+  "observations": {
+    "matching_overlap_months": 1560,
+    "later_months": 12,
+    "reproduced_predictions": 72,
+    "pooled_mae_f": 1.97895513,
+    "linear40_mae_f": 1.9457955,
+    "new_model_trained": false,
+    "default_changed": false
+  },
+  "evidence_sha256": "3377c346cab5ad841227684bf5fa83d7a38e7cb1657f29e28432d6a7a6f280e0"
+}
