@@ -2026,6 +2026,15 @@
       "sha256": "c2ef5c86be11063229dd4de6eaef8f544d03abc956a4239c6b1ed1ce61efdb1c",
       "tests": 3,
       "commit": "af3d3637a64a15487575a689a149ec88ceae6060"
+    },
+    {
+      "id": "batchlease",
+      "version": "0.1.0",
+      "source": "releases/batchlease/v0.1.0",
+      "zip": "releases/batchlease/StackWeft-batchlease-v0.1.0.zip",
+      "sha256": "9b60e56edcb4855435ce837c8931b7064ef6ef768ff9f8cdb780cf40081ad5f7",
+      "tests": 3,
+      "commit": "d69fd88d94112fdbf4833861b35ed92208217887"
     }
   ]
 }
