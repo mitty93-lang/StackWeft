@@ -1,0 +1,10 @@
+{
+  "id": "batchleaseentry",
+  "version": "0.1.0",
+  "source": "releases/batchleaseentry/v0.1.0",
+  "zip": "releases/batchleaseentry/StackWeft-batchleaseentry-v0.1.0.zip",
+  "sha256": "f11295fdff95a632150ff9fa4ca2acf91ef0687cbd815aa45e0fbbd54ff01ff3",
+  "tests": 3,
+  "commit": "272a2973e02126b42fbb13735ee353b3aa59d711",
+  "archive_bytes": 40904
+}

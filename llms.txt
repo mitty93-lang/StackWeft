@@ -658,3 +658,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [ClimateIndex v0.1.2 archived errors by quarter](releases/climateindex/v0.1.2/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/37d8a137879c245147de973fe320dc50cbaf97ff/releases/climateindex/StackWeft-climateindex-v0.1.2.zip)
 
 - [ReportWeft v0.1.1 exact report verification](releases/reportweft/v0.1.1/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/fe5369f45586b9bee872ac8561dc8241f36d272a/releases/reportweft/StackWeft-reportweft-v0.1.1.zip)
+
+- **BatchLeaseEntry v0.1.0**. Optimize standby capacity with a one-time activation fee per leased inference profile. [Source](https://github.com/mitty93-lang/StackWeft/tree/272a2973e02126b42fbb13735ee353b3aa59d711/releases/batchleaseentry/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/272a2973e02126b42fbb13735ee353b3aa59d711/releases/batchleaseentry/StackWeft-batchleaseentry-v0.1.0.zip) · [Receipt](publication/batchleaseentry-v0.1.0.json).
