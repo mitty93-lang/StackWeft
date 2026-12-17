@@ -2071,6 +2071,15 @@
       "sha256": "84850eec695340b0082a47e5d080d422ad3e45e46d3fd3ea9d7c1f6bb09e4fac",
       "tests": 3,
       "commit": "800b0b35c2863fc1099a3feee9bb384ec67b3696"
+    },
+    {
+      "id": "transitbench",
+      "version": "0.1.2",
+      "source": "releases/transitbench/v0.1.2",
+      "zip": "releases/transitbench/StackWeft-transitbench-v0.1.2.zip",
+      "sha256": "b4ee8667a42907dadbd81a194cb1290207257557bdf0035a2982e1495b52d559",
+      "tests": 20,
+      "commit": "9c193c010f0b3af86235a87315f5b10e216fc57e"
     }
   ]
 }

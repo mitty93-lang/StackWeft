@@ -1,0 +1,32 @@
+{
+  "id": "transitbench",
+  "version": "0.1.2",
+  "source": "releases/transitbench/v0.1.2",
+  "zip": "releases/transitbench/StackWeft-transitbench-v0.1.2.zip",
+  "sha256": "b4ee8667a42907dadbd81a194cb1290207257557bdf0035a2982e1495b52d559",
+  "tests": 20,
+  "commit": "9c193c010f0b3af86235a87315f5b10e216fc57e",
+  "schema": "stackweft.release-verification.v1",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_id": "SW-26-05",
+  "software_license": "MIT",
+  "bytes": 35080,
+  "immutable_zip": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/9c193c010f0b3af86235a87315f5b10e216fc57e/releases/transitbench/StackWeft-transitbench-v0.1.2.zip",
+  "model_card": "https://github.com/mitty93-lang/StackWeft/blob/9c193c010f0b3af86235a87315f5b10e216fc57e/releases/transitbench/v0.1.2/MODEL-CARD-TRIAGE.md",
+  "all_fitted_data_sha256": {
+    "evidence/triage-weights.json": "84996e268a5985645c1c8c70c2f569e32ec56c054670a33713793ac2d3d4271f",
+    "evidence/tree-weights.json": "6750c5fead905f53dc57e3c5c289075dd77855c5a15366a3f5dd2d29bd01700d",
+    "verified-run/weights.json": "32732fa7db98f900c7bb373139fadccd77d0f8ffbe53d1163573be99ba227619",
+    "evidence/triage-evaluation.json": "2abc0033f52dfc88382f84a89611ee6fee5373c42c090d5d08da841195156c08",
+    "MODEL-CARD-TRIAGE.md": "a8b102dc906b904729649c242c226b458f3e240a941c532abca3d2c42e698f32"
+  },
+  "benchmark": {
+    "development": 1649,
+    "held_out": 1578,
+    "proposed": 568,
+    "correct_proposals": 531,
+    "review_queue": 1010,
+    "default_changed": false,
+    "planet_discovery_claim": false
+  }
+}
