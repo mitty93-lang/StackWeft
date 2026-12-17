@@ -1,0 +1,10 @@
+{
+  "id": "batchreuse",
+  "version": "0.1.0",
+  "source": "releases/batchreuse/v0.1.0",
+  "zip": "releases/batchreuse/StackWeft-batchreuse-v0.1.0.zip",
+  "sha256": "af176afbe21a5ffb176ca81694b83b54b436ea6e94b3447514ded9af158155c9",
+  "tests": 3,
+  "commit": "d05d2afcdb21e6b14009460a4d3552006f677946",
+  "archive_bytes": 15792
+}
