@@ -1,0 +1,10 @@
+{
+  "id": "batchmeter",
+  "version": "0.1.0",
+  "source": "releases/batchmeter/v0.1.0",
+  "zip": "releases/batchmeter/StackWeft-batchmeter-v0.1.0.zip",
+  "sha256": "9dc4713e20438c73f4e086f2c8f0c6b328652c49b7a25f5d563703c4c73b675f",
+  "tests": 3,
+  "commit": "62dc2893d8dfb1e245a929781acd6bd122a18a84",
+  "archive_bytes": 16855
+}

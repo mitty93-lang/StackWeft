@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchReuse v0.1.0.** Size grouped AI batches with a shared read-only prefix in whole cache pages. [Quickstart](releases/batchreuse/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d05d2afcdb21e6b14009460a4d3552006f677946/releases/batchreuse/StackWeft-batchreuse-v0.1.0.zip) · [Release receipt](publication/batchreuse-v0.1.0.json).
+**Latest indexed release: BatchMeter v0.1.0.** Optimize inference batches under mixed flat call and per-request prices for each profile. [Quickstart](releases/batchmeter/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/62dc2893d8dfb1e245a929781acd6bd122a18a84/releases/batchmeter/StackWeft-batchmeter-v0.1.0.zip) · [Release receipt](publication/batchmeter-v0.1.0.json).
+
+**Previous indexed release: BatchReuse v0.1.0.** Size grouped AI batches with a shared read-only prefix in whole cache pages. [Quickstart](releases/batchreuse/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d05d2afcdb21e6b14009460a4d3552006f677946/releases/batchreuse/StackWeft-batchreuse-v0.1.0.zip) · [Release receipt](publication/batchreuse-v0.1.0.json).
 
 **Previous indexed release: BatchPages v0.1.0.** Plan AI inference calls with whole cache pages reserved separately for each sequence. [Quickstart](releases/batchpages/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e2a25b69b5e9b1fc690d35b62a0b0b78e88e77fd/releases/batchpages/StackWeft-batchpages-v0.1.0.zip) · [Release receipt](publication/batchpages-v0.1.0.json).
 
@@ -1275,3 +1277,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 - **BatchPages v0.1.0**. Plan AI inference calls with whole cache pages reserved separately for each sequence. [Source](https://github.com/mitty93-lang/StackWeft/tree/e2a25b69b5e9b1fc690d35b62a0b0b78e88e77fd/releases/batchpages/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e2a25b69b5e9b1fc690d35b62a0b0b78e88e77fd/releases/batchpages/StackWeft-batchpages-v0.1.0.zip) · [Receipt](publication/batchpages-v0.1.0.json).
 
 - **BatchReuse v0.1.0**. Size grouped AI batches with a shared read-only prefix in whole cache pages. [Source](https://github.com/mitty93-lang/StackWeft/tree/d05d2afcdb21e6b14009460a4d3552006f677946/releases/batchreuse/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d05d2afcdb21e6b14009460a4d3552006f677946/releases/batchreuse/StackWeft-batchreuse-v0.1.0.zip) · [Receipt](publication/batchreuse-v0.1.0.json).
+
+- **BatchMeter v0.1.0**. Optimize inference batches under mixed flat call and per-request prices for each profile. [Source](https://github.com/mitty93-lang/StackWeft/tree/62dc2893d8dfb1e245a929781acd6bd122a18a84/releases/batchmeter/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/62dc2893d8dfb1e245a929781acd6bd122a18a84/releases/batchmeter/StackWeft-batchmeter-v0.1.0.zip) · [Receipt](publication/batchmeter-v0.1.0.json).

@@ -1963,6 +1963,15 @@
       "sha256": "af176afbe21a5ffb176ca81694b83b54b436ea6e94b3447514ded9af158155c9",
       "tests": 3,
       "commit": "d05d2afcdb21e6b14009460a4d3552006f677946"
+    },
+    {
+      "id": "batchmeter",
+      "version": "0.1.0",
+      "source": "releases/batchmeter/v0.1.0",
+      "zip": "releases/batchmeter/StackWeft-batchmeter-v0.1.0.zip",
+      "sha256": "9dc4713e20438c73f4e086f2c8f0c6b328652c49b7a25f5d563703c4c73b675f",
+      "tests": 3,
+      "commit": "62dc2893d8dfb1e245a929781acd6bd122a18a84"
     }
   ]
 }
