@@ -1,0 +1,30 @@
+{
+  "development": {
+    "mae_f": {
+      "linear": 1.67922344,
+      "linear20": 1.72415959,
+      "linear40": 1.67199078,
+      "pooled": 1.60349595,
+      "recent30": 1.72437778,
+      "seasonal": 1.84182222
+    },
+    "rows": 120,
+    "sha256": "33127a1b7c277b5d8959bc740d4e162c396e45a6d0ef0b696283925efc0e67a9"
+  },
+  "holdout": {
+    "mae_f": {
+      "linear": 1.85589535,
+      "linear20": 1.80174064,
+      "linear40": 1.69924268,
+      "pooled": 1.77253692,
+      "recent30": 1.87907963,
+      "seasonal": 2.18772947
+    },
+    "rows": 180,
+    "sha256": "54202af6c70362ac60d275a88d3d8d858801f0591499adc64712562929884944"
+  },
+  "refit_rows": 1380,
+  "selection": "pooled",
+  "source_sha256": "04b45e47780a71d53d84e67aa1f6bb7629a4bbb5344972236bbba519f5578bf2",
+  "training_rows": 1260
+}
