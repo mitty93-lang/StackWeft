@@ -1,0 +1,10 @@
+{
+  "id": "batchtokencost",
+  "version": "0.1.0",
+  "source": "releases/batchtokencost/v0.1.0",
+  "zip": "releases/batchtokencost/StackWeft-batchtokencost-v0.1.0.zip",
+  "sha256": "0036c7970b16c3f8825a46133517b3e2fbddec56ca5020f6be62a81c853e2d35",
+  "tests": 3,
+  "commit": "c0ee50fc791cf3b65fd79384fbfbfed900163c2e",
+  "archive_bytes": 17591
+}

@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchMeter v0.1.0.** Optimize inference batches under mixed flat call and per-request prices for each profile. [Quickstart](releases/batchmeter/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/62dc2893d8dfb1e245a929781acd6bd122a18a84/releases/batchmeter/StackWeft-batchmeter-v0.1.0.zip) · [Release receipt](publication/batchmeter-v0.1.0.json).
+**Latest indexed release: BatchTokenCost v0.1.0.** Plan AI inference with profile-specific prices for raw input tokens, requests and calls. [Quickstart](releases/batchtokencost/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/c0ee50fc791cf3b65fd79384fbfbfed900163c2e/releases/batchtokencost/StackWeft-batchtokencost-v0.1.0.zip) · [Release receipt](publication/batchtokencost-v0.1.0.json).
+
+**Previous indexed release: BatchMeter v0.1.0.** Optimize inference batches under mixed flat call and per-request prices for each profile. [Quickstart](releases/batchmeter/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/62dc2893d8dfb1e245a929781acd6bd122a18a84/releases/batchmeter/StackWeft-batchmeter-v0.1.0.zip) · [Release receipt](publication/batchmeter-v0.1.0.json).
 
 **Previous indexed release: BatchReuse v0.1.0.** Size grouped AI batches with a shared read-only prefix in whole cache pages. [Quickstart](releases/batchreuse/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d05d2afcdb21e6b14009460a4d3552006f677946/releases/batchreuse/StackWeft-batchreuse-v0.1.0.zip) · [Release receipt](publication/batchreuse-v0.1.0.json).
 
@@ -1279,3 +1281,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 - **BatchReuse v0.1.0**. Size grouped AI batches with a shared read-only prefix in whole cache pages. [Source](https://github.com/mitty93-lang/StackWeft/tree/d05d2afcdb21e6b14009460a4d3552006f677946/releases/batchreuse/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d05d2afcdb21e6b14009460a4d3552006f677946/releases/batchreuse/StackWeft-batchreuse-v0.1.0.zip) · [Receipt](publication/batchreuse-v0.1.0.json).
 
 - **BatchMeter v0.1.0**. Optimize inference batches under mixed flat call and per-request prices for each profile. [Source](https://github.com/mitty93-lang/StackWeft/tree/62dc2893d8dfb1e245a929781acd6bd122a18a84/releases/batchmeter/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/62dc2893d8dfb1e245a929781acd6bd122a18a84/releases/batchmeter/StackWeft-batchmeter-v0.1.0.zip) · [Receipt](publication/batchmeter-v0.1.0.json).
+
+- **BatchTokenCost v0.1.0**. Plan AI inference with profile-specific prices for raw input tokens, requests and calls. [Source](https://github.com/mitty93-lang/StackWeft/tree/c0ee50fc791cf3b65fd79384fbfbfed900163c2e/releases/batchtokencost/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/c0ee50fc791cf3b65fd79384fbfbfed900163c2e/releases/batchtokencost/StackWeft-batchtokencost-v0.1.0.zip) · [Receipt](publication/batchtokencost-v0.1.0.json).
