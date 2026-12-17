@@ -1,11 +1,11 @@
 # Synthicsoft Labs public release catalog
 
-> Production source and attribution for the Synthicsoft Labs LLC public release catalog. Adam Joseph Rivers is the archive creator; follow each record’s creator and contributor information when it differs.
+> The source index for Synthicsoft Labs LLC research and engineering releases. Archive creator: Adam Joseph Rivers. Use each cited work’s own creator and contributor credit where it differs.
 
-## Start here
-- [Catalog and SHA-256 manifest](https://github.com/mitty93-lang/StackWeft/tree/public-release-archive-index/release-archive/catalog.json): 1,097 release records.
-- [Research bibliography](https://github.com/mitty93-lang/StackWeft/tree/public-release-archive-index/release-archive/zenodo-doi-versions.json): 59 DOI versions.
-- [Sh00tTheBird](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/099d286838623476c12323f3b3c033515d600851/research/index.json): 57 dated engineering receipts, separate from model releases.
+## Direct files
+- [Release catalog and SHA-256 manifest](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/catalog.json): 1,097 release records. Resolve each release_shards path against the catalog’s directory to read its entries.
+- [Research bibliography](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/zenodo-doi-versions.json): 59 Zenodo DOI versions with canonical DOI URLs.
+- [Sh00tTheBird engineering ledger](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/099d286838623476c12323f3b3c033515d600851/research/index.json): 57 dated cycle receipts, separate from full-model releases.
 
 ## Cite a release
-Use the original documentation, version, and source commit given in the catalog. Use the DOI version for research. Cite the measured result and experimental setup together. Preserve credits and licenses from the source release.
+Use the version, source commit and direct documentation in the entry. For a paper or research deposit, cite the corresponding DOI edition. Attach the measured result to its experimental setup and preserve the source credits and license.
