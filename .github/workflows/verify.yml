@@ -14,6 +14,12 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
+      - name: Prepare pinned public Kepler DR25 test fixture
+        run: |
+          fixture="$(mktemp "$RUNNER_TEMP/stackweft-dr25.XXXXXXXX")"
+          curl --fail --silent --show-error --proto '=https' --retry 2 --retry-max-time 75 --connect-timeout 10 --max-time 30 --max-filesize 2000000 --get             'https://exoplanetarchive.ipac.caltech.edu/TAP/sync'             --data-urlencode 'query=SELECT kepid,kepoi_name,koi_pdisposition,koi_period,koi_depth,koi_duration,koi_prad,koi_model_snr,koi_steff,koi_slogg FROM q1_q17_dr25_koi ORDER BY kepid,kepoi_name'             --data 'format=csv' --output "$fixture"
+          printf '%s  %s\n' '39594ef046e93c7a8f8a046077ec0a42ec5207d92642ad33bf76ce69bfbd110b' "$fixture" | sha256sum --check --status
+          printf 'TRANSITBENCH_NASA_SOURCE=%s\nTRANSITBENCH_PUBLIC_CSV=%s\n' "$fixture" "$fixture" >> "$GITHUB_ENV"
       - name: Verify archives, models, links and released tests
         run: |
           python3 -B -m unittest discover -s tools -p test_verify_receipt_slots.py
