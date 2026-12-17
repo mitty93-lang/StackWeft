@@ -2143,6 +2143,15 @@
       "sha256": "14c93687f123781bc1385d47370fd6e7577c228fe9dd3fb33145454a62040fa1",
       "tests": 2,
       "commit": "37d8a137879c245147de973fe320dc50cbaf97ff"
+    },
+    {
+      "id": "reportweft",
+      "version": "0.1.1",
+      "source": "releases/reportweft/v0.1.1",
+      "zip": "releases/reportweft/StackWeft-reportweft-v0.1.1.zip",
+      "sha256": "c2f3c7705f3b9473712b3ead2370a70587322d3e0d8d018bedd5a35e287126f6",
+      "tests": 2,
+      "commit": "fe5369f45586b9bee872ac8561dc8241f36d272a"
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-17T23:35:00Z",
+  "base_commit": "aee4d8947e63c02de9153cd4c85d5ade7421dff7",
+  "artifact_commit": "fe5369f45586b9bee872ac8561dc8241f36d272a",
+  "release": {
+    "id": "reportweft",
+    "version": "0.1.1",
+    "source": "releases/reportweft/v0.1.1",
+    "zip": "releases/reportweft/StackWeft-reportweft-v0.1.1.zip",
+    "sha256": "c2f3c7705f3b9473712b3ead2370a70587322d3e0d8d018bedd5a35e287126f6",
+    "tests": 2,
+    "commit": "fe5369f45586b9bee872ac8561dc8241f36d272a"
+  },
+  "archive_bytes": 12301,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "ancestor_archive_sha256": "a3bb69614a04283f06ae937ee3f047cfe983e0df1b07d70388c63a29acde54cb",
+  "scope": "Local report-envelope exact reproducibility; complete source mode distinct from example-subset mode",
+  "evidence": "verified-run/full-source-replay-evidence.json",
+  "weights_unchanged": true,
+  "default_unchanged": true,
+  "new_model_registry_entry": false
+}
