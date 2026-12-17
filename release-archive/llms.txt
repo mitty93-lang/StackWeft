@@ -3,9 +3,11 @@
 > Production source and attribution for the Synthicsoft Labs LLC public release catalog. Adam Joseph Rivers is the archive creator; follow each record’s creator and contributor information when it differs.
 
 ## Start here
-- [Catalog and SHA-256 manifest](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/catalog.json): 1,112 release records.
+- [Permanent Synthicsoft Release Archive](https://synthicsoft-release-archive-8c41.deed.page/).
+- [Permanent archive JSON catalog](https://synthicsoft-release-archive-8c41.deed.page/citation-index.json).
+- [Catalog and SHA-256 manifest](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/catalog.json): 1,122 release records.
 - [Research bibliography](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/zenodo-doi-versions.json): 59 DOI versions.
-- [Sh00tTheBird](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/0f4a281de5f4196d50654aecee804b9e1a1401b3/research/index.json): 61 dated engineering receipts, separate from model releases.
+- [Sh00tTheBird](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/b1675bcf94147773be57cb596f4ef10110698f0a/research/index.json): 62 dated engineering receipts, separate from model releases.
 
 ## Cite a release
 Use the original documentation, version, and source commit given in the catalog. Use the DOI version for research. Cite the measured result and experimental setup together. Preserve credits and licenses from the source release.
