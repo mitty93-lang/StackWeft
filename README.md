@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchCausal v0.1.0.** Compare inference batches with triangular causal and full attention pair budgets. [Quickstart](releases/batchcausal/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b4d3baaead9f2fa150f085656697b8623fa05542/releases/batchcausal/StackWeft-batchcausal-v0.1.0.zip) · [Release receipt](publication/batchcausal-v0.1.0.json).
+**Latest indexed release: BatchLocal v0.1.0.** Plan inference calls with bounded causal attention windows and prefix-aware block padding. [Quickstart](releases/batchlocal/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/95661ecab95a18219e73ddd9a3b98049dfb05d59/releases/batchlocal/StackWeft-batchlocal-v0.1.0.zip) · [Release receipt](publication/batchlocal-v0.1.0.json).
+
+**Previous indexed release: BatchCausal v0.1.0.** Compare inference batches with triangular causal and full attention pair budgets. [Quickstart](releases/batchcausal/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b4d3baaead9f2fa150f085656697b8623fa05542/releases/batchcausal/StackWeft-batchcausal-v0.1.0.zip) · [Release receipt](publication/batchcausal-v0.1.0.json).
 
 **Previous indexed release: BatchPrefix v0.1.0.** Budget profile-specific prompt prefixes before block padding and dense attention allocation. [Quickstart](releases/batchprefix/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/66d66be2e4d267530e4f4ade2866408c59ce4566/releases/batchprefix/StackWeft-batchprefix-v0.1.0.zip) · [Release receipt](publication/batchprefix-v0.1.0.json).
 
@@ -1251,3 +1253,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 - **BatchPrefix v0.1.0**. Budget profile-specific prompt prefixes before block padding and dense attention allocation. [Source](https://github.com/mitty93-lang/StackWeft/tree/66d66be2e4d267530e4f4ade2866408c59ce4566/releases/batchprefix/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/66d66be2e4d267530e4f4ade2866408c59ce4566/releases/batchprefix/StackWeft-batchprefix-v0.1.0.zip) · [Receipt](publication/batchprefix-v0.1.0.json).
 
 - **BatchCausal v0.1.0**. Compare inference batches with triangular causal and full attention pair budgets. [Source](https://github.com/mitty93-lang/StackWeft/tree/b4d3baaead9f2fa150f085656697b8623fa05542/releases/batchcausal/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b4d3baaead9f2fa150f085656697b8623fa05542/releases/batchcausal/StackWeft-batchcausal-v0.1.0.zip) · [Receipt](publication/batchcausal-v0.1.0.json).
+
+- **BatchLocal v0.1.0**. Plan inference calls with bounded causal attention windows and prefix-aware block padding. [Source](https://github.com/mitty93-lang/StackWeft/tree/95661ecab95a18219e73ddd9a3b98049dfb05d59/releases/batchlocal/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/95661ecab95a18219e73ddd9a3b98049dfb05d59/releases/batchlocal/StackWeft-batchlocal-v0.1.0.zip) · [Receipt](publication/batchlocal-v0.1.0.json).

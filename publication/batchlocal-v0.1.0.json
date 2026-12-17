@@ -1,0 +1,10 @@
+{
+  "id": "batchlocal",
+  "version": "0.1.0",
+  "source": "releases/batchlocal/v0.1.0",
+  "zip": "releases/batchlocal/StackWeft-batchlocal-v0.1.0.zip",
+  "sha256": "87bcd3f4354852c226862c2da3abb1541b9803ff88c8d23930f9756386213658",
+  "tests": 3,
+  "commit": "95661ecab95a18219e73ddd9a3b98049dfb05d59",
+  "archive_bytes": 13464
+}
