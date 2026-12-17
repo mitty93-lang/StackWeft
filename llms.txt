@@ -644,3 +644,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Offline walkthrough](releases/thermolite/v0.1.1/README.md)
 - [Exact archive](https://raw.githubusercontent.com/mitty93-lang/StackWeft/ef4bedc16019861cd171cc3f8ba92ddbad916dcb/releases/thermolite/StackWeft-thermolite-v0.1.1.zip)
 - [Release receipt](publication/thermolite-v0.1.1.json)
+
+- [ThermoLite v0.1.2 archived excursion review](releases/thermolite/v0.1.2/README.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2a6338bc9a0802012fa011a94754c9a2d093da9b/releases/thermolite/StackWeft-thermolite-v0.1.2.zip)

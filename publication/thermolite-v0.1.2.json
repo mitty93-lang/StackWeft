@@ -1,0 +1,30 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-17T20:35:00Z",
+  "base_commit": "6abafddd422ae4969bfa325c8939a2a7e74e08d3",
+  "artifact_commit": "2a6338bc9a0802012fa011a94754c9a2d093da9b",
+  "release": {
+    "id": "thermolite",
+    "version": "0.1.2",
+    "source": "releases/thermolite/v0.1.2",
+    "zip": "releases/thermolite/StackWeft-thermolite-v0.1.2.zip",
+    "sha256": "f232d9ce734f01f10a9ff9c5b3ff3593215c62b9126711a2e849d0abd2cd3b2d",
+    "tests": 2,
+    "commit": "2a6338bc9a0802012fa011a94754c9a2d093da9b"
+  },
+  "archive_bytes": 14513,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_ids": [
+    "SW-07-06",
+    "SW-07-02"
+  ],
+  "code_license": "MIT",
+  "data_license": "CC BY 4.0",
+  "data_doi": "10.24432/C5RS3S",
+  "held_signed_residual_checks": 2400,
+  "weights_unchanged": true,
+  "new_model_registry_entry": false,
+  "default_unchanged": true,
+  "result_sha256": "ebda448a9862df0826d9db7b47b510a0704e072e5644dbb4e9c61b0c79e446dd",
+  "hosted_execution": "not asserted by this receipt"
+}
