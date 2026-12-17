@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchAnchors v0.1.0.** Account for always-visible leading keys alongside a sliding causal attention window. [Quickstart](releases/batchanchors/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/bb3300ff685c1d74edd7a8c415a4274659327d99/releases/batchanchors/StackWeft-batchanchors-v0.1.0.zip) · [Release receipt](publication/batchanchors-v0.1.0.json).
+**Latest indexed release: BatchHeads v0.1.0.** Plan inference batches against joint attention budgets across multiple query heads. [Quickstart](releases/batchheads/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/60935013f78f5028cd1a44e2ec42563213cbbc1a/releases/batchheads/StackWeft-batchheads-v0.1.0.zip) · [Release receipt](publication/batchheads-v0.1.0.json).
+
+**Previous indexed release: BatchAnchors v0.1.0.** Account for always-visible leading keys alongside a sliding causal attention window. [Quickstart](releases/batchanchors/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/bb3300ff685c1d74edd7a8c415a4274659327d99/releases/batchanchors/StackWeft-batchanchors-v0.1.0.zip) · [Release receipt](publication/batchanchors-v0.1.0.json).
 
 **Previous indexed release: BatchLocal v0.1.0.** Plan inference calls with bounded causal attention windows and prefix-aware block padding. [Quickstart](releases/batchlocal/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/95661ecab95a18219e73ddd9a3b98049dfb05d59/releases/batchlocal/StackWeft-batchlocal-v0.1.0.zip) · [Release receipt](publication/batchlocal-v0.1.0.json).
 
@@ -1259,3 +1261,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 - **BatchLocal v0.1.0**. Plan inference calls with bounded causal attention windows and prefix-aware block padding. [Source](https://github.com/mitty93-lang/StackWeft/tree/95661ecab95a18219e73ddd9a3b98049dfb05d59/releases/batchlocal/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/95661ecab95a18219e73ddd9a3b98049dfb05d59/releases/batchlocal/StackWeft-batchlocal-v0.1.0.zip) · [Receipt](publication/batchlocal-v0.1.0.json).
 
 - **BatchAnchors v0.1.0**. Account for always-visible leading keys alongside a sliding causal attention window. [Source](https://github.com/mitty93-lang/StackWeft/tree/bb3300ff685c1d74edd7a8c415a4274659327d99/releases/batchanchors/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/bb3300ff685c1d74edd7a8c415a4274659327d99/releases/batchanchors/StackWeft-batchanchors-v0.1.0.zip) · [Receipt](publication/batchanchors-v0.1.0.json).
+
+- **BatchHeads v0.1.0**. Plan inference batches against joint attention budgets across multiple query heads. [Source](https://github.com/mitty93-lang/StackWeft/tree/60935013f78f5028cd1a44e2ec42563213cbbc1a/releases/batchheads/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/60935013f78f5028cd1a44e2ec42563213cbbc1a/releases/batchheads/StackWeft-batchheads-v0.1.0.zip) · [Receipt](publication/batchheads-v0.1.0.json).
