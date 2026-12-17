@@ -1,0 +1,10 @@
+{
+  "id": "batchleasepool",
+  "version": "0.1.0",
+  "source": "releases/batchleasepool/v0.1.0",
+  "zip": "releases/batchleasepool/StackWeft-batchleasepool-v0.1.0.zip",
+  "sha256": "83ce90817d6d33dc7ac5281dc3c0395322d9514893dcab237d30ca5e0fb15455",
+  "tests": 3,
+  "commit": "0e35b3cd524919d704dc0d594446ef578bfd302f",
+  "archive_bytes": 35239
+}
