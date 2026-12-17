@@ -62,6 +62,11 @@ def archive(root, entry):
 
 
 def local_link(root, url, commit):
+    if commit == "55c463ff9df174cc8f7dabadf91582e9d2136dac":
+        for name in ("tree-weights.json", "tree-evaluation.json"):
+            relative = "releases/transitbench/v0.1.1/evidence/" + name
+            if url == f"https://raw.githubusercontent.com/mitty93-lang/StackWeft/{commit}/{relative}":
+                return resolve(root, relative)
     prefix = REPO + commit + "/"
     require(isinstance(url, str) and url.startswith(prefix), "expected immutable StackWeft artifact link")
     return resolve(root, url[len(prefix):])
@@ -569,6 +574,23 @@ def model_inference(entry, weights):
         ev = json.loads((r / "evaluation.json").read_text())
         t=ev["heldout"]
         require((ev["holdout_sha256"],t["prose"]["rows"],t["prose"]["top1"],t["prose"]["top3"],t["title"]["top1"],t["title"]["top3"]) == (entry["held_out_split_sha256"],entry["held_out_records"],entry["held_out_top1"],entry["held_out_top3"],entry["title_baseline_top1"],entry["title_baseline_top3"]), "GalleryRoute archive benchmark differs")
+        return
+    if case == "transitbench-v0.1.1":
+        evidence = weights.parent
+        replay = subprocess.check_output(
+            [sys.executable, "-I", "-B", str(release / "transitbench.py"), "tree-review",
+             str(release / "verified-run/example.json"), entry["weights_sha256"]],
+            cwd=release, timeout=60)
+        require(replay == (evidence / "tree-example-review.json").read_bytes(), "TransitBench tree replay differs")
+        ev = json.loads((evidence / "tree-evaluation.json").read_bytes())
+        tree = ev["holdout"]["tree"]
+        require(entry["default"] is False and ev["candidate_default"] is False
+                and ev["source_sha256"] == entry["source_snapshot_sha256"]
+                and tree["rows"] == entry["held_out_records"]
+                and tree["correct"] == entry["held_out_correct"]
+                and tree["balanced_accuracy"] == entry["held_out_balanced_accuracy"]
+                and ev["holdout"]["frozen_logistic"]["balanced_accuracy"] == entry["baseline_logistic_balanced_accuracy"],
+                "TransitBench tree benchmark differs")
         return
     if case.startswith("transitbench-"):
         r = weights.parent
@@ -1435,7 +1457,13 @@ def verify(root, deep=False):
         weights = local_link(root, m["weights"], m["release_commit"])
         require(sidecar == m and m["attribution"] == ATTR and ATTR in card and card_path in readme,
                 f"missing model attribution, card link or metadata: {m['id']}")
-        require(weights.parent.parent in sources and weights.name == ("weights.json.gz" if m["id"].startswith("syntaxweft-") else "weights.json"), "model weights are not in a registered release")
+        filename = "weights.json.gz" if m["id"].startswith("syntaxweft-") else "weights.json"
+        if m["id"] == "transitbench-v0.1.1":
+            filename = "tree-weights.json"
+            require(weights == root / "releases/transitbench/v0.1.1/evidence" / filename
+                    and local_link(root, m["evaluation"], m["release_commit"]) == weights.with_name("tree-evaluation.json"),
+                    "TransitBench tree evidence path mismatch")
+        require(weights.parent.parent in sources and weights.name == filename, "model weights are not in a registered release")
         require(sha(weights.read_bytes()) == m["weights_sha256"], f"weights hash mismatch: {m['id']}")
         local_link(root, m["evaluation"], m["release_commit"])
         if deep:
