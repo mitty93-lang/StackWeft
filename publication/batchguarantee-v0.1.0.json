@@ -1,0 +1,10 @@
+{
+  "id": "batchguarantee",
+  "version": "0.1.0",
+  "source": "releases/batchguarantee/v0.1.0",
+  "zip": "releases/batchguarantee/StackWeft-batchguarantee-v0.1.0.zip",
+  "sha256": "0750ab221dd519427a69c8e59843098cbd73b1b042754a4b2605e70d1853b90a",
+  "tests": 3,
+  "commit": "9209db28ff6275cfb5a871a38e5abeb337eede88",
+  "archive_bytes": 24140
+}

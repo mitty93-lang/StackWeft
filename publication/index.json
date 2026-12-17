@@ -1999,6 +1999,15 @@
       "sha256": "a47a9e01c4d98cdb75f71676e7ad30c78fce0ed63cc67ea02d1d2da3600b3656",
       "tests": 3,
       "commit": "66be839e57bf2afe72c99c4825b3b392c817bd14"
+    },
+    {
+      "id": "batchguarantee",
+      "version": "0.1.0",
+      "source": "releases/batchguarantee/v0.1.0",
+      "zip": "releases/batchguarantee/StackWeft-batchguarantee-v0.1.0.zip",
+      "sha256": "0750ab221dd519427a69c8e59843098cbd73b1b042754a4b2605e70d1853b90a",
+      "tests": 3,
+      "commit": "9209db28ff6275cfb5a871a38e5abeb337eede88"
     }
   ]
 }
