@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite this software and separately cite the NOAA nClimDiv input."
+title: "ClimateIndex"
+version: 0.1.1
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: "Synthicsoft Labs LLC"
+license: MIT
+repository-code: "https://github.com/mitty93-lang/StackWeft"
