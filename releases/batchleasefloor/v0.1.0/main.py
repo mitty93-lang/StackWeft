@@ -1,0 +1,354 @@
+# SPDX-License-Identifier: MIT
+import json
+import sys
+
+
+def solve(data):
+    if type(data) is not dict or 'charge_target' not in data:
+        return previous(data)
+    target=data['charge_target']
+    if type(target) is not int or target<0:
+        raise ValueError()
+    base={k:v for k,v in data.items() if k!='charge_target'}
+    if 'metered' not in base or 'lease_slots' not in base:
+        raise ValueError()
+    previous(base)
+    def check(amount):
+        plan=previous(dict(base,lease_slots=amount))
+        return plan if plan is not None and plan[0]<=target else None
+    return first(0,base['lease_slots'],check)
+
+
+def first(low,high,check):
+    best=None
+    while low<=high:
+        mid=(low+high)//2
+        result=check(mid)
+        if result is None:
+            low=mid+1
+        else:
+            high=mid-1
+            best=[mid,result]
+    return best
+
+
+def previous(data):
+    if type(data) is not dict or 'metered' not in data:
+        return overlap(data)
+    budget=None
+    if 'lease_slots' in data:
+        budget=data['lease_slots']
+        if type(budget) is not int or budget<0:
+            raise ValueError()
+        data={k:v for k,v in data.items() if k!='lease_slots'}
+    if set(data)!={'fleet','standby','windows','metered'}:
+        raise ValueError()
+    rates=data['metered']
+    if type(rates) is not list or type(data['standby']) is not list or len(rates)!=len(data['standby']) or any(type(v) is not int or v<0 for v in rates):
+        raise ValueError()
+    result=overlap({k:v for k,v in data.items() if k!='metered'})
+    if result is None:
+        return None
+    events=[{} for _ in rates]
+    for (start,end),(_,indices) in zip(data['windows'],result[4]):
+        for i in indices:
+            times=events[i]
+            times[start]=times.get(start,0)+1
+            times[end]=times.get(end,0)-1
+    rows=[]
+    bids=[]
+    for times,peak,fee,rate in zip(events,result[1],data['standby'],rates):
+        duration=[0]*(peak+1)
+        last=active=0
+        for tick,change in sorted(times.items()):
+            duration[active]+=tick-last
+            active+=change
+            last=tick
+        used=ticks=0
+        for layer in range(peak,0,-1):
+            used+=duration[layer]
+            ticks+=used
+            gain=used*rate-fee
+            if gain>0:
+                bids.append((-gain,len(rows),layer,used))
+        rows.append([0,ticks,rate*ticks])
+    for negative,index,layer,used in sorted(bids)[:budget]:
+        rows[index][0]+=1
+        rows[index][1]-=used
+        rows[index][2]+=negative
+    return [sum(row[2] for row in rows),rows,result[0]]
+
+
+def overlap(data):
+    if type(data) is not dict or 'windows' not in data:
+        return sequential(data)
+    if set(data)!={'fleet','standby','windows'}:
+        raise ValueError()
+    windows=data['windows']
+    if type(windows) is not list or type(data['fleet']) is not list or len(windows)!=len(data['fleet']):
+        raise ValueError()
+    for pair in windows:
+        if type(pair) is not list or len(pair)!=2 or any(type(v) is not int or v<0 for v in pair) or pair[0]>=pair[1]:
+            raise ValueError()
+    base=sequential(dict(fleet=data['fleet'],standby=data['standby']))
+    if base is None:
+        return None
+    events=[]
+    for (start,end),(_,indices) in zip(windows,base[3]):
+        for i in indices:
+            events.extend([(start,1,i),(end,-1,i)])
+    active=[0]*len(data['standby'])
+    peaks=active.copy()
+    times=[None]*len(active)
+    for time,change,i in sorted(events):
+        active[i]+=change
+        if active[i]>peaks[i]:
+            peaks[i]=active[i]
+            times[i]=time
+    return [sum(q*p for q,p in zip(peaks,data['standby'])),peaks,times,base[2],base[3]]
+
+
+def sequential(data):
+    if type(data) is not dict or 'fleet' not in data:
+        return quote(data)
+    if set(data)!={'fleet','standby'} or type(data['fleet']) is not list or not data['fleet']:
+        raise ValueError()
+    costs=data['standby']
+    shared=set()
+    plans=[]
+    profiles=None
+    for entry in data['fleet']:
+        if type(entry) is not list or len(entry)!=2:
+            raise ValueError()
+        scenario,limit=entry
+        if type(scenario) is not list or len(scenario)<2:
+            raise ValueError()
+        result=quote(dict(outages=scenario,standby=costs,limits=[limit]))[0]
+        if profiles is not None and profiles!=scenario[1]:
+            raise ValueError()
+        profiles=scenario[1]
+        plans.append(result)
+        if result is not None:
+            shared.update(result[1])
+    if None in plans:
+        return None
+    return [sum(costs[i] for i in shared),sorted(shared),sum(p[0] for p in plans),plans]
+
+
+def quote(data):
+    if type(data) is not dict or 'limits' not in data:
+        return standby(data)
+    if set(data)!={'outages','standby','limits'}:
+        raise ValueError()
+    costs,limits=data['standby'],data['limits']
+    base,events=analyze({'outages':data['outages']})
+    if type(costs) is not list or len(costs)!=len(events) or any(type(x) is not int or x<0 for x in costs):
+        raise ValueError()
+    if type(limits) is not list or not limits:
+        raise ValueError()
+    from bisect import bisect_right
+    curves=[base]+[c for _,c in events]
+    axes=[[row[0] for row in curve] for curve in curves]
+    answers=[]
+    for pair in limits:
+        if type(pair) is not list or len(pair)!=2 or any(type(x) is not int or x<0 for x in pair):
+            raise ValueError()
+        cap,price=pair
+        failing=[]
+        for i,(curve,axis) in enumerate(zip(curves,axes)):
+            j=bisect_right(axis,cap)-1
+            if j<0 or curve[j][1]>price:
+                failing.append(i-1)
+        answers.append(None if -1 in failing else [sum(costs[i] for i in failing),failing])
+    return answers
+
+
+def standby(data):
+    if type(data) is not dict or 'standby' not in data:
+        return analyze(data)
+    if set(data)!={'outages','standby','budget'}:
+        raise ValueError()
+    costs,budget=data['standby'],data['budget']
+    if type(budget) is not int or budget<0 or type(costs) is not list or any(type(x) is not int or x<0 for x in costs):
+        raise ValueError()
+    baseline,scenarios=analyze({'outages':data['outages']})
+    if len(costs)!=len(scenarios):
+        raise ValueError()
+    if not baseline:
+        return []
+    from bisect import bisect_right
+    curves=[baseline]+[curve for _,curve in scenarios]
+    axes=[[row[0] for row in curve] for curve in curves]
+    result=[]
+    for cap in sorted(set(v for axis in axes for v in axis)):
+        prices=[]
+        for axis,curve in zip(axes,curves):
+            j=bisect_right(axis,cap)-1
+            prices.append(curve[j][1] if j>=0 else float('inf'))
+        worst=prices[0]
+        remaining=budget
+        for price,i in sorted(((v,i) for i,v in enumerate(prices[1:])),reverse=True):
+            if price<=worst:
+                break
+            if costs[i]>remaining:
+                worst=price
+                break
+            remaining-=costs[i]
+        if worst==float('inf') or (result and result[-1][1]<=worst):
+            continue
+        chosen=[i for i,v in enumerate(prices[1:]) if v>worst]
+        result.append([cap,worst,sum(costs[i] for i in chosen),chosen])
+    return result
+
+
+def analyze(data):
+    if type(data) is not dict:
+        return plan(data)
+    if set(data)!={'outages'}:
+        raise ValueError()
+    request=data['outages']
+    baseline=plan(request)
+    limit,profiles,window,rows=request
+    used={idx for _,_,groups in baseline for idx,_ in groups}
+    scenarios=[]
+    for missing in range(len(profiles)):
+        if not rows:
+            result=baseline
+        elif len(profiles)==1 or not baseline:
+            result=[]
+        elif missing not in used:
+            result=baseline
+        else:
+            remaining=[i for i in range(len(profiles)) if i!=missing]
+            result=plan([limit,[profiles[i] for i in remaining],window,rows])
+            for _,_,groups in result:
+                for group in groups:
+                    group[0]=remaining[group[0]]
+        scenarios.append([missing,result])
+    return [baseline,scenarios]
+
+
+def plan(data):
+    if type(data) is not list or len(data) != 4:
+        raise ValueError()
+    limit, profiles, window, requests = data
+    if type(window) is not int or window < 0 or type(requests) is not list:
+        raise ValueError()
+    lengths = []
+    previous_tick = 0
+    for request in requests:
+        if type(request) is not list or len(request) != 4:
+            raise ValueError()
+        length, tick, group, deadline = request
+        if type(tick) is not int or tick < previous_tick or type(group) is not str or not group.strip():
+            raise ValueError()
+        if type(deadline) is not int or deadline < tick:
+            raise ValueError()
+        lengths.append(length)
+        previous_tick = tick
+    if type(limit) is not int or limit < 0:
+        raise ValueError()
+    if type(profiles) is not list or not profiles:
+        raise ValueError()
+    if type(lengths) is not list or any(type(x) is not int or x < 1 for x in lengths):
+        raise ValueError()
+    for p in profiles:
+        if type(p) is not list or len(p) not in (12,13,14,15,16) or any(type(v) is not int or v<1 for v in p[10:13]) or type(p[9]) is not int or p[9]<1 or type(p[8]) is not int or p[8]<0 or type(p[7]) is not int or p[7] < 0 or type(p[6]) is not int or p[6] < 0 or any(type(x) is not int or x < 1 for x in p[:6]):
+            raise ValueError()
+        if p[9]%p[10]:
+            raise ValueError()
+        if len(p)>=14 and (type(p[13]) is not int or not 0<=p[13]*p[12]<=p[6]):
+            raise ValueError()
+        if len(p)>=15 and (type(p[14]) is not int or p[14]<0):
+            raise ValueError()
+        if len(p)==16 and (type(p[15]) is not int or p[15]<0):
+            raise ValueError()
+    profiles = [p+{12:[1,0,0,0],13:[0,0,0],14:[0,0],15:[0],16:[]}[len(p)] for p in profiles]
+    from itertools import accumulate
+    tokens=list(accumulate(lengths,initial=0))
+    from bisect import bisect_right
+    ticks = [request[1] for request in requests]
+    expired = [0]*(len(ticks)+1)
+    for i, request in enumerate(requests):
+        index = bisect_right(ticks, request[3])
+        expired[index] = max(expired[index], i+1)
+    from collections import deque
+    order = list(range(len(lengths)))
+    layers = [[(0, 0, 0, 0)] + [None]*len(order)]
+    for _ in range(min(limit, len(order))):
+        previous = layers[-1]
+        current = [(0, 0, 0, 0)]
+        first = [0]*len(profiles)
+        boundary = 0
+        minima = [deque() for _ in profiles]
+        maxima = [deque() for _ in profiles]
+        for end in range(1, len(order)+1):
+            boundary = max(boundary, expired[end-1])
+            if end > 1 and requests[end-1][2] != requests[end-2][2]:
+                boundary = end-1
+            while requests[end-1][1]-requests[boundary][1] > window:
+                boundary += 1
+            options = []
+            for index, (rows, width, volume, cells, block, price, prefix, span, anchors, heads, kv, slots, page, shared, fee, rate) in enumerate(profiles):
+                if lengths[end-1] > width:
+                    first[index] = end
+                queue = maxima[index]
+                while queue and lengths[queue[-1]] <= lengths[end-1]:
+                    queue.pop()
+                queue.append(end-1)
+                while queue and queue[0] < first[index]:
+                    queue.popleft()
+                while queue:
+                    batch = end-first[index]
+                    padded = (lengths[queue[0]]+prefix+block-1)//block*block
+                    visible = min(span+anchors,padded)
+                    pairs = visible*(2*padded-visible+1)//2 if span else padded*padded
+                    if batch*padded <= volume and batch*heads*pairs <= cells and 2*(batch*((padded+page-1)//page)-(batch-1)*shared)*page*kv <= slots:
+                        break
+                    if queue[0] == first[index]:
+                        queue.popleft()
+                    first[index] += 1
+                start = max(first[index], end-rows, boundary)
+                # Previous cost plus row and raw token charges separates into a window minimum and an end term.
+                candidates = minima[index]
+                i = end-1
+                if previous[i] is not None:
+                    cost, count = previous[i][:2]
+                    entry = (cost-fee*i-rate*tokens[i],count,i)
+                    while candidates and candidates[-1] > entry:
+                        candidates.pop()
+                    candidates.append(entry)
+                while candidates and candidates[0][2] < start:
+                    candidates.popleft()
+                if candidates:
+                    base, count, pos = candidates[0]
+                    options.append((base+price+fee*end+rate*tokens[end],count+1,pos,index))
+            current.append(min(options) if options else None)
+        if current == previous:
+            break
+        layers.append(current)
+    frontier = []
+    for calls, layer in enumerate(layers):
+        if layer[-1] is None:
+            continue
+        cost = layer[-1][0]
+        if frontier and cost >= frontier[-1][1]:
+            continue
+        plan = []
+        end = len(order)
+        for j in range(calls, 0, -1):
+            if not end:
+                break
+            _, _, start, index = layers[j][end]
+            plan.append([index, order[start:end]])
+            end = start
+        frontier.append([calls, cost, plan[::-1]])
+    return frontier
+
+
+if __name__ == "__main__":
+    print("Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/StackWeft", file=sys.stderr)
+    try:
+        print(json.dumps(solve(json.load(sys.stdin))))
+    except (ValueError, TypeError, RecursionError):
+        sys.exit(2)
