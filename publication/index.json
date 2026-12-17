@@ -1981,6 +1981,15 @@
       "sha256": "0036c7970b16c3f8825a46133517b3e2fbddec56ca5020f6be62a81c853e2d35",
       "tests": 3,
       "commit": "c0ee50fc791cf3b65fd79384fbfbfed900163c2e"
+    },
+    {
+      "id": "batchfallback",
+      "version": "0.1.0",
+      "source": "releases/batchfallback/v0.1.0",
+      "zip": "releases/batchfallback/StackWeft-batchfallback-v0.1.0.zip",
+      "sha256": "f4bab8908c131c1c62ab2995fa52ef4b8b30283dd4362a9ec7c512c7b26d51b2",
+      "tests": 3,
+      "commit": "412836fdc188256a65a2a773177d30f9d68493eb"
     }
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "id": "batchfallback",
+  "version": "0.1.0",
+  "source": "releases/batchfallback/v0.1.0",
+  "zip": "releases/batchfallback/StackWeft-batchfallback-v0.1.0.zip",
+  "sha256": "f4bab8908c131c1c62ab2995fa52ef4b8b30283dd4362a9ec7c512c7b26d51b2",
+  "tests": 3,
+  "commit": "412836fdc188256a65a2a773177d30f9d68493eb",
+  "archive_bytes": 19741
+}
