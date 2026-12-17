@@ -1,8 +1,8 @@
 # Synthicsoft Labs public release catalog
 
-Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Source archive snapshot: 2026-12-17T19:00:35+00:00.
+Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Source archive snapshot: 2026-12-17T19:59:16+00:00.
 
-This independently served index lists 1,122 public release records, 59 Zenodo DOI versions and the separately counted Sh00tTheBird engineering ledger. Follow each entry to the original documentation, exact source commit and download when recorded. This index does not rehost the ZIP bytes.
+This independently served index lists 1,128 public release records, 59 Zenodo DOI versions and the separately counted Sh00tTheBird engineering ledger. Follow each entry to the original documentation, exact source commit and download when recorded. This index does not rehost the ZIP bytes.
 
 - [Permanent Synthicsoft Release Archive](https://synthicsoft-release-archive-8c41.deed.page/)
 - [Permanent archive JSON catalog](https://synthicsoft-release-archive-8c41.deed.page/citation-index.json)
@@ -55,7 +55,7 @@ This independently served index lists 1,122 public release records, 59 Zenodo DO
 | StackWeft | 17 | [stackweft-07.json](stackweft-07.json) |
 | StackWeft | 17 | [stackweft-08.json](stackweft-08.json) |
 | StackWeft | 19 | [stackweft-09.json](stackweft-09.json) |
-| StackWeft | 8 | [stackweft-10.json](stackweft-10.json) |
+| StackWeft | 10 | [stackweft-10.json](stackweft-10.json) |
 | TheRiversEra | 20 | [theriversera-01.json](theriversera-01.json) |
 | TheRiversEra | 20 | [theriversera-02.json](theriversera-02.json) |
 | TheRiversEra | 19 | [theriversera-03.json](theriversera-03.json) |
@@ -70,7 +70,7 @@ This independently served index lists 1,122 public release records, 59 Zenodo DO
 | TheRiversEra | 15 | [theriversera-12.json](theriversera-12.json) |
 | TheRiversEra | 15 | [theriversera-13.json](theriversera-13.json) |
 | TheRiversEra | 16 | [theriversera-14.json](theriversera-14.json) |
-| TheRiversEra | 5 | [theriversera-15.json](theriversera-15.json) |
+| TheRiversEra | 9 | [theriversera-15.json](theriversera-15.json) |
 | TryHardToxin | 21 | [tryhardtoxin-01.json](tryhardtoxin-01.json) |
 | TryHardToxin | 19 | [tryhardtoxin-02.json](tryhardtoxin-02.json) |
 | TryHardToxin | 18 | [tryhardtoxin-03.json](tryhardtoxin-03.json) |
