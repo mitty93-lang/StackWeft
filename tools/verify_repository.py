@@ -67,6 +67,12 @@ def local_link(root, url, commit):
             relative = "releases/transitbench/v0.1.1/evidence/" + name
             if url == f"https://raw.githubusercontent.com/mitty93-lang/StackWeft/{commit}/{relative}":
                 return resolve(root, relative)
+    if commit == "9c193c010f0b3af86235a87315f5b10e216fc57e":
+        for name in ("evidence/triage-weights.json", "evidence/triage-evaluation.json",
+                     "evidence/tree-weights.json", "verified-run/weights.json"):
+            relative = "releases/transitbench/v0.1.2/" + name
+            if url == f"https://raw.githubusercontent.com/mitty93-lang/StackWeft/{commit}/{relative}":
+                return resolve(root, relative)
     prefix = REPO + commit + "/"
     require(isinstance(url, str) and url.startswith(prefix), "expected immutable StackWeft artifact link")
     return resolve(root, url[len(prefix):])
@@ -591,6 +597,27 @@ def model_inference(entry, weights):
                 and tree["balanced_accuracy"] == entry["held_out_balanced_accuracy"]
                 and ev["holdout"]["frozen_logistic"]["balanced_accuracy"] == entry["baseline_logistic_balanced_accuracy"],
                 "TransitBench tree benchmark differs")
+        return
+    if case == "transitbench-v0.1.2":
+        evidence = weights.parent
+        replay = subprocess.check_output(
+            [sys.executable, "-B", str(release / "transit_triage.py"), "verify",
+             str(release / "verified-run/example.json"), entry["weights_sha256"],
+             str(evidence / "triage-example.json")], cwd=release, timeout=60)
+        require(bool(json.loads(replay)["report_verified"]), "TransitBench selective queue did not exact-replay")
+        ev = json.loads((evidence / "triage-evaluation.json").read_bytes())
+        held = ev["holdout"]
+        require(entry["default"] is False and ev["default_changed"] is False
+                and ev["matched_host_disjoint"] is True
+                and ev["policy_sha256"] == entry["weights_sha256"]
+                and ev["dev"]["rows"] == entry["calibration_records"]
+                and held["rows"] == entry["held_out_records"]
+                and held["labels_proposed"] == entry["held_out_proposals"]
+                and held["review"] == entry["held_out_review"]
+                and sum(route["correct"] for route in held["classes"].values()) == entry["held_out_proposals_correct"]
+                and held["classes"]["candidate_like"]["rows"] == entry["held_out_candidate_proposals"]
+                and ev["always_decide_tree"]["correct"] == entry["baseline_tree_holdout_correct"],
+                "TransitBench selective holdout does not match its registry")
         return
     if case.startswith("transitbench-"):
         r = weights.parent
@@ -1463,6 +1490,25 @@ def verify(root, deep=False):
             require(weights == root / "releases/transitbench/v0.1.1/evidence" / filename
                     and local_link(root, m["evaluation"], m["release_commit"]) == weights.with_name("tree-evaluation.json"),
                     "TransitBench tree evidence path mismatch")
+        if m["id"] == "transitbench-v0.1.2":
+            filename = "triage-weights.json"
+            rel = root / "releases/transitbench/v0.1.2"
+            require(weights == rel / "evidence" / filename
+                    and local_link(root, m["evaluation"], m["release_commit"]) == weights.with_name("triage-evaluation.json"),
+                    "TransitBench selective evidence path mismatch")
+            companions = m["additional_weights"]
+            require(len(companions) == 2, "missing TransitBench selective companion weights")
+            observed = {}
+            for companion in companions:
+                companion_path = local_link(root, companion["url"], m["release_commit"])
+                actual = sha(companion_path.read_bytes())
+                require(actual == companion["sha256"], "TransitBench companion weights hash mismatch")
+                observed[companion_path] = actual
+            policy = json.loads(weights.read_bytes())
+            require(set(observed) == {rel / "evidence/tree-weights.json", rel / "verified-run/weights.json"}
+                    and policy["tree_sha256"] == observed[rel / "evidence/tree-weights.json"]
+                    and policy["baseline_sha256"] == observed[rel / "verified-run/weights.json"],
+                    "TransitBench policy does not bind exact companion weights")
         require(weights.parent.parent in sources and weights.name == filename, "model weights are not in a registered release")
         require(sha(weights.read_bytes()) == m["weights_sha256"], f"weights hash mismatch: {m['id']}")
         local_link(root, m["evaluation"], m["release_commit"])

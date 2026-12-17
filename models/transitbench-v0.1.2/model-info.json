@@ -1,0 +1,41 @@
+{
+  "id": "transitbench-v0.1.2",
+  "name": "TransitBench Selective Disposition",
+  "version": "0.1.2",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "release_commit": "9c193c010f0b3af86235a87315f5b10e216fc57e",
+  "weights": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/9c193c010f0b3af86235a87315f5b10e216fc57e/releases/transitbench/v0.1.2/evidence/triage-weights.json",
+  "weights_sha256": "84996e268a5985645c1c8c70c2f569e32ec56c054670a33713793ac2d3d4271f",
+  "additional_weights": [
+    {
+      "url": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/9c193c010f0b3af86235a87315f5b10e216fc57e/releases/transitbench/v0.1.2/evidence/tree-weights.json",
+      "sha256": "6750c5fead905f53dc57e3c5c289075dd77855c5a15366a3f5dd2d29bd01700d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/9c193c010f0b3af86235a87315f5b10e216fc57e/releases/transitbench/v0.1.2/verified-run/weights.json",
+      "sha256": "32732fa7db98f900c7bb373139fadccd77d0f8ffbe53d1163573be99ba227619"
+    }
+  ],
+  "evaluation": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/9c193c010f0b3af86235a87315f5b10e216fc57e/releases/transitbench/v0.1.2/evidence/triage-evaluation.json",
+  "model_card": "https://github.com/mitty93-lang/StackWeft/blob/9c193c010f0b3af86235a87315f5b10e216fc57e/releases/transitbench/v0.1.2/MODEL-CARD-TRIAGE.md",
+  "source": "https://github.com/mitty93-lang/StackWeft/tree/9c193c010f0b3af86235a87315f5b10e216fc57e/releases/transitbench/v0.1.2",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/9c193c010f0b3af86235a87315f5b10e216fc57e/releases/transitbench/StackWeft-transitbench-v0.1.2.zip",
+  "archive_sha256": "b4ee8667a42907dadbd81a194cb1290207257557bdf0035a2982e1495b52d559",
+  "complete_weights": true,
+  "default": false,
+  "state": "opt_in_historical_selective_evaluation",
+  "architecture": "Depth-five fixed tree plus fitted monotone calibration and class-selective review thresholds",
+  "calibration_records": 1649,
+  "held_out_records": 1578,
+  "held_out_proposals": 568,
+  "held_out_proposals_correct": 531,
+  "held_out_review": 1010,
+  "held_out_candidate_proposals": 0,
+  "baseline_tree_holdout_correct": 1328,
+  "data_source": "https://exoplanetarchive.ipac.caltech.edu/docs/PurposeOfKOITable.html",
+  "data_license": "Public NASA data provenance preserved; the original table is not redistributed.",
+  "catalogue_ids": [
+    "SW-26-05"
+  ],
+  "run": "python transit_triage.py queue verified-run/example.json 84996e268a5985645c1c8c70c2f569e32ec56c054670a33713793ac2d3d4271f --out queue.json"
+}
