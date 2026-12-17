@@ -1,0 +1,10 @@
+{
+  "id": "batchstandby",
+  "version": "0.1.0",
+  "source": "releases/batchstandby/v0.1.0",
+  "zip": "releases/batchstandby/StackWeft-batchstandby-v0.1.0.zip",
+  "sha256": "a47a9e01c4d98cdb75f71676e7ad30c78fce0ed63cc67ea02d1d2da3600b3656",
+  "tests": 3,
+  "commit": "66be839e57bf2afe72c99c4825b3b392c817bd14",
+  "archive_bytes": 23118
+}
