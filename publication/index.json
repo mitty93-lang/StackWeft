@@ -2017,6 +2017,15 @@
       "sha256": "7f0dfb46d6634dd3ac16696f5e995f0013df8b2caae311164514be5807019c3b",
       "tests": 3,
       "commit": "d18dc69f798f98a82c056662fcefdfc23b9b1ef6"
+    },
+    {
+      "id": "batchoverlap",
+      "version": "0.1.0",
+      "source": "releases/batchoverlap/v0.1.0",
+      "zip": "releases/batchoverlap/StackWeft-batchoverlap-v0.1.0.zip",
+      "sha256": "c2ef5c86be11063229dd4de6eaef8f544d03abc956a4239c6b1ed1ce61efdb1c",
+      "tests": 3,
+      "commit": "af3d3637a64a15487575a689a149ec88ceae6060"
     }
   ]
 }

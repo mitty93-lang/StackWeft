@@ -1,0 +1,10 @@
+{
+  "id": "batchoverlap",
+  "version": "0.1.0",
+  "source": "releases/batchoverlap/v0.1.0",
+  "zip": "releases/batchoverlap/StackWeft-batchoverlap-v0.1.0.zip",
+  "sha256": "c2ef5c86be11063229dd4de6eaef8f544d03abc956a4239c6b1ed1ce61efdb1c",
+  "tests": 3,
+  "commit": "af3d3637a64a15487575a689a149ec88ceae6060",
+  "archive_bytes": 32190
+}
