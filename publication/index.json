@@ -2134,6 +2134,15 @@
       "sha256": "47d85c40c8becbff0c00a88d570c68c33c1aefc3b174d637780bffd5e315d29f",
       "tests": 3,
       "commit": "02cf2322e7b710aa636c9a5b88a6f5e30c3f3481"
+    },
+    {
+      "id": "climateindex",
+      "version": "0.1.2",
+      "source": "releases/climateindex/v0.1.2",
+      "zip": "releases/climateindex/StackWeft-climateindex-v0.1.2.zip",
+      "sha256": "14c93687f123781bc1385d47370fd6e7577c228fe9dd3fb33145454a62040fa1",
+      "tests": 2,
+      "commit": "37d8a137879c245147de973fe320dc50cbaf97ff"
     }
   ]
 }

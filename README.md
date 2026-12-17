@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchLeaseLadder v0.1.0.** Optimize standby leases when each additional unit in a profile carries a rising surcharge. [Quickstart](releases/batchleaseladder/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/02cf2322e7b710aa636c9a5b88a6f5e30c3f3481/releases/batchleaseladder/StackWeft-batchleaseladder-v0.1.0.zip) · [Release receipt](publication/batchleaseladder-v0.1.0.json).
+**Latest indexed release: ClimateIndex v0.1.2.** Audit how each quarter contributed to the difference between two frozen reference methods on archived NOAA readings. [Quickstart](releases/climateindex/v0.1.2/README.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/37d8a137879c245147de973fe320dc50cbaf97ff/releases/climateindex/StackWeft-climateindex-v0.1.2.zip) · [Release receipt](publication/climateindex-v0.1.2.json).
+
+**Previous indexed release: BatchLeaseLadder v0.1.0.** Optimize standby leases when each additional unit in a profile carries a rising surcharge. [Quickstart](releases/batchleaseladder/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/02cf2322e7b710aa636c9a5b88a6f5e30c3f3481/releases/batchleaseladder/StackWeft-batchleaseladder-v0.1.0.zip) · [Release receipt](publication/batchleaseladder-v0.1.0.json).
 
 **Previous indexed release: TransitBench v0.1.4.** Resume a saved local review plan with a separately pinned, expiring progress receipt. No label changes or dispatch. [Quickstart](releases/transitbench/v0.1.4/README.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b7bb5b0deb1037eef13404a2e6913d319a796391/releases/transitbench/StackWeft-transitbench-v0.1.4.zip) · [Release receipt](publication/transitbench-v0.1.4.json).
 

@@ -1,0 +1,24 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-17T23:05:00Z",
+  "base_commit": "c6e5baedefa35d05ec34d2083958cda42439a648",
+  "artifact_commit": "37d8a137879c245147de973fe320dc50cbaf97ff",
+  "release": {
+    "id": "climateindex",
+    "version": "0.1.2",
+    "source": "releases/climateindex/v0.1.2",
+    "zip": "releases/climateindex/StackWeft-climateindex-v0.1.2.zip",
+    "sha256": "14c93687f123781bc1385d47370fd6e7577c228fe9dd3fb33145454a62040fa1",
+    "tests": 2,
+    "commit": "37d8a137879c245147de973fe320dc50cbaf97ff"
+  },
+  "archive_bytes": 31188,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "source_vintage_commit": "8571aff2a18d054a267f56d2bda0a7d73c427dcf",
+  "doi": "10.7289/V5M32STR",
+  "scope": "Exact retrospective 2025 national monthly NOAA audit; no selection/refit",
+  "weights_unchanged": true,
+  "default_unchanged": true,
+  "new_model_registry_entry": false,
+  "quarter_report": "evidence/error-account.json"
+}
