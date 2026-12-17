@@ -1,0 +1,10 @@
+{
+  "id": "batchcausal",
+  "version": "0.1.0",
+  "source": "releases/batchcausal/v0.1.0",
+  "zip": "releases/batchcausal/StackWeft-batchcausal-v0.1.0.zip",
+  "sha256": "6e3dbfa906e5b7991854d41f045eddd4f8bd087418aea03be2af0e3a8b2cb267",
+  "tests": 3,
+  "commit": "b4d3baaead9f2fa150f085656697b8623fa05542",
+  "archive_bytes": 13201
+}

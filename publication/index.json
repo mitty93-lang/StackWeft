@@ -1900,6 +1900,15 @@
       "sha256": "bd659c5559b77de9e37ea356f44e600aea996eb822731d1a925c04ddacb64b3c",
       "tests": 3,
       "commit": "66d66be2e4d267530e4f4ade2866408c59ce4566"
+    },
+    {
+      "id": "batchcausal",
+      "version": "0.1.0",
+      "source": "releases/batchcausal/v0.1.0",
+      "zip": "releases/batchcausal/StackWeft-batchcausal-v0.1.0.zip",
+      "sha256": "6e3dbfa906e5b7991854d41f045eddd4f8bd087418aea03be2af0e3a8b2cb267",
+      "tests": 3,
+      "commit": "b4d3baaead9f2fa150f085656697b8623fa05542"
     }
   ]
 }
