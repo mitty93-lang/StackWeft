@@ -1,0 +1,10 @@
+{
+  "id": "batchanchors",
+  "version": "0.1.0",
+  "source": "releases/batchanchors/v0.1.0",
+  "zip": "releases/batchanchors/StackWeft-batchanchors-v0.1.0.zip",
+  "sha256": "96da2d33648be440247dc4d98caf2f36dcac0fd25309adcdbff412b108952e0d",
+  "tests": 3,
+  "commit": "bb3300ff685c1d74edd7a8c415a4274659327d99",
+  "archive_bytes": 13769
+}

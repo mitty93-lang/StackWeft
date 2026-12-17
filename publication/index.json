@@ -1918,6 +1918,15 @@
       "sha256": "87bcd3f4354852c226862c2da3abb1541b9803ff88c8d23930f9756386213658",
       "tests": 3,
       "commit": "95661ecab95a18219e73ddd9a3b98049dfb05d59"
+    },
+    {
+      "id": "batchanchors",
+      "version": "0.1.0",
+      "source": "releases/batchanchors/v0.1.0",
+      "zip": "releases/batchanchors/StackWeft-batchanchors-v0.1.0.zip",
+      "sha256": "96da2d33648be440247dc4d98caf2f36dcac0fd25309adcdbff412b108952e0d",
+      "tests": 3,
+      "commit": "bb3300ff685c1d74edd7a8c415a4274659327d99"
     }
   ]
 }
