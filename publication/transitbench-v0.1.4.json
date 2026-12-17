@@ -1,0 +1,22 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-17T22:35:00Z",
+  "base_commit": "c70eed020f5490dab11b4b5b228758c18c79957d",
+  "artifact_commit": "b7bb5b0deb1037eef13404a2e6913d319a796391",
+  "release": {
+    "id": "transitbench",
+    "version": "0.1.4",
+    "source": "releases/transitbench/v0.1.4",
+    "zip": "releases/transitbench/StackWeft-transitbench-v0.1.4.zip",
+    "sha256": "935c78cabc2877fc2ed9a3d160109d54611c6fa91506b26498ca17f89462f508",
+    "tests": 3,
+    "commit": "b7bb5b0deb1037eef13404a2e6913d319a796391"
+  },
+  "archive_bytes": 4708,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "original_transitbench_source_commit": "102046b56de64465f098405dc3ae87369f411ca0",
+  "scope": "Local saved review-plan resume, archived fixture, synthetic completion only; no label changes or dispatch",
+  "weights_unchanged": true,
+  "default_unchanged": true,
+  "new_model_registry_entry": false
+}

@@ -650,3 +650,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [TransitBench v0.1.3 human-review planning](releases/transitbench/v0.1.3/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/102046b56de64465f098405dc3ae87369f411ca0/releases/transitbench/StackWeft-transitbench-v0.1.3.zip)
 
 - **BatchLeaseQuota v0.1.0**. Allocate inference standby slots under individual profile quotas and a pooled charge ceiling. [Source](https://github.com/mitty93-lang/StackWeft/tree/d0f20dc113f54ed4eccdb302141a885b8a6debdc/releases/batchleasequota/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d0f20dc113f54ed4eccdb302141a885b8a6debdc/releases/batchleasequota/StackWeft-batchleasequota-v0.1.0.zip) · [Receipt](publication/batchleasequota-v0.1.0.json).
+
+- [TransitBench v0.1.4 local review resume](releases/transitbench/v0.1.4/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b7bb5b0deb1037eef13404a2e6913d319a796391/releases/transitbench/StackWeft-transitbench-v0.1.4.zip)

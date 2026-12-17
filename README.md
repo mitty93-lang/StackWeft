@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchLeaseQuota v0.1.0.** Allocate inference standby slots under individual profile quotas and a pooled charge ceiling. [Quickstart](releases/batchleasequota/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d0f20dc113f54ed4eccdb302141a885b8a6debdc/releases/batchleasequota/StackWeft-batchleasequota-v0.1.0.zip) · [Release receipt](publication/batchleasequota-v0.1.0.json).
+**Latest indexed release: TransitBench v0.1.4.** Resume a saved local review plan with a separately pinned, expiring progress receipt. No label changes or dispatch. [Quickstart](releases/transitbench/v0.1.4/README.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/b7bb5b0deb1037eef13404a2e6913d319a796391/releases/transitbench/StackWeft-transitbench-v0.1.4.zip) · [Release receipt](publication/transitbench-v0.1.4.json).
+
+**Previous indexed release: BatchLeaseQuota v0.1.0.** Allocate inference standby slots under individual profile quotas and a pooled charge ceiling. [Quickstart](releases/batchleasequota/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d0f20dc113f54ed4eccdb302141a885b8a6debdc/releases/batchleasequota/StackWeft-batchleasequota-v0.1.0.zip) · [Release receipt](publication/batchleasequota-v0.1.0.json).
 
 **Previous indexed release: TransitBench v0.1.3.** Plan a bounded human review pass across distinct archived host stars, while preserving the prior queue and proposed labels. [Quickstart](releases/transitbench/v0.1.3/README.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/102046b56de64465f098405dc3ae87369f411ca0/releases/transitbench/StackWeft-transitbench-v0.1.3.zip) · [Release receipt](publication/transitbench-v0.1.3.json).
 
