@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchHeads v0.1.0.** Plan inference batches against joint attention budgets across multiple query heads. [Quickstart](releases/batchheads/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/60935013f78f5028cd1a44e2ec42563213cbbc1a/releases/batchheads/StackWeft-batchheads-v0.1.0.zip) · [Release receipt](publication/batchheads-v0.1.0.json).
+**Latest indexed release: BatchKV v0.1.0.** Plan grouped-query inference batches under key and value cache limits. [Quickstart](releases/batchkv/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cb90b81000abcfc9ddc67445788bfbe117123ed7/releases/batchkv/StackWeft-batchkv-v0.1.0.zip) · [Release receipt](publication/batchkv-v0.1.0.json).
+
+**Previous indexed release: BatchHeads v0.1.0.** Plan inference batches against joint attention budgets across multiple query heads. [Quickstart](releases/batchheads/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/60935013f78f5028cd1a44e2ec42563213cbbc1a/releases/batchheads/StackWeft-batchheads-v0.1.0.zip) · [Release receipt](publication/batchheads-v0.1.0.json).
 
 **Previous indexed release: BatchAnchors v0.1.0.** Account for always-visible leading keys alongside a sliding causal attention window. [Quickstart](releases/batchanchors/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/bb3300ff685c1d74edd7a8c415a4274659327d99/releases/batchanchors/StackWeft-batchanchors-v0.1.0.zip) · [Release receipt](publication/batchanchors-v0.1.0.json).
 
@@ -1263,3 +1265,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. 
 - **BatchAnchors v0.1.0**. Account for always-visible leading keys alongside a sliding causal attention window. [Source](https://github.com/mitty93-lang/StackWeft/tree/bb3300ff685c1d74edd7a8c415a4274659327d99/releases/batchanchors/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/bb3300ff685c1d74edd7a8c415a4274659327d99/releases/batchanchors/StackWeft-batchanchors-v0.1.0.zip) · [Receipt](publication/batchanchors-v0.1.0.json).
 
 - **BatchHeads v0.1.0**. Plan inference batches against joint attention budgets across multiple query heads. [Source](https://github.com/mitty93-lang/StackWeft/tree/60935013f78f5028cd1a44e2ec42563213cbbc1a/releases/batchheads/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/60935013f78f5028cd1a44e2ec42563213cbbc1a/releases/batchheads/StackWeft-batchheads-v0.1.0.zip) · [Receipt](publication/batchheads-v0.1.0.json).
+
+- **BatchKV v0.1.0**. Plan grouped-query inference batches under key and value cache limits. [Source](https://github.com/mitty93-lang/StackWeft/tree/cb90b81000abcfc9ddc67445788bfbe117123ed7/releases/batchkv/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cb90b81000abcfc9ddc67445788bfbe117123ed7/releases/batchkv/StackWeft-batchkv-v0.1.0.zip) · [Receipt](publication/batchkv-v0.1.0.json).

@@ -1,0 +1,10 @@
+{
+  "id": "batchkv",
+  "version": "0.1.0",
+  "source": "releases/batchkv/v0.1.0",
+  "zip": "releases/batchkv/StackWeft-batchkv-v0.1.0.zip",
+  "sha256": "716f18f23d1e6495f94714e5cc579040d1b01f6744646eedf12147bad027c910",
+  "tests": 3,
+  "commit": "cb90b81000abcfc9ddc67445788bfbe117123ed7",
+  "archive_bytes": 14467
+}
