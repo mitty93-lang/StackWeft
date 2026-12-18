@@ -1,0 +1,10 @@
+{
+  "id": "batchcapacitylimitfit",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylimitfit/v0.1.0",
+  "zip": "releases/batchcapacitylimitfit/StackWeft-batchcapacitylimitfit-v0.1.0.zip",
+  "sha256": "8d562fa215996ebe1a23cfc76a28a9fb03011d5fbf12da2efea2aa5acefddf1b",
+  "tests": 3,
+  "commit": "9d211a4257c19d11ef2fb73b915c3efea2545bf2",
+  "archive_bytes": 58619
+}

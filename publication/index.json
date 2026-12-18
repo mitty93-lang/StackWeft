@@ -2242,6 +2242,15 @@
       "sha256": "8d5252abcfb9d9fa087ab9145d13ef10d41a72b6236c9a014a75244f79f0075f",
       "tests": 3,
       "commit": "bd4c197dbf75b916f8e196b861d58f273634987b"
+    },
+    {
+      "id": "batchcapacitylimitfit",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylimitfit/v0.1.0",
+      "zip": "releases/batchcapacitylimitfit/StackWeft-batchcapacitylimitfit-v0.1.0.zip",
+      "sha256": "8d562fa215996ebe1a23cfc76a28a9fb03011d5fbf12da2efea2aa5acefddf1b",
+      "tests": 3,
+      "commit": "9d211a4257c19d11ef2fb73b915c3efea2545bf2"
     }
   ]
 }
