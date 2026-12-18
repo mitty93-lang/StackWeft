@@ -1,0 +1,10 @@
+{
+  "id": "batchcapacitymass",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitymass/v0.1.0",
+  "zip": "releases/batchcapacitymass/StackWeft-batchcapacitymass-v0.1.0.zip",
+  "sha256": "36dbab36047bdba5a25ba6019d252faea033e617da310de941818897250195ee",
+  "tests": 3,
+  "commit": "6fc234d552a7738be0973138dc567a7de85fe4b2",
+  "archive_bytes": 48942
+}
