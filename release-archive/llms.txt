@@ -5,9 +5,9 @@
 ## Start here
 - [Permanent Synthicsoft Release Archive](https://synthicsoft-release-archive-8c41.deed.page/).
 - [Permanent archive JSON catalog](https://synthicsoft-release-archive-8c41.deed.page/citation-index.json).
-- [Catalog and SHA-256 manifest](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/catalog.json): 1,206 release records.
+- [Catalog and SHA-256 manifest](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/catalog.json): 1,213 release records.
 - [Research bibliography](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/zenodo-doi-versions.json): 59 DOI versions.
-- [Sh00tTheBird](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/7a4c63f5ced50f45fc13f49324c1cbea9e21a8bb/research/index.json): 88 dated engineering receipts, separate from model releases.
+- [Sh00tTheBird](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/d742b12ddfae6d98f15021c117034e52e9c9d614/research/index.json): 91 dated engineering receipts, separate from model releases.
 
 ## Cite a release
 Use the original documentation, version, and source commit given in the catalog. Use the DOI version for research. Cite the measured result and experimental setup together. Preserve credits and licenses from the source release.
