@@ -2233,6 +2233,15 @@
       "sha256": "b75582679666d123f02e96560705c777f3f215291df8adcb356d8ef988a6f19f",
       "tests": 3,
       "commit": "579ce3cde7079ef0b10c313e76fcd1265666b1f8"
+    },
+    {
+      "id": "batchcapacityoverrun",
+      "version": "0.1.0",
+      "source": "releases/batchcapacityoverrun/v0.1.0",
+      "zip": "releases/batchcapacityoverrun/StackWeft-batchcapacityoverrun-v0.1.0.zip",
+      "sha256": "8d5252abcfb9d9fa087ab9145d13ef10d41a72b6236c9a014a75244f79f0075f",
+      "tests": 3,
+      "commit": "bd4c197dbf75b916f8e196b861d58f273634987b"
     }
   ]
 }

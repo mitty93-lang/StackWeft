@@ -1,0 +1,10 @@
+{
+  "id": "batchcapacityoverrun",
+  "version": "0.1.0",
+  "source": "releases/batchcapacityoverrun/v0.1.0",
+  "zip": "releases/batchcapacityoverrun/StackWeft-batchcapacityoverrun-v0.1.0.zip",
+  "sha256": "8d5252abcfb9d9fa087ab9145d13ef10d41a72b6236c9a014a75244f79f0075f",
+  "tests": 3,
+  "commit": "bd4c197dbf75b916f8e196b861d58f273634987b",
+  "archive_bytes": 56400
+}
