@@ -2179,6 +2179,15 @@
       "sha256": "9f40e552328e4a312326385a2201bfdf93651ed80cc67c95cba469be2a314502",
       "tests": 3,
       "commit": "1a05d93e755823fb8b5e3d6a84ba5425174014d0"
+    },
+    {
+      "id": "batchleasefootprint",
+      "version": "0.1.0",
+      "source": "releases/batchleasefootprint/v0.1.0",
+      "zip": "releases/batchleasefootprint/StackWeft-batchleasefootprint-v0.1.0.zip",
+      "sha256": "ca2e9095c00e5034be464a9337dce5184fff66761306ca2c66b4f7db937915d6",
+      "tests": 3,
+      "commit": "fcf44e9b728b44c1b1e5e0a04867619c0f543934"
     }
   ]
 }
