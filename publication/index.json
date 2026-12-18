@@ -2215,6 +2215,15 @@
       "sha256": "36dbab36047bdba5a25ba6019d252faea033e617da310de941818897250195ee",
       "tests": 3,
       "commit": "6fc234d552a7738be0973138dc567a7de85fe4b2"
+    },
+    {
+      "id": "batchcapacityquantiles",
+      "version": "0.1.0",
+      "source": "releases/batchcapacityquantiles/v0.1.0",
+      "zip": "releases/batchcapacityquantiles/StackWeft-batchcapacityquantiles-v0.1.0.zip",
+      "sha256": "2b4ae90ba39331d7f35f85fa03aa00b699bdd970bf7cdf8c59a472c3d52d6ac5",
+      "tests": 3,
+      "commit": "dd0c3940b0398d8fcd8a9efb7464b8d0e84660e3"
     }
   ]
 }
