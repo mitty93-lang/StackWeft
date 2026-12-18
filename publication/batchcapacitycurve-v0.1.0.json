@@ -1,0 +1,10 @@
+{
+  "id": "batchcapacitycurve",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitycurve/v0.1.0",
+  "zip": "releases/batchcapacitycurve/StackWeft-batchcapacitycurve-v0.1.0.zip",
+  "sha256": "364fab09fa5b188e6927a3091d6a61734685766c1695ec8deb85974c2ec4f570",
+  "tests": 3,
+  "commit": "86298f9cb1e7ca7754e838d6b202cbbba8594415",
+  "archive_bytes": 46200
+}
