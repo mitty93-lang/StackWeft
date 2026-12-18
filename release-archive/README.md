@@ -1,8 +1,8 @@
 # Synthicsoft Labs public release catalog
 
-Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Source archive snapshot: 2026-12-18T06:54:08+00:00.
+Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Source archive snapshot: 2026-12-18T07:52:32+00:00.
 
-This independently served index lists 1,202 public release records, 59 Zenodo DOI versions and the separately counted Sh00tTheBird engineering ledger. Follow each entry to the original documentation, exact source commit and download when recorded. This index does not rehost the ZIP bytes.
+This independently served index lists 1,206 public release records, 59 Zenodo DOI versions and the separately counted Sh00tTheBird engineering ledger. Follow each entry to the original documentation, exact source commit and download when recorded. This index does not rehost the ZIP bytes.
 
 - [Permanent Synthicsoft Release Archive](https://synthicsoft-release-archive-8c41.deed.page/)
 - [Permanent archive JSON catalog](https://synthicsoft-release-archive-8c41.deed.page/citation-index.json)
