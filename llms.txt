@@ -660,3 +660,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [ReportWeft v0.1.1 exact report verification](releases/reportweft/v0.1.1/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/fe5369f45586b9bee872ac8561dc8241f36d272a/releases/reportweft/StackWeft-reportweft-v0.1.1.zip)
 
 - **BatchLeaseEntry v0.1.0**. Optimize standby capacity with a one-time activation fee per leased inference profile. [Source](https://github.com/mitty93-lang/StackWeft/tree/272a2973e02126b42fbb13735ee353b3aa59d711/releases/batchleaseentry/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/272a2973e02126b42fbb13735ee353b3aa59d711/releases/batchleaseentry/StackWeft-batchleaseentry-v0.1.0.zip) · [Receipt](publication/batchleaseentry-v0.1.0.json).
+
+- [WeightVault v0.1.1 pinned inference receipt](releases/weightvault/v0.1.1/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/bad93185176147b038667250f1acffe600887682/releases/weightvault/StackWeft-weightvault-v0.1.1.zip)

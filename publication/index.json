@@ -2161,6 +2161,15 @@
       "sha256": "f11295fdff95a632150ff9fa4ca2acf91ef0687cbd815aa45e0fbbd54ff01ff3",
       "tests": 3,
       "commit": "272a2973e02126b42fbb13735ee353b3aa59d711"
+    },
+    {
+      "id": "weightvault",
+      "version": "0.1.1",
+      "source": "releases/weightvault/v0.1.1",
+      "zip": "releases/weightvault/StackWeft-weightvault-v0.1.1.zip",
+      "sha256": "18e5cca01c89dea9af6db5fac32cbdef2ade1d6b26c04c7ff8bd9b83eed01fef",
+      "tests": 3,
+      "commit": "bad93185176147b038667250f1acffe600887682"
     }
   ]
 }

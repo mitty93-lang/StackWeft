@@ -1,0 +1,24 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-18T00:05:00Z",
+  "base_commit": "dd6383627b60f59a76ac47e48d38ce2d6cbe92d2",
+  "artifact_commit": "bad93185176147b038667250f1acffe600887682",
+  "release": {
+    "id": "weightvault",
+    "version": "0.1.1",
+    "source": "releases/weightvault/v0.1.1",
+    "zip": "releases/weightvault/StackWeft-weightvault-v0.1.1.zip",
+    "sha256": "18e5cca01c89dea9af6db5fac32cbdef2ade1d6b26c04c7ff8bd9b83eed01fef",
+    "tests": 3,
+    "commit": "bad93185176147b038667250f1acffe600887682"
+  },
+  "archive_bytes": 12858,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "ancestor_archive_sha256": "543702016f606369023a33c05d9761e5c636857416cfe5e185f3c82c669d99be",
+  "scope": "Exact local inference receipt against both frozen tensor and JSON paths; no publisher identity or performance claim",
+  "verified_contract_cases": 192,
+  "observed_default_mode": "global",
+  "weights_unchanged": true,
+  "default_unchanged": true,
+  "new_model_registry_entry": false
+}

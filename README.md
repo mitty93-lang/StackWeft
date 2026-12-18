@@ -1,6 +1,8 @@
 # StackWeft
 
-**Latest indexed release: BatchLeaseEntry v0.1.0.** Optimize standby capacity with a one-time activation fee per leased inference profile. [Quickstart](releases/batchleaseentry/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/272a2973e02126b42fbb13735ee353b3aa59d711/releases/batchleaseentry/StackWeft-batchleaseentry-v0.1.0.zip) · [Release receipt](publication/batchleaseentry-v0.1.0.json).
+**Latest indexed release: WeightVault v0.1.1.** Reproduce the exact frozen inference batch across safetensors and portable JSON without exposing prediction values. [Quickstart](releases/weightvault/v0.1.1/README.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/bad93185176147b038667250f1acffe600887682/releases/weightvault/StackWeft-weightvault-v0.1.1.zip) · [Release receipt](publication/weightvault-v0.1.1.json).
+
+**Previous indexed release: BatchLeaseEntry v0.1.0.** Optimize standby capacity with a one-time activation fee per leased inference profile. [Quickstart](releases/batchleaseentry/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/272a2973e02126b42fbb13735ee353b3aa59d711/releases/batchleaseentry/StackWeft-batchleaseentry-v0.1.0.zip) · [Release receipt](publication/batchleaseentry-v0.1.0.json).
 
 **Previous indexed release: ReportWeft v0.1.1.** Verify a citation-bearing report against the exact archived World Bank inputs without sharing or publishing them. [Quickstart](releases/reportweft/v0.1.1/README.md) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/fe5369f45586b9bee872ac8561dc8241f36d272a/releases/reportweft/StackWeft-reportweft-v0.1.1.zip) · [Release receipt](publication/reportweft-v0.1.1.json).
 
