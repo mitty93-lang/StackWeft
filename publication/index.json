@@ -2224,6 +2224,15 @@
       "sha256": "2b4ae90ba39331d7f35f85fa03aa00b699bdd970bf7cdf8c59a472c3d52d6ac5",
       "tests": 3,
       "commit": "dd0c3940b0398d8fcd8a9efb7464b8d0e84660e3"
+    },
+    {
+      "id": "batchcapacitytailmean",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitytailmean/v0.1.0",
+      "zip": "releases/batchcapacitytailmean/StackWeft-batchcapacitytailmean-v0.1.0.zip",
+      "sha256": "b75582679666d123f02e96560705c777f3f215291df8adcb356d8ef988a6f19f",
+      "tests": 3,
+      "commit": "579ce3cde7079ef0b10c313e76fcd1265666b1f8"
     }
   ]
 }

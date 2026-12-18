@@ -1,0 +1,10 @@
+{
+  "id": "batchcapacitytailmean",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitytailmean/v0.1.0",
+  "zip": "releases/batchcapacitytailmean/StackWeft-batchcapacitytailmean-v0.1.0.zip",
+  "sha256": "b75582679666d123f02e96560705c777f3f215291df8adcb356d8ef988a6f19f",
+  "tests": 3,
+  "commit": "579ce3cde7079ef0b10c313e76fcd1265666b1f8",
+  "archive_bytes": 54387
+}
