@@ -1,8 +1,8 @@
 # Synthicsoft Labs public release catalog
 
-Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Source archive snapshot: 2026-12-17T23:57:29+00:00.
+Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Source archive snapshot: 2026-12-18T00:58:59+00:00.
 
-This independently served index lists 1,160 public release records, 59 Zenodo DOI versions and the separately counted Sh00tTheBird engineering ledger. Follow each entry to the original documentation, exact source commit and download when recorded. This index does not rehost the ZIP bytes.
+This independently served index lists 1,169 public release records, 59 Zenodo DOI versions and the separately counted Sh00tTheBird engineering ledger. Follow each entry to the original documentation, exact source commit and download when recorded. This index does not rehost the ZIP bytes.
 
 - [Permanent Synthicsoft Release Archive](https://synthicsoft-release-archive-8c41.deed.page/)
 - [Permanent archive JSON catalog](https://synthicsoft-release-archive-8c41.deed.page/citation-index.json)
@@ -76,5 +76,10 @@ This independently served index lists 1,160 public release records, 59 Zenodo DO
 | TryHardToxin | 19 | [tryhardtoxin-02.json](tryhardtoxin-02.json) |
 | TryHardToxin | 18 | [tryhardtoxin-03.json](tryhardtoxin-03.json) |
 | TryHardToxin | 4 | [tryhardtoxin-04.json](tryhardtoxin-04.json) |
+
+| DeepThan0sSnap | 1 | [deepthan0ssnap-supplement-20261218-0055.json](deepthan0ssnap-supplement-20261218-0055.json) |
+| SENTINEL | 1 | [sentinel-supplement-20261218-0055.json](sentinel-supplement-20261218-0055.json) |
+| StackWeft | 2 | [stackweft-supplement-20261218-0055.json](stackweft-supplement-20261218-0055.json) |
+| TheRiversEra | 5 | [theriversera-supplement-20261218-0055.json](theriversera-supplement-20261218-0055.json) |
 
 Some public source records are older editions. Where a digest is supplied, compare it to the file you actually retrieved. Use the release documentation to understand qualification and any redistribution terms.
