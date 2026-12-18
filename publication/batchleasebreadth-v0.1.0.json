@@ -1,0 +1,10 @@
+{
+  "id": "batchleasebreadth",
+  "version": "0.1.0",
+  "source": "releases/batchleasebreadth/v0.1.0",
+  "zip": "releases/batchleasebreadth/StackWeft-batchleasebreadth-v0.1.0.zip",
+  "sha256": "9f40e552328e4a312326385a2201bfdf93651ed80cc67c95cba469be2a314502",
+  "tests": 3,
+  "commit": "1a05d93e755823fb8b5e3d6a84ba5425174014d0",
+  "archive_bytes": 41973
+}
