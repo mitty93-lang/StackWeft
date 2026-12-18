@@ -1,0 +1,13 @@
+{
+  "authorship_authenticated": false,
+  "checkpoint_manifest_sha256": "ae95b0811b2fa729a37cff71a3674ee6f867c6b029524555b8261f8321f45613",
+  "input_sha256": "d9d47b82d0975caa9b54753b90a7c3d057826e7a7e018545d9604b1a0da12589",
+  "predictions_sha256": "edd8597cc73f8f1c1e69ec2a2dfe92ede3ac7a353c3d2a0cd7c13f621a6f89e7",
+  "route_counts": {
+    "intentional_global_mode": 12
+  },
+  "rows": 12,
+  "schema": "weightvault.pinned-inference-replay-v1",
+  "values_returned": false,
+  "weights_changed": false
+}

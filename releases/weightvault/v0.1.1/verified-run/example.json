@@ -1,0 +1,62 @@
+[
+  {
+    "hour": 3,
+    "type": "photo",
+    "weekend": true
+  },
+  {
+    "hour": 3,
+    "type": "video",
+    "weekend": true
+  },
+  {
+    "hour": 4,
+    "type": "photo",
+    "weekend": true
+  },
+  {
+    "hour": 5,
+    "type": "photo",
+    "weekend": true
+  },
+  {
+    "hour": 7,
+    "type": "photo",
+    "weekend": true
+  },
+  {
+    "hour": 7,
+    "type": "photo",
+    "weekend": true
+  },
+  {
+    "hour": 7,
+    "type": "photo",
+    "weekend": true
+  },
+  {
+    "hour": 8,
+    "type": "photo",
+    "weekend": true
+  },
+  {
+    "hour": 10,
+    "type": "video",
+    "weekend": true
+  },
+  {
+    "hour": 10,
+    "type": "video",
+    "weekend": true
+  },
+  {
+    "hour": 12,
+    "type": "video",
+    "weekend": true
+  },
+  {
+    "hour": 22,
+    "type": "video",
+    "weekend": true
+  }
+]
