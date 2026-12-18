@@ -1,0 +1,10 @@
+{
+  "id": "batchleasedensity",
+  "version": "0.1.0",
+  "source": "releases/batchleasedensity/v0.1.0",
+  "zip": "releases/batchleasedensity/StackWeft-batchleasedensity-v0.1.0.zip",
+  "sha256": "c7eef2887749e79000fe982cddc3a35f65e7919f40e0365f6389b97263e210dc",
+  "tests": 3,
+  "commit": "ae6e47d1c45ddfd7a5af648d2db89c5cace3ab79",
+  "archive_bytes": 44090
+}
