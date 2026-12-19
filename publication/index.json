@@ -2251,6 +2251,16 @@
       "sha256": "8d562fa215996ebe1a23cfc76a28a9fb03011d5fbf12da2efea2aa5acefddf1b",
       "tests": 3,
       "commit": "9d211a4257c19d11ef2fb73b915c3efea2545bf2"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacityshift",
+      "version": "0.1.0",
+      "source": "releases/batchcapacityshift/v0.1.0",
+      "zip": "releases/batchcapacityshift/StackWeft-batchcapacityshift-v0.1.0.zip",
+      "sha256": "06c8bb8846a46d8d25a9b326f862c0b87c15a7846fc193fcca832ea935c54f36",
+      "tests": 3,
+      "commit": "939f5700ef9d80ac9daf078db588d8cc65dce8df"
     }
   ]
 }
