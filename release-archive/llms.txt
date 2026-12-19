@@ -9,7 +9,7 @@
 - [Research bibliography](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/zenodo-doi-versions.json): 59 DOI versions.
 - [Sh00tTheBird](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/712895a2b6dbaa49170c4ebf6cabee9fd1cc3a83/research/index.json): 162 dated engineering receipts, separate from model releases.
 
-- [22 hosted-qualified Rivers Era additions](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/theriversera-supplement-20261219-1355.json) with source ZIPs verified.
+- [22 hosted-qualified Rivers Era additions](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/theriversera-supplement-20261219-1355.json) with verified source ZIPs and pinned GitHub Contents download fallbacks. Decode the Contents response from base64 and compare the release SHA-256.
 
 ## Cite a release
 Use the original documentation, version, and source commit given in the catalog. Use the DOI version for research. Cite the measured result and experimental setup together. Preserve credits and licenses from the source release.
