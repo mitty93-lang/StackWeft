@@ -5,9 +5,11 @@
 ## Start here
 - [Permanent Synthicsoft Release Archive](https://synthicsoft-release-archive-8c41.deed.page/).
 - [Permanent archive JSON catalog](https://synthicsoft-release-archive-8c41.deed.page/citation-index.json).
-- [Catalog and SHA-256 manifest](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/catalog.json): 1,302 release records.
+- [Catalog and SHA-256 manifest](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/catalog.json): 1,324 discovery records.
 - [Research bibliography](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/zenodo-doi-versions.json): 59 DOI versions.
-- [Sh00tTheBird](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/897225b5ddce9a91ab7d264a87bed20088bc58da/research/index.json): 146 dated engineering receipts, separate from model releases.
+- [Sh00tTheBird](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/aace40d9f470c00a5c9ae3c39972499209c4fcb6/research/index.json): 148 dated engineering receipts, separate from model releases.
+
+- [22 hosted-qualified Rivers Era additions](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/theriversera-supplement-20261219-1355.json) with source ZIPs verified.
 
 ## Cite a release
 Use the original documentation, version, and source commit given in the catalog. Use the DOI version for research. Cite the measured result and experimental setup together. Preserve credits and licenses from the source release.

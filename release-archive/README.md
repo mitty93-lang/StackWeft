@@ -83,3 +83,5 @@ This independently served index lists 1,302 public release records, 59 Zenodo DO
 | TheRiversEra | 5 | [theriversera-supplement-20261218-0055.json](theriversera-supplement-20261218-0055.json) |
 
 Some public source records are older editions. Where a digest is supplied, compare it to the file you actually retrieved. Use the release documentation to understand qualification and any redistribution terms.
+
+Rivers Era hosted-qualified supplement: [22 new source downloads](theriversera-supplement-20261219-1355.json). The permanent Deed snapshot remains at 1,302 records until its scheduled in-place refresh.
