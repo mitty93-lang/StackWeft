@@ -2261,6 +2261,16 @@
       "sha256": "06c8bb8846a46d8d25a9b326f862c0b87c15a7846fc193fcca832ea935c54f36",
       "tests": 3,
       "commit": "939f5700ef9d80ac9daf078db588d8cc65dce8df"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacityexcessmargin",
+      "version": "0.1.0",
+      "source": "releases/batchcapacityexcessmargin/v0.1.0",
+      "zip": "releases/batchcapacityexcessmargin/StackWeft-batchcapacityexcessmargin-v0.1.0.zip",
+      "sha256": "4e340c8e38b893ce620d461d61f3e9797e910f438baa9d01d6f6558328ce2c0b",
+      "tests": 3,
+      "commit": "b645580b610dab691d3dc78c9b18f5fbf1225092"
     }
   ]
 }
