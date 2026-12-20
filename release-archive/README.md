@@ -2,14 +2,14 @@
 
 Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Source archive snapshot: 2026-12-19T02:55:36+00:00.
 
-The discovery catalog lists 1,336 release records and 59 Zenodo DOI versions. The permanent archive snapshot contains 1,302 release records. The 207 Sh00tTheBird engineering receipts are tracked separately from model releases. Follow each entry to the original documentation, exact source commit and download when recorded. This index does not rehost the ZIP bytes.
+The discovery catalog lists 1,336 release records and 59 Zenodo DOI versions. The permanent archive snapshot contains 1,302 release records. The 209 Sh00tTheBird engineering receipts are tracked separately from model releases. Follow each entry to the original documentation, exact source commit and download when recorded. This index does not rehost the ZIP bytes.
 
 - [Permanent Synthicsoft Release Archive](https://synthicsoft-release-archive-8c41.deed.page/)
 - [Permanent archive JSON catalog](https://synthicsoft-release-archive-8c41.deed.page/citation-index.json)
 - [Machine-readable catalog](catalog.json)
 - [Zenodo DOI versions](zenodo-doi-versions.json)
 - [Citation guide](llms.txt)
-- [Sh00tTheBird cycle ledger](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/bd20a457b7b60e4d7943b5320ecf7599cdeb7d9d/research/index.json)
+- [Sh00tTheBird cycle ledger](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/5ba62cf1441f53c9fd3faa8c8a044d129d5fe134/research/index.json)
 
 ## Release files
 
