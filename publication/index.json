@@ -2381,6 +2381,16 @@
       "sha256": "a892a70ca154eae72de74b396d37482f081a957501e3cc9b37e48ecee63cbb8c",
       "tests": 3,
       "commit": "f454da2776c300fa3cc673fcbfbdda72d4c99713"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylosstolerance",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylosstolerance/v0.1.0",
+      "zip": "releases/batchcapacitylosstolerance/StackWeft-batchcapacitylosstolerance-v0.1.0.zip",
+      "sha256": "ccbfb898ed209fd223880cc10f5cee353c12e85c721f320cca455ac49fdd32fe",
+      "tests": 3,
+      "commit": "4721224049e29dd5a780c8364b400bedf56fe37c"
     }
   ]
 }
