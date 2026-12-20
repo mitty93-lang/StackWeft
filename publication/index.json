@@ -2271,6 +2271,16 @@
       "sha256": "4e340c8e38b893ce620d461d61f3e9797e910f438baa9d01d6f6558328ce2c0b",
       "tests": 3,
       "commit": "b645580b610dab691d3dc78c9b18f5fbf1225092"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacityreliefplan",
+      "version": "0.1.0",
+      "source": "releases/batchcapacityreliefplan/v0.1.0",
+      "zip": "releases/batchcapacityreliefplan/StackWeft-batchcapacityreliefplan-v0.1.0.zip",
+      "sha256": "a5f83511ffb2b2b3699e4b0999f40c5722e6823277e400576a364755558e84a3",
+      "tests": 3,
+      "commit": "f7cd21480fa569818192d20089918313ee924da0"
     }
   ]
 }

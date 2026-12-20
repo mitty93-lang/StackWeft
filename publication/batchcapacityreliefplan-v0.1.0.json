@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacityreliefplan",
+  "version": "0.1.0",
+  "source": "releases/batchcapacityreliefplan/v0.1.0",
+  "zip": "releases/batchcapacityreliefplan/StackWeft-batchcapacityreliefplan-v0.1.0.zip",
+  "sha256": "a5f83511ffb2b2b3699e4b0999f40c5722e6823277e400576a364755558e84a3",
+  "tests": 3,
+  "commit": "f7cd21480fa569818192d20089918313ee924da0",
+  "archive_bytes": 71193
+}
