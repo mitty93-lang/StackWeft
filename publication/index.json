@@ -2301,6 +2301,16 @@
       "sha256": "350ce78865a68a8a9f6bcb0e7c0425625762ff64945280ca89561ef428bf6cb2",
       "tests": 3,
       "commit": "d456b08cae0cc98fa174aceef609209f151a59d9"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacityroomplan",
+      "version": "0.1.0",
+      "source": "releases/batchcapacityroomplan/v0.1.0",
+      "zip": "releases/batchcapacityroomplan/StackWeft-batchcapacityroomplan-v0.1.0.zip",
+      "sha256": "6a1f364b5e83d65899f0bd8902cc920183588842036624e976855f53eb1549fe",
+      "tests": 3,
+      "commit": "10dc08a9bded03320b3e98e361c3d3394659c6bf"
     }
   ]
 }

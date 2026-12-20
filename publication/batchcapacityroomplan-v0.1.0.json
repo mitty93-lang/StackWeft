@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacityroomplan",
+  "version": "0.1.0",
+  "source": "releases/batchcapacityroomplan/v0.1.0",
+  "zip": "releases/batchcapacityroomplan/StackWeft-batchcapacityroomplan-v0.1.0.zip",
+  "sha256": "6a1f364b5e83d65899f0bd8902cc920183588842036624e976855f53eb1549fe",
+  "tests": 3,
+  "commit": "10dc08a9bded03320b3e98e361c3d3394659c6bf",
+  "archive_bytes": 83180
+}
