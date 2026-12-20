@@ -2341,6 +2341,16 @@
       "sha256": "0944dfb11a645c2f457f98df3612cadc5d1502bd6adffe5f70c7a54965bfe27f",
       "tests": 3,
       "commit": "03f7333700a59bc2e969fce9a56ff61bd9da6b4b"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacityresilientrounds",
+      "version": "0.1.0",
+      "source": "releases/batchcapacityresilientrounds/v0.1.0",
+      "zip": "releases/batchcapacityresilientrounds/StackWeft-batchcapacityresilientrounds-v0.1.0.zip",
+      "sha256": "6d7e10f0cfa5a1004ac7a776e70083b290d8e0cab89054fae732e1649668c4fd",
+      "tests": 3,
+      "commit": "b3e80b7717a0980dd1ea2de59a791bfda9a2c706"
     }
   ]
 }
