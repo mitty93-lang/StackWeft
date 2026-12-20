@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacityroomfloor",
+  "version": "0.1.0",
+  "source": "releases/batchcapacityroomfloor/v0.1.0",
+  "zip": "releases/batchcapacityroomfloor/StackWeft-batchcapacityroomfloor-v0.1.0.zip",
+  "sha256": "350ce78865a68a8a9f6bcb0e7c0425625762ff64945280ca89561ef428bf6cb2",
+  "tests": 3,
+  "commit": "d456b08cae0cc98fa174aceef609209f151a59d9",
+  "archive_bytes": 78098
+}
