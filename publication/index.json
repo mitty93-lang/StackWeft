@@ -2331,6 +2331,16 @@
       "sha256": "c5c4b597126951305199e827f20a7e8a122cfa0c3f5add4c77625495d447093a",
       "tests": 3,
       "commit": "ecf6063d1554b076cc5042a2b4ee75a3065a6558"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacityupgraderounds",
+      "version": "0.1.0",
+      "source": "releases/batchcapacityupgraderounds/v0.1.0",
+      "zip": "releases/batchcapacityupgraderounds/StackWeft-batchcapacityupgraderounds-v0.1.0.zip",
+      "sha256": "0944dfb11a645c2f457f98df3612cadc5d1502bd6adffe5f70c7a54965bfe27f",
+      "tests": 3,
+      "commit": "03f7333700a59bc2e969fce9a56ff61bd9da6b4b"
     }
   ]
 }
