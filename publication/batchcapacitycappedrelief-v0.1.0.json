@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitycappedrelief",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitycappedrelief/v0.1.0",
+  "zip": "releases/batchcapacitycappedrelief/StackWeft-batchcapacitycappedrelief-v0.1.0.zip",
+  "sha256": "c7c1bc5df2702d45d2d853af5bd4d33e6bb2eb0224d9381225b66a0267e7aaea",
+  "tests": 3,
+  "commit": "fc74174d405aec98545a9adf489cd991a0553dd2",
+  "archive_bytes": 74838
+}
