@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylosswindow",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylosswindow/v0.1.0",
+  "zip": "releases/batchcapacitylosswindow/StackWeft-batchcapacitylosswindow-v0.1.0.zip",
+  "sha256": "3130d1f5d48f1c29733c263b6b5310225f2833d46c84840add8cb9b3698f6bc7",
+  "tests": 3,
+  "commit": "bd1e5cd0dad95f0d81508875330063946b63072e",
+  "archive_bytes": 104532
+}
