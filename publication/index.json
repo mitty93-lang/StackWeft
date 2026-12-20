@@ -2311,6 +2311,16 @@
       "sha256": "6a1f364b5e83d65899f0bd8902cc920183588842036624e976855f53eb1549fe",
       "tests": 3,
       "commit": "10dc08a9bded03320b3e98e361c3d3394659c6bf"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitybudgetgap",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitybudgetgap/v0.1.0",
+      "zip": "releases/batchcapacitybudgetgap/StackWeft-batchcapacitybudgetgap-v0.1.0.zip",
+      "sha256": "65b51724111049054d6b5be10fb6c0004d3a544b4f597669fbcdb73db0dacf00",
+      "tests": 3,
+      "commit": "924b41219396d596207adc6bbfcfc2d46b4fe3e2"
     }
   ]
 }
