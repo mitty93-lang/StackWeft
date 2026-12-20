@@ -2351,6 +2351,16 @@
       "sha256": "6d7e10f0cfa5a1004ac7a776e70083b290d8e0cab89054fae732e1649668c4fd",
       "tests": 3,
       "commit": "b3e80b7717a0980dd1ea2de59a791bfda9a2c706"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossbudget",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossbudget/v0.1.0",
+      "zip": "releases/batchcapacitylossbudget/StackWeft-batchcapacitylossbudget-v0.1.0.zip",
+      "sha256": "a6dac960c3cf0c1694692990633dfff7d12ca1119717d433456409caf31272fa",
+      "tests": 3,
+      "commit": "747b288d56c45ef0c92ca914257a6dbbc783550b"
     }
   ]
 }
