@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitygapshares",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitygapshares/v0.1.0",
+  "zip": "releases/batchcapacitygapshares/StackWeft-batchcapacitygapshares-v0.1.0.zip",
+  "sha256": "c5c4b597126951305199e827f20a7e8a122cfa0c3f5add4c77625495d447093a",
+  "tests": 3,
+  "commit": "ecf6063d1554b076cc5042a2b4ee75a3065a6558",
+  "archive_bytes": 89320
+}
