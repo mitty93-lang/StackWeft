@@ -2,6 +2,16 @@
 
 Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
 
+## Start here
+
+Phallus Counter is a free, offline scoreboard for reviewing AI replies. **You decide what counts as a failure; the tool keeps score.** No account, model hookup, or conversation upload is needed.
+
+- **Try it in a browser:** Download the project files and open [`index.html`](index.html) locally. Use the dashboard to record each reply once. Reloading starts a fresh session.
+- **Score a file:** From the project folder, run `python phallus_counter.py example.jsonl` to see a worked example. It uses only a reply ID, a model label, and an outcome.
+- **Read the numbers:** One distinct failed reply earns one **digital peni**. Two failures and eight successes means **2:8** failure-to-success and a **20%** failure rate. Unscored replies count toward neither figure.
+
+[Quickstart](#quickstart) · [Reading results](#reading-results) · [Stream chart](#observed-stream-check) · [Satchel tally](#satchel-of-richards-counter) · [Extra counters](#donkey-punch-and-mushroom-stamp)
+
 Owner definition: “the amount of digital peni eaten via a metaphorical, anthropomorphized mouth, with each count marking a failure or otherwise, as a way to track the failure-to-success ratio.”
 
 In the scored counter, each distinct failed event adds one digital peni. Successes count separately as the denominator for the failure-to-success ratio. Unscored events are tracked but do not enter either scored denominator.
@@ -40,10 +50,14 @@ Phallus Counter makes a flagged reply visible immediately. Mark the outcome once
 
 ![The Dick Chart: 66 eaten (13.5%) and 424 not eaten (86.5%), compared with 63% before.](phallus-counter-dick-chart.svg)
 
+The chart is a snapshot from the stream, not the dashboard's current total. Red shows the 66 recorded marks; green shows the arithmetic remainder of 424. The cartoons around the edge follow the same split. Compare the samples using the same one-outcome-per-reply rule when you want a rate you can reproduce.
+
 - **Before the counter:** an estimated **63% failed / 37% successful** over **190 replies**.
 - **With the counter:** **66 individual counter marks** across approximately **490 spoken replies**. That is **13.5 marks per 100 replies**, with satchels counted separately.
 
 ### Satchel of Richards counter
+
+This is a separate session tally. A satchel is a weighted penalty, not a reply, an F-code hit, or a repeat-failure mark.
 
 - **Satchels eaten this stream:** 1 (December 21, 2026).
 - **Value per satchel:** 49,152,000 digital peni, using the last full SynthX Spark grid.
@@ -75,6 +89,8 @@ wrapped();
 Run `node test_counter.js` for synthetic adapter and DOM-contract checks. Run `python -B build_html.py` to regenerate the self-contained page from the adapter.
 
 ## Donkey Punch and Mushroom Stamp
+
+Use these when you want to track the kind of mistake and whether it repeats. For example, three replies labeled `[F011]`, `[F011, F022]`, and then `[]` earn three Donkey Punches and one Mushroom Stamp. The final clean reply resets the streak.
 
 The offline dashboard also accepts optional F001–F136 labels you assign to visible replies. Record each reply once, in order. **Donkey Punch** adds one for every labeled occurrence. **Mushroom Stamp** adds one for each flagged reply immediately after another flagged reply. Any newly recorded reply with no F-code hits breaks the streak. An exact duplicate adds nothing and does not interrupt the sequence. A wasted preface counts once as an ordinary failure even if the following reply delivers the result; a preface does not create a Mushroom Stamp by itself. If the preface has an F-code hit, record that label too. No prompts, reply text, or private traces are needed.
 
