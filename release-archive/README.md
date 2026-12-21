@@ -11,6 +11,10 @@ The discovery catalog lists 1,348 release records and 59 Zenodo DOI versions. Th
 - [Citation guide](llms.txt)
 - [Sh00tTheBird cycle ledger](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/d2c6bd6452154c08d549eae629aced10fe968155/research/index.json)
 
+## Independent archive copy
+
+[Download the complete portable archive](portable/README.md), including the historical archive and the verified supplemental release ZIPs, from this GitHub branch.
+
 ## Release files
 
 | Repository | Records in file | JSON |
