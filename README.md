@@ -274,6 +274,8 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
 
 An offline strategy learner that uses chocolate-chip cookies (+1) for confirmed successes and digital peni eaten (−1) for confirmed failures. A runnable demo shows how feedback changes the next choice.
 
+[v0.3.0 harness integration guide](projects/reply-reward-q-learning/v0.3.0/README.md) · [Download v0.3.0 ZIP](projects/reply-reward-q-learning/v0.3.0/Reply-Reward-Q-Learning-0.3.0.zip) · [v0.3.0 checksums](projects/reply-reward-q-learning/v0.3.0/RELEASE-SHA256.txt)
+
 [v0.2.0 scorecard guide](projects/reply-reward-q-learning/v0.2.0/README.md) · [Download v0.2.0 ZIP](projects/reply-reward-q-learning/v0.2.0/Reply-Reward-Q-Learning-0.2.0.zip) · [v0.2.0 checksum](projects/reply-reward-q-learning/v0.2.0/RELEASE-SHA256.txt)
 
 [Project README and quickstart](projects/reply-reward-q-learning/README.md) · [Download ZIP](projects/reply-reward-q-learning/Reply-Reward-Q-Learning-0.1.0.zip) · [ZIP checksum](projects/reply-reward-q-learning/RELEASE-SHA256.txt)
