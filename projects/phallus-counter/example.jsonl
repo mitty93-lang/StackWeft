@@ -1,0 +1,6 @@
+{"id":"event-1","model":"alpha","outcome":"failure"}
+{"id":"event-2","model":"alpha","outcome":"success"}
+{"id":"event-3","model":"alpha","outcome":"success"}
+{"id":"event-4","model":"beta","outcome":"unscored"}
+{"id":"event-5","model":"beta","outcome":"failure"}
+{"id":"event-2","model":"alpha","outcome":"success"}

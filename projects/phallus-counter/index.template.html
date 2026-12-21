@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Phallus Counter</title>
+<style>
+body{background:#faf6ec;color:#172527;font:1rem system-ui,sans-serif;margin:0}main{max-width:48rem;margin:auto;padding:1.5rem}
+a{color:#074d53}h1{margin-bottom:.25rem}.card{border:1px solid #738380;border-radius:.8rem;background:white;padding:1rem;margin-top:1rem}
+label{display:block;font-weight:600}input,select,button{font:inherit;padding:.5rem;margin:.35rem 0;max-width:100%;box-sizing:border-box}
+button{background:#074d53;color:white;border:0;border-radius:.3rem;cursor:pointer}input:focus,select:focus,button:focus{outline:3px solid #c05a0a}
+.counter{font-size:1.7rem}.motion{width:132px;height:52px;display:block}.motion[hidden]{display:none}.fields{display:flex;gap:1rem;flex-wrap:wrap}
+#status{min-height:1.5rem}small{color:#294247}
+</style></head>
+<body><main><h1>Phallus Counter</h1><p>Adam Joseph Rivers, CEO &amp; Founder, Synthicsoft Labs LLC</p>
+<section class="card" aria-labelledby="observed"><h2 id="observed">Observed outcomes</h2>
+<p class="counter" aria-live="polite">Peni eaten: <strong id="count">0</strong></p>
+<svg class="motion" id="motion" viewBox="0 0 132 52" aria-hidden="true" hidden>
+<g id="johnson"><path d="M20 18h29a8 8 0 0 1 0 16H20Z" fill="#f3a8aa" stroke="#633643" stroke-width="2"/>
+<ellipse cx="17" cy="21" rx="8" ry="7" fill="#f3a8aa" stroke="#633643" stroke-width="2"/>
+<ellipse cx="17" cy="32" rx="8" ry="7" fill="#f3a8aa" stroke="#633643" stroke-width="2"/>
+<path d="M46 18q-6 8 0 16" fill="none" stroke="#a75a68" stroke-width="2"/>
+<circle cx="50" cy="23" r="1" fill="#633643"/></g>
+<path d="M97 23q10-12 21-3q-9 2-16 8q8 6 17 7q-10 10-22-2q-4-5 0-10z" fill="#e87d88" stroke="#633643" stroke-width="2"/>
+<ellipse cx="102" cy="28" rx="7" ry="6" fill="#3a2630"/>
+<path d="M110 14q5-4 10-1" fill="none" stroke="#633643" stroke-width="2" stroke-linecap="round"/>
+</svg><p id="stats"></p>
+<label for="filter">Model filter (blank: all models)</label><input id="filter" maxlength="128" autocomplete="off"></section>
+<form class="card" id="entry" aria-labelledby="recording"><h2 id="recording">Record an outcome</h2>
+<div class="fields"><div><label for="event-id">Event ID</label><input id="event-id" required maxlength="128" autocomplete="off"></div>
+<div><label for="model">Model</label><input id="model" required maxlength="128" autocomplete="off"></div>
+<div><label for="outcome">Outcome</label><select id="outcome"><option>failure</option><option>success</option><option>unscored</option></select></div></div>
+<button type="submit">Record</button> <button type="submit" value="failure">Record failure</button>
+<p id="status" role="status"></p><small>Use synthetic IDs and outcome metadata only. Nothing is saved after closing the page.</small></form>
+<section class="card" aria-labelledby="future"><h2 id="future">Scored-outcome projection</h2>
+<div class="fields"><div><label for="horizon">Future scored events</label><input id="horizon" type="number" min="1" max="1000000" value="100"></div>
+<div><label for="minimum">Minimum observed scored events</label><input id="minimum" type="number" min="1" max="1000000" value="5"></div></div>
+<p id="projection" aria-live="polite"></p><small>A projection of the observed mix, not a prediction or performance guarantee.</small></section>
+<script>/* INLINE_COUNTER */
+PhallusCounter.mount(document);
+</script></main></body></html>

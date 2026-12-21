@@ -1,0 +1,55 @@
+# Phallus Counter
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+
+Owner definition: “the amount of digital peni eaten via a metaphorical, anthropomorphized mouth, with each count marking a failure or otherwise, as a way to track the failure-to-success ratio.”
+
+In the scored counter, each distinct failed event adds one digital peni. Successes count separately as the denominator for the failure-to-success ratio. Unscored events are tracked but do not enter either scored denominator.
+
+## Origin
+
+Phallus Counter happened by accident on a Destiny 2 stream with some good people and Clue being fucking ridiculous, as always.
+
+## Quickstart
+
+Python 3.10+, standard library only. No installation, network, or account.
+
+```sh
+python phallus_counter.py example.jsonl
+python phallus_counter.py example.jsonl --format json
+python -B -m unittest -v
+```
+
+Input is UTF-8 JSON Lines with exactly three fields: `id`, `model`, and `outcome`. Use preclassified, outcome-only data. Do not submit chats, prompts, account identifiers, or other personal information. The source file is never modified. Supply `-` for stdin. Labels are case-sensitive, 1–128 ASCII characters, starting with a letter or numeral; the remaining characters can include underscore, period, colon, slash, at sign, plus sign, and hyphen. Blank lines are ignored. Outcomes: `failure`, `success`, `unscored`.
+
+Event IDs are globally unique within each run. The first occurrence counts; an exact same-model/same-outcome repeat is ignored. Reusing that ID with a different model or outcome rejects the whole input with exit code 2 and no summary. Malformed input is also rejected. Input is bounded to 1,024 bytes per line; unique IDs are retained in memory for the run. To maintain deduplication across separate files, combine them as one input stream with unique event IDs.
+
+## Reading results
+
+- **Digital peni:** the number of failures.
+- **F:S:** exact unreduced failure and success counts. The count pair is still shown for all-failure or empty input, for example `2:0` or `0:0`.
+- **Failures per success:** `F/S`; undefined when there are no successes.
+- **Failure rate:** `F/(F+S)`; undefined where there were no scored events. A success-only run has a defined zero failure rate.
+- JSON represents rational values as exact numerator/denominator objects without rounding and emits `null` for undefined values. Totals and per-model summaries are included. The synthetic example totals **2 digital peni**, F:S **2:2**, failure rate **2/4**, and one unscored event.
+
+## License
+
+See [LICENSE-SYNTHICSOFT-ATTRIBUTION](LICENSE-SYNTHICSOFT-ATTRIBUTION). The software counts externally assigned outcomes; it does not judge model replies or infer comparative model quality.
+
+## Inline wrapper and projection (0.2.0)
+
+Open `index.html` directly for the fully offline dashboard. The original inline cartoon SVG appears only for newly recorded failures and slides into the cartoon mouth once. Reduced motion uses the still SVG. Reduced-motion preference disables motion; the live **Peni eaten** count still updates. No toasts, payload storage, network, or real model logs. Reload resets all events.
+
+The projection uses the observed scored mix. Set a future scored-event count and an observed scored-event minimum. It reports expected failures and successes if the mix holds, and **More successes**, **More failures**, or **Tie**. Unscored and duplicate events are excluded. Filter by model for the same calculation on one model.
+
+`counter.js` exports `createCounter()`, `project(counts,horizon,minimum)`, and `wrapOutcome(counter, metadata, invoke, classify, onRecord)`. The wrapper leaves classification to the caller, stores only outcome metadata per unique ID, preserves returns, and rethrows original model errors if classification/recording succeeds. Reuse the same run-local counter to deduplicate. Supply a metadata function to derive distinct IDs for separate invocations. A classification or recorder error propagates to the caller rather than inserting a guessed outcome.
+
+```js
+const {createCounter, wrapOutcome} = require("./counter.js");
+const counter = createCounter();
+const wrapped = wrapOutcome(counter, {id:"synthetic-1", model:"demo"},
+  async () => ({ok:false}), result => result.threw || !result.value.ok ? "failure" : "success");
+wrapped();
+```
+
+Run `node test_counter.js` for synthetic adapter and DOM-contract checks. Run `python -B build_html.py` to regenerate the self-contained page from the adapter.
