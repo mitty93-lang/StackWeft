@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="465" viewBox="0 0 840 465" role="img" aria-labelledby="title desc">
 <title id="title">The Dick Chart: Phallus Counter</title>
-<desc id="desc">66 eaten and 424 not eaten using approximately 490 replies, for an informal weighted tally with the satchel excluded.</desc>
+<desc id="desc">66 eaten and 424 not eaten using approximately 490 replies, for an informal weighted tally with satchels reported separately: one Satchel of Richards, valued at 49,152,000 digital peni.</desc>
 <rect width="840" height="465" fill="#f7faf9" rx="20"/>
 <text x="30" y="39" text-anchor="start" fill="#137f72" font-family="sans-serif" font-size="14" font-weight="bold">PHALLUS COUNTER / STREAM SNAPSHOT</text>
 <text x="30" y="73" text-anchor="start" fill="#122b31" font-family="sans-serif" font-size="31" font-weight="bold">The Dick Chart</text>
@@ -16,7 +16,9 @@
 <text x="394" y="230" text-anchor="start" fill="#435d62" font-family="sans-serif" font-size="15" font-weight="normal">Arithmetic remainder on the same basis</text>
 <text x="366" y="283" text-anchor="start" fill="#122b31" font-family="sans-serif" font-size="19" font-weight="bold">63.0% before → 13.5% with counter</text>
 <text x="366" y="308" text-anchor="start" fill="#435d62" font-family="sans-serif" font-size="15" font-weight="normal">49.5 percentage points lower in this snapshot</text>
+<rect x="366" y="327" width="443" height="40" rx="10" fill="#ece5fb"/>
+<text x="379" y="352" fill="#49317c" font-family="sans-serif" font-size="14" font-weight="bold">1 SATCHEL OF RICHARDS · 49,152,000 digital peni</text>
 <path d="M30 379H810" stroke="#bccfca"/>
 <text x="30" y="403" text-anchor="start" fill="#435d62" font-family="sans-serif" font-size="13" font-weight="normal">Earlier sample: 190 replies. Later tally includes weighted marks; this is an informal comparison.</text>
-<text x="30" y="429" text-anchor="start" fill="#435d62" font-family="sans-serif" font-size="13" font-weight="normal">Satchel omitted. No transcript or raw events are included.</text>
+<text x="30" y="429" text-anchor="start" fill="#435d62" font-family="sans-serif" font-size="13" font-weight="normal">Session satchels are tracked separately from the reply percentages. No transcript or raw events are included.</text>
 </svg>
