@@ -38,6 +38,8 @@ Phallus Counter makes a flagged reply visible immediately. Mark the outcome once
 
 ### Observed stream check
 
+![The Dick Chart: 66 eaten (13.5%) and 424 not eaten (86.5%), compared with 63% before.](phallus-counter-dick-chart.svg)
+
 - **Before the counter:** an estimated **63% failed / 37% successful** over **190 replies**.
 - **With the counter:** **66 individual counter marks** across approximately **490 spoken replies**. That is **13.5 marks per 100 replies**, excluding the unquantified satchel.
 - **Observed comparison:** **49.5 percentage points lower** on the displayed figures, or about **79% lower** relative to the earlier figure.
