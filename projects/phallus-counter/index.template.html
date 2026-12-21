@@ -24,11 +24,15 @@ button{background:#074d53;color:white;border:0;border-radius:.3rem;cursor:pointe
 <ellipse cx="102" cy="28" rx="7" ry="6" fill="#3a2630"/>
 <path d="M110 14q5-4 10-1" fill="none" stroke="#633643" stroke-width="2" stroke-linecap="round"/>
 </svg><p id="stats"></p>
+<p aria-live="polite">Donkey Punch: <strong id="donkey-punch">0</strong> · Mushroom Stamp: <strong id="mushroom-stamp">0</strong></p>
 <label for="filter">Model filter (blank: all models)</label><input id="filter" maxlength="128" autocomplete="off"></section>
 <form class="card" id="entry" aria-labelledby="recording"><h2 id="recording">Record an outcome</h2>
 <div class="fields"><div><label for="event-id">Event ID</label><input id="event-id" required maxlength="128" autocomplete="off"></div>
 <div><label for="model">Model</label><input id="model" required maxlength="128" autocomplete="off"></div>
 <div><label for="outcome">Outcome</label><select id="outcome"><option>failure</option><option>success</option><option>unscored</option></select></div></div>
+<label for="f-codes">F-code hits (optional)</label>
+<input id="f-codes" maxlength="680" autocomplete="off" placeholder="F011, F035">
+<small>Record from visible replies in order. Repeat a code only for a separately labeled occurrence.</small><br>
 <button type="submit">Record</button> <button type="submit" value="failure">Record failure</button>
 <p id="status" role="status"></p><small>Use synthetic IDs and outcome metadata only. Nothing is saved after closing the page.</small></form>
 <section class="card" aria-labelledby="future"><h2 id="future">Scored-outcome projection</h2>

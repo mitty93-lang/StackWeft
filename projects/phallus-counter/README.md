@@ -67,3 +67,9 @@ wrapped();
 ```
 
 Run `node test_counter.js` for synthetic adapter and DOM-contract checks. Run `python -B build_html.py` to regenerate the self-contained page from the adapter.
+
+## Donkey Punch and Mushroom Stamp
+
+The offline dashboard also accepts optional F001–F136 labels you assign to visible replies. Record each reply once, in order. **Donkey Punch** adds one for every labeled occurrence. **Mushroom Stamp** adds one for each flagged reply immediately after another flagged reply. Any newly recorded reply with no F-code hits breaks the streak. An exact duplicate adds nothing and does not interrupt the sequence. A wasted preface counts once as an ordinary failure even if the following reply delivers the result; a preface does not create a Mushroom Stamp by itself. If the preface has an F-code hit, record that label too. No prompts, reply text, or private traces are needed.
+
+For batch F-code scoring, run `python f_scoreboard.py visible-replies.jsonl`. Use event-only rows like `{"event_id":"reply-1","f_codes":["F011"]}`; record a clean reply with `[]`. The existing failure-to-success CLI keeps its original format. For the JS adapter, pass an optional `fCodes` array to `record` and read `forbiddenCounts()`. A model-filtered total attributes each Mushroom Stamp to the reply that earned it; sequence is evaluated across the recorded stream.
