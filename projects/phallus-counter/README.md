@@ -246,3 +246,7 @@ F136 Unwarranted concession
 ```
 
 </details>
+
+## Chocolate-chip cookie counter
+
+One confirmed, distinct success earns one digital chocolate-chip cookie. The offline dashboard displays the cookie tally separately; the model filter applies to it. A duplicate, failure or unscored reply earns no cookie. Cookies are symbolic, session-local, and have no monetary value. This is the reward signal; a separate policy learner would have to use it to change behavior.

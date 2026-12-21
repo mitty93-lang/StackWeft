@@ -73,6 +73,7 @@
       const model=at("filter").value.trim()||undefined;
       const x=counter.counts(model);
       at("count").textContent=String(x.failure);
+      at("cookies-earned").textContent=String(x.success);
       const flags=counter.forbiddenCounts(model);
       at("donkey-punch").textContent=String(flags.donkeyPunch);
       at("mushroom-stamp").textContent=String(flags.mushroomStamp);
