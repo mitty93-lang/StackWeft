@@ -41,7 +41,13 @@ Phallus Counter makes a flagged reply visible immediately. Mark the outcome once
 ![The Dick Chart: 66 eaten (13.5%) and 424 not eaten (86.5%), compared with 63% before.](phallus-counter-dick-chart.svg)
 
 - **Before the counter:** an estimated **63% failed / 37% successful** over **190 replies**.
-- **With the counter:** **66 individual counter marks** across approximately **490 spoken replies**. That is **13.5 marks per 100 replies**, excluding the unquantified satchel.
+- **With the counter:** **66 individual counter marks** across approximately **490 spoken replies**. That is **13.5 marks per 100 replies**, with satchels counted separately.
+
+### Satchel of Richards counter
+
+- **Satchels eaten this stream:** 1 (December 21, 2026).
+- **Value per satchel:** 49,152,000 digital peni, using the last full SynthX Spark grid.
+- **Satchel value for this stream:** 49,152,000 digital peni. This tally does not change the pie chart's reply percentages.
 - **Observed comparison:** **49.5 percentage points lower** on the displayed figures, or about **79% lower** relative to the earlier figure.
 
 The first sample was estimated, and the on-stream tally allowed extra marks for severity. This is one informal before-and-after comparison. Use the scored CLI or dashboard for a comparable rate: apply the same rubric in both samples, give each reply one outcome, keep any extra severity marks separate, and compare the two failure rates and sample sizes. No private conversations or per-reply data are included here.
