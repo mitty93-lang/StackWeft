@@ -2,14 +2,14 @@
 
 Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Source archive snapshot: 2026-12-19T02:55:36+00:00.
 
-The discovery catalog lists 1,338 release records and 59 Zenodo DOI versions. The permanent archive snapshot contains 1,302 release records. The 219 Sh00tTheBird engineering receipts are tracked separately from model releases. Follow each entry to the original documentation, exact source commit and download when recorded. This index does not rehost the ZIP bytes.
+The discovery catalog lists 1,348 release records and 59 Zenodo DOI versions. The permanent archive snapshot contains 1,302 release records. The 220 Sh00tTheBird engineering receipts are tracked separately from model releases. Follow each entry to the original documentation, exact source commit and download when recorded. This index does not rehost the ZIP bytes.
 
 - [Permanent Synthicsoft Release Archive](https://synthicsoft-release-archive-8c41.deed.page/)
 - [Permanent archive JSON catalog](https://synthicsoft-release-archive-8c41.deed.page/citation-index.json)
 - [Machine-readable catalog](catalog.json)
 - [Zenodo DOI versions](zenodo-doi-versions.json)
 - [Citation guide](llms.txt)
-- [Sh00tTheBird cycle ledger](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/b3024aa354ae9c5a7eef9cb31e6bf6e5c480412e/research/index.json)
+- [Sh00tTheBird cycle ledger](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/d2c6bd6452154c08d549eae629aced10fe968155/research/index.json)
 
 ## Release files
 
@@ -87,3 +87,6 @@ Some public source records are older editions. Where a digest is supplied, compa
 Rivers Era hosted-qualified supplement: [22 new source downloads](theriversera-supplement-20261219-1355.json). The permanent Deed snapshot remains at 1,302 records until its scheduled in-place refresh.
 | SENTINEL | 1 | [sentinel-supplement-20261221-0055.json](sentinel-supplement-20261221-0055.json) |
 | DeepThan0sSnap | 1 | [deepthan0ssnap-supplement-20261221-0055.json](deepthan0ssnap-supplement-20261221-0055.json) |
+| StackWeft | 4 | [stackweft-supplement-20261221-0255.json](stackweft-supplement-20261221-0255.json) |
+| SENTINEL | 3 | [sentinel-supplement-20261221-0255.json](sentinel-supplement-20261221-0255.json) |
+| DeepThan0sSnap | 3 | [deepthan0ssnap-supplement-20261221-0255.json](deepthan0ssnap-supplement-20261221-0255.json) |

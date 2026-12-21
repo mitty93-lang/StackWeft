@@ -5,13 +5,15 @@
 ## Start here
 - [Permanent Synthicsoft Release Archive](https://synthicsoft-release-archive-8c41.deed.page/).
 - [Permanent archive JSON catalog](https://synthicsoft-release-archive-8c41.deed.page/citation-index.json).
-- [Catalog and SHA-256 manifest](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/catalog.json): 1,338 discovery records.
+- [Catalog and SHA-256 manifest](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/catalog.json): 1,348 discovery records.
 - [Research bibliography](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/zenodo-doi-versions.json): 59 DOI versions.
-- [Sh00tTheBird](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/b3024aa354ae9c5a7eef9cb31e6bf6e5c480412e/research/index.json): 219 dated engineering receipts, separate from model releases.
+- [Sh00tTheBird](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/d2c6bd6452154c08d549eae629aced10fe968155/research/index.json): 220 dated engineering receipts, separate from model releases.
 
 - [22 hosted-qualified Rivers Era additions](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/theriversera-supplement-20261219-1355.json) with verified source ZIPs and pinned GitHub Contents download fallbacks. Decode the Contents response from base64 and compare the release SHA-256.
 
 - [QuorumFundingLossDeadline](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/sentinel-supplement-20261221-0055.json) and [TileChargeLossDeadline](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/deepthan0ssnap-supplement-20261221-0055.json): exact immutable source ZIPs and successful hosted checks.
+
+- 10 newly verified source downloads: [StackWeft](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/stackweft-supplement-20261221-0255.json), [SENTINEL](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/sentinel-supplement-20261221-0255.json), [DeepThan0sSnap](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/deepthan0ssnap-supplement-20261221-0255.json).
 
 ## Cite a release
 Use the original documentation, version, and source commit given in the catalog. Use the DOI version for research. Cite the measured result and experimental setup together. Preserve credits and licenses from the source release.
