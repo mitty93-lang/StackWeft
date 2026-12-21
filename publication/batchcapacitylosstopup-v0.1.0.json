@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylosstopup",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylosstopup/v0.1.0",
+  "zip": "releases/batchcapacitylosstopup/StackWeft-batchcapacitylosstopup-v0.1.0.zip",
+  "sha256": "b1e211864480a40506e76eb05d458c1932730280f3779eea89c7323ba12a3c81",
+  "tests": 3,
+  "commit": "4de19fcfcef18e7ff0296805044144a554b96cd8",
+  "archive_bytes": 122708
+}
