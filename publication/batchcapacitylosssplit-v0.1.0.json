@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylosssplit",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylosssplit/v0.1.0",
+  "zip": "releases/batchcapacitylosssplit/StackWeft-batchcapacitylosssplit-v0.1.0.zip",
+  "sha256": "68653a4df63a74c8c45863cb86f37425ea41f810342d496bb495c629bdbbc3bf",
+  "tests": 3,
+  "commit": "d3f099cfbfa22d300e800792b15a32f62302f359",
+  "archive_bytes": 126741
+}
