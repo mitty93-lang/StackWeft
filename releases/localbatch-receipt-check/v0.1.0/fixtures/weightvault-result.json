@@ -1,0 +1,3019 @@
+{
+  "receipt": {
+    "adapter": "weightvault-f64-v1",
+    "data_source_sha256": "b8166d06d0376775a026eeee1a929836948bd4e7f84c03f3b1b08a0543df97b1",
+    "input_sha256": "4dfc6b108370427d392b85c9f17f306a3ef5c121c063825a670d0cc9f6623d3d",
+    "job": "weightvault-live-0",
+    "model": "weightvault",
+    "model_manifest_sha256": "6da18346f2958e6a4a271b4872e3c737174cb9cdeaba03ad6c9404f9091866fc",
+    "result_sha256": "986d5fcd70dd8c53fe1afea28a8e4b52836323954186f730bf47e11bbde80960",
+    "rows": 1000,
+    "status": "complete",
+    "version": "published"
+  },
+  "result": {
+    "model": "global",
+    "rows": [
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      },
+      {
+        "historical_reference_reactions": 83.0
+      }
+    ]
+  }
+}
