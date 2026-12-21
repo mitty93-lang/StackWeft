@@ -270,6 +270,12 @@ The first fixture contains four practice examples and 12 synthetic held-out exam
 
 Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
 
+## Reply Reward Q-Learning
+
+An offline strategy learner that uses chocolate-chip cookies (+1) for confirmed successes and digital peni eaten (−1) for confirmed failures. A runnable demo shows how feedback changes the next choice.
+
+[Project README and quickstart](projects/reply-reward-q-learning/README.md) · [Download ZIP](projects/reply-reward-q-learning/Reply-Reward-Q-Learning-0.1.0.zip) · [ZIP checksum](projects/reply-reward-q-learning/RELEASE-SHA256.txt)
+
 ## About
 
 StackWeft is an AI market directory and a collection of software and models you can run yourself. Use the [catalogue](releases/catalogue/v0.1.29/README.md) to find products, tools, services and resources by category, with links to their sources. Download a release to run a tool locally or check how an open-weight model was evaluated. The catalogue contains **30 domains, 181 categories, and 676 named offerings**. A listing does not mean StackWeft built that product.
