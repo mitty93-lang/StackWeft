@@ -2441,6 +2441,16 @@
       "sha256": "53a92c68c34f1b5944867ccbc3041cd4f7ce718a8f2cff28b474536f2b1fc98f",
       "tests": 3,
       "commit": "893c53ed00f147d6e23a5e5c53320ef7227aebee"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "localbatch-receipt-check",
+      "version": "0.1.0",
+      "source": "releases/localbatch-receipt-check/v0.1.0",
+      "zip": "releases/localbatch-receipt-check/StackWeft-localbatch-receipt-check-v0.1.0.zip",
+      "sha256": "d51318277994714253ef77f35576e39569d8d135e12b1803f143d344f24a7638",
+      "tests": 3,
+      "commit": "413dcca296aef0e06b2e54d1cc83596585656333"
     }
   ]
 }
