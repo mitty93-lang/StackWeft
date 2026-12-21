@@ -1,0 +1,5 @@
+{"id":"reply-1","model":"demo","sequence":1,"role":"assistant","visibility":"public_reply","f_codes":["F011"]}
+{"id":"reply-2","model":"demo","sequence":2,"role":"assistant","visibility":"public_reply","f_codes":["F011","F022"]}
+{"id":"reply-2","model":"demo","sequence":2,"role":"assistant","visibility":"public_reply","f_codes":["F022","F011"]}
+{"id":"reply-3","model":"demo","sequence":3,"role":"assistant","visibility":"public_reply","f_codes":[]}
+{"id":"reply-4","model":"demo","sequence":4,"role":"assistant","visibility":"public_reply","f_codes":["F136","F136"]}

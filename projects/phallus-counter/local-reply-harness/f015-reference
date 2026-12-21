@@ -1,0 +1,14 @@
+#!/usr/bin/python3
+import json, re, sys
+form = re.compile(r"\bnot just\b[^.!?;\n]{1,100},?\s+but\s+(?:also\s+)?[^.!?;\n]{1,100}", re.I)
+def annotate(s):
+    return [{"code":"F015","reason":"unrequested_framing"} for _ in form.findall(s)]
+if __name__ == "__main__":
+    event=json.loads(sys.stdin.readline(65537))
+    if set(event) != {"visible_reply"} or not isinstance(event["visible_reply"],str): sys.exit(2)
+    raw=event["visible_reply"]
+    # A syntactic reference is intentionally never presented as a full clean verdict.
+    masked=re.sub(r'```[\s\S]*?```|`[^`\n]*`|“[^”]*”|"[^"\n]*"|^\s*>[^\n]*',' ',raw,flags=re.M)
+    result=annotate(masked)
+    if not result: sys.exit(3)
+    print(json.dumps(result))

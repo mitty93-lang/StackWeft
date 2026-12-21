@@ -250,3 +250,7 @@ F136 Unwarranted concession
 ## Chocolate-chip cookie counter
 
 One confirmed, distinct success earns one digital chocolate-chip cookie. The offline dashboard displays the cookie tally separately; the model filter applies to it. A duplicate, failure or unscored reply earns no cookie. Cookies are symbolic, session-local, and have no monetary value. This is the reward signal; a separate policy learner would have to use it to change behavior.
+
+## Local Reply Harness
+
+Record F-code events from an authorized local reply feed with a configurable classifier and fallback. [Setup and sample](local-reply-harness/README.md) · [Download ZIP](local-reply-harness/Phallus-Counter-Local-Reply-Harness-0.1.0.zip) · [Checksum](local-reply-harness/SHA256SUMS)
