@@ -2431,6 +2431,16 @@
       "sha256": "68653a4df63a74c8c45863cb86f37425ea41f810342d496bb495c629bdbbc3bf",
       "tests": 3,
       "commit": "d3f099cfbfa22d300e800792b15a32f62302f359"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylosstariff",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylosstariff/v0.1.0",
+      "zip": "releases/batchcapacitylosstariff/StackWeft-batchcapacitylosstariff-v0.1.0.zip",
+      "sha256": "53a92c68c34f1b5944867ccbc3041cd4f7ce718a8f2cff28b474536f2b1fc98f",
+      "tests": 3,
+      "commit": "893c53ed00f147d6e23a5e5c53320ef7227aebee"
     }
   ]
 }
