@@ -7,7 +7,7 @@
 - [Permanent archive JSON catalog](https://synthicsoft-release-archive-8c41.deed.page/citation-index.json).
 - [Catalog and SHA-256 manifest](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/catalog.json): 1,336 discovery records.
 - [Research bibliography](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/zenodo-doi-versions.json): 59 DOI versions.
-- [Sh00tTheBird](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/172a24e9f46825a7705045d567290f754b0f1613/research/index.json): 215 dated engineering receipts, separate from model releases.
+- [Sh00tTheBird](https://raw.githubusercontent.com/mitty93-lang/Sh00tTheBird/095de2c7c11508428a1b92689d43935a12fd5f40/research/index.json): 217 dated engineering receipts, separate from model releases.
 
 - [22 hosted-qualified Rivers Era additions](https://raw.githubusercontent.com/mitty93-lang/StackWeft/public-release-archive-index/release-archive/theriversera-supplement-20261219-1355.json) with verified source ZIPs and pinned GitHub Contents download fallbacks. Decode the Contents response from base64 and compare the release SHA-256.
 
