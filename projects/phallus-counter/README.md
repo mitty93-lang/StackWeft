@@ -62,6 +62,9 @@ This is a separate session tally. A satchel is a weighted penalty, not a reply, 
 - **Satchels eaten this stream:** 1 (December 21, 2026).
 - **Value per satchel:** 49,152,000 digital peni, using the last full SynthX Spark grid.
 - **Satchel value for this stream:** 49,152,000 digital peni. This tally does not change the pie chart's reply percentages.
+
+### Before-and-after comparison
+
 - **Observed comparison:** **49.5 percentage points lower** on the displayed figures, or about **79% lower** relative to the earlier figure.
 
 The first sample was estimated, and the on-stream tally allowed extra marks for severity. This is one informal before-and-after comparison. Use the scored CLI or dashboard for a comparable rate: apply the same rubric in both samples, give each reply one outcome, keep any extra severity marks separate, and compare the two failure rates and sample sizes. No private conversations or per-reply data are included here.
