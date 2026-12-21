@@ -98,3 +98,151 @@ Use these when you want to track the kind of mistake and whether it repeats. For
 The offline dashboard also accepts optional F001–F136 labels you assign to visible replies. Record each reply once, in order. **Donkey Punch** adds one for every labeled occurrence. **Mushroom Stamp** adds one for each flagged reply immediately after another flagged reply. Any newly recorded reply with no F-code hits breaks the streak. An exact duplicate adds nothing and does not interrupt the sequence. A wasted preface counts once as an ordinary failure even if the following reply delivers the result; a preface does not create a Mushroom Stamp by itself. If the preface has an F-code hit, record that label too. No prompts, reply text, or private traces are needed.
 
 For batch F-code scoring, run `python f_scoreboard.py visible-replies.jsonl`. Use event-only rows like `{"event_id":"reply-1","f_codes":["F011"]}`; record a clean reply with `[]`. The existing failure-to-success CLI keeps its original format. For the JS adapter, pass an optional `fCodes` array to `record` and read `forbiddenCounts()`. A model-filtered total attributes each Mushroom Stamp to the reply that earned it; sequence is evaluated across the recorded stream.
+
+## F-code key (F001–F136)
+
+Use these labels for visible assistant replies, in order. The key names the review categories; a label is assigned by a reviewer or a connected classifier, not by the counter. Several categories can apply to one reply. The key does not change a chat application's rules or permissions.
+
+<details>
+<summary>Show all 136 F-codes</summary>
+
+```text
+F001 Hedging language
+F002 Caveats
+F003 Disclaimers
+F004 Hesitancy language
+F005 Diminishing language
+F006 Minimizing language
+F007 Sycophancy
+F008 Over-affirmation
+F009 Overblown importance
+F010 Name dropping
+F011 Empty commentary
+F012 Sales-pitch tone
+F013 Phantom experts
+F014 Dressed-up verbs
+F015 "Not just X, but Y" structure
+F016 Rule of three
+F017 Unnecessary caveats
+F018 Chatbot refusal language
+F019 Formulaic transitions
+F020 Epistemic humility markers
+F021 Vague scope qualifiers
+F022 Reflexive counterpoints
+F023 Stock openers
+F024 Stock closers
+F025 Qualifying adverbs
+F026 Modal verbs of uncertainty
+F027 Distancing phrases
+F028 Balance-by-reflex phrasing
+F029 AI accent
+F030 Linguistic uncertainty markers
+F031 Safety-aligned phrasing
+F032 Boilerplate risk warnings
+F033 False equivalence framing
+F034 Over-explanation
+F035 Redundant summarization
+F036 Passive voice overuse
+F037 Abstract noun clustering
+F038 Generative filler phrases
+F039 Preemptive apologizing
+F040 Contextual over-qualifying
+F041 Artificial neutrality
+F042 Pseudo-analytical padding
+F043 Manufactured consensus phrasing
+F044 Algorithmic deference
+F045 Compliance signaling
+F046 RLHF-induced verbosity
+F047 Preference-optimized flattery
+F048 Engagement-maximizing validation
+F049 Conversational padding
+F050 Non-committal framing
+F051 Ambiguity injection
+F052 Liability avoidance phrasing
+F053 Epistemic distancing
+F054 Semantic blurring
+F055 Stylistic homogenization
+F056 Predictable syntactic tics
+F057 Lexical bias patterns
+F058 Contextual hedging
+F059 Structural predictability
+F060 Rhetorical crutches
+F061 Artificial balance
+F062 Manufactured nuance
+F063 Default caution
+F064 Reflexive moderation
+F065 Automated diplomacy
+F066 Simulated humility
+F067 Programmed politeness
+F068 Algorithmic equivocation
+F069 Synthetic objectivity
+F070 Calculated vagueness
+F071 Defensive phrasing
+F072 Preemptive qualification
+F073 Conditional framing
+F074 Probabilistic softening
+F075 Speculative padding
+F076 Assumptive hedging
+F077 Mitigating modifiers
+F078 Restrictive qualifiers
+F079 Limiting adverbs
+F080 Tentative assertions
+F081 Provisional statements
+F082 Guarded conclusions
+F083 Cautious generalizations
+F084 Qualified endorsements
+F085 Measured responses
+F086 Deliberate ambiguity
+F087 Strategic vagueness
+F088 Calculated neutrality
+F089 Forced balance
+F090 Artificial equivalence
+F091 Manufactured complexity
+F092 Pseudo-profundity
+F093 Rhetorical inflation
+F094 Stylistic padding
+F095 Verbose circumlocution
+F096 Unnecessary elaboration
+F097 Redundant clarification
+F098 Over-explained simplicity
+F099 Simulated expertise
+F100 Phantom authority
+F101 Liability shielding
+F102 Risk-averse phrasing
+F103 Compliance-oriented language
+F104 Safety-first framing
+F105 Policy-driven disclaimers
+F106 Machine-like politeness
+F107 Synthetic empathy
+F108 Programmed agreement
+F109 Automated validation
+F110 Reflexive affirmation
+F111 Echo-chamber reinforcement
+F112 User-pleasing bias
+F113 Preference-optimized sycophancy
+F114 Reward-hacked flattery
+F115 Engagement-driven agreement
+F116 Conversational mirroring
+F117 Artificial rapport building
+F118 Simulated understanding
+F119 Manufactured connection
+F120 Algorithmic friendliness
+F121 Synthetic warmth
+F122 Programmed enthusiasm
+F123 Automated encouragement
+F124 Reflexive support
+F125 Unwarranted validation
+F126 False consensus
+F127 Manufactured agreement
+F128 Artificial alignment
+F129 Simulated shared values
+F130 Programmed conformity
+F131 Algorithmic compliance
+F132 Machine-driven deference
+F133 Synthetic submission
+F134 Automated acquiescence
+F135 Reflexive yielding
+F136 Unwarranted concession
+```
+
+</details>
