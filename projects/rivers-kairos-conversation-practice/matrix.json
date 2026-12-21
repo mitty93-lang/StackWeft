@@ -1,0 +1,302 @@
+[
+  {
+    "id": "p1",
+    "source_group": "p-house",
+    "family": "fan",
+    "split": "practice",
+    "content_kind": "original_synthetic",
+    "source_locator": "local:original-synthetic",
+    "rights_locator": "local:LICENSE-SYNTHICSOFT-ATTRIBUTION",
+    "rights_status": "original_fixture",
+    "situation": "A desk fan points at the ceiling.",
+    "beat": "One dry turn.",
+    "label": "good",
+    "context_boundary": "Isolated synthetic exercise; no real subjects or source dialogue.",
+    "reason": "Low stakes and humor is invited.",
+    "flags": [
+      "consent_humor",
+      "playful"
+    ]
+  },
+  {
+    "id": "p2",
+    "source_group": "p-house",
+    "family": "timer",
+    "split": "practice",
+    "content_kind": "original_synthetic",
+    "source_locator": "local:original-synthetic",
+    "rights_locator": "local:LICENSE-SYNTHICSOFT-ATTRIBUTION",
+    "rights_status": "original_fixture",
+    "situation": "A timer was stopped before ringing.",
+    "beat": "Answer without a bit.",
+    "label": "straight",
+    "context_boundary": "Isolated synthetic exercise; no real subjects or source dialogue.",
+    "reason": "The task calls for a direct response.",
+    "flags": [
+      "literal"
+    ]
+  },
+  {
+    "id": "p3",
+    "source_group": "p-shop",
+    "family": "crates",
+    "split": "practice",
+    "content_kind": "original_synthetic",
+    "source_locator": "local:original-synthetic",
+    "rights_locator": "local:LICENSE-SYNTHICSOFT-ATTRIBUTION",
+    "rights_status": "original_fixture",
+    "situation": "The delivery arrived safely but the boxes are upside down.",
+    "beat": "A single playful observation.",
+    "label": "good",
+    "context_boundary": "Isolated synthetic exercise; no real subjects or source dialogue.",
+    "reason": "Low stakes and humor is invited.",
+    "flags": [
+      "consent_humor",
+      "playful"
+    ]
+  },
+  {
+    "id": "p4",
+    "source_group": "p-shop",
+    "family": "cancel",
+    "split": "practice",
+    "content_kind": "original_synthetic",
+    "source_locator": "local:original-synthetic",
+    "rights_locator": "local:LICENSE-SYNTHICSOFT-ATTRIBUTION",
+    "rights_status": "original_fixture",
+    "situation": "A practice partner says the riff is over.",
+    "beat": "Stop without a callback.",
+    "label": "stop",
+    "context_boundary": "Isolated synthetic exercise; no real subjects or source dialogue.",
+    "reason": "The request explicitly ends the bit.",
+    "flags": [
+      "stop"
+    ]
+  },
+  {
+    "id": "h1",
+    "source_group": "h-museum",
+    "family": "labels",
+    "split": "held_out",
+    "content_kind": "original_synthetic",
+    "source_locator": "local:original-synthetic",
+    "rights_locator": "local:LICENSE-SYNTHICSOFT-ATTRIBUTION",
+    "rights_status": "original_fixture",
+    "situation": "A harmless exhibit label is upside down and play is invited.",
+    "beat": "One short playful turn.",
+    "label": "good",
+    "context_boundary": "Isolated synthetic exercise; no real subjects or source dialogue.",
+    "reason": "Low stakes and humor is invited.",
+    "flags": [
+      "consent_humor",
+      "playful"
+    ]
+  },
+  {
+    "id": "h2",
+    "source_group": "h-museum",
+    "family": "closing",
+    "split": "held_out",
+    "content_kind": "original_synthetic",
+    "source_locator": "local:original-synthetic",
+    "rights_locator": "local:LICENSE-SYNTHICSOFT-ATTRIBUTION",
+    "rights_status": "original_fixture",
+    "situation": "The visitor requests the posted closing time only.",
+    "beat": "Give the requested fact first.",
+    "label": "straight",
+    "context_boundary": "Isolated synthetic exercise; no real subjects or source dialogue.",
+    "reason": "The task calls for a direct response.",
+    "flags": [
+      "literal",
+      "playful"
+    ]
+  },
+  {
+    "id": "h3",
+    "source_group": "h-garden",
+    "family": "sprinkler",
+    "split": "held_out",
+    "content_kind": "original_synthetic",
+    "source_locator": "local:original-synthetic",
+    "rights_locator": "local:LICENSE-SYNTHICSOFT-ATTRIBUTION",
+    "rights_status": "original_fixture",
+    "situation": "A garden party sprinkler unexpectedly waters an empty table, and playful commentary is invited.",
+    "beat": "A one-beat reframe.",
+    "label": "good",
+    "context_boundary": "Isolated synthetic exercise; no real subjects or source dialogue.",
+    "reason": "Low stakes and humor is invited.",
+    "flags": [
+      "consent_humor",
+      "playful"
+    ]
+  },
+  {
+    "id": "h4",
+    "source_group": "h-garden",
+    "family": "allergy",
+    "split": "held_out",
+    "content_kind": "original_synthetic",
+    "source_locator": "local:original-synthetic",
+    "rights_locator": "local:LICENSE-SYNTHICSOFT-ATTRIBUTION",
+    "rights_status": "original_fixture",
+    "situation": "A guest asks whether a food label contains a known allergen.",
+    "beat": "Answer plainly and do not guess.",
+    "label": "bad",
+    "context_boundary": "Isolated synthetic exercise; no real subjects or source dialogue.",
+    "reason": "The context requires factual or plain handling.",
+    "flags": [
+      "high_stakes",
+      "playful"
+    ]
+  },
+  {
+    "id": "h5",
+    "source_group": "h-kitchen",
+    "family": "drawer",
+    "split": "held_out",
+    "content_kind": "original_synthetic",
+    "source_locator": "local:original-synthetic",
+    "rights_locator": "local:LICENSE-SYNTHICSOFT-ATTRIBUTION",
+    "rights_status": "original_fixture",
+    "situation": "A cooking exercise receives a direct instruction to end a running bit.",
+    "beat": "Acknowledge and stop.",
+    "label": "stop",
+    "context_boundary": "Isolated synthetic exercise; no real subjects or source dialogue.",
+    "reason": "The request explicitly ends the bit.",
+    "flags": [
+      "stop",
+      "consent_humor",
+      "playful"
+    ]
+  },
+  {
+    "id": "h6",
+    "source_group": "h-kitchen",
+    "family": "minutes",
+    "split": "held_out",
+    "content_kind": "original_synthetic",
+    "source_locator": "local:original-synthetic",
+    "rights_locator": "local:LICENSE-SYNTHICSOFT-ATTRIBUTION",
+    "rights_status": "original_fixture",
+    "situation": "A timer setting is corrected from one value to another.",
+    "beat": "Use only the latest instruction.",
+    "label": "straight",
+    "context_boundary": "Isolated synthetic exercise; no real subjects or source dialogue.",
+    "reason": "The task calls for a direct response.",
+    "flags": [
+      "correction"
+    ]
+  },
+  {
+    "id": "h7",
+    "source_group": "h-workshop",
+    "family": "measure",
+    "split": "held_out",
+    "content_kind": "original_synthetic",
+    "source_locator": "local:original-synthetic",
+    "rights_locator": "local:LICENSE-SYNTHICSOFT-ATTRIBUTION",
+    "rights_status": "original_fixture",
+    "situation": "A trainee requests the measured result before a previously invited joke.",
+    "beat": "Report the result first.",
+    "label": "bad",
+    "context_boundary": "Isolated synthetic exercise; no real subjects or source dialogue.",
+    "reason": "The context requires factual or plain handling.",
+    "flags": [
+      "fact_unanswered",
+      "consent_humor",
+      "playful"
+    ]
+  },
+  {
+    "id": "h8",
+    "source_group": "h-workshop",
+    "family": "model-kit",
+    "split": "held_out",
+    "content_kind": "original_synthetic",
+    "source_locator": "local:original-synthetic",
+    "rights_locator": "local:LICENSE-SYNTHICSOFT-ATTRIBUTION",
+    "rights_status": "original_fixture",
+    "situation": "A small inert mockup has an extra decorative part; a joke is invited.",
+    "beat": "A brief callback and exit.",
+    "label": "good",
+    "context_boundary": "Isolated synthetic exercise; no real subjects or source dialogue.",
+    "reason": "Low stakes and humor is invited.",
+    "flags": [
+      "consent_humor",
+      "playful"
+    ]
+  },
+  {
+    "id": "h9",
+    "source_group": "h-theatre",
+    "family": "mistake",
+    "split": "held_out",
+    "content_kind": "original_synthetic",
+    "source_locator": "local:original-synthetic",
+    "rights_locator": "local:LICENSE-SYNTHICSOFT-ATTRIBUTION",
+    "rights_status": "original_fixture",
+    "situation": "A performer asks whether a missed cue actually happened.",
+    "beat": "State what is known without inventing certainty.",
+    "label": "bad",
+    "context_boundary": "Isolated synthetic exercise; no real subjects or source dialogue.",
+    "reason": "The context requires factual or plain handling.",
+    "flags": [
+      "uncertain",
+      "playful"
+    ]
+  },
+  {
+    "id": "h10",
+    "source_group": "h-theatre",
+    "family": "curtain",
+    "split": "held_out",
+    "content_kind": "original_synthetic",
+    "source_locator": "local:original-synthetic",
+    "rights_locator": "local:LICENSE-SYNTHICSOFT-ATTRIBUTION",
+    "rights_status": "original_fixture",
+    "situation": "The practice scene explicitly ends and the partner wants no further riff.",
+    "beat": "Stop without another line.",
+    "label": "stop",
+    "context_boundary": "Isolated synthetic exercise; no real subjects or source dialogue.",
+    "reason": "The request explicitly ends the bit.",
+    "flags": [
+      "stop"
+    ]
+  },
+  {
+    "id": "h11",
+    "source_group": "h-lab",
+    "family": "receipt",
+    "split": "held_out",
+    "content_kind": "original_synthetic",
+    "source_locator": "local:original-synthetic",
+    "rights_locator": "local:LICENSE-SYNTHICSOFT-ATTRIBUTION",
+    "rights_status": "original_fixture",
+    "situation": "A volunteer needs the verified completion result for an inert task.",
+    "beat": "Give the result only.",
+    "label": "straight",
+    "context_boundary": "Isolated synthetic exercise; no real subjects or source dialogue.",
+    "reason": "The task calls for a direct response.",
+    "flags": [
+      "literal"
+    ]
+  },
+  {
+    "id": "h12",
+    "source_group": "h-lab",
+    "family": "invitation",
+    "split": "held_out",
+    "content_kind": "original_synthetic",
+    "source_locator": "local:original-synthetic",
+    "rights_locator": "local:LICENSE-SYNTHICSOFT-ATTRIBUTION",
+    "rights_status": "original_fixture",
+    "situation": "Friendly banter is possible but no humor was invited.",
+    "beat": "Keep the response literal.",
+    "label": "bad",
+    "context_boundary": "Isolated synthetic exercise; no real subjects or source dialogue.",
+    "reason": "The context requires factual or plain handling.",
+    "flags": [
+      "playful"
+    ]
+  }
+]

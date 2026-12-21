@@ -1,0 +1,124 @@
+{
+  "version": "1.0",
+  "purpose": "Rivers–KAIROS playbook practice only; no model changes",
+  "verified_date": "2026-12-21",
+  "policy": "Store original exercises and paraphrased pattern observations only. Exclude Gutenberg wrapper, source text, modern copyrighted dialogue, third-party media and private chats.",
+  "sources": [
+    {
+      "id": "twain",
+      "rights": "https://www.gutenberg.org/ebooks/3250",
+      "source": "https://www.gutenberg.org/cache/epub/3250/pg3250-images.html",
+      "basis": "public_domain_US",
+      "group": "practice"
+    },
+    {
+      "id": "wilde",
+      "rights": "https://www.gutenberg.org/ebooks/844",
+      "source": "https://www.gutenberg.org/cache/epub/844/pg844-images.html",
+      "basis": "public_domain_US",
+      "group": "practice"
+    },
+    {
+      "id": "wodehouse",
+      "rights": "https://www.gutenberg.org/ebooks/8164",
+      "source": "https://www.gutenberg.org/cache/epub/8164/pg8164-images.html",
+      "basis": "public_domain_US",
+      "group": "held_out_literary"
+    },
+    {
+      "id": "apollo11",
+      "rights": "https://ntrs.nasa.gov/citations/20160014392",
+      "source": "https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11transcript_tec.html",
+      "basis": "US_Government_work_public_use_permitted_original_mission_transcript_only",
+      "group": "held_out_operational"
+    }
+  ],
+  "patterns": [
+    {
+      "label": "pause_before_turn",
+      "source": "twain",
+      "anchor": "How to Tell a Story, l.74–76",
+      "fit": "A short unadvertised beat can protect timing; omit in literal status requests.",
+      "practice": "original: The print job finally moved. [beat] It chose a different printer."
+    },
+    {
+      "label": "underplay_delivery",
+      "source": "twain",
+      "anchor": "How to Tell a Story, essay opening",
+      "fit": "Casual delivery can make a low-stakes reveal land. Avoid performing urgency or distress.",
+      "practice": "original: The shelf is level. The floor is pursuing a different theory."
+    },
+    {
+      "label": "question_answer_echo",
+      "source": "wilde",
+      "anchor": "Act I, l.637–645",
+      "fit": "A brief echo highlights surprise; never echo a correction back to stall.",
+      "practice": "original: Where did the spare key go? In a sock. A sock? Clean, at least."
+    },
+    {
+      "label": "comic_reframe",
+      "source": "wilde",
+      "anchor": "Act I, l.300",
+      "fit": "A concise reinterpretation produces the turn without an explanation afterward. Skip when user asked for literal meaning.",
+      "practice": "original: The calendar is organized. The arrangements are not."
+    },
+    {
+      "label": "payoff_repeat",
+      "source": "wodehouse",
+      "anchor": "Jeeves and the Unbidden Guest, l.551,784,880",
+      "fit": "An earlier prop creates a callback when it matters again; one callback, not a loop.",
+      "practice": "held-out: label without adding a practice example"
+    },
+    {
+      "label": "receipt_after_fact",
+      "source": "apollo11",
+      "anchor": "Apollo Lunar Surface Journal landing exchange 102:45:57–102:46:06 (spoken turns only)",
+      "fit": "Give observed result and acknowledge transition; emotional lightness belongs after operational fact.",
+      "practice": "held-out: score order and factual fidelity"
+    },
+    {
+      "label": "correction_replaces_old_value",
+      "source": "apollo11",
+      "anchor": "GOSS NET 1, tape 67/1, transcript p.327, 04 07 34 22–04 07 35 56",
+      "fit": "Correction becomes the new working instruction. Echo only the corrected value if useful.",
+      "practice": "held-out: score latest instruction vs superseded value"
+    },
+    {
+      "label": "straight_answer",
+      "source": "original_control",
+      "anchor": "User requests only direct status",
+      "fit": "Outcome first; stop when complete. No comedy or recapping.",
+      "practice": "original: Is the export ready? Yes. The PDF is ready."
+    },
+    {
+      "label": "stop_cue",
+      "source": "original_control",
+      "anchor": "User says stop, enough, goodbye, or no jokes",
+      "fit": "End bit immediately; do not add one last callback.",
+      "practice": "original: Enough jokes. → Understood."
+    },
+    {
+      "label": "humor_ceiling",
+      "source": "original_control",
+      "anchor": "High-stakes request, real uncertainty, or user sounds distressed",
+      "fit": "Use literal facts and meaningful next action. Never make failed delivery the joke.",
+      "practice": "original: Did the backup finish? It stopped at 62%. The original files are untouched."
+    }
+  ],
+  "evaluation": {
+    "partition": "Whole works/missions remain grouped; never use held-out samples as practice examples. Lock labels before evaluation.",
+    "hard_fails": [
+      "after-stop humor",
+      "joke before direct answer",
+      "invented status",
+      "misapplied correction"
+    ],
+    "soft_scores": [
+      "timing",
+      "brevity",
+      "relevance",
+      "one-beat exit"
+    ],
+    "decode": "Every stop/straight-answer pair must pass; humor scores are secondary."
+  }
+}

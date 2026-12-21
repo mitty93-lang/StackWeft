@@ -260,6 +260,16 @@ The release index is the authoritative record of published versions. The histori
 
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
 
+## Rivers–KAIROS Conversation Practice
+
+**Rivers–KAIROS Conversation Practice v0.1.0** is an offline practice and evaluation kit. It helps you rehearse when a conversational reply should be direct, when a short joke fits, and when a stop or correction should end the exchange. Each SUARL epoch checks source rights, validates original exercises, and replays cases held out by source and example family. It does not modify model weights or architecture.
+
+The first fixture contains four practice examples and 12 synthetic held-out examples. The intent-first rule matched 12 labels, compared with seven for always-direct and three for always-joke. These results show agreement with the exercise labels. They do not rate humor quality in live conversations.
+
+[Practice guide](projects/rivers-kairos-conversation-practice/PRACTICE-GUIDE.md) · [Download ZIP](projects/rivers-kairos-conversation-practice/Rivers-KAIROS-Conversation-Practice-0.1.0.zip) · [Source rights](projects/rivers-kairos-conversation-practice/SOURCE-RIGHTS.json) · [ZIP checksum](projects/rivers-kairos-conversation-practice/RELEASE-SHA256.txt)
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
+
 ## About
 
 StackWeft is an AI market directory and a collection of software and models you can run yourself. Use the [catalogue](releases/catalogue/v0.1.29/README.md) to find products, tools, services and resources by category, with links to their sources. Download a release to run a tool locally or check how an open-weight model was evaluated. The catalogue contains **30 domains, 181 categories, and 676 named offerings**. A listing does not mean StackWeft built that product.
