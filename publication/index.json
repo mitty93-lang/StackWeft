@@ -2391,6 +2391,16 @@
       "sha256": "ccbfb898ed209fd223880cc10f5cee353c12e85c721f320cca455ac49fdd32fe",
       "tests": 3,
       "commit": "4721224049e29dd5a780c8364b400bedf56fe37c"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossdeadline",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossdeadline/v0.1.0",
+      "zip": "releases/batchcapacitylossdeadline/StackWeft-batchcapacitylossdeadline-v0.1.0.zip",
+      "sha256": "0270a0de8c36f223bd1a860446a645c258638f0b58537a00ee33ee0665a18adf",
+      "tests": 3,
+      "commit": "7143f27e0b1db71c2bc621004496780f862fb578"
     }
   ]
 }
