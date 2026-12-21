@@ -32,6 +32,18 @@ Event IDs are globally unique within each run. The first occurrence counts; an e
 - **Failure rate:** `F/(F+S)`; undefined where there were no scored events. A success-only run has a defined zero failure rate.
 - JSON represents rational values as exact numerator/denominator objects without rounding and emits `null` for undefined values. Totals and per-model summaries are included. The synthetic example totals **2 digital peni**, F:S **2:2**, failure rate **2/4**, and one unscored event.
 
+## What the counter helps you measure
+
+Phallus Counter makes a flagged reply visible immediately. Mark the outcome once, then use the running count to see whether the same mistake keeps coming back. The offline dashboard shows successes and failures; it also shows the failure-to-success ratio, failure rate, and a projection at a threshold you choose.
+
+### Observed stream check
+
+- **Before the counter:** an estimated **63% failed / 37% successful** over **190 replies**.
+- **With the counter:** **66 individual counter marks** across approximately **490 spoken replies**. That is **13.5 marks per 100 replies**, excluding the unquantified satchel.
+- **Observed comparison:** **49.5 percentage points lower** on the displayed figures, or about **79% lower** relative to the earlier figure.
+
+The first sample was estimated, and the on-stream tally allowed extra marks for severity. This is one informal before-and-after comparison. Use the scored CLI or dashboard for a comparable rate: apply the same rubric in both samples, give each reply one outcome, keep any extra severity marks separate, and compare the two failure rates and sample sizes. No private conversations or per-reply data are included here.
+
 ## License
 
 See [LICENSE-SYNTHICSOFT-ATTRIBUTION](LICENSE-SYNTHICSOFT-ATTRIBUTION). The software counts externally assigned outcomes; it does not judge model replies or infer comparative model quality.
