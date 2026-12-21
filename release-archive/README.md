@@ -2,7 +2,7 @@
 
 Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Source archive snapshot: 2026-12-19T02:55:36+00:00.
 
-The discovery catalog lists 1,336 release records and 59 Zenodo DOI versions. The permanent archive snapshot contains 1,302 release records. The 217 Sh00tTheBird engineering receipts are tracked separately from model releases. Follow each entry to the original documentation, exact source commit and download when recorded. This index does not rehost the ZIP bytes.
+The discovery catalog lists 1,338 release records and 59 Zenodo DOI versions. The permanent archive snapshot contains 1,302 release records. The 217 Sh00tTheBird engineering receipts are tracked separately from model releases. Follow each entry to the original documentation, exact source commit and download when recorded. This index does not rehost the ZIP bytes.
 
 - [Permanent Synthicsoft Release Archive](https://synthicsoft-release-archive-8c41.deed.page/)
 - [Permanent archive JSON catalog](https://synthicsoft-release-archive-8c41.deed.page/citation-index.json)
@@ -85,3 +85,5 @@ The discovery catalog lists 1,336 release records and 59 Zenodo DOI versions. Th
 Some public source records are older editions. Where a digest is supplied, compare it to the file you actually retrieved. Use the release documentation to understand qualification and any redistribution terms.
 
 Rivers Era hosted-qualified supplement: [22 new source downloads](theriversera-supplement-20261219-1355.json). The permanent Deed snapshot remains at 1,302 records until its scheduled in-place refresh.
+| SENTINEL | 1 | [sentinel-supplement-20261221-0055.json](sentinel-supplement-20261221-0055.json) |
+| DeepThan0sSnap | 1 | [deepthan0ssnap-supplement-20261221-0055.json](deepthan0ssnap-supplement-20261221-0055.json) |
