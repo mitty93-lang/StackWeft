@@ -1,0 +1,146 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "evidence": {
+    "sparseloom": {
+      "baseline_differs": true,
+      "batch_count": 1,
+      "heldout_rows": 237,
+      "native_parity": "exact decoded outputs",
+      "published_result_sha256s": [
+        "3acdbd0292b9c5af5946266ad7dd02790be6a4ac247d164b823e20e636666e88"
+      ],
+      "queued_before_promotion_kept_original": true,
+      "restored": "published"
+    },
+    "weightvault": {
+      "baseline_differs": true,
+      "batch_count": 4,
+      "heldout_rows": 3976,
+      "native_parity": "exact decoded outputs",
+      "published_result_sha256s": [
+        "986d5fcd70dd8c53fe1afea28a8e4b52836323954186f730bf47e11bbde80960",
+        "986d5fcd70dd8c53fe1afea28a8e4b52836323954186f730bf47e11bbde80960",
+        "986d5fcd70dd8c53fe1afea28a8e4b52836323954186f730bf47e11bbde80960",
+        "8286aa468568e6c323e5b613a6ded2e9f33a530045b1b6def25ce31472b60e3a"
+      ],
+      "queued_before_promotion_kept_original": true,
+      "restored": "published"
+    }
+  },
+  "inventory": {
+    "active": [
+      {
+        "name": "sparseloom",
+        "previous": "comparison",
+        "version": "published"
+      },
+      {
+        "name": "weightvault",
+        "previous": "comparison",
+        "version": "published"
+      }
+    ],
+    "events": [
+      {
+        "event_id": 1,
+        "name": "sparseloom",
+        "other": null,
+        "verb": "register",
+        "version": "published"
+      },
+      {
+        "event_id": 2,
+        "name": "sparseloom",
+        "other": null,
+        "verb": "register",
+        "version": "comparison"
+      },
+      {
+        "event_id": 3,
+        "name": "sparseloom",
+        "other": null,
+        "verb": "promote",
+        "version": "published"
+      },
+      {
+        "event_id": 4,
+        "name": "sparseloom",
+        "other": "published",
+        "verb": "promote",
+        "version": "comparison"
+      },
+      {
+        "event_id": 5,
+        "name": "sparseloom",
+        "other": "comparison",
+        "verb": "rollback",
+        "version": "published"
+      },
+      {
+        "event_id": 6,
+        "name": "weightvault",
+        "other": null,
+        "verb": "register",
+        "version": "published"
+      },
+      {
+        "event_id": 7,
+        "name": "weightvault",
+        "other": null,
+        "verb": "register",
+        "version": "comparison"
+      },
+      {
+        "event_id": 8,
+        "name": "weightvault",
+        "other": null,
+        "verb": "promote",
+        "version": "published"
+      },
+      {
+        "event_id": 9,
+        "name": "weightvault",
+        "other": "published",
+        "verb": "promote",
+        "version": "comparison"
+      },
+      {
+        "event_id": 10,
+        "name": "weightvault",
+        "other": "comparison",
+        "verb": "rollback",
+        "version": "published"
+      }
+    ],
+    "models": [
+      {
+        "adapter": "sparseloom-json-v1",
+        "name": "sparseloom",
+        "pin": "67886a4958c140daec5d98fa18d9a3e6ce94d02b82e7952e7c80d4b482c05e14",
+        "revoked": 0,
+        "version": "comparison"
+      },
+      {
+        "adapter": "sparseloom-json-v1",
+        "name": "sparseloom",
+        "pin": "760ec063af251cf259f64977e44bc5b9fc8e2ce93c9b6bc7611cebed6dfabf43",
+        "revoked": 0,
+        "version": "published"
+      },
+      {
+        "adapter": "weightvault-f64-v1",
+        "name": "weightvault",
+        "pin": "617c3d621066d281d103451dfa7fc89ae0b84041eb86dea0366a9aa492172351",
+        "revoked": 0,
+        "version": "comparison"
+      },
+      {
+        "adapter": "weightvault-f64-v1",
+        "name": "weightvault",
+        "pin": "6da18346f2958e6a4a271b4872e3c737174cb9cdeaba03ad6c9404f9091866fc",
+        "revoked": 0,
+        "version": "published"
+      }
+    ]
+  }
+}
