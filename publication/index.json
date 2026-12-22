@@ -2451,6 +2451,16 @@
       "sha256": "d51318277994714253ef77f35576e39569d8d135e12b1803f143d344f24a7638",
       "tests": 3,
       "commit": "413dcca296aef0e06b2e54d1cc83596585656333"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "localbatch-native-replay",
+      "version": "0.1.0",
+      "source": "releases/localbatch-native-replay/v0.1.0",
+      "zip": "releases/localbatch-native-replay/StackWeft-LocalBatch-Native-Replay-v0.1.0.zip",
+      "sha256": "116da800d3326199be78dd691c6816516a1bc8258838d296001635fd3b02fcd6",
+      "tests": 2,
+      "commit": "4bd3e8d41aa257d4789b388249ec8a30b2401a6e"
     }
   ]
 }

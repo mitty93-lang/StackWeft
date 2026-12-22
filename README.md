@@ -210,6 +210,8 @@
 
 **LocalBatch Receipt Check v0.1.0 (SW-09-07).** Check whether a saved batch scoring result matches the batch and model version you expected. It returns a consistency result without running the model. [Instructions](releases/localbatch-receipt-check/v0.1.0/README.md) · [Download ZIP](releases/localbatch-receipt-check/StackWeft-localbatch-receipt-check-v0.1.0.zip).
 
+**LocalBatch Native Replay Check v0.1.0 (SW-09-07).** Rerun a saved inference batch against its independently pinned model and compare the new output with the recorded result. The offline command distinguishes a match, an output discrepancy, and invalid evidence. [Instructions](releases/localbatch-native-replay/v0.1.0/README.md) · [Download ZIP](releases/localbatch-native-replay/StackWeft-LocalBatch-Native-Replay-v0.1.0.zip).
+
 **Release status:** v0.1.0 is public. The private-candidate wording in the original package README describes its earlier review status. The published ZIP and checksum are unchanged.
 
 **Previous indexed addition:** [PortStencil v0.1.0](releases/portstencil/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/de96610c5c18bd2579c85b3e35bd871a8e341891/releases/portstencil/StackWeft-portstencil-v0.1.0.zip) · [Model card](models/portstencil-v0.1.0/MODEL-CARD.md). Find old Python imports and syntax to review without running or changing source. An independently evaluated model distinguishes archived source styles, not runtime compatibility.
