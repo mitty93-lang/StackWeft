@@ -1,0 +1,10 @@
+test_exact_noaa_accounting (test_error_account.Explain.test_exact_noaa_accounting) ... ok
+test_wrong_audit_pin (test_error_account.Explain.test_wrong_audit_pin) ... ok
+test_exact_79_cases (test_month_sensitivity.Sensitivity.test_exact_79_cases) ... ok
+test_wrong_pin (test_month_sensitivity.Sensitivity.test_wrong_pin) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.945s
+
+OK
+Independent exact retained-month subsets: 79

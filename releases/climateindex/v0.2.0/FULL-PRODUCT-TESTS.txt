@@ -1,0 +1,29 @@
+test_full_native_workbench (test_climate_workbench.Test.test_full_native_workbench) ... ok
+test_catalogue_cli (test_climateindex.TestClimateIndex.test_catalogue_cli) ... ok
+test_duplicate_and_gap (test_climateindex.TestClimateIndex.test_duplicate_and_gap) ... ok
+test_holdout_and_model_selection (test_climateindex.TestClimateIndex.test_holdout_and_model_selection) ... ok
+test_interval_bounds (test_climateindex.TestClimateIndex.test_interval_bounds) ... ok
+test_invalid_weights (test_climateindex.TestClimateIndex.test_invalid_weights) ... ok
+test_model_slice_cli (test_climateindex.TestClimateIndex.test_model_slice_cli) ... ok
+test_plain_slice (test_climateindex.TestClimateIndex.test_plain_slice) ... ok
+test_receipt_replay (test_climateindex.TestClimateIndex.test_receipt_replay) ... ok
+test_source_identity (test_climateindex.TestClimateIndex.test_source_identity) ... ok
+test_tampered_receipt (test_climateindex.TestClimateIndex.test_tampered_receipt) ... ok
+test_train_exact (test_climateindex.TestClimateIndex.test_train_exact) ... ok
+test_wrong_source_hash (test_climateindex.TestClimateIndex.test_wrong_source_hash) ... ok
+test_wrong_unit (test_climateindex.TestClimateIndex.test_wrong_unit) ... ok
+test_exact_noaa_accounting (test_error_account.Explain.test_exact_noaa_accounting) ... ok
+test_wrong_audit_pin (test_error_account.Explain.test_wrong_audit_pin) ... ok
+test_exact_79_cases (test_month_sensitivity.Sensitivity.test_exact_79_cases) ... ok
+test_wrong_pin (test_month_sensitivity.Sensitivity.test_wrong_pin) ... ok
+test_2025_stays_opt_in_and_new_files_do_not_refit (test_vintage_audit.VintageAudit.test_2025_stays_opt_in_and_new_files_do_not_refit) ... ok
+test_cli_matches_checked_in_report_and_receipt (test_vintage_audit.VintageAudit.test_cli_matches_checked_in_report_and_receipt) ... ok
+test_frozen_weights_remain_pinned_even_when_schema_is_valid (test_vintage_audit.VintageAudit.test_frozen_weights_remain_pinned_even_when_schema_is_valid) ... ok
+test_independent_exact_decimal_data_and_all_six_methods (test_vintage_audit.VintageAudit.test_independent_exact_decimal_data_and_all_six_methods) ... ok
+test_new_but_modified_vintage_and_tampered_receipt_rejected (test_vintage_audit.VintageAudit.test_new_but_modified_vintage_and_tampered_receipt_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 2.863s
+
+OK
+Independent exact retained-month subsets: 79

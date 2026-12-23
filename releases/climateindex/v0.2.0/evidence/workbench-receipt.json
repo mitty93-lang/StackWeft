@@ -1,0 +1,30 @@
+{
+  "author": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "default_changed": false,
+  "files": {
+    "error-account.json": "1a9289b5729cf21f6bf74f51d96751fdb1f08fb3e76f54ea8a95dcf34b5e7014",
+    "frozen-evaluation.json": "127e6ab5563bc1a2c16e74b0b668c437cdbd9b181601ac11be89e823e32daa2e",
+    "historical-months.csv": "e985c6b97972ff6ba9b5901fcd8e694847cba76a19afdc3fe542e4ee6199094b",
+    "month-sensitivity.json": "63d46e6de1fab45dedeb89f33ed20b277bc0d89bf3eb4650e9c6c2aa4098cdc8",
+    "vintage-audit.json": "3377c346cab5ad841227684bf5fa83d7a38e7cb1657f29e28432d6a7a6f280e0",
+    "yearly-mae.csv": "960bc4eb1ea8e66965e282b7dbefb31e465a9f07c7a902b54a3d50dd94069cc3"
+  },
+  "historical_holdout_months": 180,
+  "later_months": 12,
+  "methods": [
+    "seasonal",
+    "recent30",
+    "linear",
+    "linear20",
+    "linear40",
+    "pooled"
+  ],
+  "original_fit_reproduced_exact": true,
+  "reproduced_fit_artifacts": 4,
+  "schema": "climateindex.workbench.v1",
+  "scope": "Retrospective frozen historical reference audit, not future forecasting or model selection",
+  "source_months": 1572,
+  "source_sha256": "6e64337822c03dd2ef01c8039eba2ce88240d1b0ebc7eecd41baf34939137e6d",
+  "weights_sha256": "737e51917e09776667e769853ba016f342d1015a75727bc02aa1825f1edda495",
+  "yearly_rows": 16
+}

@@ -1,0 +1,43 @@
+{
+  "annual_absolute_error_difference_f": "0.39791562",
+  "default_changed": false,
+  "pooled_minus_linear40_mean_abs_error_f": "0.03315964",
+  "quarters": [
+    {
+      "absolute_error_difference_f": "-4.57364439",
+      "linear40_lower": 1,
+      "months": 3,
+      "period": "2025-Q1",
+      "pooled_lower": 2,
+      "ties": 0
+    },
+    {
+      "absolute_error_difference_f": "1.16057454",
+      "linear40_lower": 3,
+      "months": 3,
+      "period": "2025-Q2",
+      "pooled_lower": 0,
+      "ties": 0
+    },
+    {
+      "absolute_error_difference_f": "1.14790876",
+      "linear40_lower": 2,
+      "months": 3,
+      "period": "2025-Q3",
+      "pooled_lower": 1,
+      "ties": 0
+    },
+    {
+      "absolute_error_difference_f": "2.66307671",
+      "linear40_lower": 2,
+      "months": 3,
+      "period": "2025-Q4",
+      "pooled_lower": 1,
+      "ties": 0
+    }
+  ],
+  "refit_performed": false,
+  "schema": "climateindex.frozen-reference-error-account.v1",
+  "scope": "retrospective accounting, not a model selection rule",
+  "vintage_receipt_sha256": "3377c346cab5ad841227684bf5fa83d7a38e7cb1657f29e28432d6a7a6f280e0"
+}
