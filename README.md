@@ -1,6 +1,9 @@
 # StackWeft
 
-**Latest indexed release: BatchCapacityLossTariff v0.1.0.** Minimize weighted transfer and receiving costs under a spending cap and exact success target for reserved inference slots. [Quickstart](releases/batchcapacitylosstariff/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/893c53ed00f147d6e23a5e5c53320ef7227aebee/releases/batchcapacitylosstariff/StackWeft-batchcapacitylosstariff-v0.1.0.zip) · [Release receipt](publication/batchcapacitylosstariff-v0.1.0.json).
+**Latest indexed release: LocalBatch v0.2.0.** Complete offline SW-09-07 batch-inference application upgrade: exact version pins, coordinated model groups, reviewed promotion/rollback, source-aligned result exports and durable backup/recovery. Exact native parity across 4,213 rows, 40 tests passed. [Quickstart](releases/localbatch/v0.2.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/09313d5f9c8a5fddd0d52cb0a5a139724be27ad5/releases/localbatch/StackWeft-LocalBatch-v0.2.0.zip) · [Release receipt](publication/localbatch-v0.2.0.json).
+
+
+**Previous indexed release: BatchCapacityLossTariff v0.1.0.** Minimize weighted transfer and receiving costs under a spending cap and exact success target for reserved inference slots. [Quickstart](releases/batchcapacitylosstariff/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/893c53ed00f147d6e23a5e5c53320ef7227aebee/releases/batchcapacitylosstariff/StackWeft-batchcapacitylosstariff-v0.1.0.zip) · [Release receipt](publication/batchcapacitylosstariff-v0.1.0.json).
 
 **Previous indexed release: BatchCapacityLossSplit v0.1.0.** Minimize total transfer and receiving increments under a fixed unit budget and exact success target for reserved inference slots. [Quickstart](releases/batchcapacitylosssplit/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d3f099cfbfa22d300e800792b15a32f62302f359/releases/batchcapacitylosssplit/StackWeft-batchcapacitylosssplit-v0.1.0.zip) · [Release receipt](publication/batchcapacitylosssplit-v0.1.0.json).
 

@@ -1,0 +1,38 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-23T23:05:00Z",
+  "base_commit": "e0669d8e755e9cf5c9566e60e05e34e23d9631b2",
+  "artifact_commit": "09313d5f9c8a5fddd0d52cb0a5a139724be27ad5",
+  "release": {
+    "license": "LicenseRef-NULLIFY-Attribution-1.0",
+    "id": "localbatch",
+    "version": "0.2.0",
+    "source": "releases/localbatch/v0.2.0",
+    "zip": "releases/localbatch/StackWeft-LocalBatch-v0.2.0.zip",
+    "sha256": "78320695ac844c148c608f7be28afcb7274629a7cdc3d3f908cad72f8595fe89",
+    "tests": 40,
+    "commit": "09313d5f9c8a5fddd0d52cb0a5a139724be27ad5"
+  },
+  "archive_bytes": 221817,
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "catalogue_id": "SW-09-07",
+  "product_type": "additive full product upgrade",
+  "prior_archive_sha256": "46137aea703d61b9dd52244f8c490d736730a5a42aa3eec6b9e0e4d6a5418ed0",
+  "independent_review": {
+    "decision": "PASS",
+    "candidate_sha256": "78320695ac844c148c608f7be28afcb7274629a7cdc3d3f908cad72f8595fe89",
+    "manifest_entries": 190,
+    "native_rows": 4213,
+    "datasets": 5,
+    "versions": 4,
+    "regression_tests": 18,
+    "benchmark_trials": 5,
+    "deterministic_rebuild": true,
+    "restored_replay_exact": true,
+    "license_verified": true,
+    "prior_grant_preserved": true,
+    "review_receipt_sha256": "3d06913b9b1e8f731535460501d1be3eeabf3e8a556479b86b505e4cc1e369c8"
+  },
+  "scope": "single-workstation offline batch inference on two documented data-only adapters; no new model registry entry",
+  "benchmark": "releases/localbatch/v0.2.0/evidence/bulk-performance.json"
+}
