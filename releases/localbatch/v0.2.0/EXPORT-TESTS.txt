@@ -1,0 +1,6 @@
+test_complete_native_export (test_group_export.Test.test_complete_native_export) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 4.171s
+
+OK

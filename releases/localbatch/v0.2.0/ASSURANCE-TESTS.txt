@@ -1,0 +1,6 @@
+test_native_restore_assurance (test_restore_assurance.Test.test_native_restore_assurance) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 6.485s
+
+OK

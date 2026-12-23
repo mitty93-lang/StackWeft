@@ -1,0 +1,8 @@
+{
+  "csv_counts": true,
+  "datasets": 5,
+  "exact_native_jsonl": true,
+  "repeat_deterministic": true,
+  "rows": 4213,
+  "wrong_pin_and_incomplete_mapping_rejected": true
+}

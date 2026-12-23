@@ -1,0 +1,7 @@
+test_native_combined_promotion_execution (test_promotion_audit.Test.test_native_combined_promotion_execution) ... ok
+test_complete_native_export (test_group_export.Test.test_complete_native_export) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 14.262s
+
+OK

@@ -1,0 +1,15 @@
+{
+  "adapter": "sparseloom-json-v1",
+  "files": {
+    "evaluation.json": {
+      "bytes": 576,
+      "sha256": "f01e5946f2abd33da6056af31e1292ce15b6c0c9837d7ad81dfe10342216e31d"
+    },
+    "weights.json": {
+      "bytes": 42882,
+      "sha256": "63fecae2d452b245edb75e961d06f09558731ff8b8797fd5682043e24ddc5fc0"
+    }
+  },
+  "provenance_sha256": "458957518ec4339e0fc456837a96d44419ef81ae61425a6cdf2451112f18fbaa",
+  "schema": "stackweft.localbatch.manifest.v1"
+}

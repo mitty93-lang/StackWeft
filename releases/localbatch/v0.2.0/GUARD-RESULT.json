@@ -1,0 +1,24 @@
+{
+  "sparseloom": {
+    "batches": 1,
+    "concurrent_rejections": 1,
+    "concurrent_successes": 1,
+    "queued_version_preserved": true,
+    "replay_rejected": true,
+    "restored_rows": 237,
+    "rollback_event": 7,
+    "stale_aba_rejected": true,
+    "wrong_pin_rejected": true
+  },
+  "weightvault": {
+    "batches": 4,
+    "concurrent_rejections": 1,
+    "concurrent_successes": 1,
+    "queued_version_preserved": true,
+    "replay_rejected": true,
+    "restored_rows": 3976,
+    "rollback_event": 14,
+    "stale_aba_rejected": true,
+    "wrong_pin_rejected": true
+  }
+}

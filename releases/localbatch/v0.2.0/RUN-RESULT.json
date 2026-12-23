@@ -1,0 +1,11 @@
+{
+  "concurrent_exact_receipts": true,
+  "injected_update_rollback": true,
+  "jobs": 5,
+  "original_versions": true,
+  "receipt_sha256": "4976fcd336a1726d26ac2db8a6294a7de4076b9980d2a96116ad93ff41c04dbb",
+  "resume_mixed": true,
+  "rows": 4213,
+  "verified_group_export": true,
+  "wrong_pins_and_tamper_rejected": true
+}

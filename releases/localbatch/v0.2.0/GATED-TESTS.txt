@@ -1,0 +1,6 @@
+test_native_approved_promotion (test_gated_promote.Test.test_native_approved_promotion) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 7.726s
+
+OK

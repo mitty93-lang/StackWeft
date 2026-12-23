@@ -1,0 +1,24 @@
+{
+  "historical_rows": 4213,
+  "queued_and_previous_blocked": true,
+  "receipt": {
+    "members": [
+      {
+        "name": "sparseloom",
+        "pin": "760ec063af251cf259f64977e44bc5b9fc8e2ce93c9b6bc7611cebed6dfabf43",
+        "revoke_event": 13,
+        "version": "published"
+      },
+      {
+        "name": "weightvault",
+        "pin": "6da18346f2958e6a4a271b4872e3c737174cb9cdeaba03ad6c9404f9091866fc",
+        "revoke_event": 14,
+        "version": "published"
+      }
+    ],
+    "plan_sha256": "9dfe4c4ee0bcc35b9c28c6b9952d9e86f97bfc4662563459ddb0e56897b87948",
+    "schema": "stackweft.group-retire-result.v1"
+  },
+  "retired": 2,
+  "rollback_preserved": true
+}

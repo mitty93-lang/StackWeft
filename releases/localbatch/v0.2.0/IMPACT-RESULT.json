@@ -1,0 +1,140 @@
+{
+  "changed_classes": 10,
+  "class_rows": 237,
+  "class_transitions": [
+    {
+      "after": "1",
+      "before": "1",
+      "rows": 28
+    },
+    {
+      "after": "2",
+      "before": "2",
+      "rows": 28
+    },
+    {
+      "after": "6",
+      "before": "2",
+      "rows": 1
+    },
+    {
+      "after": "3",
+      "before": "3",
+      "rows": 25
+    },
+    {
+      "after": "3",
+      "before": "4",
+      "rows": 1
+    },
+    {
+      "after": "4",
+      "before": "4",
+      "rows": 23
+    },
+    {
+      "after": "6",
+      "before": "4",
+      "rows": 1
+    },
+    {
+      "after": "1",
+      "before": "5",
+      "rows": 1
+    },
+    {
+      "after": "5",
+      "before": "5",
+      "rows": 24
+    },
+    {
+      "after": "4",
+      "before": "6",
+      "rows": 1
+    },
+    {
+      "after": "6",
+      "before": "6",
+      "rows": 21
+    },
+    {
+      "after": "6",
+      "before": "7",
+      "rows": 1
+    },
+    {
+      "after": "7",
+      "before": "7",
+      "rows": 29
+    },
+    {
+      "after": "9",
+      "before": "7",
+      "rows": 1
+    },
+    {
+      "after": "8",
+      "before": "8",
+      "rows": 29
+    },
+    {
+      "after": "3",
+      "before": "9",
+      "rows": 1
+    },
+    {
+      "after": "5",
+      "before": "9",
+      "rows": 1
+    },
+    {
+      "after": "6",
+      "before": "9",
+      "rows": 1
+    },
+    {
+      "after": "9",
+      "before": "9",
+      "rows": 20
+    }
+  ],
+  "numeric_decreased": 2097,
+  "numeric_delta_quantiles": {
+    "median": "-36",
+    "p10": "-36",
+    "p90": "166"
+  },
+  "numeric_equal": 0,
+  "numeric_increased": 1879,
+  "numeric_mean_delta": "26459/497",
+  "numeric_rows": 3976,
+  "pairs": [
+    {
+      "after_result": "0ea272f5f7fcb36511e2db87394039ebf0b3b08f4cf07a5ee93e081035b19bd4",
+      "before_result": "3acdbd0292b9c5af5946266ad7dd02790be6a4ac247d164b823e20e636666e88",
+      "rows": 237
+    },
+    {
+      "after_result": "e0fa1bffeee4c772ab843c3fb905b37e95e43012433a0ab7dbf5877184df551c",
+      "before_result": "986d5fcd70dd8c53fe1afea28a8e4b52836323954186f730bf47e11bbde80960",
+      "rows": 1000
+    },
+    {
+      "after_result": "8f493e240391a1bcf1599b283add74627b64be5a67bb0ba5d7816f3cacfc7185",
+      "before_result": "986d5fcd70dd8c53fe1afea28a8e4b52836323954186f730bf47e11bbde80960",
+      "rows": 1000
+    },
+    {
+      "after_result": "c1af3e8247d7be5051c714dcc1f29694bc13341ef48e91393a03d13be3b93f49",
+      "before_result": "986d5fcd70dd8c53fe1afea28a8e4b52836323954186f730bf47e11bbde80960",
+      "rows": 1000
+    },
+    {
+      "after_result": "51d6ce94cb0e5c924143ff2888ebdfa7a7f2147e5babf24176cb92651cff704a",
+      "before_result": "8286aa468568e6c323e5b613a6ded2e9f33a530045b1b6def25ce31472b60e3a",
+      "rows": 976
+    }
+  ],
+  "schema": "stackweft.localbatch-impact-result.v1",
+  "scope": "aggregate version-output impact only, no accuracy or promotion judgment"
+}

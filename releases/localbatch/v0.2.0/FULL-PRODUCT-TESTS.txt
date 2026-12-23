@@ -1,0 +1,45 @@
+test_mixed_files_native (test_bulk_files.Test.test_mixed_files_native) ... ok
+test_native_export (test_bulk_result_bundle.Test.test_native_export) ... ok
+test_native_bulk_and_atomic_replay (test_bulk_score.Test.test_native_bulk_and_atomic_replay) ... ok
+test_native_quickstart (test_deployment_quickstart.Test.test_native_quickstart) ... ok
+test_native_approved_promotion (test_gated_promote.Test.test_native_approved_promotion) ... ok
+test_native_reviewed_restore (test_gated_restore.Test.test_native_reviewed_restore) ... ok
+test_native_gate (test_group_compat.Test.test_native_gate) ... ok
+test_complete_native_export (test_group_export.Test.test_complete_native_export) ... ok
+test_native_atomic_promotion (test_group_promote.Tests.test_native_atomic_promotion) ... ok
+test_native_readmission (test_group_readmit.Test.test_native_readmission) ... ok
+test_recover_after_lost_reply_and_fault (test_group_receipt.Test.test_recover_after_lost_reply_and_fault) ... ok
+test_native_retirement (test_group_retire.Test.test_native_retirement) ... ok
+test_actual_atomic_native_group (test_group_rollback.Test.test_actual_atomic_native_group) ... ok
+test_native_group_run (test_group_run.Test.test_native_group_run) ... ok
+test_atomic_native_submission (test_group_submit.Test.test_atomic_native_submission) ... ok
+test_atomic_stale_and_native (test_guarded_rollback.Test.test_atomic_stale_and_native) ... ok
+test_native_versions (test_impact.Tests.test_native_versions) ... ok
+test_cannot_replace_or_cross_register_type (test_localbatch.Integration.test_cannot_replace_or_cross_register_type) ... ok
+test_conflicting_job_id_and_exact_replay (test_localbatch.Integration.test_conflicting_job_id_and_exact_replay) ... ok
+test_duplicate_init_refuses_to_change_database (test_localbatch.Integration.test_duplicate_init_refuses_to_change_database) ... ok
+test_invalid_shape_has_no_job_or_result (test_localbatch.Integration.test_invalid_shape_has_no_job_or_result) ... ok
+test_invalid_user_json_rejected (test_localbatch.Integration.test_invalid_user_json_rejected) ... ok
+test_invalid_weightvault_values_fail_closed (test_localbatch.Integration.test_invalid_weightvault_values_fail_closed) ... ok
+test_real_interruption_transaction_restarts_without_partial (test_localbatch.Integration.test_real_interruption_transaction_restarts_without_partial) ... ok
+test_revoked_pending_version_cannot_score_or_restore (test_localbatch.Integration.test_revoked_pending_version_cannot_score_or_restore) ... ok
+test_state_tamper_blocks_new_inference (test_localbatch.Integration.test_state_tamper_blocks_new_inference) ... ok
+test_two_real_complete_workflows (test_localbatch.Integration.test_two_real_complete_workflows) ... ok
+test_unapproved_schema_with_consistent_hash_fails (test_localbatch.Integration.test_unapproved_schema_with_consistent_hash_fails) ... ok
+test_wrong_artifact_pin_and_corrupted_member (test_localbatch.Integration.test_wrong_artifact_pin_and_corrupted_member) ... ok
+test_native_combined_promotion_admission (test_promote_admit.Test.test_native_combined_promotion_admission) ... ok
+test_native_combined_promotion_execution (test_promote_execute.Test.test_native_combined_promotion_execution) ... ok
+test_native_combined_promotion_execution (test_promotion_audit.Test.test_native_combined_promotion_execution) ... ok
+test_native_receipt_state (test_receipt_status.Test.test_native_receipt_state) ... ok
+test_native_restore_assurance (test_restore_assurance.Test.test_native_restore_assurance) ... ok
+test_native_gate (test_shadow_compare.Test.test_native_gate) ... ok
+test_native_gate (test_shadow_promote.Test.test_native_gate) ... ok
+test_native_gate (test_shadow_review.Test.test_native_gate) ... ok
+test_native_gate (test_shadow_review_apply.Test.test_native_gate) ... ok
+test_foreign_and_tampered_database (test_workspace_backup.Test.test_foreign_and_tampered_database) ... ok
+test_native_backup_resume (test_workspace_backup.Test.test_native_backup_resume) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 140.654s
+
+OK

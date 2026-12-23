@@ -1,0 +1,8 @@
+test_native_combined_promotion_execution (test_promote_execute.Test.test_native_combined_promotion_execution) ... ok
+test_native_combined_promotion_admission (test_promote_admit.Test.test_native_combined_promotion_admission) ... ok
+test_native_group_run (test_group_run.Test.test_native_group_run) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 16.053s
+
+OK

@@ -1,0 +1,6 @@
+test_native_group_run (test_group_run.Test.test_native_group_run) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 4.872s
+
+OK

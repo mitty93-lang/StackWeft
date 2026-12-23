@@ -1,0 +1,11 @@
+{
+  "concurrent_exact_export": true,
+  "database_unchanged": true,
+  "export_sha256": "6acaa9800e6d6dd9717580dbc1d328f3101f84d84019de4d780203597f17a218",
+  "incomplete_zero_output": true,
+  "jobs": 5,
+  "native_rows": 4213,
+  "original_versions_after_promotion": true,
+  "tampered_result_even_with_recomputed_receipt_rejected": true,
+  "wrong_pin_zero_output": true
+}

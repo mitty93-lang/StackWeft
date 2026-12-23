@@ -1,0 +1,10 @@
+{
+  "dataset_formats": [
+    "native-json",
+    "weightvault-csv"
+  ],
+  "malformed_changed_and_unsafe_inputs_rejected": true,
+  "native_exact": true,
+  "replay_byte_exact": true,
+  "rows": 4213
+}

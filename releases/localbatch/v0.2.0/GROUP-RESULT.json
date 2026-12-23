@@ -1,0 +1,27 @@
+{
+  "concurrent_group_rejections": 1,
+  "concurrent_group_successes": 1,
+  "queued_versions_preserved": true,
+  "receipt": {
+    "models": [
+      {
+        "name": "sparseloom",
+        "previous": "comparison",
+        "switch_event": 11,
+        "version": "published"
+      },
+      {
+        "name": "weightvault",
+        "previous": "comparison",
+        "switch_event": 12,
+        "version": "published"
+      }
+    ],
+    "plan_sha256": "5203af3a5a2561c2aeae67d065ca62290a1ebc46ad57cdccfc9775afe4c43186",
+    "schema": "stackweft.group-rollback-result.v1"
+  },
+  "restored_batches": 5,
+  "restored_rows": 4213,
+  "second_write_fault_rolled_back_all": true,
+  "stale_member_rejected_all": true
+}

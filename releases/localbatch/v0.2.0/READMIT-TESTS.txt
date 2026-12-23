@@ -1,0 +1,8 @@
+test_native_readmission (test_group_readmit.Test.test_native_readmission) ... ok
+test_atomic_native_submission (test_group_submit.Test.test_atomic_native_submission) ... ok
+test_native_group_run (test_group_run.Test.test_native_group_run) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 14.231s
+
+OK

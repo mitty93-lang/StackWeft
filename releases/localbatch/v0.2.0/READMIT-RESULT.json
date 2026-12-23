@@ -1,0 +1,8 @@
+{
+  "fault_atomic": true,
+  "jobs_each": 5,
+  "new_versions": "comparison",
+  "original_versions": "published",
+  "receipt": "b3ca0c3627d558156bc1aa81cb8da7599f08c3fddd86be3533b844217eeccab6",
+  "rows_each": 4213
+}

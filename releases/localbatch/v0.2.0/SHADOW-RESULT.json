@@ -1,0 +1,145 @@
+{
+  "candidate_results": [
+    {
+      "adapter": "sparseloom-json-v1",
+      "data_source_sha256": "458957518ec4339e0fc456837a96d44419ef81ae61425a6cdf2451112f18fbaa",
+      "input_sha256": "121615d2a61a16ee38ccdec9056b8fc24287ff00a20aca0fa7369d580c1e3731",
+      "job": "shadow-cc2baebba2356d0de00019363af17d482036767722abe114",
+      "model": "sparseloom",
+      "model_manifest_sha256": "67886a4958c140daec5d98fa18d9a3e6ce94d02b82e7952e7c80d4b482c05e14",
+      "result_sha256": "0ea272f5f7fcb36511e2db87394039ebf0b3b08f4cf07a5ee93e081035b19bd4",
+      "rows": 237,
+      "status": "complete",
+      "version": "comparison"
+    },
+    {
+      "adapter": "weightvault-f64-v1",
+      "data_source_sha256": "b8166d06d0376775a026eeee1a929836948bd4e7f84c03f3b1b08a0543df97b1",
+      "input_sha256": "4dfc6b108370427d392b85c9f17f306a3ef5c121c063825a670d0cc9f6623d3d",
+      "job": "shadow-300bbb9bcf4d28ba4bcb5b1b77089bdf6ae10c1805306e75",
+      "model": "weightvault",
+      "model_manifest_sha256": "617c3d621066d281d103451dfa7fc89ae0b84041eb86dea0366a9aa492172351",
+      "result_sha256": "e0fa1bffeee4c772ab843c3fb905b37e95e43012433a0ab7dbf5877184df551c",
+      "rows": 1000,
+      "status": "complete",
+      "version": "comparison"
+    },
+    {
+      "adapter": "weightvault-f64-v1",
+      "data_source_sha256": "b8166d06d0376775a026eeee1a929836948bd4e7f84c03f3b1b08a0543df97b1",
+      "input_sha256": "6b0d04a866457fd4cc44d49339690d94655e610cde0f2956120527c9b70ec25c",
+      "job": "shadow-6b707d3f5c1889d503a93227479d1e9aad5f91743bfb9db4",
+      "model": "weightvault",
+      "model_manifest_sha256": "617c3d621066d281d103451dfa7fc89ae0b84041eb86dea0366a9aa492172351",
+      "result_sha256": "8f493e240391a1bcf1599b283add74627b64be5a67bb0ba5d7816f3cacfc7185",
+      "rows": 1000,
+      "status": "complete",
+      "version": "comparison"
+    },
+    {
+      "adapter": "weightvault-f64-v1",
+      "data_source_sha256": "b8166d06d0376775a026eeee1a929836948bd4e7f84c03f3b1b08a0543df97b1",
+      "input_sha256": "d0cd784097dc38267fa680a25102bce22c32217e2c3e0bc6ebc09da22015b8dc",
+      "job": "shadow-d45e6819d9d7e681193c44d3df8da1256a00c16610a5771a",
+      "model": "weightvault",
+      "model_manifest_sha256": "617c3d621066d281d103451dfa7fc89ae0b84041eb86dea0366a9aa492172351",
+      "result_sha256": "c1af3e8247d7be5051c714dcc1f29694bc13341ef48e91393a03d13be3b93f49",
+      "rows": 1000,
+      "status": "complete",
+      "version": "comparison"
+    },
+    {
+      "adapter": "weightvault-f64-v1",
+      "data_source_sha256": "b8166d06d0376775a026eeee1a929836948bd4e7f84c03f3b1b08a0543df97b1",
+      "input_sha256": "47a3b137e79c23a8f73b21601ece5ee18502b128b343b51138ec15a3c195fafe",
+      "job": "shadow-0e228c85b34362f2cd67bdab3ff18003329197c125c8b381",
+      "model": "weightvault",
+      "model_manifest_sha256": "617c3d621066d281d103451dfa7fc89ae0b84041eb86dea0366a9aa492172351",
+      "result_sha256": "51d6ce94cb0e5c924143ff2888ebdfa7a7f2147e5babf24176cb92651cff704a",
+      "rows": 976,
+      "status": "complete",
+      "version": "comparison"
+    }
+  ],
+  "models": [
+    {
+      "adapter": "sparseloom-json-v1",
+      "changed_rows": 10,
+      "checks": [
+        {
+          "holds": true,
+          "limit": "1/20",
+          "metric": "changed_fraction",
+          "observed": "10/237"
+        }
+      ],
+      "compatibility_pass": true,
+      "model": "sparseloom",
+      "rows": 237
+    },
+    {
+      "adapter": "weightvault-f64-v1",
+      "changed_rows": 3976,
+      "checks": [
+        {
+          "holds": true,
+          "limit": "1",
+          "metric": "changed_fraction",
+          "observed": "1"
+        },
+        {
+          "holds": true,
+          "limit": "100",
+          "metric": "mean_abs_delta",
+          "observed": "6476/71"
+        },
+        {
+          "holds": true,
+          "limit": "170",
+          "metric": "max_abs_delta",
+          "observed": "166"
+        }
+      ],
+      "compatibility_pass": true,
+      "model": "weightvault",
+      "rows": 3976
+    }
+  ],
+  "pairs": [
+    {
+      "after_result_sha256": "0ea272f5f7fcb36511e2db87394039ebf0b3b08f4cf07a5ee93e081035b19bd4",
+      "before_result_sha256": "3acdbd0292b9c5af5946266ad7dd02790be6a4ac247d164b823e20e636666e88",
+      "input_sha256": "121615d2a61a16ee38ccdec9056b8fc24287ff00a20aca0fa7369d580c1e3731",
+      "rows": 237
+    },
+    {
+      "after_result_sha256": "e0fa1bffeee4c772ab843c3fb905b37e95e43012433a0ab7dbf5877184df551c",
+      "before_result_sha256": "986d5fcd70dd8c53fe1afea28a8e4b52836323954186f730bf47e11bbde80960",
+      "input_sha256": "4dfc6b108370427d392b85c9f17f306a3ef5c121c063825a670d0cc9f6623d3d",
+      "rows": 1000
+    },
+    {
+      "after_result_sha256": "8f493e240391a1bcf1599b283add74627b64be5a67bb0ba5d7816f3cacfc7185",
+      "before_result_sha256": "986d5fcd70dd8c53fe1afea28a8e4b52836323954186f730bf47e11bbde80960",
+      "input_sha256": "6b0d04a866457fd4cc44d49339690d94655e610cde0f2956120527c9b70ec25c",
+      "rows": 1000
+    },
+    {
+      "after_result_sha256": "c1af3e8247d7be5051c714dcc1f29694bc13341ef48e91393a03d13be3b93f49",
+      "before_result_sha256": "986d5fcd70dd8c53fe1afea28a8e4b52836323954186f730bf47e11bbde80960",
+      "input_sha256": "d0cd784097dc38267fa680a25102bce22c32217e2c3e0bc6ebc09da22015b8dc",
+      "rows": 1000
+    },
+    {
+      "after_result_sha256": "51d6ce94cb0e5c924143ff2888ebdfa7a7f2147e5babf24176cb92651cff704a",
+      "before_result_sha256": "8286aa468568e6c323e5b613a6ded2e9f33a530045b1b6def25ce31472b60e3a",
+      "input_sha256": "47a3b137e79c23a8f73b21601ece5ee18502b128b343b51138ec15a3c195fafe",
+      "rows": 976
+    }
+  ],
+  "policy_sha256": "b6103deeabe2ea0d3eb0622ca8c3be116a42a83104aecba8254b7283ef58b18d",
+  "rows": 4213,
+  "schema": "stackweft.shadow-compare-result.v1",
+  "scope": "read-only native candidate score; no committed candidate job or promotion",
+  "status": "pass"
+}
