@@ -1,0 +1,15 @@
+{
+  "schema": "stackweft.ci-maintenance.v1",
+  "release": "localbatch-v0.2.0",
+  "release_sha256": "78320695ac844c148c608f7be28afcb7274629a7cdc3d3f908cad72f8595fe89",
+  "failed_run": 51462132184,
+  "failed_job": 159029868554,
+  "error": "Full unittest discover timed out after 60 seconds; no test assertion failure reported.",
+  "local_full_tests": 40,
+  "local_seconds": 140.654,
+  "repair": "360-second timeout only for exact release id/version/archive hash; full test discovery, check=True, and timeout enforcement unchanged.",
+  "independent_review": "PASS",
+  "verified_patch_sha256": "712d1c59abb411eb53dc12a275948d451c1e0f2fd9647fa6778396556b4573bf",
+  "patch_git_blob": "5ea1315c282f3690477a9b4115be503c79769eeb",
+  "release_bytes_changed": false
+}

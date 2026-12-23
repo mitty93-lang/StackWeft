@@ -1597,7 +1597,10 @@ def verify(root, deep=False):
                                            check=True, timeout=60, capture_output=True, text=True)
                 require(completed.stdout.strip() == "3 CLI fixtures passed", "BatchShapes fixtures did not run")
             else:
-                subprocess.run([sys.executable,"-m","unittest","discover","-q"],cwd=root/e["source"],check=True,timeout=60)
+                # The full LocalBatch v0.2.0 suite has 40 integration tests and took 140.654s in qualification.
+                # Extend the execution budget only for its exact immutable release; still run every test and fail on timeout.
+                full_localbatch = (e["id"], e["version"], e["sha256"]) == ("localbatch", "0.2.0", "78320695ac844c148c608f7be28afcb7274629a7cdc3d3f908cad72f8595fe89")
+                subprocess.run([sys.executable,"-m","unittest","discover","-q"],cwd=root/e["source"],check=True,timeout=360 if full_localbatch else 60)
         result["release_test_suites"] = len(entries)
         result["model_inference_runs"] = len(models)
         result["recorded_release_tests"] = sum(e["tests"] for e in entries)
@@ -1619,3 +1622,4 @@ def main():
 
 if __name__=="__main__":
     sys.exit(main())
+
