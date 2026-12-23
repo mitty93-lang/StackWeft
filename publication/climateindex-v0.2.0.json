@@ -1,0 +1,36 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-23T23:35:00Z",
+  "base_commit": "81aca0a0d9a4d652fd6c14bc6c6a5e33b595febe",
+  "artifact_commit": "e5eeea1ed6aecf60c92ca14df7da888ec82c9e99",
+  "release": {
+    "license": "LicenseRef-NULLIFY-Attribution-1.0",
+    "id": "climateindex",
+    "version": "0.2.0",
+    "source": "releases/climateindex/v0.2.0",
+    "zip": "releases/climateindex/StackWeft-ClimateIndex-v0.2.0.zip",
+    "sha256": "f4664108fcccd5920392670654aaa97dcaf846815dd6751ab25a1eb3cd6a0ae3",
+    "tests": 23,
+    "commit": "e5eeea1ed6aecf60c92ca14df7da888ec82c9e99"
+  },
+  "archive_bytes": 50257,
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "prior_archive_sha256": "14c93687f123781bc1385d47370fd6e7577c228fe9dd3fb33145454a62040fa1",
+  "scope": "complete original historical data and frozen-reference model workbench; no new trained model, default change or forecast",
+  "source_doi": "10.7289/V5M32STR",
+  "independent_review": {
+    "decision": "PASS",
+    "candidate_sha256": "f4664108fcccd5920392670654aaa97dcaf846815dd6751ab25a1eb3cd6a0ae3",
+    "manifest_entries": 32,
+    "tests": 23,
+    "source_months": 1572,
+    "holdout_months": 180,
+    "later_months": 12,
+    "reference_methods": 6,
+    "yearly_mae_checks": 96,
+    "train_artifacts_byte_exact": 4,
+    "deterministic_repack": true,
+    "review_receipt_sha256": "ed0807769fcde188d6d16ed7d141173fd208ad4025d6d703f4895a9ba94a1758"
+  },
+  "new_model_registry_entry": false
+}
