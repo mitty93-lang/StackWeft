@@ -1,0 +1,32 @@
+{
+  "id": "syntaxweft-editor",
+  "title": "SyntaxWeft Editor",
+  "version": "0.1.0",
+  "catalogue_id": "SW-04-05",
+  "source": "releases/syntaxweft-editor/v0.1.0",
+  "zip": "releases/syntaxweft-editor/StackWeft-SyntaxWeft-Editor-v0.1.0.zip",
+  "sha256": "bb027a7d96b0a6cc25c914b8fce889dbd8e79b39758c6770975fe42315b5ddbe",
+  "bytes": 21653,
+  "tests": 5,
+  "commit": "1d17dfa1b96538a704ceb6c64f1f4fef07113386",
+  "artifact_commit": "1d17dfa1b96538a704ceb6c64f1f4fef07113386",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/1d17dfa1b96538a704ceb6c64f1f4fef07113386/releases/syntaxweft-editor/StackWeft-SyntaxWeft-Editor-v0.1.0.zip",
+  "documentation": "releases/syntaxweft-editor/v0.1.0/README.md",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 12,
+  "independent_review": "PASS",
+  "scope": "Offline fictional CoNLL-U structural annotation editor, source and line/token/field exact correction, preserved unselected bytes, explicit revision review and deterministic output verification. Five native tests, seven independent patch subset controls and separate actual CLI case passed. No actual corpus, personal data, linguistic accuracy claim, model execution or provider action.",
+  "prior_release": {
+    "commit": "7b3c64bdfc930d756177c29daf3eb61414f31026",
+    "sha256": "a6c89f3f25eec67c068fae6ba6514cf259664e8e0ac42887b59b0c23e78b4283",
+    "lineage": "Original structural audit source exact; prior data/models not used or bundled."
+  },
+  "verification": {
+    "native_tests": 5,
+    "patch_subsets": 7,
+    "deterministic_rebuild": true,
+    "independent_output_sha256": "fe36a0c82e5f5424ea785a71e8c24c242b6607ccdeb09ad1e8dc852f8295b7b7",
+    "scope": "Invented local structural annotations only."
+  }
+}
