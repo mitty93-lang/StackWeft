@@ -1,0 +1,40 @@
+{
+  "key_columns": [
+    "fixed acidity",
+    "volatile acidity",
+    "citric acid",
+    "residual sugar",
+    "chlorides",
+    "free sulfur dioxide",
+    "total sulfur dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol"
+  ],
+  "label_column": "quality",
+  "review": [
+    {
+      "cross_split": true,
+      "first_row": 1,
+      "label_conflict": false,
+      "last_row": 3,
+      "row_ids": [
+        1,
+        3
+      ],
+      "rows": 2
+    }
+  ],
+  "schema": "stackweft.foldfence.v1",
+  "split_column": "demo_fold",
+  "summary": {
+    "conflicting_label_groups": 0,
+    "cross_split_groups": 1,
+    "duplicate_groups": 1,
+    "duplicate_rows_removed": 0,
+    "input_rows": 4,
+    "quarantined_rows": 2,
+    "retained_rows": 2
+  }
+}
