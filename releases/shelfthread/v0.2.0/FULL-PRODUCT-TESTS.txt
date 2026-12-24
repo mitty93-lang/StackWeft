@@ -1,0 +1,21 @@
+test_cli (test_notebook.Notebook.test_cli) ... ok
+test_legacy_revision_and_restore (test_notebook.Notebook.test_legacy_revision_and_restore) ... ok
+test_mismatch_and_legacy_conflict (test_notebook.Notebook.test_mismatch_and_legacy_conflict) ... ok
+test_bad_identifier (test_shelfthread.TestShelfThread.test_bad_identifier) ... ok
+test_bad_tag (test_shelfthread.TestShelfThread.test_bad_tag) ... ok
+test_benchmark_replay (test_shelfthread.TestShelfThread.test_benchmark_replay) ... ok
+test_does_not_save_suggestions (test_shelfthread.TestShelfThread.test_does_not_save_suggestions) ... ok
+test_empty_query (test_shelfthread.TestShelfThread.test_empty_query) ... ok
+test_family_split_no_crossovers (test_shelfthread.TestShelfThread.test_family_split_no_crossovers) ... ok
+test_idempotent_save (test_shelfthread.TestShelfThread.test_idempotent_save) ... ok
+test_revision_reconciliation (test_shelfthread.TestShelfThread.test_revision_reconciliation) ... ok
+test_save_then_tag_search (test_shelfthread.TestShelfThread.test_save_then_tag_search) ... ok
+test_selected_model_and_data_pin (test_shelfthread.TestShelfThread.test_selected_model_and_data_pin) ... ok
+test_tampered_note (test_shelfthread.TestShelfThread.test_tampered_note) ... ok
+test_unicode_title (test_shelfthread.TestShelfThread.test_unicode_title) ... ok
+test_unknown_title_abstention (test_shelfthread.TestShelfThread.test_unknown_title_abstention) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 2.671s
+
+OK

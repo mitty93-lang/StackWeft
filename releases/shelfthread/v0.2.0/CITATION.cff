@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite ShelfThread and the Project Gutenberg catalogue separately."
+title: "ShelfThread"
+version: 0.1.0
+date-released: 2026-12-14
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: "Synthicsoft Labs LLC"
+license: MIT
+repository-code: "https://github.com/mitty93-lang/StackWeft"

@@ -1,0 +1,184 @@
+{
+  "development": 2293,
+  "development_options": [
+    {
+      "correct_top1_by_class": {
+        "B": 140,
+        "D": 219,
+        "H": 32,
+        "P": 1054,
+        "Q": 104,
+        "T": 49
+      },
+      "covered": 2246,
+      "holdout_majority_count": 1161,
+      "method": "words",
+      "rows": 2293,
+      "rows_by_class": {
+        "B": 297,
+        "D": 368,
+        "H": 118,
+        "P": 1161,
+        "Q": 241,
+        "T": 108
+      },
+      "terms_limit": 1800,
+      "top1": 1598,
+      "top3": 2074
+    },
+    {
+      "correct_top1_by_class": {
+        "B": 148,
+        "D": 231,
+        "H": 39,
+        "P": 1079,
+        "Q": 111,
+        "T": 52
+      },
+      "covered": 2266,
+      "holdout_majority_count": 1161,
+      "method": "words",
+      "rows": 2293,
+      "rows_by_class": {
+        "B": 297,
+        "D": 368,
+        "H": 118,
+        "P": 1161,
+        "Q": 241,
+        "T": 108
+      },
+      "terms_limit": 3200,
+      "top1": 1660,
+      "top3": 2113
+    },
+    {
+      "correct_top1_by_class": {
+        "B": 136,
+        "D": 238,
+        "H": 32,
+        "P": 1021,
+        "Q": 112,
+        "T": 46
+      },
+      "covered": 2246,
+      "holdout_majority_count": 1161,
+      "method": "pairs",
+      "rows": 2293,
+      "rows_by_class": {
+        "B": 297,
+        "D": 368,
+        "H": 118,
+        "P": 1161,
+        "Q": 241,
+        "T": 108
+      },
+      "terms_limit": 3200,
+      "top1": 1585,
+      "top3": 2064
+    },
+    {
+      "correct_top1_by_class": {
+        "B": 150,
+        "D": 253,
+        "H": 40,
+        "P": 1037,
+        "Q": 119,
+        "T": 54
+      },
+      "covered": 2265,
+      "holdout_majority_count": 1161,
+      "method": "pairs",
+      "rows": 2293,
+      "rows_by_class": {
+        "B": 297,
+        "D": 368,
+        "H": 118,
+        "P": 1161,
+        "Q": 241,
+        "T": 108
+      },
+      "terms_limit": 5500,
+      "top1": 1653,
+      "top3": 2092
+    }
+  ],
+  "eligible_records": 43900,
+  "heldout": {
+    "correct_top1_by_class": {
+      "B": 303,
+      "D": 523,
+      "H": 75,
+      "P": 1876,
+      "Q": 154,
+      "T": 99
+    },
+    "covered": 4218,
+    "holdout_majority_count": 2185,
+    "rows": 4283,
+    "rows_by_class": {
+      "B": 539,
+      "D": 803,
+      "H": 232,
+      "P": 2185,
+      "Q": 303,
+      "T": 221
+    },
+    "top1": 3030,
+    "top3": 3885
+  },
+  "heldout_ids_sha256": "e04c2b886ee67e92ee196ffd0312c5b596472423b881e4302d56c2db6d09c042",
+  "heldout_macro_top1": 0.55858858,
+  "initial_fit": 37324,
+  "refit": 39617,
+  "schema": "shelfthread.evaluation.v1",
+  "selected": {
+    "correct_top1_by_class": {
+      "B": 150,
+      "D": 253,
+      "H": 40,
+      "P": 1037,
+      "Q": 119,
+      "T": 54
+    },
+    "covered": 2265,
+    "holdout_majority_count": 1161,
+    "method": "pairs",
+    "rows": 2293,
+    "rows_by_class": {
+      "B": 297,
+      "D": 368,
+      "H": 118,
+      "P": 1161,
+      "Q": 241,
+      "T": 108
+    },
+    "terms_limit": 5500,
+    "top1": 1653,
+    "top3": 2092
+  },
+  "source_sha256": "8c06ec1c46751dc184b640b8a8ed5842c873ae3b621d575f8e76837f12f33eb6",
+  "unigram_baseline": {
+    "correct_top1_by_class": {
+      "B": 273,
+      "D": 480,
+      "H": 65,
+      "P": 1937,
+      "Q": 136,
+      "T": 80
+    },
+    "covered": 4191,
+    "holdout_majority_count": 2185,
+    "rows": 4283,
+    "rows_by_class": {
+      "B": 539,
+      "D": 803,
+      "H": 232,
+      "P": 2185,
+      "Q": 303,
+      "T": 221
+    },
+    "top1": 2971,
+    "top3": 3849
+  },
+  "unigram_macro_top1": 0.5136265
+}
