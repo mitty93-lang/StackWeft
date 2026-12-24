@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. New v0.3.0 first-party software is LicenseRef-NULLIFY-Attribution-1.0; historical MIT terms apply only to original nested material. The nested digit edition retains its own citations, provenance and upstream UCI dataset terms."
+title: "StackWeft LabelRelay Platform"
+version: 0.3.0
+date-released: 2026-12-24
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: "Synthicsoft Labs LLC"
+license-url: "https://github.com/mitty93-lang/NULLIFY/blob/15fde816d4314370b74ec3b3bab9c890cae1742f/LICENSE-SYNTHICSOFT-ATTRIBUTION"
+repository-code: "https://github.com/mitty93-lang/StackWeft"

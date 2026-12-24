@@ -1,0 +1,18 @@
+test_complete (test_platform.TestPlatform.test_complete) ... ok
+test_csv_literal (test_platform.TestPlatform.test_csv_literal) ... ok
+test_http_workflow (test_platform.TestPlatform.test_http_workflow) ... ok
+test_image_multi (test_platform.TestPlatform.test_image_multi) ... ok
+test_import_atomic (test_platform.TestPlatform.test_import_atomic) ... ok
+test_native_cli (test_platform.TestPlatform.test_native_cli) ... ok
+test_projects (test_platform.TestPlatform.test_projects) ... ok
+test_reopen (test_platform.TestPlatform.test_reopen) ... ok
+test_revision_lifecycle (test_platform.TestPlatform.test_revision_lifecycle) ... ok
+test_scope (test_platform.TestPlatform.test_scope) ... ok
+test_exclusive_output_and_determinism (test_platform.TestReleasePackaging.test_exclusive_output_and_determinism) ... ok
+test_fixed_allowlist_excludes_private_files (test_platform.TestReleasePackaging.test_fixed_allowlist_excludes_private_files) ... ok
+test_manifest_rejects_unapproved_entry_and_changed_bytes (test_platform.TestReleasePackaging.test_manifest_rejects_unapproved_entry_and_changed_bytes) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.542s
+
+OK
