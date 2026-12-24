@@ -1,0 +1,46 @@
+{
+  "collection": "ozone-archive",
+  "hits": [
+    {
+      "distance": 8.2286442875,
+      "id": "1998-04-01",
+      "metadata": {
+        "observed_label": 0,
+        "year": 1998
+      }
+    },
+    {
+      "distance": 8.2836602904,
+      "id": "1998-05-05",
+      "metadata": {
+        "observed_label": 0,
+        "year": 1998
+      }
+    },
+    {
+      "distance": 8.5919950222,
+      "id": "1998-05-23",
+      "metadata": {
+        "observed_label": 0,
+        "year": 1998
+      }
+    },
+    {
+      "distance": 8.6507085076,
+      "id": "1998-05-04",
+      "metadata": {
+        "observed_label": 1,
+        "year": 1998
+      }
+    },
+    {
+      "distance": 8.7426705955,
+      "id": "1998-05-26",
+      "metadata": {
+        "observed_label": 0,
+        "year": 1998
+      }
+    }
+  ],
+  "metric": "l2"
+}

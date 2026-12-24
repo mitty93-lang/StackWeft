@@ -1,0 +1,1 @@
+{"schema":"vectordock.product.v2","catalogue":"SW-11-01 exact-search variant","original_model_changed":false,"original_artifacts_reproduced":5,"workflows":["persistent exact vector storage","atomic upsert","filtered ranking","logical snapshot","fresh restore","verification","single transaction multi-query portfolio"]}

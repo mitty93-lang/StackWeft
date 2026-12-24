@@ -1,0 +1,20 @@
+test_duplicate_item_and_query (test_store_workbench.Workbench.test_duplicate_item_and_query) ... ok
+test_native_cli (test_store_workbench.Workbench.test_native_cli) ... ok
+test_native_full_roundtrip (test_store_workbench.Workbench.test_native_full_roundtrip) ... ok
+test_delete (test_vectordock.VectorDock.test_delete) ... ok
+test_distance_semantics (test_vectordock.VectorDock.test_distance_semantics) ... ok
+test_distinct_heldout (test_vectordock.VectorDock.test_distinct_heldout) ... ok
+test_duplicate_batch_rejected (test_vectordock.VectorDock.test_duplicate_batch_rejected) ... ok
+test_import_full_model_cli (test_vectordock.VectorDock.test_import_full_model_cli) ... ok
+test_invalid_atomic_batch (test_vectordock.VectorDock.test_invalid_atomic_batch) ... ok
+test_listing (test_vectordock.VectorDock.test_listing) ... ok
+test_persistent_exact_query (test_vectordock.VectorDock.test_persistent_exact_query) ... ok
+test_real_full_vector_set_all_metrics (test_vectordock.VectorDock.test_real_full_vector_set_all_metrics) ... ok
+test_top_k_limit (test_vectordock.VectorDock.test_top_k_limit) ... ok
+test_type_exact_filter (test_vectordock.VectorDock.test_type_exact_filter) ... ok
+test_zero_cosine_rejected (test_vectordock.VectorDock.test_zero_cosine_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 6.863s
+
+OK
