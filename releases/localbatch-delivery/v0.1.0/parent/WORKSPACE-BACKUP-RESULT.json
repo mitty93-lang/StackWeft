@@ -1,0 +1,15 @@
+{
+  "bad_pin_and_existing_destination_rejected": true,
+  "restored_native_rows": 4213,
+  "snapshot": {
+    "bytes": 602112,
+    "complete": 4,
+    "completed_rows": 3237,
+    "models": 4,
+    "queued": 1,
+    "queued_rows": 976,
+    "receipts": 1,
+    "sha256": "a21bfed718f4decca7a6d5c4b812a2e637bdd98336d91a5dba53f5dc08e115f0"
+  },
+  "source_queue_unchanged": true
+}

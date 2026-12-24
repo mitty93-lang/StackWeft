@@ -1,0 +1,6 @@
+test_native_retirement (test_group_retire.Test.test_native_retirement) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 4.496s
+
+OK

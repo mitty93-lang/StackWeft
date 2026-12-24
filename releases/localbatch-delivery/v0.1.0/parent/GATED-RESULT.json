@@ -1,0 +1,33 @@
+{
+  "concurrent_receipt_exact": true,
+  "fault_atomic": true,
+  "models": 2,
+  "native_compat_rows": 4213,
+  "new_native_after_promotion": true,
+  "receipt": {
+    "approval_sha256": "9621effd9c61a2ab3f7b45d7c9083c8dbb70cfb238151339475388ed06ac0baf",
+    "compatibility_sha256": "6861e347044a070a982b3db6b786ca962e018ac96966541d3e1ad4cabd9a579c",
+    "policy_sha256": "0aa85c2a7c306f64965e0dda795b08112597d157d0711fde7ca6e3b6bd4af492",
+    "promotion": {
+      "models": [
+        {
+          "name": "sparseloom",
+          "previous": "published",
+          "switch_event": 11,
+          "version": "comparison"
+        },
+        {
+          "name": "weightvault",
+          "previous": "published",
+          "switch_event": 12,
+          "version": "comparison"
+        }
+      ],
+      "plan_sha256": "5aca56edcb56c8fe5b51004b14413869d87d004488054e38752dcc60fb1fdbd8",
+      "schema": "stackweft.group-promotion-result.v1"
+    },
+    "schema": "stackweft.gated-promotion-result.v1"
+  },
+  "strict_hold_no_switch": true,
+  "untested_target_rejected": true
+}

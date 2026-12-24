@@ -1,0 +1,27 @@
+{
+  "corrupt_receipt_rejected": true,
+  "historical_receipt_no_switch": true,
+  "lost_response_recovered": true,
+  "receipt": {
+    "models": [
+      {
+        "name": "sparseloom",
+        "previous": "comparison",
+        "switch_event": 9,
+        "version": "published"
+      },
+      {
+        "name": "weightvault",
+        "previous": "comparison",
+        "switch_event": 10,
+        "version": "published"
+      }
+    ],
+    "plan_sha256": "d4950ededd85e62cabc04e26b29cc21ce5694c21dc80a9f2c88345aae9a560f6",
+    "schema": "stackweft.group-rollback-durable.v1"
+  },
+  "receipt_insert_fault_atomic": true,
+  "restored_batches": 5,
+  "restored_rows": 4213,
+  "two_replays_identical": true
+}

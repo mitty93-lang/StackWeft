@@ -1,0 +1,48 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "cold_bulk_cli": {
+    "p50_ms": 438.52143,
+    "p95_ms": 645.26431,
+    "rows_per_sample": 4213,
+    "rows_per_second": 9073.85,
+    "samples": 5
+  },
+  "cold_native_five_cli": {
+    "p50_ms": 466.78497,
+    "p95_ms": 517.61303,
+    "rows_per_sample": 4213,
+    "rows_per_second": 8805.88,
+    "samples": 5
+  },
+  "cold_peak_single_child_rss_kib_linux": {
+    "bulk": 23296,
+    "native": 17280
+  },
+  "datasets": 5,
+  "machine": "x86_64",
+  "os": "Linux",
+  "parity_exact": true,
+  "python": "3.12.16",
+  "rows": 4213,
+  "schema": "stackweft.bulk-performance.v1",
+  "scope": "fresh unique durable group vs direct scoring on the same exact rows; excludes registration; no network; warm native includes JSON input parsing; cold RSS is largest completed child",
+  "sqlite": "3.55.0",
+  "warm_fresh_bulk_group": {
+    "p50_ms": 357.50848,
+    "p95_ms": 406.56748,
+    "rows_per_sample": 4213,
+    "rows_per_second": 11829.77,
+    "samples": 5
+  },
+  "warm_native_resident": {
+    "p50_ms": 16.01026,
+    "p95_ms": 21.53937,
+    "rows_per_sample": 4213,
+    "rows_per_second": 250411.87,
+    "samples": 5
+  },
+  "warm_peak_python_allocated_bytes": {
+    "localbatch_group_warm": 5958598,
+    "native_resident": 2066162
+  }
+}

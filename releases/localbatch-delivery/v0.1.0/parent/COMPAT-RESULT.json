@@ -1,0 +1,51 @@
+{
+  "missing_policy_and_wrong_pin_rejected": true,
+  "native_cli_oracle": true,
+  "per_model": [
+    {
+      "adapter": "sparseloom-json-v1",
+      "changed_rows": 10,
+      "checks": [
+        {
+          "holds": true,
+          "limit": "1/20",
+          "metric": "changed_fraction",
+          "observed": "10/237"
+        }
+      ],
+      "compatibility_pass": true,
+      "model": "sparseloom",
+      "rows": 237
+    },
+    {
+      "adapter": "weightvault-f64-v1",
+      "changed_rows": 3976,
+      "checks": [
+        {
+          "holds": true,
+          "limit": "1",
+          "metric": "changed_fraction",
+          "observed": "1"
+        },
+        {
+          "holds": true,
+          "limit": "100",
+          "metric": "mean_abs_delta",
+          "observed": "6476/71"
+        },
+        {
+          "holds": true,
+          "limit": "170",
+          "metric": "max_abs_delta",
+          "observed": "166"
+        }
+      ],
+      "compatibility_pass": true,
+      "model": "weightvault",
+      "rows": 3976
+    }
+  ],
+  "read_only": true,
+  "rows": 4213,
+  "strict_limit_hold": true
+}

@@ -1,0 +1,56 @@
+{
+  "fault_rollback": true,
+  "historical_replay_after_completion": true,
+  "identical_concurrent_recovery": true,
+  "invalid_batch_rollback": true,
+  "job_conflict_rejected": true,
+  "jobs": 5,
+  "native_rows": 4213,
+  "original_versions_after_promotion": true,
+  "receipt": {
+    "jobs": [
+      {
+        "input_sha256": "121615d2a61a16ee38ccdec9056b8fc24287ff00a20aca0fa7369d580c1e3731",
+        "job": "sparseloom-0",
+        "model": "sparseloom",
+        "model_pin": "760ec063af251cf259f64977e44bc5b9fc8e2ce93c9b6bc7611cebed6dfabf43",
+        "rows": 237,
+        "version": "published"
+      },
+      {
+        "input_sha256": "4dfc6b108370427d392b85c9f17f306a3ef5c121c063825a670d0cc9f6623d3d",
+        "job": "weightvault-0",
+        "model": "weightvault",
+        "model_pin": "6da18346f2958e6a4a271b4872e3c737174cb9cdeaba03ad6c9404f9091866fc",
+        "rows": 1000,
+        "version": "published"
+      },
+      {
+        "input_sha256": "6b0d04a866457fd4cc44d49339690d94655e610cde0f2956120527c9b70ec25c",
+        "job": "weightvault-1",
+        "model": "weightvault",
+        "model_pin": "6da18346f2958e6a4a271b4872e3c737174cb9cdeaba03ad6c9404f9091866fc",
+        "rows": 1000,
+        "version": "published"
+      },
+      {
+        "input_sha256": "d0cd784097dc38267fa680a25102bce22c32217e2c3e0bc6ebc09da22015b8dc",
+        "job": "weightvault-2",
+        "model": "weightvault",
+        "model_pin": "6da18346f2958e6a4a271b4872e3c737174cb9cdeaba03ad6c9404f9091866fc",
+        "rows": 1000,
+        "version": "published"
+      },
+      {
+        "input_sha256": "47a3b137e79c23a8f73b21601ece5ee18502b128b343b51138ec15a3c195fafe",
+        "job": "weightvault-3",
+        "model": "weightvault",
+        "model_pin": "6da18346f2958e6a4a271b4872e3c737174cb9cdeaba03ad6c9404f9091866fc",
+        "rows": 976,
+        "version": "published"
+      }
+    ],
+    "plan_sha256": "a44f701e5d92763cd435fc48e9c5fcc3cab399516892481514a4590aa3bef1d2",
+    "schema": "stackweft.group-submit-result.v1"
+  }
+}

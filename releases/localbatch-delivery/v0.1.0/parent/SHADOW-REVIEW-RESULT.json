@@ -1,0 +1,10 @@
+{
+  "approval_required": true,
+  "draft_bundle_sha256": "0b41d72f158398d8cac72ed98e8d5314cd4829ad8d85cc25ddf5e9169fc4eee8",
+  "plan_sha256": "d78a79d38c9877f9759e7192b186926e89f550de64a0feea6568ea0a1efa1bdd",
+  "policy_sha256": "b6103deeabe2ea0d3eb0622ca8c3be116a42a83104aecba8254b7283ef58b18d",
+  "rows": 4213,
+  "schema": "stackweft.shadow-review.v1",
+  "shadow_sha256": "39096e436cceffa73a79bf4e223a50d8f19b25e05552354fab832bf8a7ccf010",
+  "status": "ready_for_review"
+}

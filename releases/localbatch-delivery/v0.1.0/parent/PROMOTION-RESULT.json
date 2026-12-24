@@ -1,0 +1,26 @@
+{
+  "atomic_second_member_fault": true,
+  "historical_replay_no_switch": true,
+  "native_rows": 4213,
+  "receipt": {
+    "models": [
+      {
+        "name": "sparseloom",
+        "previous": "published",
+        "switch_event": 9,
+        "version": "comparison"
+      },
+      {
+        "name": "weightvault",
+        "previous": "published",
+        "switch_event": 10,
+        "version": "comparison"
+      }
+    ],
+    "plan_sha256": "4efe5c0d9ca4c6f4441e2eee8aa4b3fd67905f6eea715b6d9916e9f461abb370",
+    "schema": "stackweft.group-promotion-result.v1"
+  },
+  "stale_aba_rejected": true,
+  "two_concurrent_byte_identical_receipts": true,
+  "two_old_queued_pins_preserved": true
+}

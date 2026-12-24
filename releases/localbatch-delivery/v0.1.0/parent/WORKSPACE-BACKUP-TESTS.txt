@@ -1,0 +1,7 @@
+test_foreign_and_tampered_database (test_workspace_backup.Test.test_foreign_and_tampered_database) ... ok
+test_native_backup_resume (test_workspace_backup.Test.test_native_backup_resume) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 6.111s
+
+OK

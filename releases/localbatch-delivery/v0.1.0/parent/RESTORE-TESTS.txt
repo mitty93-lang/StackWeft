@@ -1,0 +1,8 @@
+test_native_reviewed_restore (test_gated_restore.Test.test_native_reviewed_restore) ... ok
+test_native_atomic_promotion (test_group_promote.Tests.test_native_atomic_promotion) ... ok
+test_recover_after_lost_reply_and_fault (test_group_receipt.Test.test_recover_after_lost_reply_and_fault) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 27.101s
+
+OK

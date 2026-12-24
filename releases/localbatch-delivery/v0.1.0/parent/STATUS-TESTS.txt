@@ -1,0 +1,10 @@
+test_native_receipt_state (test_receipt_status.Test.test_native_receipt_state) ... ok
+test_recover_after_lost_reply_and_fault (test_group_receipt.Test.test_recover_after_lost_reply_and_fault) ... ok
+test_actual_atomic_native_group (test_group_rollback.Test.test_actual_atomic_native_group) ... ok
+test_atomic_stale_and_native (test_guarded_rollback.Test.test_atomic_stale_and_native) ... ok
+test_native_versions (test_impact.Tests.test_native_versions) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 35.860s
+
+OK

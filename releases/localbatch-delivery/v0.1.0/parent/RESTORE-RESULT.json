@@ -1,0 +1,27 @@
+{
+  "exact_recovery": true,
+  "fault_atomic": true,
+  "models": 2,
+  "native_compat_rows": 4213,
+  "native_restored": true,
+  "receipt": {
+    "approval_sha256": "a35769d719fa5ee60829029672a5a7a8bcd2d14fb4234c1b49762ad5eeefc30e",
+    "models": [
+      {
+        "name": "sparseloom",
+        "previous": "comparison",
+        "switch_event": 13,
+        "version": "published"
+      },
+      {
+        "name": "weightvault",
+        "previous": "comparison",
+        "switch_event": 14,
+        "version": "published"
+      }
+    ],
+    "promotion_receipt_sha256": "19d68763a59bad60fc4d57b4708f7948816c9f2660df17a326e8cda8a4c95578",
+    "schema": "stackweft.reviewed-restore-result.v1"
+  },
+  "superseded_rejected": true
+}

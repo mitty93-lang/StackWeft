@@ -1,0 +1,12 @@
+{
+  "atomic_fault_rollback": true,
+  "chunks": 5,
+  "model_result_hashes": {
+    "sparseloom": "3acdbd0292b9c5af5946266ad7dd02790be6a4ac247d164b823e20e636666e88",
+    "weightvault": "fc854baef26c72508cbd654f223f19a907371d3c0e9289a77e92340c36d2dcd8"
+  },
+  "native_reference_exact": true,
+  "replay_after_switch": true,
+  "rows": 4213,
+  "wrong_pin_and_stale_version_rejected": true
+}

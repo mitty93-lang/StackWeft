@@ -1,0 +1,16 @@
+{
+  "development_correct": {
+    "bernoulli": 178,
+    "complement": 180,
+    "multinomial": 183
+  },
+  "development_records": 192,
+  "excluded_conflicting_group_records": 0,
+  "heldout_correct": 225,
+  "heldout_majority_correct": 23,
+  "heldout_records": 237,
+  "heldout_sha256": "abb8c26396769ed08b9fd9a97950c74e7e254161567b134e0922fe56cf1a36c4",
+  "selected": "multinomial",
+  "sha256_source": "458957518ec4339e0fc456837a96d44419ef81ae61425a6cdf2451112f18fbaa",
+  "train_records": 651
+}

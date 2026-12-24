@@ -1,0 +1,8 @@
+test_actual_atomic_native_group (test_group_rollback.Test.test_actual_atomic_native_group) ... ok
+test_atomic_stale_and_native (test_guarded_rollback.Test.test_atomic_stale_and_native) ... ok
+test_native_versions (test_impact.Tests.test_native_versions) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 28.105s
+
+OK

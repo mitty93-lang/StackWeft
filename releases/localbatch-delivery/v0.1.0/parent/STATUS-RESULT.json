@@ -1,0 +1,108 @@
+{
+  "ABA": {
+    "members": [
+      {
+        "current_switch": 12,
+        "current_version": "published",
+        "name": "sparseloom",
+        "receipt_switch": 9,
+        "receipt_version": "published",
+        "same_version": true,
+        "status": "superseded"
+      },
+      {
+        "current_switch": 10,
+        "current_version": "published",
+        "name": "weightvault",
+        "receipt_switch": 10,
+        "receipt_version": "published",
+        "same_version": true,
+        "status": "current"
+      }
+    ],
+    "plan_sha256": "d4950ededd85e62cabc04e26b29cc21ce5694c21dc80a9f2c88345aae9a560f6",
+    "schema": "stackweft.group-receipt-status.v1",
+    "snapshot_sha256": "27bbc61ae85bdc000f7675e01b555d25f04fa9108611d3844a22c39006220004",
+    "status": "mixed"
+  },
+  "current": {
+    "members": [
+      {
+        "current_switch": 9,
+        "current_version": "published",
+        "name": "sparseloom",
+        "receipt_switch": 9,
+        "receipt_version": "published",
+        "same_version": true,
+        "status": "current"
+      },
+      {
+        "current_switch": 10,
+        "current_version": "published",
+        "name": "weightvault",
+        "receipt_switch": 10,
+        "receipt_version": "published",
+        "same_version": true,
+        "status": "current"
+      }
+    ],
+    "plan_sha256": "d4950ededd85e62cabc04e26b29cc21ce5694c21dc80a9f2c88345aae9a560f6",
+    "schema": "stackweft.group-receipt-status.v1",
+    "snapshot_sha256": "5e32fe44628ed8e82d09bf6dcd90c5df329460141e83c005a7523caf6f44a67a",
+    "status": "current"
+  },
+  "four_negative_controls": true,
+  "mixed": {
+    "members": [
+      {
+        "current_switch": 11,
+        "current_version": "comparison",
+        "name": "sparseloom",
+        "receipt_switch": 9,
+        "receipt_version": "published",
+        "same_version": false,
+        "status": "superseded"
+      },
+      {
+        "current_switch": 10,
+        "current_version": "published",
+        "name": "weightvault",
+        "receipt_switch": 10,
+        "receipt_version": "published",
+        "same_version": true,
+        "status": "current"
+      }
+    ],
+    "plan_sha256": "d4950ededd85e62cabc04e26b29cc21ce5694c21dc80a9f2c88345aae9a560f6",
+    "schema": "stackweft.group-receipt-status.v1",
+    "snapshot_sha256": "58c2cd44b70e8728fa3b0099c45ae18aa0eae572d622df483d2f8289245c419e",
+    "status": "mixed"
+  },
+  "snapshot_unchanged": true,
+  "superseded": {
+    "members": [
+      {
+        "current_switch": 12,
+        "current_version": "published",
+        "name": "sparseloom",
+        "receipt_switch": 9,
+        "receipt_version": "published",
+        "same_version": true,
+        "status": "superseded"
+      },
+      {
+        "current_switch": 13,
+        "current_version": "comparison",
+        "name": "weightvault",
+        "receipt_switch": 10,
+        "receipt_version": "published",
+        "same_version": false,
+        "status": "superseded"
+      }
+    ],
+    "plan_sha256": "d4950ededd85e62cabc04e26b29cc21ce5694c21dc80a9f2c88345aae9a560f6",
+    "schema": "stackweft.group-receipt-status.v1",
+    "snapshot_sha256": "3c731f819f55f67ecdee5ef6a1737d4555b7f23fa3fce014718e02691d1e927c",
+    "status": "superseded"
+  }
+}

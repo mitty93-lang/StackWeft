@@ -1,0 +1,81 @@
+{
+  "concurrent_receipt_exact": true,
+  "jobs": 5,
+  "receipt": {
+    "approval_sha256": "aa243ae2510012bd2f4a8de863ea3db1efa073c230a22a9060d0fbdd25a19dc7",
+    "promotion": {
+      "approval_sha256": "9621effd9c61a2ab3f7b45d7c9083c8dbb70cfb238151339475388ed06ac0baf",
+      "compatibility_sha256": "6861e347044a070a982b3db6b786ca962e018ac96966541d3e1ad4cabd9a579c",
+      "policy_sha256": "0aa85c2a7c306f64965e0dda795b08112597d157d0711fde7ca6e3b6bd4af492",
+      "promotion": {
+        "models": [
+          {
+            "name": "sparseloom",
+            "previous": "published",
+            "switch_event": 11,
+            "version": "comparison"
+          },
+          {
+            "name": "weightvault",
+            "previous": "published",
+            "switch_event": 12,
+            "version": "comparison"
+          }
+        ],
+        "plan_sha256": "5aca56edcb56c8fe5b51004b14413869d87d004488054e38752dcc60fb1fdbd8",
+        "schema": "stackweft.group-promotion-result.v1"
+      },
+      "schema": "stackweft.gated-promotion-result.v1"
+    },
+    "schema": "stackweft.promote-admit-result.v1",
+    "submission": {
+      "jobs": [
+        {
+          "input_sha256": "121615d2a61a16ee38ccdec9056b8fc24287ff00a20aca0fa7369d580c1e3731",
+          "job": "first-sparseloom-0",
+          "model": "sparseloom",
+          "model_pin": "67886a4958c140daec5d98fa18d9a3e6ce94d02b82e7952e7c80d4b482c05e14",
+          "rows": 237,
+          "version": "comparison"
+        },
+        {
+          "input_sha256": "4dfc6b108370427d392b85c9f17f306a3ef5c121c063825a670d0cc9f6623d3d",
+          "job": "first-weightvault-0",
+          "model": "weightvault",
+          "model_pin": "617c3d621066d281d103451dfa7fc89ae0b84041eb86dea0366a9aa492172351",
+          "rows": 1000,
+          "version": "comparison"
+        },
+        {
+          "input_sha256": "6b0d04a866457fd4cc44d49339690d94655e610cde0f2956120527c9b70ec25c",
+          "job": "first-weightvault-1",
+          "model": "weightvault",
+          "model_pin": "617c3d621066d281d103451dfa7fc89ae0b84041eb86dea0366a9aa492172351",
+          "rows": 1000,
+          "version": "comparison"
+        },
+        {
+          "input_sha256": "d0cd784097dc38267fa680a25102bce22c32217e2c3e0bc6ebc09da22015b8dc",
+          "job": "first-weightvault-2",
+          "model": "weightvault",
+          "model_pin": "617c3d621066d281d103451dfa7fc89ae0b84041eb86dea0366a9aa492172351",
+          "rows": 1000,
+          "version": "comparison"
+        },
+        {
+          "input_sha256": "47a3b137e79c23a8f73b21601ece5ee18502b128b343b51138ec15a3c195fafe",
+          "job": "first-weightvault-3",
+          "model": "weightvault",
+          "model_pin": "617c3d621066d281d103451dfa7fc89ae0b84041eb86dea0366a9aa492172351",
+          "rows": 976,
+          "version": "comparison"
+        }
+      ],
+      "plan_sha256": "2bf5c5b4ad7e1eae45b3aa5268df61f3a87b4df6ec13efb8f675eb47923acc59",
+      "schema": "stackweft.group-submit-result.v1"
+    },
+    "submission_receipt_sha256": "33f924a42f943c47ef3cba1e686b35c4c523d5ae6f92f4f4ababffcaae767bce"
+  },
+  "rollback_both": true,
+  "rows": 4213
+}

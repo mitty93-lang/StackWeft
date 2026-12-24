@@ -1,0 +1,8 @@
+test_native_bulk_and_atomic_replay (test_bulk_score.Test.test_native_bulk_and_atomic_replay) ... ok
+test_foreign_and_tampered_database (test_workspace_backup.Test.test_foreign_and_tampered_database) ... ok
+test_native_backup_resume (test_workspace_backup.Test.test_native_backup_resume) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 8.710s
+
+OK

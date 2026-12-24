@@ -1,0 +1,6 @@
+test_native_versions (test_impact.Tests.test_native_versions) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 4.999s
+
+OK

@@ -1,0 +1,6 @@
+test_native_gate (test_group_compat.Test.test_native_gate) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 4.701s
+
+OK

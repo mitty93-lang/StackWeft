@@ -1,0 +1,8 @@
+test_native_combined_promotion_admission (test_promote_admit.Test.test_native_combined_promotion_admission) ... ok
+test_native_approved_promotion (test_gated_promote.Test.test_native_approved_promotion) ... ok
+test_atomic_native_submission (test_group_submit.Test.test_atomic_native_submission) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 22.792s
+
+OK

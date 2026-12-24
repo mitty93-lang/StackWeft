@@ -1,0 +1,6 @@
+test_native_quickstart (test_deployment_quickstart.Test.test_native_quickstart) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 3.802s
+
+OK

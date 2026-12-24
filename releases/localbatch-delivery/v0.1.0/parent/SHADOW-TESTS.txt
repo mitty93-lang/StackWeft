@@ -1,0 +1,8 @@
+test_native_gate (test_shadow_compare.Test.test_native_gate) ... ok
+test_native_gate (test_group_compat.Test.test_native_gate) ... ok
+test_native_group_run (test_group_run.Test.test_native_group_run) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 16.395s
+
+OK

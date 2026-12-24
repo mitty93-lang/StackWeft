@@ -1,0 +1,8 @@
+test_native_gate (test_shadow_review_apply.Test.test_native_gate) ... ok
+test_native_gate (test_shadow_review.Test.test_native_gate) ... ok
+test_native_gate (test_shadow_promote.Test.test_native_gate) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 24.521s
+
+OK
