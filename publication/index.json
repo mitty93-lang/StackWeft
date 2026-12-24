@@ -2713,6 +2713,32 @@
         "git_blob": "901dc8fb012ca4776faf08dda98961ab4ee13ca1",
         "sha256": "87e094be23be3d76b607568097ecb5353a54747b62c4c72e5f90ba1aa1a35fa6"
       }
+    },
+    {
+      "license": "MIT and LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "agendacue",
+      "version": "0.2.0",
+      "source": "releases/agendacue/v0.2.0",
+      "zip": "releases/agendacue/StackWeft-AgendaCue-Classroom-Minutes-Studio-v0.2.0.zip",
+      "sha256": "c565bd41b82314f4c5ab2f7afecb8f51d6a8cf1ef4300412cf5b2647f29a7fc5",
+      "tests": 5,
+      "commit": "e78602359c31d7d192ffce680ea46c8a8afc9027",
+      "title": "AgendaCue Classroom Minutes Studio",
+      "catalogue_id": "SW-16-02",
+      "artifact_commit": "e78602359c31d7d192ffce680ea46c8a8afc9027",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/e78602359c31d7d192ffce680ea46c8a8afc9027/releases/agendacue/StackWeft-AgendaCue-Classroom-Minutes-Studio-v0.2.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "bytes": 14243,
+      "manifest_entries": 13,
+      "independent_review": "PASS",
+      "scope": "Standalone fictional classroom agenda disposition and selected reading-copy handoff, exact source/review/decision pins, explicit human disposition inventory, receipt-bound export and exact source replay. No actual meeting or personal records, transcript, weights, model execution, provider parity or previous implementation included.",
+      "prior_release": {
+        "commit": "b70b918b6fae0ec770f374eeaf202afa903958ff",
+        "path": "releases/agendacue/StackWeft-agendacue-v0.1.0.zip",
+        "git_blob": "fa341e1c8484aa5bfe9f562791744a43e432c29f",
+        "sha256": "c89891102ee07d6e15391b1899e73a1ab7744f3e240176a9053eb0f93e5213fe",
+        "lineage": "Conceptual, no source/model/corpus reuse"
+      }
     }
   ]
 }
