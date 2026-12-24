@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "accepted": 1,
+    "open": 1,
+    "parked": 1
+  },
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "decisions_sha256": "b5cf883f7e06cac358a9c6ec4b1c03573a329e39cf5a6e2987259451ad2c2241",
+  "items": [
+    {
+      "disposition": "accepted",
+      "item": "opening",
+      "question": "Which imaginary setting opens the tale?",
+      "selected": {
+        "id": "forest",
+        "text": "Open with a forest scene."
+      }
+    },
+    {
+      "disposition": "parked",
+      "item": "closing",
+      "question": "How will the fictional tale end?",
+      "selected": null
+    },
+    {
+      "disposition": "open",
+      "item": "title",
+      "question": "Which imaginary title should we use?",
+      "selected": null
+    }
+  ],
+  "receipt_sha256": "91c83d4ec9988e4e2b6fc2929dd2e12e6a3d83e5ecaf75e374c36fec4e1aae38",
+  "review_sha256": "1018f05c37caf777f40e3b41af2a96fa3d747227c3120ef80dcc3d525e947548",
+  "schema": "agendacue.reading-copy.v1",
+  "source_sha256": "694aef5a1eb0bae1e6d115e331ea720cf06fd452f1c007f7630c62c177966cc7",
+  "title": "Fictional story circle"
+}

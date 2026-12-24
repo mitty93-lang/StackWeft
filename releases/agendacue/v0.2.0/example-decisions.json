@@ -1,0 +1,22 @@
+{
+  "decisions": [
+    {
+      "disposition": "parked",
+      "item": "closing",
+      "proposal": null
+    },
+    {
+      "disposition": "accepted",
+      "item": "opening",
+      "proposal": "forest"
+    },
+    {
+      "disposition": "open",
+      "item": "title",
+      "proposal": null
+    }
+  ],
+  "review_sha256": "1018f05c37caf777f40e3b41af2a96fa3d747227c3120ef80dcc3d525e947548",
+  "schema": "agendacue.decisions.v1",
+  "source_sha256": "694aef5a1eb0bae1e6d115e331ea720cf06fd452f1c007f7630c62c177966cc7"
+}

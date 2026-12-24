@@ -1,0 +1,10 @@
+test_cli (test_studio.Tests.test_cli) ... ok
+test_duplicate_and_html (test_studio.Tests.test_duplicate_and_html) ... ok
+test_example (test_studio.Tests.test_example) ... ok
+test_invalid (test_studio.Tests.test_invalid) ... ok
+test_reference (test_studio.Tests.test_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.515s
+
+OK
