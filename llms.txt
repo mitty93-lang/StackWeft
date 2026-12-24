@@ -747,3 +747,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [LessonWeave Planner v0.1.0](releases/lessonweave-planner/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cc0095032f1bd3cf9557a12015429e528afe36cb/releases/lessonweave-planner/StackWeft-LessonWeave-Planner-v0.1.0.zip) · SHA-256 2502a39df1d929e210375b8b02b2b8358c0c7e71ca7333a62c69ee9533ad1295.
 
 - [SyntaxWeft Editor v0.1.0](releases/syntaxweft-editor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/1d17dfa1b96538a704ceb6c64f1f4fef07113386/releases/syntaxweft-editor/StackWeft-SyntaxWeft-Editor-v0.1.0.zip) · SHA-256 bb027a7d96b0a6cc25c914b8fce889dbd8e79b39758c6770975fe42315b5ddbe.
+
+
+- [GalleryRoute DocStudio v0.1.0](releases/galleryroute-docstudio/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/244b2e966447879234459a5b391ba983ba23e13a/releases/galleryroute-docstudio/StackWeft-GalleryRoute-DocStudio-v0.1.0.zip) · SHA-256 6ca0ae31d494725985703759f87504832f0244b54da24a72be6dce0ed3a55c3c.
