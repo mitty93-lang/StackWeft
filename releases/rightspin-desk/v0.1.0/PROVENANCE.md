@@ -1,0 +1,8 @@
+# Provenance and rights
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Canonical catalogue v0.1.29 JSON blob a0ecd7cafec84edf9cb64e1c1a861769726fad4d: https://github.com/mitty93-lang/StackWeft/blob/main/releases/catalogue/v0.1.29/catalogue-v0.1.29.json
+SW-03-04 Rights and consent registries; named market offering SWO-0259 OneTrust Universal Consent and Preference Management (reference only, no copied material or service integration).
+
+The exact first-party RightsPin source from commit 91f195fbbe737784ed218e6d5217d2d315df3863 and Git blob 532f71da3e53ee0913ec73961e4e4651a15f7e54 is preserved byte-for-byte: https://github.com/mitty93-lang/StackWeft/blob/91f195fbbe737784ed218e6d5217d2d315df3863/releases/rightspin/v0.1.0/rightspin.py . SHA256 9c786d52ef48e8a0a4572744c814174fbf9d507eab9a1387f78ebc8b9a7ee9e0. Upstream software MIT included; original provenance included exact. The prior published source archive digest e2c82526897058a329e020a32c0decf6e416e945711201062e0cfac3e49449c9 is an index reference, not a bundled archive. No earlier data, weights, fitted models or training outputs copied or used. Original prior research model underperformed its baseline; unrelated to this native deterministic declaration desk.
+
+New first-party source and fictional fixtures use the canonical attribution license, exact Git blob 2b2c1c749a61af4c4f1219643cddf56acdf93850, SHA256 fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43. Historical MIT terms retained. DOI strings 10.99999/fiction-* are invented example labels, not asserted as registered DOI identifiers. No registry queries were made. Creative Commons/SPDX identifiers are interoperability metadata, not licenses granted by the software.
