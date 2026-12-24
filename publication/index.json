@@ -2934,6 +2934,39 @@
         "independent_export_sha256": "2049a7984de0167a2d14eb7604e1e71d289623b370725bb98470a845055b4298",
         "scope": "Fictional local museum metadata graph, no online operations."
       }
+    },
+    {
+      "id": "lessonweave-planner",
+      "title": "LessonWeave Planner",
+      "version": "0.1.0",
+      "catalogue_id": "SW-20-05",
+      "source": "releases/lessonweave-planner/v0.1.0",
+      "zip": "releases/lessonweave-planner/StackWeft-LessonWeave-Planner-v0.1.0.zip",
+      "sha256": "2502a39df1d929e210375b8b02b2b8358c0c7e71ca7333a62c69ee9533ad1295",
+      "bytes": 22997,
+      "tests": 4,
+      "commit": "cc0095032f1bd3cf9557a12015429e528afe36cb",
+      "artifact_commit": "cc0095032f1bd3cf9557a12015429e528afe36cb",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/cc0095032f1bd3cf9557a12015429e528afe36cb/releases/lessonweave-planner/StackWeft-LessonWeave-Planner-v0.1.0.zip",
+      "documentation": "releases/lessonweave-planner/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 13,
+      "independent_review": "PASS",
+      "scope": "Offline fictional curriculum planning with authored activities, prerequisite order, required coverage, duration budgets, explicit revision review and separate learner/teacher edition verification. Four native tests, 325 independent curriculum permutations and separate authored CLI case. No real learners, model execution, grading, training or provider.",
+      "prior_release": {
+        "commit": "729ab92315b4efeac2f7de3eda14174dcbcd9ec9",
+        "sha256": "8754696dcf71c2970de3f454e6dad605ed19587f31327b551a3e925613be0537",
+        "lineage": "Original source byte-exact; only ACTIONS taxonomy used, no prior data/models."
+      },
+      "verification": {
+        "native_tests": 4,
+        "packaged_sequence_cases": 325,
+        "deterministic_rebuild": true,
+        "independent_learner_sha256": "e8d5b0d24f8e80738875f09f71de45f211e748a708e51f84f058b914878c7539",
+        "independent_teacher_sha256": "f46fb4c0a4947660f20d263727b520ee8bbfcb0c60e22a724e63c4d60ffe25c5",
+        "scope": "Fictional authored curriculum records only."
+      }
     }
   ]
 }
