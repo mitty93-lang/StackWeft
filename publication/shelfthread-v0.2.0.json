@@ -1,0 +1,23 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "shelfthread",
+  "version": "0.2.0",
+  "source": "releases/shelfthread/v0.2.0",
+  "zip": "releases/shelfthread/StackWeft-ShelfThread-v0.2.0.zip",
+  "sha256": "87e094be23be3d76b607568097ecb5353a54747b62c4c72e5f90ba1aa1a35fa6",
+  "tests": 16,
+  "commit": "c3fb871b5128b347f5ea75691ded81fa06cadba4",
+  "bytes": 73259,
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/c3fb871b5128b347f5ea75691ded81fa06cadba4/releases/shelfthread/StackWeft-ShelfThread-v0.2.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "independent_review": "PASS",
+  "reviewed_sha256": "87e094be23be3d76b607568097ecb5353a54747b62c4c72e5f90ba1aa1a35fa6",
+  "source_zip_blob": "901dc8fb012ca4776faf08dda98961ab4ee13ca1",
+  "manifest_entries": 21,
+  "original_model_changed": false,
+  "original_artifacts_reproduced": 4,
+  "legacy_license": "MIT",
+  "metadata_provenance": "Original catalogue metadata CC0 RDF marker retained; full catalogue and ebook content excluded.",
+  "scope": "Local personal reading notebook; synthetic tests only, no private data published.",
+  "concurrent_edit_test": "one writer accepted, one stale rejected"
+}

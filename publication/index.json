@@ -2511,6 +2511,16 @@
       "sha256": "8f31ae20f14e36c241f76718de43a9562e216f0b360056ac1f9e399c8252777f",
       "tests": 15,
       "commit": "dbc3483d1dda33de5537fe01dbefe1b0fc135904"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "shelfthread",
+      "version": "0.2.0",
+      "source": "releases/shelfthread/v0.2.0",
+      "zip": "releases/shelfthread/StackWeft-ShelfThread-v0.2.0.zip",
+      "sha256": "87e094be23be3d76b607568097ecb5353a54747b62c4c72e5f90ba1aa1a35fa6",
+      "tests": 16,
+      "commit": "c3fb871b5128b347f5ea75691ded81fa06cadba4"
     }
   ]
 }

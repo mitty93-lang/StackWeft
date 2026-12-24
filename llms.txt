@@ -728,3 +728,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [BenchFold Evaluation Workbench v0.2.0](releases/benchfold/v0.2.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/525ceb119bf277cd6d53e3a150c382cfd250a43c/releases/benchfold/StackWeft-BenchFold-v0.2.0.zip) — 119 held-out measured morphology rows, four exact native outputs, full evaluation ledger and HTML report.
 
 - [VectorDock v0.2.0](releases/vectordock/v0.2.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/dbc3483d1dda33de5537fe01dbefe1b0fc135904/releases/vectordock/StackWeft-VectorDock-v0.2.0.zip) — native persistent vector database and portable verified collection lifecycle.
+
+- [ShelfThread Reading Notebook v0.2.0](releases/shelfthread/v0.2.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/c3fb871b5128b347f5ea75691ded81fa06cadba4/releases/shelfthread/StackWeft-ShelfThread-v0.2.0.zip) — local notebook, shelf suggestions, revision history, diff, restore and selected export.
