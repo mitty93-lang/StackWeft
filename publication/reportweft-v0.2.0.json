@@ -1,0 +1,33 @@
+{
+  "schema": "stackweft.release-receipt.v1",
+  "scheduled_for": "2026-12-24T00:05:00Z",
+  "base_commit": "6120b47eedcca6fb6035e81fd795ec59291d9b85",
+  "artifact_commit": "8efbeb69cfd9eee862e428663534a26e772eb4c0",
+  "release": {
+    "license": "LicenseRef-NULLIFY-Attribution-1.0",
+    "id": "reportweft",
+    "version": "0.2.0",
+    "source": "releases/reportweft/v0.2.0",
+    "zip": "releases/reportweft/StackWeft-ReportWeft-v0.2.0.zip",
+    "sha256": "62a398d0466746639467b729832241158af8eefbdc1999386113d2ad17aed9c2",
+    "tests": 11,
+    "commit": "8efbeb69cfd9eee862e428663534a26e772eb4c0"
+  },
+  "archive_bytes": 24139,
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "prior_archive_sha256": "c2f3c7705f3b9473712b3ead2370a70587322d3e0d8d018bedd5a35e287126f6",
+  "scope": "Full offline citation-bearing historical reference portfolio workflow; original model unchanged, raw sources excluded.",
+  "independent_review": {
+    "decision": "PASS",
+    "candidate_sha256": "62a398d0466746639467b729832241158af8eefbdc1999386113d2ad17aed9c2",
+    "manifest_entries": 26,
+    "tests": 11,
+    "train_artifacts_byte_exact": 4,
+    "full_source_reports": 2,
+    "full_portfolio_sha256": "0a50cdd3ca70a0c60f0b4776cd5685ca53bca0c73bf13730b12e368eb9a281b1",
+    "deterministic_repack": true,
+    "license_verified": true,
+    "review_receipt_sha256": "554bfd78851cb55a5d2a871916e12a6ffaff39baf46bf0d2d8c15d8527a4430c"
+  },
+  "new_model_registry_entry": false
+}

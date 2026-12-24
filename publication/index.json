@@ -2481,6 +2481,16 @@
       "sha256": "f4664108fcccd5920392670654aaa97dcaf846815dd6751ab25a1eb3cd6a0ae3",
       "tests": 23,
       "commit": "e5eeea1ed6aecf60c92ca14df7da888ec82c9e99"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "reportweft",
+      "version": "0.2.0",
+      "source": "releases/reportweft/v0.2.0",
+      "zip": "releases/reportweft/StackWeft-ReportWeft-v0.2.0.zip",
+      "sha256": "62a398d0466746639467b729832241158af8eefbdc1999386113d2ad17aed9c2",
+      "tests": 11,
+      "commit": "8efbeb69cfd9eee862e428663534a26e772eb4c0"
     }
   ]
 }
