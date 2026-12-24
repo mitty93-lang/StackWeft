@@ -1,0 +1,32 @@
+{
+  "id": "suitemill-studio",
+  "title": "SuiteMill Studio",
+  "version": "0.1.0",
+  "catalogue_id": "SW-13-05",
+  "source": "releases/suitemill-studio/v0.1.0",
+  "zip": "releases/suitemill-studio/StackWeft-SuiteMill-Studio-v0.1.0.zip",
+  "sha256": "fbd985771ea03e267ca860bf5a2bb549fa1744f9bd38388caa1885859464c556",
+  "bytes": 24242,
+  "tests": 6,
+  "commit": "23055965c057b3fe7e4daf091da4961fb22f1813",
+  "artifact_commit": "23055965c057b3fe7e4daf091da4961fb22f1813",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/23055965c057b3fe7e4daf091da4961fb22f1813/releases/suitemill-studio/StackWeft-SuiteMill-Studio-v0.1.0.zip",
+  "documentation": "releases/suitemill-studio/v0.1.0/README.md",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 16,
+  "independent_review": "PASS",
+  "scope": "Offline fictional numeric multi-run test campaign with pinned baseline and candidate plans, absolute requirements and paired per-case/group change comparison, complete report and deterministic verification. Six native tests and separate eight-row exact CLI comparison passed. No model execution, real data, training or provider actions.",
+  "prior_release": {
+    "commit": "eb905896c07c919e145fc0b1bc67a85e5762f0b5",
+    "sha256": "5cbe85bc965e4d17b9d12b96ddb1dd1c1d2efed5f2ca489a2f957759632e47c3",
+    "lineage": "Original numeric evaluator source byte-exact with original MIT; prior dataset/models not included."
+  },
+  "verification": {
+    "native_tests": 6,
+    "independent_paired_rows": 8,
+    "deterministic_rebuild": true,
+    "independent_export_sha256": "9ae04403be35b074aca05e77e2a0c9e7c0fa4bcd5cbffe686edba7d7beed648c",
+    "scope": "Fictional caller-authored numbers only."
+  }
+}
