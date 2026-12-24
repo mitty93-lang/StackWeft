@@ -1,0 +1,5 @@
+Allison Horst, Alison Hill, and Kristen Gorman (2020), [palmerpenguins](https://allisonhorst.github.io/palmerpenguins/), authentic observations collected by Kristen Gorman and Palmer Station LTER researchers. Packaged upstream data: CC0; unchanged original CSV from the [project's source](https://github.com/allisonhorst/palmerpenguins/blob/main/inst/extdata/penguins.csv), SHA-256 f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93. Measurements are retrospective and no collection intervention is involved. Original code and model MIT.
+
+Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+
+v0.2.0 release lineage: exact canonical original ZIP at https://github.com/mitty93-lang/StackWeft/blob/1f68745f88c7a00e768bddec4f85db25815d5cf6/releases/benchfold/StackWeft-benchfold-v0.1.0.zip, SHA-256 059d3b4bca590e1a2819c6a4ec43e7c435ef6649d17ef2b98566395aa7019c75. Original benchmark, data, model card, fitted weights, examples and tests preserved byte-for-byte; new workflow produces row-level reports from an exact source replay. First-party custom attribution license is additive, original MIT preserved.

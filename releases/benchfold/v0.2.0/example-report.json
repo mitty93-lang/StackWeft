@@ -1,0 +1,236 @@
+{
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "dataset_sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93",
+  "models": {
+    "all": {
+      "accuracy": 0.9663865546218487,
+      "confusion": {
+        "Adelie": {
+          "Adelie": 49,
+          "Chinstrap": 3,
+          "Gentoo": 0
+        },
+        "Chinstrap": {
+          "Adelie": 1,
+          "Chinstrap": 23,
+          "Gentoo": 0
+        },
+        "Gentoo": {
+          "Adelie": 0,
+          "Chinstrap": 0,
+          "Gentoo": 43
+        }
+      },
+      "correct": 115,
+      "per_class": {
+        "Adelie": {
+          "correct": 49,
+          "precision": 0.98,
+          "predicted": 50,
+          "recall": 0.9423076923076923,
+          "support": 52
+        },
+        "Chinstrap": {
+          "correct": 23,
+          "precision": 0.8846153846153846,
+          "predicted": 26,
+          "recall": 0.9583333333333334,
+          "support": 24
+        },
+        "Gentoo": {
+          "correct": 43,
+          "precision": 1.0,
+          "predicted": 43,
+          "recall": 1.0,
+          "support": 43
+        }
+      },
+      "total": 119
+    },
+    "bill": {
+      "accuracy": 0.8991596638655462,
+      "confusion": {
+        "Adelie": {
+          "Adelie": 50,
+          "Chinstrap": 2,
+          "Gentoo": 0
+        },
+        "Chinstrap": {
+          "Adelie": 2,
+          "Chinstrap": 19,
+          "Gentoo": 3
+        },
+        "Gentoo": {
+          "Adelie": 0,
+          "Chinstrap": 5,
+          "Gentoo": 38
+        }
+      },
+      "correct": 107,
+      "per_class": {
+        "Adelie": {
+          "correct": 50,
+          "precision": 0.9615384615384616,
+          "predicted": 52,
+          "recall": 0.9615384615384616,
+          "support": 52
+        },
+        "Chinstrap": {
+          "correct": 19,
+          "precision": 0.7307692307692307,
+          "predicted": 26,
+          "recall": 0.7916666666666666,
+          "support": 24
+        },
+        "Gentoo": {
+          "correct": 38,
+          "precision": 0.926829268292683,
+          "predicted": 41,
+          "recall": 0.8837209302325582,
+          "support": 43
+        }
+      },
+      "total": 119
+    },
+    "majority": {
+      "accuracy": 0.4369747899159664,
+      "confusion": {
+        "Adelie": {
+          "Adelie": 52,
+          "Chinstrap": 0,
+          "Gentoo": 0
+        },
+        "Chinstrap": {
+          "Adelie": 24,
+          "Chinstrap": 0,
+          "Gentoo": 0
+        },
+        "Gentoo": {
+          "Adelie": 43,
+          "Chinstrap": 0,
+          "Gentoo": 0
+        }
+      },
+      "correct": 52,
+      "per_class": {
+        "Adelie": {
+          "correct": 52,
+          "precision": 0.4369747899159664,
+          "predicted": 119,
+          "recall": 1.0,
+          "support": 52
+        },
+        "Chinstrap": {
+          "correct": 0,
+          "precision": null,
+          "predicted": 0,
+          "recall": 0.0,
+          "support": 24
+        },
+        "Gentoo": {
+          "correct": 0,
+          "precision": null,
+          "predicted": 0,
+          "recall": 0.0,
+          "support": 43
+        }
+      },
+      "total": 119
+    },
+    "size": {
+      "accuracy": 0.7394957983193278,
+      "confusion": {
+        "Adelie": {
+          "Adelie": 27,
+          "Chinstrap": 24,
+          "Gentoo": 1
+        },
+        "Chinstrap": {
+          "Adelie": 5,
+          "Chinstrap": 18,
+          "Gentoo": 1
+        },
+        "Gentoo": {
+          "Adelie": 0,
+          "Chinstrap": 0,
+          "Gentoo": 43
+        }
+      },
+      "correct": 88,
+      "per_class": {
+        "Adelie": {
+          "correct": 27,
+          "precision": 0.84375,
+          "predicted": 32,
+          "recall": 0.5192307692307693,
+          "support": 52
+        },
+        "Chinstrap": {
+          "correct": 18,
+          "precision": 0.42857142857142855,
+          "predicted": 42,
+          "recall": 0.75,
+          "support": 24
+        },
+        "Gentoo": {
+          "correct": 43,
+          "precision": 0.9555555555555556,
+          "predicted": 45,
+          "recall": 1.0,
+          "support": 43
+        }
+      },
+      "total": 119
+    }
+  },
+  "native": {
+    "counts": {
+      "2007": 109,
+      "2008": 114,
+      "2009": 119
+    },
+    "development": {
+      "all": 111,
+      "bill": 108,
+      "size": 76
+    },
+    "holdout": {
+      "all": 115,
+      "bill": 107,
+      "size": 88
+    },
+    "holdout_sha256": "aa6a8558901ce9b87d61ed59051e3436c9c5dd3de26a5b51661f4e3e3c988b59",
+    "majority": 52,
+    "selected": "all",
+    "source_sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93"
+  },
+  "paired_comparison": {
+    "all": {
+      "both_correct": 115,
+      "comparator_only": 0,
+      "neither_correct": 4,
+      "selected_only": 0
+    },
+    "bill": {
+      "both_correct": 106,
+      "comparator_only": 1,
+      "neither_correct": 3,
+      "selected_only": 9
+    },
+    "majority": {
+      "both_correct": 49,
+      "comparator_only": 3,
+      "neither_correct": 1,
+      "selected_only": 66
+    },
+    "size": {
+      "both_correct": 88,
+      "comparator_only": 0,
+      "neither_correct": 4,
+      "selected_only": 27
+    }
+  },
+  "schema": "benchfold.evaluation-workbench.v2",
+  "scope": "frozen historical recorded adult morphology; later-observation split, no individual identity guarantee",
+  "selected": "all"
+}

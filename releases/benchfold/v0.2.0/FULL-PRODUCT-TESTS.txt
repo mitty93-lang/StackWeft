@@ -1,0 +1,14 @@
+test_cli (test_benchfold.Bench.test_cli) ... ok
+test_invalid_float (test_benchfold.Bench.test_invalid_float) ... ok
+test_invalid_shape (test_benchfold.Bench.test_invalid_shape) ... ok
+test_replay (test_benchfold.Bench.test_replay) ... ok
+test_scores (test_benchfold.Bench.test_scores) ... ok
+test_source (test_benchfold.Bench.test_source) ... ok
+test_cli_end_to_end (test_evaluation_workbench.Workbench.test_cli_end_to_end) ... ok
+test_exact_full_evaluation (test_evaluation_workbench.Workbench.test_exact_full_evaluation) ... ok
+test_replay_and_wrong_source (test_evaluation_workbench.Workbench.test_replay_and_wrong_source) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.810s
+
+OK

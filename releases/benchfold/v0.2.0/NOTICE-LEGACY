@@ -1,0 +1,3 @@
+Allison Horst, Alison Hill, and Kristen Gorman (2020), [palmerpenguins](https://allisonhorst.github.io/palmerpenguins/), authentic observations collected by Kristen Gorman and Palmer Station LTER researchers. Packaged upstream data: CC0; unchanged original CSV from the [project's source](https://github.com/allisonhorst/palmerpenguins/blob/main/inst/extdata/penguins.csv), SHA-256 f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93. Measurements are retrospective and no collection intervention is involved. Original code and model MIT.
+
+Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.

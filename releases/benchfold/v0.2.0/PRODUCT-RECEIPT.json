@@ -1,0 +1,1 @@
+{"schema":"benchfold.product.v2","catalogue":"BenchFold chronological morphology evaluation","native_model_changed":false,"native_results_reproduced":4,"heldout_rows":119,"new_workflow":"source-pinned training replay, row-level holdout export, comparison and exact verification","evaluation_bundle_sha256":"7aaaf13bd9d245f307724eacb5766ff24eded5d337bfb3cb0e0982c9160bb117"}
