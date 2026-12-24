@@ -1,0 +1,22 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "snapshotloom",
+  "version": "0.2.0",
+  "source": "releases/snapshotloom/v0.2.0",
+  "zip": "releases/snapshotloom/StackWeft-SnapshotLoom-Studio-v0.2.0.zip",
+  "sha256": "bc45afc2a1eac0d80fc80a7914ac9069d3b1f413c2715f1c9223bdaab6b90481",
+  "tests": 7,
+  "native_legacy_tests": 6,
+  "commit": "743e10dbb337fecc3ff09c3b25d98bb6dc946cdf",
+  "title": "SnapshotLoom Studio",
+  "catalogue_id": "SW-04-04",
+  "offering_id": "SWO-0012",
+  "reference_url": "https://dvc.org/doc",
+  "artifact_commit": "743e10dbb337fecc3ff09c3b25d98bb6dc946cdf",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/743e10dbb337fecc3ff09c3b25d98bb6dc946cdf/releases/snapshotloom/StackWeft-SnapshotLoom-Studio-v0.2.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "bytes": 18769,
+  "manifest_entries": 12,
+  "independent_review": "PASS",
+  "scope": "Local keyed CSV dataset version history, validated exact-byte restoration, redacted semantic comparisons, revision-guarded refs and scope-specific ZIP export. Integrated workflow and six native tests passed; independent negative HTTP/CLI including optimized Python, privacy scope, license, source and determinism checks passed. No Git/DVC protocol, remote synchronization, pipeline coordination or full DVC parity claim."
+}
