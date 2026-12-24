@@ -2541,6 +2541,28 @@
       "sha256": "ded7be5799187ab79eb747f4d83d42bff6df4da100c18d27f57ba93aaf0847fc",
       "tests": 13,
       "commit": "0a8d1e6d91260ed3e0f1b705626c047ede1a03c4"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "trialstamp",
+      "version": "0.2.0",
+      "source": "releases/trialstamp/v0.2.0",
+      "zip": "releases/trialstamp/StackWeft-TrialStamp-Studio-v0.2.0.zip",
+      "sha256": "8ead75f9ee8478d21c901fa4e0ecd29cad37f3d6bcf7a7c547d22f7141304f17",
+      "tests": 10,
+      "native_legacy_tests": 10,
+      "commit": "cad3969071fa36934a1ecc4beeb7d2a82c6ee0bb",
+      "title": "TrialStamp Studio",
+      "catalogue_id": "SW-06-03",
+      "offering_id": "SWO-0005",
+      "reference_url": "https://mlflow.org/docs/latest/ml/tracking/",
+      "artifact_commit": "cad3969071fa36934a1ecc4beeb7d2a82c6ee0bb",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/cad3969071fa36934a1ecc4beeb7d2a82c6ee0bb/releases/trialstamp/StackWeft-TrialStamp-Studio-v0.2.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "bytes": 48411,
+      "manifest_entries": 32,
+      "independent_review": "PASS",
+      "scope": "Local single-user experiment tracking and model version registry; native HTTP/CLI and original artifact receipts qualified, actual browser visuals not exercised; no remote serving, model execution or full MLflow parity claim."
     }
   ]
 }
