@@ -2656,6 +2656,37 @@
         "zip": "releases/lexbridge/StackWeft-lexbridge-v0.1.0.zip",
         "sha256": "8aa4b857b41c32547ab035b2103b6c757b3e72005f0e4f3449f2bd607eba40c2"
       }
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "datacheck",
+      "version": "0.2.0",
+      "source": "releases/datacheck/v0.2.0",
+      "zip": "releases/datacheck/StackWeft-DataCheck-Studio-v0.2.0.zip",
+      "sha256": "0e355bb24581add5bf873015825e3a0f6672ac77235851a46838197383292b51",
+      "tests": 13,
+      "native_legacy_tests": 6,
+      "commit": "81ff4dbe74e44d24b58400452ad3aebfde8f482c",
+      "title": "DataCheck Studio",
+      "catalogue_id": "SW-04-05",
+      "offering_id": "SWO-0080",
+      "reference_url": "https://github.com/fivetran/great_expectations",
+      "additional_offering_ids": [
+        "SWO-0290",
+        "SWO-0440"
+      ],
+      "artifact_commit": "81ff4dbe74e44d24b58400452ad3aebfde8f482c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/81ff4dbe74e44d24b58400452ad3aebfde8f482c/releases/datacheck/StackWeft-DataCheck-Studio-v0.2.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "bytes": 23089,
+      "manifest_entries": 17,
+      "independent_review": "PASS",
+      "scope": "Offline fictional keyed CSV quality-contract validation: exact source/semantic fingerprints, schema drift, required/integer-range/enum/unique and row-count rules, durable explicit aggregate acknowledgment and reproducible report export. No personal data, real data enforcement, model execution, deployment or provider parity.",
+      "native_source": {
+        "commit": "20560428c0a87b6b8293a72bf0fab81a1a28a2cf",
+        "path": "releases/catalogue/v0.1.27/snapshot_loom.py",
+        "git_blob": "19a8215bb3cf3dfa85147eb1f2cdac1b0d06faa6"
+      }
     }
   ]
 }
