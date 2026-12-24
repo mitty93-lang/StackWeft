@@ -1,0 +1,1 @@
+{"baseline":"baseline","candidates":["swap","better","drift"],"input_sha256":"70bf89955ca1482907ef4d911c21f2a96176679140d526380fa6645267143277","max_group_mae_increase":{"a":0,"b":0.25},"max_new_failures":0,"schema":"suitemill.studio.v1","suite_sha256":"0c629091a8e95221b18cfb6af6b14b79a19e02b44669d031aa0568b8ec44c4b8"}

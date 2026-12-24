@@ -1,0 +1,7 @@
+# Source lineage and rights
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Actual StackWeft catalogue v0.1.29 Git blob a0ecd7cafec84edf9cb64e1c1a861769726fad4d, https://github.com/mitty93-lang/StackWeft/blob/main/releases/catalogue/v0.1.29/catalogue-v0.1.29.json ; SW-13-05 Test management platforms, Evaluation, verification and assurance; market reference SWO-0067 Braintrust Evaluation Experiments.
+
+Historical SuiteMill v0.1.0 source release commit eb905896c07c919e145fc0b1bc67a85e5762f0b5, exact blob 814fc1abe3e01328f241b4096dbaec173ba0e416, SHA256 4d23e9e005a0c68c8fc8d74c3ec7b5a9235db561d3f5237a495c82f76204adf5: https://github.com/mitty93-lang/StackWeft/blob/eb905896c07c919e145fc0b1bc67a85e5762f0b5/releases/suitemill/v0.1.0/suitemill.py . Prior archive SHA256 5cbe85bc965e4d17b9d12b96ddb1dd1c1d2efed5f2ca489a2f957759632e47c3 is an index reference only. Original source preserved exact, including original historical functions, but only native numeric run evaluator used. Historical provenance and MIT license unchanged. No original wine laboratory observations, original data, fitted coefficients or inference included or executed. No Braintrust software, records or service queried.
+
+All new test data are original fictional counter records and authored outputs. Not actual model results. Canonical first-party Attribution license exact Git blob 2b2c1c749a61af4c4f1219643cddf56acdf93850 SHA256 fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43. Original MIT historical rights preserved.
