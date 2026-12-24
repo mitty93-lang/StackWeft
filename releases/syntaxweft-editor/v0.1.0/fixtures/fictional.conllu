@@ -1,0 +1,10 @@
+# sent_id = fiction-a
+1	Paper	paper	NOUN	_	_	2	root	_	_
+2	folds	fold	WRONG	_	_	0	root	_	_
+3	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = fiction-b
+1	Cards	card	NOUN	_	_	9	nsubj	_	_
+2	stack	stack	VERB	_	_	0	root	_	_
+3	.	.	PUNCT	_	_	2	punct	_	_
+

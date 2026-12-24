@@ -1,0 +1,1 @@
+{"changes":[{"after":"nsubj","before":"root","field":"DEPREL","line":2,"token_id":"1"},{"after":"VERB","before":"WRONG","field":"UPOS","line":3,"token_id":"2"}],"schema":"syntaxweft.editor.v1","source_sha256":"28f92644eacd696890fedb04017fd02e1c8aef18870e42d3c37a0537ec899faf"}
