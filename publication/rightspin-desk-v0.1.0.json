@@ -1,0 +1,32 @@
+{
+  "id": "rightspin-desk",
+  "title": "RightsPin Desk",
+  "version": "0.1.0",
+  "catalogue_id": "SW-03-04",
+  "source": "releases/rightspin-desk/v0.1.0",
+  "zip": "releases/rightspin-desk/StackWeft-RightsPin-Desk-v0.1.0.zip",
+  "sha256": "ab0741edea93ab03bbae45a2a4ece862d6a06d820eb0c8889f4687de95361500",
+  "bytes": 20416,
+  "tests": 6,
+  "commit": "e7fe2aa719516e6d092ec84e668ca6c5e55d5171",
+  "artifact_commit": "e7fe2aa719516e6d092ec84e668ca6c5e55d5171",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/e7fe2aa719516e6d092ec84e668ca6c5e55d5171/releases/rightspin-desk/StackWeft-RightsPin-Desk-v0.1.0.zip",
+  "documentation": "releases/rightspin-desk/v0.1.0/README.md",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 11,
+  "independent_review": "PASS",
+  "scope": "Offline fictional metadata declaration version and review desk: pinned local snapshots, explicit manual review marks, added/removed/changed comparisons, stale-version hold, and deterministic HTML/CSV/JSON report replay. Six native subprocess tests and independent two-revision CLI checks passed. No consent, legal clearance, personal records, registry queries or vendor parity.",
+  "prior_release": {
+    "commit": "91f195fbbe737784ed218e6d5217d2d315df3863",
+    "sha256": "e2c82526897058a329e020a32c0decf6e416e945711201062e0cfac3e49449c9",
+    "lineage": "Original parser source byte-exact and rights preserved, previous archive only referenced."
+  },
+  "verification": {
+    "native_tests": 6,
+    "independent_comparison_classes": 5,
+    "deterministic_rebuild": true,
+    "independent_export_sha256": "e7fcdd7ff294e7b8b30dfb67b2010da37b4697b24993eede86dc9b21e8565d42",
+    "scope": "Fictional declarations, review evidence only."
+  }
+}
