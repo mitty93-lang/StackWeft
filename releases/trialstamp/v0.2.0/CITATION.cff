@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. New first-party work LicenseRef-NULLIFY-Attribution-1.0. Preserve separate legacy dataset attribution and license."
+title: "StackWeft TrialStamp Studio"
+version: 0.2.0
+date-released: 2026-12-24
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: "Synthicsoft Labs LLC"
+license-url: "https://github.com/mitty93-lang/NULLIFY/blob/15fde816d4314370b74ec3b3bab9c890cae1742f/LICENSE-SYNTHICSOFT-ATTRIBUTION"
+repository-code: "https://github.com/mitty93-lang/StackWeft"

@@ -1,0 +1,19 @@
+test_original_package_and_native_suite (test_legacy.TestLegacy.test_original_package_and_native_suite) ... ----------------------------------------------------------------------
+Ran 10 tests in 0.557s
+
+OK
+ok
+test_alias_cas (test_studio.TestStudio.test_alias_cas) ... ok
+test_cli (test_studio.TestStudio.test_cli) ... ok
+test_contract (test_studio.TestStudio.test_contract) ... ok
+test_demo_archive (test_studio.TestStudio.test_demo_archive) ... ok
+test_http_native (test_studio.TestStudio.test_http_native) ... ok
+test_params_metrics_atomic (test_studio.TestStudio.test_params_metrics_atomic) ... ok
+test_receipt_mismatch (test_studio.TestStudio.test_receipt_mismatch) ... ok
+test_search_escape (test_studio.TestStudio.test_search_escape) ... ok
+test_stale_and_finish (test_studio.TestStudio.test_stale_and_finish) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.382s
+
+OK
