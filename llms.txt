@@ -726,3 +726,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - ReportWeft v0.2.0: https://github.com/mitty93-lang/StackWeft/blob/8efbeb69cfd9eee862e428663534a26e772eb4c0/releases/reportweft/v0.2.0/README.md | https://raw.githubusercontent.com/mitty93-lang/StackWeft/8efbeb69cfd9eee862e428663534a26e772eb4c0/releases/reportweft/StackWeft-ReportWeft-v0.2.0.zip | sha256 62a398d0466746639467b729832241158af8eefbdc1999386113d2ad17aed9c2
 
 - [BenchFold Evaluation Workbench v0.2.0](releases/benchfold/v0.2.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/525ceb119bf277cd6d53e3a150c382cfd250a43c/releases/benchfold/StackWeft-BenchFold-v0.2.0.zip) — 119 held-out measured morphology rows, four exact native outputs, full evaluation ledger and HTML report.
+
+- [VectorDock v0.2.0](releases/vectordock/v0.2.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/dbc3483d1dda33de5537fe01dbefe1b0fc135904/releases/vectordock/StackWeft-VectorDock-v0.2.0.zip) — native persistent vector database and portable verified collection lifecycle.

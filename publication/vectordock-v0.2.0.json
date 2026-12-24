@@ -1,0 +1,23 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "vectordock",
+  "version": "0.2.0",
+  "source": "releases/vectordock/v0.2.0",
+  "zip": "releases/vectordock/StackWeft-VectorDock-v0.2.0.zip",
+  "sha256": "8f31ae20f14e36c241f76718de43a9562e216f0b360056ac1f9e399c8252777f",
+  "tests": 15,
+  "commit": "dbc3483d1dda33de5537fe01dbefe1b0fc135904",
+  "bytes": 135856,
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/dbc3483d1dda33de5537fe01dbefe1b0fc135904/releases/vectordock/StackWeft-VectorDock-v0.2.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "independent_review": "PASS",
+  "reviewed_sha256": "8f31ae20f14e36c241f76718de43a9562e216f0b360056ac1f9e399c8252777f",
+  "source_zip_blob": "b069cacbeb1a99e76855af0e1fca758bec60f4a3",
+  "manifest_entries": 23,
+  "source_data_license": "CC BY 4.0",
+  "legacy_license": "MIT",
+  "original_model_changed": false,
+  "reference_vectors": 328,
+  "original_artifacts_reproduced": 5,
+  "scope": "Offline exact vector database with frozen historical weather observations; no new model or managed service."
+}

@@ -2501,6 +2501,16 @@
       "sha256": "922f387ae148839e432f2266f27b41dc37ed2d12e4936e6061720be28d6fd272",
       "tests": 9,
       "commit": "525ceb119bf277cd6d53e3a150c382cfd250a43c"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "vectordock",
+      "version": "0.2.0",
+      "source": "releases/vectordock/v0.2.0",
+      "zip": "releases/vectordock/StackWeft-VectorDock-v0.2.0.zip",
+      "sha256": "8f31ae20f14e36c241f76718de43a9562e216f0b360056ac1f9e399c8252777f",
+      "tests": 15,
+      "commit": "dbc3483d1dda33de5537fe01dbefe1b0fc135904"
     }
   ]
 }
