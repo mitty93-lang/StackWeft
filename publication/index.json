@@ -2837,6 +2837,38 @@
         "independent_export_sha256": "e7fcdd7ff294e7b8b30dfb67b2010da37b4697b24993eede86dc9b21e8565d42",
         "scope": "Fictional declarations, review evidence only."
       }
+    },
+    {
+      "id": "pairfoundry-review",
+      "title": "PairFoundry Review",
+      "version": "0.1.0",
+      "catalogue_id": "SW-05-06",
+      "source": "releases/pairfoundry-review/v0.1.0",
+      "zip": "releases/pairfoundry-review/StackWeft-PairFoundry-Review-v0.1.0.zip",
+      "sha256": "dcb8e94529b57e73150906e20c1ca45a449a245e736e51cbc368c605cdc4be21",
+      "bytes": 20028,
+      "tests": 5,
+      "commit": "7f69fb9c9b5d938a24894a7eed62aed8d45ae45b",
+      "artifact_commit": "7f69fb9c9b5d938a24894a7eed62aed8d45ae45b",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/7f69fb9c9b5d938a24894a7eed62aed8d45ae45b/releases/pairfoundry-review/StackWeft-PairFoundry-Review-v0.1.0.zip",
+      "documentation": "releases/pairfoundry-review/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 10,
+      "independent_review": "PASS",
+      "scope": "Offline fictional pairwise manual review workflow: independent logical review slots, opposite panel display, explicit disagreement adjudication, tie/skip omission, family-separated dataset export and immutable verification. Five native tests and independently authored five-case CLI matched. No actual users, target content, model training, inference, hosted service or vendor parity.",
+      "prior_release": {
+        "commit": "da7152c24dfd90b772288cfd72ecb8ca1fe99f15",
+        "sha256": "57352e250cc090cb4597593300c63d3821fc153ebc4e21347cdcff065cda6fd0",
+        "lineage": "Original pairfoundry.py canonical exact source, only deterministic group split used; previous data/models not included."
+      },
+      "verification": {
+        "native_tests": 5,
+        "independent_fictional_cases": 5,
+        "deterministic_rebuild": true,
+        "independent_export_sha256": "30f6ed7ac28f8e707b14e657bbd2e5dc2bb295dd55502ede87230c2dc8819b80",
+        "scope": "Fictional manual review data only."
+      }
     }
   ]
 }

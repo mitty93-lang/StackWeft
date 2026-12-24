@@ -737,3 +737,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [LocalBatch Recipient Workbench v0.1.0](releases/localbatch-recipient/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/58cea64826217af6793c1bb5b5e8616e05c0660e/releases/localbatch-recipient/StackWeft-LocalBatch-Recipient-Workbench-v0.1.0.zip) · SHA-256 08bc699e3d704e36484f64c15f64b8b71ee3c7d66a7b3574f81d109730cbd370.
 
 - [RightsPin Desk v0.1.0](releases/rightspin-desk/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e7fe2aa719516e6d092ec84e668ca6c5e55d5171/releases/rightspin-desk/StackWeft-RightsPin-Desk-v0.1.0.zip) · SHA-256 ab0741edea93ab03bbae45a2a4ece862d6a06d820eb0c8889f4687de95361500.
+
+- [PairFoundry Review v0.1.0](releases/pairfoundry-review/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7f69fb9c9b5d938a24894a7eed62aed8d45ae45b/releases/pairfoundry-review/StackWeft-PairFoundry-Review-v0.1.0.zip) · SHA-256 dcb8e94529b57e73150906e20c1ca45a449a245e736e51cbc368c605cdc4be21.
