@@ -741,3 +741,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [PairFoundry Review v0.1.0](releases/pairfoundry-review/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7f69fb9c9b5d938a24894a7eed62aed8d45ae45b/releases/pairfoundry-review/StackWeft-PairFoundry-Review-v0.1.0.zip) · SHA-256 dcb8e94529b57e73150906e20c1ca45a449a245e736e51cbc368c605cdc4be21.
 
 - [SuiteMill Studio v0.1.0](releases/suitemill-studio/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/23055965c057b3fe7e4daf091da4961fb22f1813/releases/suitemill-studio/StackWeft-SuiteMill-Studio-v0.1.0.zip) · SHA-256 fbd985771ea03e267ca860bf5a2bb549fa1744f9bd38388caa1885859464c556.
+
+- [IndicatorGraph Workbench v0.1.0](releases/indicatorgraph-workbench/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/48039ddb2352c2bba8391ed227a98246349e9ff9/releases/indicatorgraph-workbench/StackWeft-IndicatorGraph-Workbench-v0.1.0.zip) · SHA-256 ce1dcddc5dd4b7730c968aadf0035daa611554a9a95713945cc286722f6171ce.

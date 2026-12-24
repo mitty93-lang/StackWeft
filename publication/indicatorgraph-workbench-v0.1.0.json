@@ -1,0 +1,33 @@
+{
+  "id": "indicatorgraph-workbench",
+  "title": "IndicatorGraph Workbench",
+  "version": "0.1.0",
+  "catalogue_id": "SW-11-05",
+  "source": "releases/indicatorgraph-workbench/v0.1.0",
+  "zip": "releases/indicatorgraph-workbench/StackWeft-IndicatorGraph-Workbench-v0.1.0.zip",
+  "sha256": "ce1dcddc5dd4b7730c968aadf0035daa611554a9a95713945cc286722f6171ce",
+  "bytes": 22865,
+  "tests": 5,
+  "commit": "48039ddb2352c2bba8391ed227a98246349e9ff9",
+  "artifact_commit": "48039ddb2352c2bba8391ed227a98246349e9ff9",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/48039ddb2352c2bba8391ed227a98246349e9ff9/releases/indicatorgraph-workbench/StackWeft-IndicatorGraph-Workbench-v0.1.0.zip",
+  "documentation": "releases/indicatorgraph-workbench/v0.1.0/README.md",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 11,
+  "independent_review": "PASS",
+  "scope": "Offline fictional museum metadata graph with typed authored links, explicit proposal/review/withdrawal, bounded local path traversal, independent verification and deterministic GraphML/JSON/CSV/HTML export. Five native tests, 735 packaged path comparisons and separate native six-node fixture. No real people/targets, network, vendor service, model execution or training.",
+  "prior_release": {
+    "commit": "99e76dd854085bbb353f64c3dfc05355349d737a",
+    "sha256": "83046f55530eba7d7c35dbbe0d006c342af8b7e3881c7fa758dcff88923f854a",
+    "lineage": "Historical inert source byte-exact, active native lexical subset only; no original data or weights."
+  },
+  "verification": {
+    "native_tests": 5,
+    "packaged_path_comparisons": 735,
+    "independent_nodes": 6,
+    "deterministic_rebuild": true,
+    "independent_export_sha256": "2049a7984de0167a2d14eb7604e1e71d289623b370725bb98470a845055b4298",
+    "scope": "Fictional local museum metadata graph, no online operations."
+  }
+}
