@@ -1,0 +1,22 @@
+{
+  "bundle_sha256": "0a50cdd3ca70a0c60f0b4776cd5685ca53bca0c73bf13730b12e368eb9a281b1",
+  "bytes": 3378,
+  "mode": "full-frozen-source-replay",
+  "published": false,
+  "raw_source_included": false,
+  "report_count": 2,
+  "report_digests": [
+    {
+      "envelope_sha256": "2bfb337345c1c903981da2271a375fc8ea6b948a7d7a0ae94f1eee390029cedf",
+      "report_sha256": "1e059c240359cb9b2dc1bd25e1d56181272e94e044f3f925debf7312b1bb1cbd",
+      "scope": "KEN-2021-2023"
+    },
+    {
+      "envelope_sha256": "97038eb04bd43abf27da7dc3cfdd903c49fa15e0b2329eb97c75315b3530d4cf",
+      "report_sha256": "c138f5ee43ff48fe721efffd998fc4302b543173659f15dbc4645c6b46995234",
+      "scope": "VNM-2021-2023"
+    }
+  ],
+  "schema": "reportweft.portfolio-receipt.v1",
+  "verified": true
+}

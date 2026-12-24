@@ -1,0 +1,17 @@
+{
+  "bundle_sha256": "05b88fca1d4700f0a501c6e74847bd3ecfeb1856dcf0d4bad22a3f2e635ef3c1",
+  "bytes": 1904,
+  "mode": "bundled-subset-example",
+  "published": false,
+  "raw_source_included": false,
+  "report_count": 1,
+  "report_digests": [
+    {
+      "envelope_sha256": "a79afd6ab945da1e240e7108f1b5746b054b61e39b030990d855261bb6b3b13c",
+      "report_sha256": "1e059c240359cb9b2dc1bd25e1d56181272e94e044f3f925debf7312b1bb1cbd",
+      "scope": "KEN-2021-2023"
+    }
+  ],
+  "schema": "reportweft.portfolio-receipt.v1",
+  "verified": false
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: Cite the software and the linked World Bank source separately.
+title: ReportWeft
+version: 0.2.0
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+license: LicenseRef-NULLIFY-Attribution-1.0
+repository-code: https://github.com/mitty93-lang/StackWeft

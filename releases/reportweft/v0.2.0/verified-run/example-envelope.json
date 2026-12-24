@@ -1,0 +1,9 @@
+{
+  "fixture_sha256": "30c80944bf0489ac21358af61ef6584ab74a342ff43a7997cc82517d3b5a4929",
+  "published": false,
+  "report_md": "# Electricity access: Kenya (KEN)\n\nSource: [World Bank indicator EG.ELC.ACCS.ZS](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS). Unit: percent of population.\n\nObservation snapshot SHA-256: bd5afef65487085bb3e572619960bdea466af79f54a0b959233aa428ca6b5e2e. Country metadata SHA-256: c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce.\n\n| Year | Published observation | Prior-data historical reference |\n| --- | ---: | ---: |\n| 2021 | 76.50% | Not computed |\n| 2022 | 76.00% | 78.30% |\n| 2023 | 76.20% | 77.80% |\n\nHistorical reference is not a published statistic, and never replaces missing source values.\n\nAdam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC\n",
+  "report_sha256": "1e059c240359cb9b2dc1bd25e1d56181272e94e044f3f925debf7312b1bb1cbd",
+  "schema": "reportweft.pinned-example/v1",
+  "scope": "subset_example_not_full_source_replay",
+  "weights_sha256": "84e989885dce1dbe1285f5261381e56cf8a9d1bb2a942238e8668316e75c54ac"
+}
