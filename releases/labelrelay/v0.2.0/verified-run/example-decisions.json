@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "digit": 1,
+      "id": "uci-heldout-01"
+    },
+    {
+      "digit": 1,
+      "id": "uci-heldout-02"
+    },
+    {
+      "digit": 1,
+      "id": "uci-heldout-03"
+    },
+    {
+      "digit": 1,
+      "id": "uci-heldout-04"
+    },
+    {
+      "digit": 1,
+      "id": "uci-heldout-05"
+    },
+    {
+      "digit": 1,
+      "id": "uci-heldout-06"
+    },
+    {
+      "digit": 1,
+      "id": "uci-heldout-07"
+    },
+    {
+      "digit": 1,
+      "id": "uci-heldout-08"
+    }
+  ],
+  "queue_id": "4205c61f1db52a5966290b66cf453f1c5e06f8b8c7546fbc38e9f6f1be5c79ee",
+  "schema": "labelrelay.decisions.v1"
+}

@@ -1,0 +1,29 @@
+test_clear_and_relabel (test_annotation_desk.Desk.test_clear_and_relabel) ... ok
+test_cli (test_annotation_desk.Desk.test_cli) ... {
+  "exported": "<temporary>/export.json",
+  "receipt_sha256": "87bfc459cc88e2090424eaa6ec64920b770b0ca20f669a30c7683ded9ac1b01e"
+}
+ok
+test_complete_export (test_annotation_desk.Desk.test_complete_export) ... ok
+test_history_tamper (test_annotation_desk.Desk.test_history_tamper) ... ok
+test_native_replay (test_annotation_desk.Desk.test_native_replay) ... ok
+test_no_auto_confirm (test_annotation_desk.Desk.test_no_auto_confirm) ... ok
+test_transaction_race (test_annotation_desk.Desk.test_transaction_race) ... ok
+test_complete_gate (test_labelrelay.TestLabelRelay.test_complete_gate) ... ok
+test_corrupt_weight (test_labelrelay.TestLabelRelay.test_corrupt_weight) ... ok
+test_duplicate_filter (test_labelrelay.TestLabelRelay.test_duplicate_filter) ... ok
+test_finalize (test_labelrelay.TestLabelRelay.test_finalize) ... ok
+test_incomplete_fail_gate (test_labelrelay.TestLabelRelay.test_incomplete_fail_gate) ... ok
+test_model_labels_not_auto_confirmed (test_labelrelay.TestLabelRelay.test_model_labels_not_auto_confirmed) ... ok
+test_queue (test_labelrelay.TestLabelRelay.test_queue) ... ok
+test_reject_duplicate_cases (test_labelrelay.TestLabelRelay.test_reject_duplicate_cases) ... ok
+test_reject_duplicate_or_unknown_decision (test_labelrelay.TestLabelRelay.test_reject_duplicate_or_unknown_decision) ... ok
+test_reject_invalid_coordinates (test_labelrelay.TestLabelRelay.test_reject_invalid_coordinates) ... ok
+test_reject_modified_suggestion (test_labelrelay.TestLabelRelay.test_reject_modified_suggestion) ... ok
+test_reject_wrong_queue_decisions (test_labelrelay.TestLabelRelay.test_reject_wrong_queue_decisions) ... ok
+test_weight_contract_and_split (test_labelrelay.TestLabelRelay.test_weight_contract_and_split) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in measured run
+
+OK
