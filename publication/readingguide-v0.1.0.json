@@ -1,0 +1,40 @@
+{
+  "schema": "stackweft.publication-receipt.v1",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "readingguide",
+  "version": "0.1.0",
+  "source": "releases/readingguide/v0.1.0",
+  "zip": "releases/readingguide/StackWeft-ReadingGuide-Studio-v0.1.0.zip",
+  "sha256": "7d79dcad2fc289938c1e9058b956f18d9521b88689df33b950fa878256a4bdc7",
+  "tests": 18,
+  "native_legacy_tests": 11,
+  "commit": "33332380331da7e983e36bf9d1e01aa72d3b8898",
+  "title": "ReadingGuide Studio",
+  "catalogue_id": "SW-16-03",
+  "artifact_commit": "33332380331da7e983e36bf9d1e01aa72d3b8898",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/33332380331da7e983e36bf9d1e01aa72d3b8898/releases/readingguide/StackWeft-ReadingGuide-Studio-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "bytes": 29793,
+  "manifest_entries": 18,
+  "independent_review": "PASS",
+  "scope": "Fictional classroom teacher-authored local document guide workflow; explicitly selected native note records, ordered questions, immutable versioned draft, Markdown and JSON portable selected-only evidence, exact external-source replay. No real student/personal data, model weights, model execution or provider parity.",
+  "native_source": {
+    "commit": "c3fb871b5128b347f5ea75691ded81fa06cadba4",
+    "path": "releases/shelfthread/StackWeft-ShelfThread-v0.2.0.zip",
+    "git_blob": "901dc8fb012ca4776faf08dda98961ab4ee13ca1",
+    "sha256": "87e094be23be3d76b607568097ecb5353a54747b62c4c72e5f90ba1aa1a35fa6"
+  },
+  "archive_blob": "113f13f8b8394659695b78b6d2c08cfd258968d8",
+  "previous_index_count": 285,
+  "new_index_count": 286,
+  "review": {
+    "integrated_tests": 7,
+    "legacy_note_tests": 11,
+    "additional_corruption_route_holds": 15,
+    "exact_native_files": 10,
+    "selected_only_output": true,
+    "independent_source_replay": true,
+    "deterministic_build": true,
+    "example_packet_sha256": "d16d819416bca1c361134f3d9b6228d28b1978bed8fc28e0b254eeea03448566"
+  }
+}
