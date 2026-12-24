@@ -2531,6 +2531,16 @@
       "sha256": "372da0b78f4deefad2442c835fa66ce09e224c8773335b0ec4a8cf93fec86f6f",
       "tests": 20,
       "commit": "c09873ed5d71ca4742421bf902143321185e7ba3"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "labelrelay",
+      "version": "0.3.0",
+      "source": "releases/labelrelay/v0.3.0",
+      "zip": "releases/labelrelay/StackWeft-LabelRelay-Platform-v0.3.0.zip",
+      "sha256": "ded7be5799187ab79eb747f4d83d42bff6df4da100c18d27f57ba93aaf0847fc",
+      "tests": 13,
+      "commit": "0a8d1e6d91260ed3e0f1b705626c047ede1a03c4"
     }
   ]
 }
