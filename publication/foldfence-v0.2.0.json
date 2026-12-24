@@ -1,0 +1,22 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "foldfence",
+  "version": "0.2.0",
+  "source": "releases/foldfence/v0.2.0",
+  "zip": "releases/foldfence/StackWeft-FoldFence-Studio-v0.2.0.zip",
+  "sha256": "8f5e91e883b73b545db726632fbf7e16d8975349901dc6710f9339c097c18a51",
+  "tests": 10,
+  "native_legacy_tests": 9,
+  "commit": "0ac20405f703ceb09e7b14487cee1f2eb56663dc",
+  "title": "FoldFence Studio",
+  "catalogue_id": "SW-04-02",
+  "offering_id": "SWO-0170",
+  "reference_url": "https://github.com/huggingface/datatrove",
+  "artifact_commit": "0ac20405f703ceb09e7b14487cee1f2eb56663dc",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/0ac20405f703ceb09e7b14487cee1f2eb56663dc/releases/foldfence/StackWeft-FoldFence-Studio-v0.2.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "bytes": 26255,
+  "manifest_entries": 18,
+  "independent_review": "PASS",
+  "scope": "Local keyed CSV exact repeated feature and fold/label review, human quarantine disposition, redacted row-ID reports and exact selected-row export, actual HTTP/CLI; not distributed DataTrove parity. Original UCI Wine Quality excerpt (CC BY 4.0) preserved, no personal dataset."
+}
