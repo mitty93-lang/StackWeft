@@ -2772,6 +2772,39 @@
         "read_only_recovery": true,
         "independent_source_checks": 191
       }
+    },
+    {
+      "id": "localbatch-recipient",
+      "title": "LocalBatch Recipient Workbench",
+      "version": "0.1.0",
+      "catalogue_id": "SW-09-07",
+      "source": "releases/localbatch-recipient/v0.1.0",
+      "zip": "releases/localbatch-recipient/StackWeft-LocalBatch-Recipient-Workbench-v0.1.0.zip",
+      "sha256": "08bc699e3d704e36484f64c15f64b8b71ee3c7d66a7b3574f81d109730cbd370",
+      "bytes": 20770,
+      "tests": 7,
+      "commit": "58cea64826217af6793c1bb5b5e8616e05c0660e",
+      "artifact_commit": "58cea64826217af6793c1bb5b5e8616e05c0660e",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/58cea64826217af6793c1bb5b5e8616e05c0660e/releases/localbatch-recipient/StackWeft-LocalBatch-Recipient-Workbench-v0.1.0.zip",
+      "documentation": "releases/localbatch-recipient/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved parent MIT/data/model notices",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 10,
+      "independent_review": "PASS",
+      "scope": "Offline recipient-side validation of pinned delivered result packets, exact source-row and model provenance reconciliation, explicit selection and independently verifiable HTML/CSV/JSONL review export. Seven native tests passed; all 4,213 prior fixed rows and five source groups matched; six independently selected rows reproduced. No models, original datasets, recipient outputs, scoring or remote service included.",
+      "prior_release": {
+        "commit": "cc11d33954d5c3308f2bbd3dcc30c2fca14fb5ab",
+        "sha256": "f4b375a76e3fb734993a3d4e124349ec8ec3f1b90a0e1b5c11fef7a3004bdca9",
+        "lineage": "Four parent rights records verified; exact existing source result packet independently tested, not shipped."
+      },
+      "verification": {
+        "native_rows": 4213,
+        "source_groups": 5,
+        "additional_selected_rows": 6,
+        "deterministic_rebuild": true,
+        "source_packet_sha256": "9f07268551035b6aeb7fe980f6f79df7fc118f0876512d311c4909b60fc5c143",
+        "independent_export_sha256": "5faabd09509a333ceeb596fc63f50bc8266e3e2b8c951105c85411a60ea3d8b2"
+      }
     }
   ]
 }

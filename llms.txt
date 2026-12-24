@@ -733,3 +733,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 - [LabelRelay Annotation Desk v0.2.0](releases/labelrelay/v0.2.0/README.md): A complete local digit annotation workflow, retained native model and exact explicit review receipts. [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/c09873ed5d71ca4742421bf902143321185e7ba3/releases/labelrelay/StackWeft-LabelRelay-Annotation-Desk-v0.2.0.zip).
 - [LocalBatch Delivery Desk v0.1.0](releases/localbatch-delivery/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cc11d33954d5c3308f2bbd3dcc30c2fca14fb5ab/releases/localbatch-delivery/StackWeft-LocalBatch-Delivery-Desk-v0.1.0.zip) · SHA-256 f4b375a76e3fb734993a3d4e124349ec8ec3f1b90a0e1b5c11fef7a3004bdca9.
+
+- [LocalBatch Recipient Workbench v0.1.0](releases/localbatch-recipient/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/58cea64826217af6793c1bb5b5e8616e05c0660e/releases/localbatch-recipient/StackWeft-LocalBatch-Recipient-Workbench-v0.1.0.zip) · SHA-256 08bc699e3d704e36484f64c15f64b8b71ee3c7d66a7b3574f81d109730cbd370.
