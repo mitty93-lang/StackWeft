@@ -1,0 +1,23 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "labelrelay",
+  "version": "0.2.0",
+  "source": "releases/labelrelay/v0.2.0",
+  "zip": "releases/labelrelay/StackWeft-LabelRelay-Annotation-Desk-v0.2.0.zip",
+  "sha256": "372da0b78f4deefad2442c835fa66ce09e224c8773335b0ec4a8cf93fec86f6f",
+  "tests": 20,
+  "commit": "c09873ed5d71ca4742421bf902143321185e7ba3",
+  "title": "LabelRelay Annotation Desk v0.2.0",
+  "bytes": 59460,
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/c09873ed5d71ca4742421bf902143321185e7ba3/releases/labelrelay/StackWeft-LabelRelay-Annotation-Desk-v0.2.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "independent_review": "PASS",
+  "reviewed_sha256": "372da0b78f4deefad2442c835fa66ce09e224c8773335b0ec4a8cf93fec86f6f",
+  "source_zip_blob": "e1a12c83d9bc9391efc3a75e53efa09c981c1920",
+  "manifest_entries": 24,
+  "integrated_tests": 7,
+  "original_tests": 13,
+  "original_archive_sha256": "c5c44c7ab97e5b25e0d728d0e56a0f431972b81a3c7269cc82daacd55209032c",
+  "native_reproduction": "Six original artifacts byte-identical from exact pinned UCI archive.",
+  "scope": "Local explicit digit annotation for education and dataset review; no writer identification, automatic labeling, external service or newly trained model."
+}

@@ -730,3 +730,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [VectorDock v0.2.0](releases/vectordock/v0.2.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/dbc3483d1dda33de5537fe01dbefe1b0fc135904/releases/vectordock/StackWeft-VectorDock-v0.2.0.zip) — native persistent vector database and portable verified collection lifecycle.
 
 - [ShelfThread Reading Notebook v0.2.0](releases/shelfthread/v0.2.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/c3fb871b5128b347f5ea75691ded81fa06cadba4/releases/shelfthread/StackWeft-ShelfThread-v0.2.0.zip) — local notebook, shelf suggestions, revision history, diff, restore and selected export.
+
+- [LabelRelay Annotation Desk v0.2.0](releases/labelrelay/v0.2.0/README.md): A complete local digit annotation workflow, retained native model and exact explicit review receipts. [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/c09873ed5d71ca4742421bf902143321185e7ba3/releases/labelrelay/StackWeft-LabelRelay-Annotation-Desk-v0.2.0.zip).

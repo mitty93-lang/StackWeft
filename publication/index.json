@@ -2521,6 +2521,16 @@
       "sha256": "87e094be23be3d76b607568097ecb5353a54747b62c4c72e5f90ba1aa1a35fa6",
       "tests": 16,
       "commit": "c3fb871b5128b347f5ea75691ded81fa06cadba4"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "labelrelay",
+      "version": "0.2.0",
+      "source": "releases/labelrelay/v0.2.0",
+      "zip": "releases/labelrelay/StackWeft-LabelRelay-Annotation-Desk-v0.2.0.zip",
+      "sha256": "372da0b78f4deefad2442c835fa66ce09e224c8773335b0ec4a8cf93fec86f6f",
+      "tests": 20,
+      "commit": "c09873ed5d71ca4742421bf902143321185e7ba3"
     }
   ]
 }
