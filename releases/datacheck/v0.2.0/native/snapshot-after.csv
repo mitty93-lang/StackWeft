@@ -1,0 +1,4 @@
+status,note,id,city
+complete,demo,b,Boston
+current,,c,Toronto
+pending,,d,Seattle
