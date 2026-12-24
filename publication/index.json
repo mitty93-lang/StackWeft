@@ -2491,6 +2491,16 @@
       "sha256": "62a398d0466746639467b729832241158af8eefbdc1999386113d2ad17aed9c2",
       "tests": 11,
       "commit": "8efbeb69cfd9eee862e428663534a26e772eb4c0"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "benchfold",
+      "version": "0.2.0",
+      "source": "releases/benchfold/v0.2.0",
+      "zip": "releases/benchfold/StackWeft-BenchFold-v0.2.0.zip",
+      "sha256": "922f387ae148839e432f2266f27b41dc37ed2d12e4936e6061720be28d6fd272",
+      "tests": 9,
+      "commit": "525ceb119bf277cd6d53e3a150c382cfd250a43c"
     }
   ]
 }
