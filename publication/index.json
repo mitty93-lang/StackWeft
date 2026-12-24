@@ -2739,6 +2739,39 @@
         "sha256": "c89891102ee07d6e15391b1899e73a1ab7744f3e240176a9053eb0f93e5213fe",
         "lineage": "Conceptual, no source/model/corpus reuse"
       }
+    },
+    {
+      "id": "localbatch-delivery",
+      "title": "LocalBatch Delivery Desk",
+      "version": "0.1.0",
+      "catalogue_id": "SW-09-07",
+      "source": "releases/localbatch-delivery/v0.1.0",
+      "zip": "releases/localbatch-delivery/StackWeft-LocalBatch-Delivery-Desk-v0.1.0.zip",
+      "sha256": "f4b375a76e3fb734993a3d4e124349ec8ec3f1b90a0e1b5c11fef7a3004bdca9",
+      "bytes": 248174,
+      "tests": 4,
+      "commit": "cc11d33954d5c3308f2bbd3dcc30c2fca14fb5ab",
+      "artifact_commit": "cc11d33954d5c3308f2bbd3dcc30c2fca14fb5ab",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/cc11d33954d5c3308f2bbd3dcc30c2fca14fb5ab/releases/localbatch-delivery/StackWeft-LocalBatch-Delivery-Desk-v0.1.0.zip",
+      "documentation": "releases/localbatch-delivery/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved parent MIT/data/model notices",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 198,
+      "independent_review": "PASS",
+      "scope": "Offline pinned batch result delivery with exact source-aligned CSV/JSONL and receipt-bound, read-only post-commit recovery. Four integrated and six preserved native tests passed; all 4,213 fixed native scoring rows matched independent replay. No distributed serving or new model training.",
+      "prior_release": {
+        "commit": "09313d5f9c8a5fddd0d52cb0a5a139724be27ad5",
+        "sha256": "78320695ac844c148c608f7be28afcb7274629a7cdc3d3f908cad72f8595fe89",
+        "lineage": "All 191 parent source files byte-identical"
+      },
+      "verification": {
+        "native_rows": 4213,
+        "preserved_native_tests": 6,
+        "deterministic_rebuild": true,
+        "result_zip_sha256": "9f07268551035b6aeb7fe980f6f79df7fc118f0876512d311c4909b60fc5c143",
+        "read_only_recovery": true,
+        "independent_source_checks": 191
+      }
     }
   ]
 }

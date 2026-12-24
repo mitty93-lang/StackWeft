@@ -31,3 +31,5 @@ A local ML engineer should be able to install one release, register two supporte
 5. Download one immutable public archive, verify its digest, execute both successful workflows and the negative cases from extraction, and pass the stock verifier and hosted CI at the exact publication commit.
 
 Use the [R&D sequence](rd-procedure.md), [model release standard](model-release-standard.md) and [failure ledger](../FAILURE-LEDGER.md). Retain existing release history and evidence.
+
+[LocalBatch Delivery Desk v0.1.0](../releases/localbatch-delivery/v0.1.0/README.md) extends the completed offline SW-09-07 workflow with exact result delivery and read-only recovery. Offline pinned batch result delivery with exact source-aligned CSV/JSONL and receipt-bound, read-only post-commit recovery. Four integrated and six preserved native tests passed; all 4,213 fixed native scoring rows matched independent replay. No distributed serving or new model training.
