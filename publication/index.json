@@ -2607,6 +2607,28 @@
       "manifest_entries": 18,
       "independent_review": "PASS",
       "scope": "Local keyed CSV exact repeated feature and fold/label review, human quarantine disposition, redacted row-ID reports and exact selected-row export, actual HTTP/CLI; not distributed DataTrove parity. Original UCI Wine Quality excerpt (CC BY 4.0) preserved, no personal dataset."
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "canaryweft",
+      "version": "0.2.0",
+      "source": "releases/canaryweft/v0.2.0",
+      "zip": "releases/canaryweft/StackWeft-CanaryWeft-Review-Studio-v0.2.0.zip",
+      "sha256": "72a8322528d7795638c17b4d724c317dd5cdc7ab0ef36f3bed065c35c1767524",
+      "tests": 8,
+      "native_legacy_tests": 7,
+      "commit": "0da1c817d3b12381577d6bf4b3b9760ba8437b96",
+      "title": "CanaryWeft Review Studio",
+      "catalogue_id": "SW-13-06",
+      "offering_id": "SWO-0068",
+      "reference_url": "https://www.promptfoo.dev/docs/integrations/ci-cd/",
+      "artifact_commit": "0da1c817d3b12381577d6bf4b3b9760ba8437b96",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/0da1c817d3b12381577d6bf4b3b9760ba8437b96/releases/canaryweft/StackWeft-CanaryWeft-Review-Studio-v0.2.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "bytes": 61071,
+      "manifest_entries": 12,
+      "independent_review": "PASS",
+      "scope": "Local retrospective numeric review of already-recorded paired predictions; named immutable policies, explicit required-segment coverage, same-source comparison and exact deterministic evidence replay, actual CLI and local loopback HTTP. 1968 historical CC BY 4.0 cases; independently checked rational arithmetic, seven original tests, inert synthetic negative controls. No model loading, deployment, physical infrastructure control or external product parity claim."
     }
   ]
 }
