@@ -1,0 +1,66 @@
+{
+  "schema": "snapshotloom.diff.v1",
+  "before": {
+    "columns": [
+      "city",
+      "id",
+      "status"
+    ],
+    "key_columns": [
+      "id"
+    ],
+    "raw_sha256": "8460bd776a4cd9270b968414285541f846a96882ba9d7ccb76276f7785ac8c20",
+    "snapshot_sha256": "950d24135f8f20a57510687f27a88100fb9e34c358c4b99149a8d6407a4bf49b",
+    "row_count": 3
+  },
+  "after": {
+    "columns": [
+      "city",
+      "id",
+      "note",
+      "status"
+    ],
+    "key_columns": [
+      "id"
+    ],
+    "raw_sha256": "7f16e1d554d6de3e095e6c3b4e4b54073a73b7e35f18c778aa1b8c82c96a8708",
+    "snapshot_sha256": "fc47c9274f74ffa6cc7d8249a9fcaa6ee8809429b3fc653bb345b921a8c0b0c8",
+    "row_count": 3
+  },
+  "schema_drift": {
+    "added": [
+      "note"
+    ],
+    "removed": []
+  },
+  "added": [
+    {
+      "key_sha256": "65b1c6ea3a2d5c6e03cfd72e22ec51b938dee9a50be5384388f8f1a8cbd9ffdb",
+      "row_sha256": "66f28223a59adbf9ae9187417508b2c68783ca1dd7f4af69dd75b0f8881cf354"
+    }
+  ],
+  "removed": [
+    {
+      "key_sha256": "0eb5b8d6f81bc677da8a08567cc4fa9a06a57e9ec8da85ed73a7f62727996002",
+      "row_sha256": "d06b2f03c2c35f2c439c288dbd5cf2cc6e6417e1e90155a697a861b6020c413e"
+    }
+  ],
+  "changed": [
+    {
+      "key_sha256": "a8950f05d3443e7921e7ec6fbe06c8febe40966a5db58b15f767a995d561290b",
+      "before_row_sha256": "80ffeade807be4be908be8a4a7c104c829600663bb56ff6090f51bee0e780409",
+      "after_row_sha256": "26ea85ab9e78f424c81fdf636bf312132061c2be1946d27712d2406ac5855d9c",
+      "columns": [
+        "status"
+      ]
+    }
+  ],
+  "totals": {
+    "added": 1,
+    "removed": 1,
+    "changed": 1
+  },
+  "changes_per_column": {
+    "status": 1
+  }
+}
