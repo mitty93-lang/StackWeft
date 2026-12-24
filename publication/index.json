@@ -2629,6 +2629,33 @@
       "manifest_entries": 12,
       "independent_review": "PASS",
       "scope": "Local retrospective numeric review of already-recorded paired predictions; named immutable policies, explicit required-segment coverage, same-source comparison and exact deterministic evidence replay, actual CLI and local loopback HTTP. 1968 historical CC BY 4.0 cases; independently checked rational arithmetic, seven original tests, inert synthetic negative controls. No model loading, deployment, physical infrastructure control or external product parity claim."
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "lexbridge",
+      "version": "0.2.0",
+      "source": "releases/lexbridge/v0.2.0",
+      "zip": "releases/lexbridge/StackWeft-LexBridge-Review-Studio-v0.2.0.zip",
+      "sha256": "2e26ac7f9ef378845bdd5e3635d532ea067ddde2dc20f8515c257be1311e730c",
+      "tests": 21,
+      "native_legacy_tests": 11,
+      "commit": "1cabeb632177e7b8df4dc70ef076665e2d158dbe",
+      "title": "LexBridge Review Studio",
+      "catalogue_id": "SW-16-05",
+      "offering_id": "SWO-0482",
+      "reference_url": "https://github.com/argosopentech/argos-translate",
+      "artifact_commit": "1cabeb632177e7b8df4dc70ef076665e2d158dbe",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/1cabeb632177e7b8df4dc70ef076665e2d158dbe/releases/lexbridge/StackWeft-LexBridge-Review-Studio-v0.2.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "bytes": 693326,
+      "manifest_entries": 30,
+      "independent_review": "PASS",
+      "scope": "Offline English/German interface-label translation-memory review with immutable source revisions, explicit human candidate/manual/skip decisions, durable decision inventory, exact historical patch export and reproducible verification. 68 complete MPL corresponding source files and existing MIT native code preserved; independently reconstructed 1903 frozen memory rows. Fictional inputs and original licensed sample only; no new training, general translation, automatic publication or Argos parity.",
+      "prior_version": {
+        "version": "0.1.0",
+        "zip": "releases/lexbridge/StackWeft-lexbridge-v0.1.0.zip",
+        "sha256": "8aa4b857b41c32547ab035b2103b6c757b3e72005f0e4f3449f2bd607eba40c2"
+      }
     }
   ]
 }
