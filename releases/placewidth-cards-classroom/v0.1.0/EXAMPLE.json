@@ -1,0 +1,23 @@
+{
+  "schema": "stackweft.placewidthcards.lesson.v1",
+  "title": "Invented place values",
+  "cards": [
+    {
+      "id": "x",
+      "numbers": [
+        0,
+        9,
+        10,
+        99,
+        100,
+        507,
+        999,
+        99
+      ]
+    },
+    {
+      "id": "empty",
+      "numbers": []
+    }
+  ]
+}

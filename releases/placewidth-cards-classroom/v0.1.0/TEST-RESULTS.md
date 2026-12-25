@@ -1,0 +1,1 @@
+Five optimized native tests passed; 1000 independent two-number threshold/place references (2000 individual values). Actual CLI and malformed guards. Example packet SHA256 b78327d1dc1f86d8aae5bc4a441dd044eb86d8aa4801f1af0af9009a947a75c3

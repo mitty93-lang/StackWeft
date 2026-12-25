@@ -1,0 +1,1 @@
+def bucket(n):return str(len(str(n)))
