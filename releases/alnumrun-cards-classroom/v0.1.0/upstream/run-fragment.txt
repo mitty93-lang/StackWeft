@@ -1,0 +1,1 @@
+' '.join(re.findall(r'[a-z]+|[0-9]+',x.casefold(),re.ASCII))
