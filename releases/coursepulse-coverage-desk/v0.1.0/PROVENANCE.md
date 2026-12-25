@@ -1,0 +1,7 @@
+# Source provenance and rights
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Actual StackWeft catalogue v0.1.29 Git blob a0ecd7cafec84edf9cb64e1c1a861769726fad4d, https://github.com/mitty93-lang/StackWeft/blob/main/releases/catalogue/v0.1.29/catalogue-v0.1.29.json ; SW-20-02 Learning management add-ons / Education and labor development; SWO-0486 Open edX Aspects learning analytics market reference. No service/software/data copied from Open edX.
+
+Original CoursePulse v0.1.0 canonical release commit 03a9d3ea4e366159456cf5b371ae618c213e3db9, source Git blob ac23bd6e342fe18086dfc57575d964469d33f47f, exact source SHA256 37d98081c2f56730bd5b8d31eb88395fe27ec4bc2c479dfab408b244d95fcf6c: https://github.com/mitty93-lang/StackWeft/blob/03a9d3ea4e366159456cf5b371ae618c213e3db9/releases/coursepulse/v0.1.0/coursepulse.py . Prior published ZIP SHA256 90bf1ae2dba3c8e9bb191bed5c68a686fc449d279a2d256fea560e20b4f5a95c index reference only. Historical source exact, original MIT/provenance retained. New Coverage Desk only calls original parse and weekly; no real OULAD data, derived measurements, personal records, weights, model inference or training copied or used. All new paper/cards daily aggregate values and presentation labels invented. Historical data references retain original license context only.
+
+New first-party code/fixtures use exact canonical Attribution license Git blob 2b2c1c749a61af4c4f1219643cddf56acdf93850 SHA256 fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43; historical MIT retained.
