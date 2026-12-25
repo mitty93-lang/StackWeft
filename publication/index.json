@@ -3274,6 +3274,33 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "id": "luminancecards-classroom",
+      "title": "LuminanceCards Classroom",
+      "version": "0.1.0",
+      "catalogue_id": "SW-28-03",
+      "source": "releases/luminancecards-classroom/v0.1.0",
+      "zip": "releases/luminancecards-classroom/StackWeft-LuminanceCards-Classroom-v0.1.0.zip",
+      "sha256": "aba2ceb9afac4b74ea22f797950385fb17a750c1aa7b98da3739374fe4378639",
+      "bytes": 16015,
+      "tests": 5,
+      "commit": "d653b15599de8c3c29c7d54533a93e9025424026",
+      "artifact_commit": "d653b15599de8c3c29c7d54533a93e9025424026",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/d653b15599de8c3c29c7d54533a93e9025424026/releases/luminancecards-classroom/StackWeft-LuminanceCards-Classroom-v0.1.0.zip",
+      "documentation": "releases/luminancecards-classroom/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 15,
+      "independent_review": "PASS",
+      "scope": "Invented numeric sRGB classroom cards: exact raw channel mean, modeled relative luminance to twelve decimal places, comparison of displayed decimal relations, separate worksheet and key. Five native tests, 512 builder Decimal references and 729 separate high-precision checks across both transfer-threshold sides. Exact pure source fragments and original rights; no real image/rendering, compliance/contrast decision, actual records, optimization or network.",
+      "verification": {
+        "native_tests": 5,
+        "manifest_pins": 15,
+        "crc_entries": 16,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
