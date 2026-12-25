@@ -3463,6 +3463,33 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "id": "ordinalshapes-classroom",
+      "title": "OrdinalShapes Classroom",
+      "version": "0.1.0",
+      "catalogue_id": "SW-04-05",
+      "source": "releases/ordinalshapes-classroom/v0.1.0",
+      "zip": "releases/ordinalshapes-classroom/StackWeft-OrdinalShapes-Classroom-v0.1.0.zip",
+      "sha256": "9e65514f34c58184c3c01b2e8d6208959b3b26ac73b857f7826ea5b1d04e0953",
+      "bytes": 15657,
+      "tests": 5,
+      "commit": "4a6fdda94d7b28ea9664652412d69facd0fb5f53",
+      "artifact_commit": "4a6fdda94d7b28ea9664652412d69facd0fb5f53",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/4a6fdda94d7b28ea9664652412d69facd0fb5f53/releases/ordinalshapes-classroom/StackWeft-OrdinalShapes-Classroom-v0.1.0.zip",
+      "documentation": "releases/ordinalshapes-classroom/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 15,
+      "independent_review": "PASS",
+      "scope": "Fictional ASCII digit/dot/hyphen cards, single/span/subindex/other classification, explicit increasing flag, component integer values, literal worksheet and answer key. Five native tests, 3,905 builder character checks and 304 independent notation witnesses. Exact three pure original assignments and rights; no actual annotation data, documents, models, corpus, parser or network.",
+      "verification": {
+        "native_tests": 5,
+        "manifest_pins": 15,
+        "crc_entries": 16,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
