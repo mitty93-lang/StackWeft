@@ -3960,6 +3960,38 @@
         "delivery_commit": "cc11d33954d5c3308f2bbd3dcc30c2fca14fb5ab",
         "delivery_sha256": "f4b375a76e3fb734993a3d4e124349ec8ec3f1b90a0e1b5c11fef7a3004bdca9"
       }
+    },
+    {
+      "id": "anchoraccess-portfolio",
+      "title": "AnchorAccess Portfolio Desk",
+      "version": "0.1.0",
+      "catalogue_id": "SW-28-05",
+      "source": "releases/anchoraccess-portfolio/v0.1.0",
+      "zip": "releases/anchoraccess-portfolio/StackWeft-AnchorAccess-Portfolio-Desk-v0.1.0.zip",
+      "sha256": "cc24c952c9d4e4da20ff2d54132971e0ad903b5c332857c43959a83a10fa4748",
+      "bytes": 21926,
+      "tests": 5,
+      "commit": "62cc5c68c8af500b78bf1971830139dd7821b9ea",
+      "artifact_commit": "62cc5c68c8af500b78bf1971830139dd7821b9ea",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/62cc5c68c8af500b78bf1971830139dd7821b9ea/releases/anchoraccess-portfolio/StackWeft-AnchorAccess-Portfolio-Desk-v0.1.0.zip",
+      "documentation": "releases/anchoraccess-portfolio/v0.1.0/README.md",
+      "license": "MIT and LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 14,
+      "independent_review": "PASS",
+      "scope": "Offline explicitly selected multi-page static HTML accessibility candidate comparison, source-bound before/after page inventory, distinct new/removed pages, exact per-page finding multiplicity and conservation, preview/confirmed literal HTML and JSON export and exact replay. Actual unredistributed W3C educational reference pair plus fictional local pages. No browser, live remediation, external scanning or accessibility conformance claim.",
+      "verification": {
+        "native_tests": 5,
+        "manifest_pins": 14,
+        "crc_entries": 15,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      },
+      "native_source": {
+        "commit": "e0cdfe0422f07fcc75f061a03b42ca2a0c5e3b91",
+        "path": "releases/anchoraccess/StackWeft-anchoraccess-v0.1.0.zip",
+        "sha256": "0aeb04022d2079baa6e15ea6d0109d312ba96e55744e509a2419c9272a93ba97"
+      }
     }
   ]
 }
