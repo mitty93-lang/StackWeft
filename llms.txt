@@ -750,3 +750,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 
 - [GalleryRoute DocStudio v0.1.0](releases/galleryroute-docstudio/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/244b2e966447879234459a5b391ba983ba23e13a/releases/galleryroute-docstudio/StackWeft-GalleryRoute-DocStudio-v0.1.0.zip) · SHA-256 6ca0ae31d494725985703759f87504832f0244b54da24a72be6dce0ed3a55c3c.
+
+
+- [ContextParcel Workbench v0.1.0](releases/contextparcel-workbench/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/8b4d4a9f21b6167cee4c4c12d94325c1c4bd1609/releases/contextparcel-workbench/StackWeft-ContextParcel-Workbench-v0.1.0.zip) · SHA-256 0d4d8e0b069535c36d89a5c98ad6ce18ea8f622022cfb98e55499e6603647895.

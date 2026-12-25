@@ -3025,6 +3025,34 @@
         "independent_link_checks": 10,
         "deterministic_rebuild": true
       }
+    },
+    {
+      "id": "contextparcel-workbench",
+      "title": "ContextParcel Workbench",
+      "version": "0.1.0",
+      "catalogue_id": "SW-11-06",
+      "source": "releases/contextparcel-workbench/v0.1.0",
+      "zip": "releases/contextparcel-workbench/StackWeft-ContextParcel-Workbench-v0.1.0.zip",
+      "sha256": "0d4d8e0b069535c36d89a5c98ad6ce18ea8f622022cfb98e55499e6603647895",
+      "bytes": 20856,
+      "tests": 4,
+      "commit": "8b4d4a9f21b6167cee4c4c12d94325c1c4bd1609",
+      "artifact_commit": "8b4d4a9f21b6167cee4c4c12d94325c1c4bd1609",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/8b4d4a9f21b6167cee4c4c12d94325c1c4bd1609/releases/contextparcel-workbench/StackWeft-ContextParcel-Workbench-v0.1.0.zip",
+      "documentation": "releases/contextparcel-workbench/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 14,
+      "independent_review": "PASS",
+      "scope": "Offline fictional document section assembly using required reservation and explicit optional choices under an exact byte budget, citations, omission reasons and review-reset/replay. Four native tests, seven budget boundaries, separate 698-byte independent selection witness and exact archive. No actual records, model/provider or external operation.",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 14,
+        "crc_entries": 15,
+        "independent_budget_boundaries": 7,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }

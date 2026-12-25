@@ -50,3 +50,6 @@ Use the [R&D sequence](rd-procedure.md), [model release standard](model-release-
 
 
 - [GalleryRoute DocStudio v0.1.0](../releases/galleryroute-docstudio/v0.1.0/README.md) Offline authored fictional documentation-gallery layout, ordered inclusion and exclusion, local link closure, explicit revision review, navigable static HTML and search index. Five native tests, 15 independent closure subsets, separate CLI gallery with 10 parsed local links, deterministic archive. No real records, model execution or external provider.
+
+
+- [ContextParcel Workbench v0.1.0](../releases/contextparcel-workbench/v0.1.0/README.md) Offline fictional document section assembly using required reservation and explicit optional choices under an exact byte budget, citations, omission reasons and review-reset/replay. Four native tests, seven budget boundaries, separate 698-byte independent selection witness and exact archive. No actual records, model/provider or external operation.
