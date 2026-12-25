@@ -1,0 +1,1 @@
+   groups=Counter(vals);fails=sum(n for value,n in groups.items() if n>1)

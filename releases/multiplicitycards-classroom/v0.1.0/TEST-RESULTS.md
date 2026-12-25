@@ -1,0 +1,2 @@
+# Builder qualification — 2026-12-25 UTC
+Five clean optimized native tests: 5,461 independent complete A-D rows, length0–6, literal pair membership and earlier occurrence references plus exact frequencies/occupancy, sample, exact native fragment, plaintext separation, invalid input and actual CLI build/verify cap. Example packet SHA ab423b581a83e9d0b385d46e781101843a3a00c6f57abf142e049dff0154a53f. Separate QA pending.

@@ -1,0 +1,1 @@
+{"schema":"stackweft.multiplicitycards.lesson.v1","title":"Invented card frequency worksheet","cases":[{"id":"mix","cards":["A","B","A","D","B","A"]},{"id":"once","cards":["A","B","C","D"]},{"id":"single-kind","cards":["C","C","C"]},{"id":"empty","cards":[]}]}
