@@ -1,0 +1,29 @@
+{
+  "schema": "stackweft.tagsetcards.lesson.v1",
+  "title": "Invented tags",
+  "cards": [
+    {
+      "id": "x",
+      "left": [
+        " A ",
+        "a",
+        "A-B",
+        "A  B",
+        ""
+      ],
+      "right": [
+        "a",
+        "a-b",
+        "a b",
+        "-B"
+      ]
+    },
+    {
+      "id": "empty",
+      "left": [],
+      "right": [
+        "B"
+      ]
+    }
+  ]
+}

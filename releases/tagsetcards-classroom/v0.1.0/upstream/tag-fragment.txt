@@ -1,0 +1,11 @@
+def bounded(s,n):
+    if not isinstance(s,str) or not 1<=len(s)<=n or not s.strip() or any(ord(c)<32 and c not in "\t\n" for c in s):
+        raise ValueError("invalid title, note or tag length")
+    return s.strip()
+
+def tag(s):
+    v=bounded(s,40).casefold()
+    if not re.fullmatch(r"[a-z0-9]+(?:[- ][a-z0-9]+)*",v):
+        raise ValueError("tags must be letters, numbers, spaces or hyphens")
+    return v
+
