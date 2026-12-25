@@ -1,0 +1,26 @@
+{
+  "choices": {
+    "card-a": [
+      "shapes"
+    ],
+    "card-b": [
+      "shapes",
+      "numbers"
+    ],
+    "card-c": [
+      "colors",
+      "numbers"
+    ],
+    "card-d": null
+  },
+  "collisions": [
+    {
+      "ids": [
+        "card-a",
+        "card-b"
+      ],
+      "resolution": "retain-separate"
+    }
+  ],
+  "review_sha256": "cd7e9fc785ea3b5c6189e911bafe52561269a3caba2eeba9559c2a29e39203e4"
+}
