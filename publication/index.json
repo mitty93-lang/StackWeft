@@ -3081,6 +3081,34 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "id": "spotledger-classroom",
+      "title": "SpotLedger Classroom",
+      "version": "0.1.0",
+      "catalogue_id": "SW-20-06",
+      "source": "releases/spotledger-classroom/v0.1.0",
+      "zip": "releases/spotledger-classroom/StackWeft-SpotLedger-Classroom-v0.1.0.zip",
+      "sha256": "fce8fd74391195f116ae3701c9499047e6457fb9f3d3f4fe5d8a367333fb90bd",
+      "bytes": 21036,
+      "tests": 4,
+      "commit": "66eecaa5d482efc403ba0989f5c83cde47faf139",
+      "artifact_commit": "66eecaa5d482efc403ba0989f5c83cde47faf139",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/66eecaa5d482efc403ba0989f5c83cde47faf139/releases/spotledger-classroom/StackWeft-SpotLedger-Classroom-v0.1.0.zip",
+      "documentation": "releases/spotledger-classroom/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 13,
+      "independent_review": "PASS",
+      "scope": "Offline fictional bead probability classroom worksheet, pinned answer and separate reveal, two authored submissions and exact arithmetic comparison against a constant baseline. Four tests, 2,002 independent probability checks plus separate fictional seven-bead replay. No actual learner, model, forecast, real selection, asset or provider operation.",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 13,
+        "crc_entries": 14,
+        "independent_probability_checks": 2002,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }

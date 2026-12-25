@@ -56,3 +56,6 @@ Use the [R&D sequence](rd-procedure.md), [model release standard](model-release-
 
 
 - [ShiftPanel FormStudio v0.1.0](../releases/shiftpanel-formstudio/v0.1.0/README.md) Offline authored fictional typed integer and choice arithmetic worksheet with standalone local HTML, exact native Python and generated JS receipt replay, explicit manual copy and stale-result clearing. Three tests, 125 packaged reference comparisons, 50 independent Node DOM harness witnesses. No arbitrary code inputs, real records, network, model/provider or browser qualification claim.
+
+
+- [SpotLedger Classroom v0.1.0](../releases/spotledger-classroom/v0.1.0/README.md) Offline fictional bead probability classroom worksheet, pinned answer and separate reveal, two authored submissions and exact arithmetic comparison against a constant baseline. Four tests, 2,002 independent probability checks plus separate fictional seven-bead replay. No actual learner, model, forecast, real selection, asset or provider operation.

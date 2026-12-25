@@ -756,3 +756,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 
 - [ShiftPanel FormStudio v0.1.0](releases/shiftpanel-formstudio/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/a0ef595092f849d74dab5401de8e34a04b027f11/releases/shiftpanel-formstudio/StackWeft-ShiftPanel-FormStudio-v0.1.0.zip) · SHA-256 2b78e1f1f852d984771f34ee6975b1c423839e72126f2b5c10477aef5fc8d6ea.
+
+
+- [SpotLedger Classroom v0.1.0](releases/spotledger-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/66eecaa5d482efc403ba0989f5c83cde47faf139/releases/spotledger-classroom/StackWeft-SpotLedger-Classroom-v0.1.0.zip) · SHA-256 fce8fd74391195f116ae3701c9499047e6457fb9f3d3f4fe5d8a367333fb90bd.
