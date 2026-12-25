@@ -3220,6 +3220,33 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "id": "covertiles-classroom",
+      "title": "CoverTiles Classroom Studio",
+      "version": "0.1.0",
+      "catalogue_id": "SW-14-04",
+      "source": "releases/covertiles-classroom/v0.1.0",
+      "zip": "releases/covertiles-classroom/StackWeft-CoverTiles-Classroom-Studio-v0.1.0.zip",
+      "sha256": "28c4eb87b7c0c65963dd6ff627ffa045f4493792c6a42fd048f37cbe38588dbd",
+      "bytes": 12456,
+      "tests": 4,
+      "commit": "0a056634e028a09641fd19b6490d16e4763ee220",
+      "artifact_commit": "0a056634e028a09641fd19b6490d16e4763ee220",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/0a056634e028a09641fd19b6490d16e4763ee220/releases/covertiles-classroom/StackWeft-CoverTiles-Classroom-Studio-v0.1.0.zip",
+      "documentation": "releases/covertiles-classroom/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 10,
+      "independent_review": "PASS",
+      "scope": "Invented classroom finite color-tile set arithmetic: two authored sets, disjoint membership categories and blank/nonblank counts, coordinate witnesses and literal worksheet and answer replay. Four native tests, 1,296 independent finite-set checks and 576 additional exact cell witnesses. No document, redaction, image, actual data, security or network operation.",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 10,
+        "crc_entries": 11,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
