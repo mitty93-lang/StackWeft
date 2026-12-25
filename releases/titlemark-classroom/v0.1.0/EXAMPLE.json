@@ -1,0 +1,1 @@
+{"schema":"stackweft.titlemark.lesson.v1","title":"Invented line-card heading marks","cards":[{"id":"later","lines":["First line",".. note","Something else","A title","====","Another","---"]},{"id":"fallback","lines":[".. note",":hint","====","  Main line  ","Other"]},{"id":"none","lines":["",".. note",":only","=="]},{"id":"mixed","lines":["Word","=-="]}]}
