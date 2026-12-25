@@ -1,0 +1,23 @@
+{
+  "schema": "stackweft.asciiformcards.lesson.v1",
+  "title": "Invented codepoints",
+  "cards": [
+    {
+      "id": "x",
+      "marks": [
+        "A",
+        "\u00e9",
+        "e\u0301",
+        "\ufb01",
+        "\u00b2",
+        "\u2460",
+        "\u03a9",
+        "\ud83d\udfe0"
+      ]
+    },
+    {
+      "id": "empty",
+      "marks": []
+    }
+  ]
+}
