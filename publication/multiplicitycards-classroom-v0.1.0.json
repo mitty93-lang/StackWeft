@@ -1,0 +1,27 @@
+{
+  "id": "multiplicitycards-classroom",
+  "title": "MultiplicityCards Classroom",
+  "version": "0.1.0",
+  "catalogue_id": "SW-04-05",
+  "source": "releases/multiplicitycards-classroom/v0.1.0",
+  "zip": "releases/multiplicitycards-classroom/StackWeft-MultiplicityCards-Classroom-v0.1.0.zip",
+  "sha256": "b21ecb9c9507bf57f8491ebae35f9e096bf602f680424c42f9c3cff78cae5348",
+  "bytes": 14880,
+  "tests": 5,
+  "commit": "ea27028c01156e734b0b89b7e02754897660cb99",
+  "artifact_commit": "ea27028c01156e734b0b89b7e02754897660cb99",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/ea27028c01156e734b0b89b7e02754897660cb99/releases/multiplicitycards-classroom/StackWeft-MultiplicityCards-Classroom-v0.1.0.zip",
+  "documentation": "releases/multiplicitycards-classroom/v0.1.0/README.md",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; exact original custom grant preserved",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 12,
+  "independent_review": "PASS",
+  "scope": "Invented A\u2013D number-card sequence frequency, singleton/repeated kinds, repeated membership versus extra copies, separate literal worksheet/key. Five native tests, 5,461 builder toy sequences and 512 separate ordered/reverse counting references. Exact one-line pure arithmetic and original custom grant; no actual records, deduplication/removal, selection, data/policy enforcement, storage or network.",
+  "verification": {
+    "native_tests": 5,
+    "manifest_pins": 12,
+    "crc_entries": 13,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}

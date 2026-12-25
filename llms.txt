@@ -777,3 +777,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [ParallelOrder Classroom v0.1.0](releases/parallelorder-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/4c7f80a239eeb9ed7fee0b205764e48f8cc93d66/releases/parallelorder-classroom/StackWeft-ParallelOrder-Classroom-v0.1.0.zip) · SHA-256 93398b30bc68f5bdc4a01b9d3686e09057193f5fe1b87c3e8870ef0c70f6cd1e.
 
 - [WordLayers Classroom v0.1.0](releases/wordlayers-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/c5282092f1b6e89fc05df7eaa6297811ca793afe/releases/wordlayers-classroom/StackWeft-WordLayers-Classroom-v0.1.0.zip) · SHA-256 a539e65f48fc98709aad4fb2175fb133416cb4c64fa2ffc0ddbaeaa380adcccc.
+
+- [MultiplicityCards Classroom v0.1.0](releases/multiplicitycards-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/ea27028c01156e734b0b89b7e02754897660cb99/releases/multiplicitycards-classroom/StackWeft-MultiplicityCards-Classroom-v0.1.0.zip) · SHA-256 b21ecb9c9507bf57f8491ebae35f9e096bf602f680424c42f9c3cff78cae5348.
