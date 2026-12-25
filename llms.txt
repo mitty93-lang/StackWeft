@@ -753,3 +753,6 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 
 - [ContextParcel Workbench v0.1.0](releases/contextparcel-workbench/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/8b4d4a9f21b6167cee4c4c12d94325c1c4bd1609/releases/contextparcel-workbench/StackWeft-ContextParcel-Workbench-v0.1.0.zip) · SHA-256 0d4d8e0b069535c36d89a5c98ad6ce18ea8f622022cfb98e55499e6603647895.
+
+
+- [ShiftPanel FormStudio v0.1.0](releases/shiftpanel-formstudio/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/a0ef595092f849d74dab5401de8e34a04b027f11/releases/shiftpanel-formstudio/StackWeft-ShiftPanel-FormStudio-v0.1.0.zip) · SHA-256 2b78e1f1f852d984771f34ee6975b1c423839e72126f2b5c10477aef5fc8d6ea.

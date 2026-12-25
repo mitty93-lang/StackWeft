@@ -3053,6 +3053,34 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "id": "shiftpanel-formstudio",
+      "title": "ShiftPanel FormStudio",
+      "version": "0.1.0",
+      "catalogue_id": "SW-10-03",
+      "source": "releases/shiftpanel-formstudio/v0.1.0",
+      "zip": "releases/shiftpanel-formstudio/StackWeft-ShiftPanel-FormStudio-v0.1.0.zip",
+      "sha256": "2b78e1f1f852d984771f34ee6975b1c423839e72126f2b5c10477aef5fc8d6ea",
+      "bytes": 20446,
+      "tests": 3,
+      "commit": "a0ef595092f849d74dab5401de8e34a04b027f11",
+      "artifact_commit": "a0ef595092f849d74dab5401de8e34a04b027f11",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/a0ef595092f849d74dab5401de8e34a04b027f11/releases/shiftpanel-formstudio/StackWeft-ShiftPanel-FormStudio-v0.1.0.zip",
+      "documentation": "releases/shiftpanel-formstudio/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 13,
+      "independent_review": "PASS",
+      "scope": "Offline authored fictional typed integer and choice arithmetic worksheet with standalone local HTML, exact native Python and generated JS receipt replay, explicit manual copy and stale-result clearing. Three tests, 125 packaged reference comparisons, 50 independent Node DOM harness witnesses. No arbitrary code inputs, real records, network, model/provider or browser qualification claim.",
+      "verification": {
+        "native_tests": 3,
+        "manifest_pins": 13,
+        "crc_entries": 14,
+        "independent_node_witnesses": 50,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }

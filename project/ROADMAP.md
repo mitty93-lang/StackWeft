@@ -53,3 +53,6 @@ Use the [R&D sequence](rd-procedure.md), [model release standard](model-release-
 
 
 - [ContextParcel Workbench v0.1.0](../releases/contextparcel-workbench/v0.1.0/README.md) Offline fictional document section assembly using required reservation and explicit optional choices under an exact byte budget, citations, omission reasons and review-reset/replay. Four native tests, seven budget boundaries, separate 698-byte independent selection witness and exact archive. No actual records, model/provider or external operation.
+
+
+- [ShiftPanel FormStudio v0.1.0](../releases/shiftpanel-formstudio/v0.1.0/README.md) Offline authored fictional typed integer and choice arithmetic worksheet with standalone local HTML, exact native Python and generated JS receipt replay, explicit manual copy and stale-result clearing. Three tests, 125 packaged reference comparisons, 50 independent Node DOM harness witnesses. No arbitrary code inputs, real records, network, model/provider or browser qualification claim.
