@@ -1,0 +1,27 @@
+{
+  "id": "earlierset-cards-classroom",
+  "title": "EarlierSet Cards Classroom",
+  "version": "0.1.0",
+  "catalogue_id": "SW-20-05",
+  "source": "releases/earlierset-cards-classroom/v0.1.0",
+  "zip": "releases/earlierset-cards-classroom/StackWeft-EarlierSet-Cards-Classroom-v0.1.0.zip",
+  "sha256": "9bdfa579625b138d408f09293b2c8f5ee1da3671ad6651a16d618c06cb46d754",
+  "bytes": 15422,
+  "tests": 5,
+  "commit": "c9ab5e9a8434bb46e02af934af8652018a966a72",
+  "artifact_commit": "c9ab5e9a8434bb46e02af934af8652018a966a72",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/c9ab5e9a8434bb46e02af934af8652018a966a72/releases/earlierset-cards-classroom/StackWeft-EarlierSet-Cards-Classroom-v0.1.0.zip",
+  "documentation": "releases/earlierset-cards-classroom/v0.1.0/README.md",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 13,
+  "independent_review": "PASS",
+  "scope": "Fictional A\u2013D symbol sequences and authored per-position sets, prior-set intersection/difference, later versus absent membership and positional witnesses; separate literal worksheet/key. Five native tests and 65,536 independent classroom rows. Exact original set expression and canonical grant; no scheduling, real curriculum or ordering recommendations.",
+  "verification": {
+    "native_tests": 5,
+    "manifest_pins": 13,
+    "crc_entries": 14,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
