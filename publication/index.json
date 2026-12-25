@@ -3517,6 +3517,33 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "id": "tagsetcards-classroom",
+      "title": "TagSet Cards Classroom",
+      "version": "0.1.0",
+      "catalogue_id": "SW-16-04",
+      "source": "releases/tagsetcards-classroom/v0.1.0",
+      "zip": "releases/tagsetcards-classroom/StackWeft-TagSet-Cards-Classroom-v0.1.0.zip",
+      "sha256": "02bc71cc2a43cea53546096b7030fd8bb9f71fa17afbc9fd55a400d58e8f4538",
+      "bytes": 15151,
+      "tests": 5,
+      "commit": "6276e82dfee50d7d3d859a3128008250ca1d9010",
+      "artifact_commit": "6276e82dfee50d7d3d859a3128008250ca1d9010",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/6276e82dfee50d7d3d859a3128008250ca1d9010/releases/tagsetcards-classroom/StackWeft-TagSet-Cards-Classroom-v0.1.0.zip",
+      "documentation": "releases/tagsetcards-classroom/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 14,
+      "independent_review": "PASS",
+      "scope": "Fictional restricted letter/digit/space/hyphen marks, pure normalization, invalid positions, duplicate canonical marks and explicit set intersections, differences and union; separate literal worksheet/key. Five native tests, 1,555 builder character scan/set references and 1,536 independent notation and paired list comparisons. Exact original pure functions and rights; no actual vault, notes, metadata, identity, models, ranking or real records.",
+      "verification": {
+        "native_tests": 5,
+        "manifest_pins": 14,
+        "crc_entries": 15,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
