@@ -1,0 +1,6 @@
+SuiteMill for StackWeft.
+Creator: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+Original code MIT. Source quantitative laboratory measurements, altered example records, and derived weights retain CC BY 4.0 and original credits.
+Cortez, P., Cerdeira, A., Almeida, F., Matos, T., & Reis, J. (2009). Wine Quality, UCI Machine Learning Repository, DOI 10.24432/C56S3T. This release uses only the published white-sample table and the measured density column as a regression target.
+https://archive.ics.uci.edu/dataset/186/wine+quality
+https://creativecommons.org/licenses/by/4.0/

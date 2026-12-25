@@ -1,0 +1,1 @@
+{"schema":"stackweft.distanceband.lesson.v1","title":"Invented number-line distance bands","cards":[{"id":"inside","center":"-3/2","radius":"3/4","probe":"-5/4"},{"id":"edge","center":"-3/2","radius":"3/4","probe":"-9/4"},{"id":"outside","center":2,"radius":"1/2","probe":"11/4"},{"id":"point","center":0,"radius":0,"probe":0}]}
