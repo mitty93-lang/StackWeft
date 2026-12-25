@@ -1,0 +1,27 @@
+{
+  "id": "titlemark-classroom",
+  "title": "TitleMark Classroom",
+  "version": "0.1.0",
+  "catalogue_id": "SW-17-04",
+  "source": "releases/titlemark-classroom/v0.1.0",
+  "zip": "releases/titlemark-classroom/StackWeft-TitleMark-Classroom-v0.1.0.zip",
+  "sha256": "e178072f7b5fdc473b9d06c4da85ad32a15e1c5303a49bf31074a66f4a935d3e",
+  "bytes": 16882,
+  "tests": 5,
+  "commit": "569354d8922636839273d39489267c541bc89428",
+  "artifact_commit": "569354d8922636839273d39489267c541bc89428",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/569354d8922636839273d39489267c541bc89428/releases/titlemark-classroom/StackWeft-TitleMark-Classroom-v0.1.0.zip",
+  "documentation": "releases/titlemark-classroom/v0.1.0/README.md",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 16,
+  "independent_review": "PASS",
+  "scope": "Fictional authored line-card title marker candidates, fallback positions and exact selected text, with separate literal worksheet and key. Five native tests, 512 builder cases and 6,561 independent lexical combinations. Exact pure original title function and upstream rights; no actual documents, parser, routing, model, rendering or network.",
+  "verification": {
+    "native_tests": 5,
+    "manifest_pins": 16,
+    "crc_entries": 17,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}

@@ -779,3 +779,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [WordLayers Classroom v0.1.0](releases/wordlayers-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/c5282092f1b6e89fc05df7eaa6297811ca793afe/releases/wordlayers-classroom/StackWeft-WordLayers-Classroom-v0.1.0.zip) · SHA-256 a539e65f48fc98709aad4fb2175fb133416cb4c64fa2ffc0ddbaeaa380adcccc.
 
 - [MultiplicityCards Classroom v0.1.0](releases/multiplicitycards-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/ea27028c01156e734b0b89b7e02754897660cb99/releases/multiplicitycards-classroom/StackWeft-MultiplicityCards-Classroom-v0.1.0.zip) · SHA-256 b21ecb9c9507bf57f8491ebae35f9e096bf602f680424c42f9c3cff78cae5348.
+
+- [TitleMark Classroom v0.1.0](releases/titlemark-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/569354d8922636839273d39489267c541bc89428/releases/titlemark-classroom/StackWeft-TitleMark-Classroom-v0.1.0.zip) · SHA-256 e178072f7b5fdc473b9d06c4da85ad32a15e1c5303a49bf31074a66f4a935d3e.
