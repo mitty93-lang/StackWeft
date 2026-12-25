@@ -3652,6 +3652,33 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "id": "offsetratio-cards-classroom",
+      "title": "OffsetRatio Cards Classroom",
+      "version": "0.1.0",
+      "catalogue_id": "SW-28-03",
+      "source": "releases/offsetratio-cards-classroom/v0.1.0",
+      "zip": "releases/offsetratio-cards-classroom/StackWeft-OffsetRatio-Cards-Classroom-v0.1.0.zip",
+      "sha256": "e215607f8c07f664b9f9949d6c050ce704bcc65596a7f331bbe488c337c4afd4",
+      "bytes": 14325,
+      "tests": 5,
+      "commit": "2e938860cdaeaa2bd8d736e2f5c5dec6070a71af",
+      "artifact_commit": "2e938860cdaeaa2bd8d736e2f5c5dec6070a71af",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/2e938860cdaeaa2bd8d736e2f5c5dec6070a71af/releases/offsetratio-cards-classroom/StackWeft-OffsetRatio-Cards-Classroom-v0.1.0.zip",
+      "documentation": "releases/offsetratio-cards-classroom/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 14,
+      "independent_review": "PASS",
+      "scope": "Fictional dimensionless twentieth-fraction pairs, plain ratio versus identical positive offset, exact reduced fractions, signed difference and zero-denominator undefined; separate literal worksheet/key. Five native tests and all 441 independent exact fraction comparisons. Exact original pure arithmetic and preserved rights; no physical color, contrast, accessibility conformance, actual records or model.",
+      "verification": {
+        "native_tests": 5,
+        "manifest_pins": 14,
+        "crc_entries": 15,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }

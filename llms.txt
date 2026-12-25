@@ -799,3 +799,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [Millionth Cards Classroom v0.1.0](releases/millionth-cards-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3bcc4b89f71cc68770474a8d4453c393ca95eb5c/releases/millionth-cards-classroom/StackWeft-Millionth-Cards-Classroom-v0.1.0.zip) · SHA-256 c6af15e788362d96be993f644f7944cbc8e505753f3ee3058c710aa4aff9e7f3.
 
 - [JsonLength Cards Classroom v0.1.0](releases/jsonlength-cards-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/68acf395c5c0ec631b7b2aa47c06a43a8e93bd6e/releases/jsonlength-cards-classroom/StackWeft-JsonLength-Cards-Classroom-v0.1.0.zip) · SHA-256 19b39659d354fa7dc73f3c475d8c25dda5a193822ca22084375ee8fdabdba21c.
+
+- [OffsetRatio Cards Classroom v0.1.0](releases/offsetratio-cards-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/2e938860cdaeaa2bd8d736e2f5c5dec6070a71af/releases/offsetratio-cards-classroom/StackWeft-OffsetRatio-Cards-Classroom-v0.1.0.zip) · SHA-256 e215607f8c07f664b9f9949d6c050ce704bcc65596a7f331bbe488c337c4afd4.
