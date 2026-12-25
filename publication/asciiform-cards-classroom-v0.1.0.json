@@ -1,0 +1,27 @@
+{
+  "id": "asciiform-cards-classroom",
+  "title": "AsciiForm Cards Classroom",
+  "version": "0.1.0",
+  "catalogue_id": "SW-16-04",
+  "source": "releases/asciiform-cards-classroom/v0.1.0",
+  "zip": "releases/asciiform-cards-classroom/StackWeft-AsciiForm-Cards-Classroom-v0.1.0.zip",
+  "sha256": "a6d8918edc481af0b3d58ae55f3e1bfe06867d94e1609f0a917dce34fabecd02",
+  "bytes": 15109,
+  "tests": 5,
+  "commit": "0a360117b402cb045f9378f2e7ddfb46004f8269",
+  "artifact_commit": "0a360117b402cb045f9378f2e7ddfb46004f8269",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/0a360117b402cb045f9378f2e7ddfb46004f8269/releases/asciiform-cards-classroom/StackWeft-AsciiForm-Cards-Classroom-v0.1.0.zip",
+  "documentation": "releases/asciiform-cards-classroom/v0.1.0/README.md",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 14,
+  "independent_review": "PASS",
+  "scope": "Nine fixed fictional whole glyphs, fold/decomposition and ASCII projection witnesses, kept and dropped code point positions and counts; separate literal worksheet/key. Five native tests and 6,561 independent fixed-symbol rows. Exact original pure expression and preserved rights; no actual identities, text or security analysis.",
+  "verification": {
+    "native_tests": 5,
+    "manifest_pins": 14,
+    "crc_entries": 15,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
