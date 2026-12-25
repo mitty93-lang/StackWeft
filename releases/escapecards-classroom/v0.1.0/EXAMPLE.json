@@ -1,0 +1,22 @@
+{
+  "schema": "stackweft.escapecards.lesson.v1",
+  "title": "Invented notation",
+  "cards": [
+    {
+      "id": "a",
+      "notation": "A*B|0"
+    },
+    {
+      "id": "b",
+      "notation": "[A]\\#"
+    },
+    {
+      "id": "c",
+      "notation": "A B-1"
+    },
+    {
+      "id": "d",
+      "notation": ""
+    }
+  ]
+}

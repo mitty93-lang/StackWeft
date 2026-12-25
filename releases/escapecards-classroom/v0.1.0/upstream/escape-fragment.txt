@@ -1,0 +1,2 @@
+def clean(t):
+ return re.sub(r'([\\|*_\[\]<>!#\x00-\x1f])',r'\\\1',t)
