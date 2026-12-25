@@ -765,3 +765,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [LabelLink Classroom v0.1.0](releases/labellink-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cb818733258755a6234c37b3619982495a6c6942/releases/labellink-classroom/StackWeft-LabelLink-Classroom-v0.1.0.zip) · SHA-256 40e3ce45787c5bc9fed7079c0eaefd4dc7e32fdf33b91c67de95522d6720e553.
 
 - [PaperIndex Classroom v0.1.0](releases/paperindex-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d7b1bd40ff54d6f63ba506882c47acd2df779a30/releases/paperindex-classroom/StackWeft-PaperIndex-Classroom-v0.1.0.zip) · SHA-256 fb6d0be15520de41c26fd5bcc142c8f9967c7ba250564c99f7fe4c15561e001a.
+
+- [ConcordanceCards Studio v0.1.0](releases/concordancecards-studio/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d7b957904d840ade386095a195bd0ce0ab9a1337/releases/concordancecards-studio/StackWeft-ConcordanceCards-Studio-v0.1.0.zip) · SHA-256 3d3ff76cc2bd83e19ff65db8c1e79542e1b9e07033955cac9ad083ecc944a9e0.

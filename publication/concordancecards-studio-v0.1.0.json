@@ -1,0 +1,27 @@
+{
+  "id": "concordancecards-studio",
+  "title": "ConcordanceCards Studio",
+  "version": "0.1.0",
+  "catalogue_id": "SW-11-02",
+  "source": "releases/concordancecards-studio/v0.1.0",
+  "zip": "releases/concordancecards-studio/StackWeft-ConcordanceCards-Studio-v0.1.0.zip",
+  "sha256": "3d3ff76cc2bd83e19ff65db8c1e79542e1b9e07033955cac9ad083ecc944a9e0",
+  "bytes": 16806,
+  "tests": 4,
+  "commit": "d7b957904d840ade386095a195bd0ce0ab9a1337",
+  "artifact_commit": "d7b957904d840ade386095a195bd0ce0ab9a1337",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/d7b957904d840ade386095a195bd0ce0ab9a1337/releases/concordancecards-studio/StackWeft-ConcordanceCards-Studio-v0.1.0.zip",
+  "documentation": "releases/concordancecards-studio/v0.1.0/README.md",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 11,
+  "independent_review": "PASS",
+  "scope": "Fictional classroom lexical concordance worksheet: fixed authored passages and token queries, any versus all-with-multiplicity and contiguous phrase, exact ordinal positions, separate teacher key and source-pinned replay. Four native tests and 3,472 reference classifications, independent token-position and inert markup checks. No real corpus, semantic search, ranking, model or network.",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
