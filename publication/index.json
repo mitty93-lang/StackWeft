@@ -3436,6 +3436,33 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "id": "tokenpattern-classroom",
+      "title": "TokenPattern Classroom",
+      "version": "0.1.0",
+      "catalogue_id": "SW-17-04",
+      "source": "releases/tokenpattern-classroom/v0.1.0",
+      "zip": "releases/tokenpattern-classroom/StackWeft-TokenPattern-Classroom-v0.1.0.zip",
+      "sha256": "ea9301c0497b7b9c64ab35e1c1ab6b7a0adde69033eed35b0ec95051b596636d",
+      "bytes": 17547,
+      "tests": 5,
+      "commit": "fe2d32131f30570cf5877ff005465f635b22e5be",
+      "artifact_commit": "fe2d32131f30570cf5877ff005465f635b22e5be",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/fe2d32131f30570cf5877ff005465f635b22e5be/releases/tokenpattern-classroom/StackWeft-TokenPattern-Classroom-v0.1.0.zip",
+      "documentation": "releases/tokenpattern-classroom/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 16,
+      "independent_review": "PASS",
+      "scope": "Fictional bounded printable ASCII line cards, token shapes, exact span positions, fixed lexical word/prefix/line-marker omission reasons and counts; separate literal worksheet/key. Five native tests, 126 builder lexical scanner cases and 470 independent literal scanner witnesses. Exact pure original fragments and original rights; no actual documents, parser, model, training, routing, corpus or network.",
+      "verification": {
+        "native_tests": 5,
+        "manifest_pins": 16,
+        "crc_entries": 17,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
