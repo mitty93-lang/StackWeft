@@ -1,0 +1,23 @@
+{
+  "schema": "stackweft.keypathcards.lesson.v1",
+  "title": "Invented marks",
+  "cards": [
+    {
+      "id": "x",
+      "marks": [
+        "A",
+        "A.B",
+        "A.B",
+        "A.a",
+        "a.B",
+        "B0",
+        "0A",
+        "A..B",
+        "A.",
+        "A-",
+        "A.-B",
+        ""
+      ]
+    }
+  ]
+}

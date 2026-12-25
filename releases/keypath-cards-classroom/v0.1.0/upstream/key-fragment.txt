@@ -1,0 +1,2 @@
+ID=r'[A-Za-z][A-Za-z0-9-]*'
+KEY=re.compile(r'^'+ID+r'(?:\.'+ID+r')?$')
