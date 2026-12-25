@@ -3409,6 +3409,33 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "id": "distanceband-classroom",
+      "title": "DistanceBand Classroom",
+      "version": "0.1.0",
+      "catalogue_id": "SW-13-05",
+      "source": "releases/distanceband-classroom/v0.1.0",
+      "zip": "releases/distanceband-classroom/StackWeft-DistanceBand-Classroom-v0.1.0.zip",
+      "sha256": "e54a7d65b73ff3ab28d6059b11884a4af556b34903a5f58dea600e9ee2e9d7a5",
+      "bytes": 15846,
+      "tests": 5,
+      "commit": "bf0ecbacaca770228087c0766d7f29445961ebb4",
+      "artifact_commit": "bf0ecbacaca770228087c0766d7f29445961ebb4",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/bf0ecbacaca770228087c0766d7f29445961ebb4/releases/distanceband-classroom/StackWeft-DistanceBand-Classroom-v0.1.0.zip",
+      "documentation": "releases/distanceband-classroom/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 15,
+      "independent_review": "PASS",
+      "scope": "Fictional authored dyadic number cards with center, radius and probe; exact endpoints, displacement, absolute distance and inside/boundary/outside classification, including zero radius; separate literal worksheet and key. Five native tests, 2,601 builder scaled integer references and 924 independent eighth-unit comparisons. Exact pure arithmetic expression and original rights; no real tolerance policy, test campaigns, model, actual data or optimization.",
+      "verification": {
+        "native_tests": 5,
+        "manifest_pins": 15,
+        "crc_entries": 16,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
