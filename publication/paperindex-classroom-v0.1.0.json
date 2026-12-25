@@ -1,0 +1,27 @@
+{
+  "id": "paperindex-classroom",
+  "title": "PaperIndex Classroom",
+  "version": "0.1.0",
+  "catalogue_id": "SW-26-06",
+  "source": "releases/paperindex-classroom/v0.1.0",
+  "zip": "releases/paperindex-classroom/StackWeft-PaperIndex-Classroom-v0.1.0.zip",
+  "sha256": "fb6d0be15520de41c26fd5bcc142c8f9967c7ba250564c99f7fe4c15561e001a",
+  "bytes": 19316,
+  "tests": 6,
+  "commit": "d7b1bd40ff54d6f63ba506882c47acd2df779a30",
+  "artifact_commit": "d7b1bd40ff54d6f63ba506882c47acd2df779a30",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/d7b1bd40ff54d6f63ba506882c47acd2df779a30/releases/paperindex-classroom/StackWeft-PaperIndex-Classroom-v0.1.0.zip",
+  "documentation": "releases/paperindex-classroom/v0.1.0/README.md",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 12,
+  "independent_review": "PASS",
+  "scope": "Offline fictional authored bibliography topic index with explicitly assigned membership or omission, retained-separate title collision review and source-bound replay. Six native tests, 432 exact topic memberships and 112 rejected conflicting assignments, independently verified collision omission repair. No actual records, automated deduplication, model or network.",
+  "verification": {
+    "native_tests": 6,
+    "manifest_pins": 12,
+    "crc_entries": 13,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}

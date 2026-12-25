@@ -763,3 +763,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [CoursePulse Coverage Desk v0.1.0](releases/coursepulse-coverage-desk/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f86beed8d00ffdf9b509b267fc11bce6237b4618/releases/coursepulse-coverage-desk/StackWeft-CoursePulse-Coverage-Desk-v0.1.0.zip) · SHA-256 0b1d517f62b157465fc28301fd917f7f8522a6b0b8908a2f11aa9ba78fa31745.
 
 - [LabelLink Classroom v0.1.0](releases/labellink-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cb818733258755a6234c37b3619982495a6c6942/releases/labellink-classroom/StackWeft-LabelLink-Classroom-v0.1.0.zip) · SHA-256 40e3ce45787c5bc9fed7079c0eaefd4dc7e32fdf33b91c67de95522d6720e553.
+
+- [PaperIndex Classroom v0.1.0](releases/paperindex-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/d7b1bd40ff54d6f63ba506882c47acd2df779a30/releases/paperindex-classroom/StackWeft-PaperIndex-Classroom-v0.1.0.zip) · SHA-256 fb6d0be15520de41c26fd5bcc142c8f9967c7ba250564c99f7fe4c15561e001a.
