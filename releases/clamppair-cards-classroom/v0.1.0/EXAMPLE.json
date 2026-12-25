@@ -1,0 +1,26 @@
+{
+  "schema": "stackweft.clamppair.lesson.v1",
+  "title": "Invented bounded number pairs",
+  "cards": [
+    {
+      "id": "both",
+      "first": -7,
+      "second": 112
+    },
+    {
+      "id": "ties",
+      "first": -9,
+      "second": -2
+    },
+    {
+      "id": "inside",
+      "first": 100,
+      "second": 0
+    },
+    {
+      "id": "one",
+      "first": 120,
+      "second": 90
+    }
+  ]
+}
