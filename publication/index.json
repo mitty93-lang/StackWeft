@@ -3927,6 +3927,39 @@
         "path": "releases/readingguide/StackWeft-ReadingGuide-Studio-v0.1.0.zip",
         "sha256": "7d79dcad2fc289938c1e9058b956f18d9521b88689df33b950fa878256a4bdc7"
       }
+    },
+    {
+      "id": "localbatch-co-review",
+      "title": "LocalBatch Co-Review Desk",
+      "version": "0.1.0",
+      "catalogue_id": "SW-09-07",
+      "source": "releases/localbatch-co-review/v0.1.0",
+      "zip": "releases/localbatch-co-review/StackWeft-LocalBatch-CoReview-Desk-v0.1.0.zip",
+      "sha256": "bd278be302abb302437259f9b787419e9b4b56f791f771f961f8bc8b5f557084",
+      "bytes": 29111,
+      "tests": 7,
+      "commit": "5b1580543ab2f85ec564a2c3f66166484f4ebf03",
+      "artifact_commit": "5b1580543ab2f85ec564a2c3f66166484f4ebf03",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/5b1580543ab2f85ec564a2c3f66166484f4ebf03/releases/localbatch-co-review/StackWeft-LocalBatch-CoReview-Desk-v0.1.0.zip",
+      "documentation": "releases/localbatch-co-review/v0.1.0/README.md",
+      "license": "MIT and LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 16,
+      "independent_review": "PASS",
+      "scope": "Offline passive reconciliation of two independently authored recipient annotation selections, explicit conflict dispositions bound to source comparison, separate confirmed export. Native retained approved F64 WeightVault and sparse JSON SparseLoom delivery evidence qualified locally; new package contains no model weights, predictions, dataset or native output fixture. No automated review/approval, runtime deployment or provider parity.",
+      "verification": {
+        "native_tests": 7,
+        "manifest_pins": 16,
+        "crc_entries": 17,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      },
+      "native_source": {
+        "commit": "58cea64826217af6793c1bb5b5e8616e05c0660e",
+        "sha256": "08bc699e3d704e36484f64c15f64b8b71ee3c7d66a7b3574f81d109730cbd370",
+        "delivery_commit": "cc11d33954d5c3308f2bbd3dcc30c2fca14fb5ab",
+        "delivery_sha256": "f4b375a76e3fb734993a3d4e124349ec8ec3f1b90a0e1b5c11fef7a3004bdca9"
+      }
     }
   ]
 }
