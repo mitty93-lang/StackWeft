@@ -1,0 +1,27 @@
+{
+  "id": "millionth-cards-classroom",
+  "title": "Millionth Cards Classroom",
+  "version": "0.1.0",
+  "catalogue_id": "SW-01-04",
+  "source": "releases/millionth-cards-classroom/v0.1.0",
+  "zip": "releases/millionth-cards-classroom/StackWeft-Millionth-Cards-Classroom-v0.1.0.zip",
+  "sha256": "c6af15e788362d96be993f644f7944cbc8e505753f3ee3058c710aa4aff9e7f3",
+  "bytes": 15367,
+  "tests": 5,
+  "commit": "3bcc4b89f71cc68770474a8d4453c393ca95eb5c",
+  "artifact_commit": "3bcc4b89f71cc68770474a8d4453c393ca95eb5c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/3bcc4b89f71cc68770474a8d4453c393ca95eb5c/releases/millionth-cards-classroom/StackWeft-Millionth-Cards-Classroom-v0.1.0.zip",
+  "documentation": "releases/millionth-cards-classroom/v0.1.0/README.md",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 15,
+  "independent_review": "PASS",
+  "scope": "Fictional bounded decimal strings \u00b112 with up to eight fractional digits, exact millionfold scale, integrality, signed floor and ceiling bounds on both scales, exact fraction above lower; separate literal worksheet/key. Five native tests, 1,600 builder references and 400 independent exact digit-to-fraction comparisons. Exact original pure arithmetic fragments and rights; no actual measurements, model, runtime or real records.",
+  "verification": {
+    "native_tests": 5,
+    "manifest_pins": 15,
+    "crc_entries": 16,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}

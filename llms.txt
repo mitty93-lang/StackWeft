@@ -795,3 +795,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [KeyPath Cards Classroom v0.1.0](releases/keypath-cards-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/8aaf87e6fdc42ff9bdddbaae8a0b08ecc3c194c4/releases/keypath-cards-classroom/StackWeft-KeyPath-Cards-Classroom-v0.1.0.zip) · SHA-256 13bf12f1fc02bf3966465f1c5049f45ff82d1acd37c88ee7e0ee2fb3af493f55.
 
 - [Triplet Cards Classroom v0.1.0](releases/triplet-cards-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/72ee814358bafb63fa7b242418bda08dcbb999d5/releases/triplet-cards-classroom/StackWeft-Triplet-Cards-Classroom-v0.1.0.zip) · SHA-256 376db3a359e29cbf358fcf69c1d00889d203ab21f19b630f7dc2200bf09bde94.
+
+- [Millionth Cards Classroom v0.1.0](releases/millionth-cards-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/3bcc4b89f71cc68770474a8d4453c393ca95eb5c/releases/millionth-cards-classroom/StackWeft-Millionth-Cards-Classroom-v0.1.0.zip) · SHA-256 c6af15e788362d96be993f644f7944cbc8e505753f3ee3058c710aa4aff9e7f3.
