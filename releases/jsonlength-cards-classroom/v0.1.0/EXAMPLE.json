@@ -1,0 +1,21 @@
+{
+  "schema": "stackweft.jsonlengthcards.lesson.v1",
+  "title": "Invented JSON lengths",
+  "cards": [
+    {
+      "id": "letters",
+      "a": "\u00e9\u03a9",
+      "b": "\ud83d\udfe0"
+    },
+    {
+      "id": "escape",
+      "a": "A\"\\",
+      "b": "\n\t"
+    },
+    {
+      "id": "empty",
+      "a": "",
+      "b": ""
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Five optimized native tests passed, 1221 independent JSON character mapping/layout references, actual native CLI replay. Example packet SHA256 f03e633685533550da7e755b86dc3bb0f629d53c69b908725c9c1e6b2d51370a
