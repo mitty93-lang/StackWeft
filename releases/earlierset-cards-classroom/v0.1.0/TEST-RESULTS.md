@@ -1,0 +1,1 @@
+Five optimized native tests passed; 5456 independent prefix/suffix slice references, actual CLI replay and malformed controls. Example packet SHA256 d7b1d9d062c1b7402ba7e5b4095816fa0daeea478deb30b3e769934dc1717af9

@@ -1,0 +1,37 @@
+{
+  "schema": "stackweft.earliersetcards.lesson.v1",
+  "title": "Invented earlier sets",
+  "cards": [
+    {
+      "id": "x",
+      "row": [
+        "A",
+        "B",
+        "A",
+        "C"
+      ],
+      "requirements": [
+        [
+          "B"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "A",
+          "D"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "empty",
+      "row": [],
+      "requirements": []
+    }
+  ]
+}
