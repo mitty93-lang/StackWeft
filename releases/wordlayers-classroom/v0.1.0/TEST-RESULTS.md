@@ -1,0 +1,2 @@
+# Builder qualification — 2026-12-25 UTC
+Five clean optimized tests, 128 independent ancestor flag × literal text controls, both shown/all text and counts (256 views), exact native source fragment pin and AST, example, inert literal markup, invalid input, actual CLI replay and shared bound checks. Example packet SHA d1cbfdcc156ff7993be87bbbd7410580bf7f786ff7bc9315d730a8ccbfc5b36e. Separate QA pending.
