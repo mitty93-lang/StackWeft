@@ -1,0 +1,7 @@
+# Source lineage and rights
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Canonical StackWeft catalogue v0.1.29 Git blob a0ecd7cafec84edf9cb64e1c1a861769726fad4d, https://github.com/mitty93-lang/StackWeft/blob/main/releases/catalogue/v0.1.29/catalogue-v0.1.29.json ; SW-11-06 Context assembly / Retrieval and enterprise knowledge, SWO-0027 Amazon Bedrock Knowledge Bases named market reference. No vendor code, data or services used.
+
+Original ContextParcel v0.1.0 release commit 620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0, exact source Git blob 7b1a767f82d55c8b51bdb7318a5c94a9f2b93993, SHA256 eb790872c68b6359d438a5ac6ecf549080e6f0e55527d307b376eeb5f3b34ba9: https://github.com/mitty93-lang/StackWeft/blob/620daeec19d5d8f6e2f70aa1dbd2a3f03c340ef0/releases/contextparcel/v0.1.0/contextparcel.py . Original prior archive hash e84e33da311045155a2c8b21ecba7d94225e6073efb251b3bff847ccb9ff3d99 is index reference only. Exact original source, MIT and provenance retained. Workbench imports original JSON encoder only; no historical SSA name data, model weights, training, estimates or third-party records copied or executed. All new paper/card text is authored fictional content.
+
+New source and fixtures use exact canonical Attribution license Git blob 2b2c1c749a61af4c4f1219643cddf56acdf93850 SHA256 fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43; historical MIT rights preserved.
