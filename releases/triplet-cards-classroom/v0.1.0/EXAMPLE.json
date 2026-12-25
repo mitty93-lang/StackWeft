@@ -1,0 +1,22 @@
+{
+  "schema": "stackweft.tripletcards.lesson.v1",
+  "title": "Invented triplets",
+  "cards": [
+    {
+      "id": "repeat",
+      "row": "AAAAA"
+    },
+    {
+      "id": "mixed",
+      "row": "AB01AB"
+    },
+    {
+      "id": "one",
+      "row": "B"
+    },
+    {
+      "id": "empty",
+      "row": ""
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+def grams(x):
+    x=' '+x+' '
+    return set(x[i:i+3] for i in range(len(x)-2))
