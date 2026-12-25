@@ -3138,6 +3138,34 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "id": "labellink-classroom",
+      "title": "LabelLink Classroom",
+      "version": "0.1.0",
+      "catalogue_id": "SW-28-05",
+      "source": "releases/labellink-classroom/v0.1.0",
+      "zip": "releases/labellink-classroom/StackWeft-LabelLink-Classroom-v0.1.0.zip",
+      "sha256": "40e3ce45787c5bc9fed7079c0eaefd4dc7e32fdf33b91c67de95522d6720e553",
+      "bytes": 20648,
+      "tests": 5,
+      "commit": "cb818733258755a6234c37b3619982495a6c6942",
+      "artifact_commit": "cb818733258755a6234c37b3619982495a6c6942",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/cb818733258755a6234c37b3619982495a6c6942/releases/labellink-classroom/StackWeft-LabelLink-Classroom-v0.1.0.zip",
+      "documentation": "releases/labellink-classroom/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 12,
+      "independent_review": "PASS",
+      "scope": "Offline fictional classroom worksheet with explicit readonly field-label and hint relationships before and after authored changes; separate answer key and native static rule comparison. Five native tests, 81 relationship combinations and 162 additional multicontrol page witnesses. No arbitrary HTML input, actual data, network or conformance claim.",
+      "verification": {
+        "native_tests": 5,
+        "manifest_pins": 12,
+        "crc_entries": 13,
+        "independent_multicontrol_pages": 162,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
