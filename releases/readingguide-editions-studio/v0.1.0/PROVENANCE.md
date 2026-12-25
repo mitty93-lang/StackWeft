@@ -1,0 +1,7 @@
+# Exact original provenance
+
+StackWeft SW-16-03 Document authoring, Personal and workplace productivity, catalogue v0.1.29 immutable commit cfcc1dec760797d4a624f8b2253f61df72d9a01f, catalogue-v0.1.29.json Git blob a0ecd7cafec84edf9cb64e1c1a861769726fad4d. Selected category object is in catalogue-row.json. The category lists Notion AI writing tools and Grammarly AI writing assistance; this independent native local workflow addresses authored document editions, not provider parity or model features.
+
+Parent exact ReadingGuide Studio v0.1.0 commit 33332380331da7e983e36bf9d1e01aa72d3b8898, original ZIP 29,793 B SHA-256 7d79dcad2fc289938c1e9058b956f18d9521b88689df33b950fa878256a4bdc7, original SHA256SUMS digest 13b3f291a53d52fae8b885929889499fc121fe2f1b31e2c5dd51c7cd3446292b. All original member SHA entries and CRC verified. Selected exact guide.py, native ShelfThread notebook and shelfthread modules, fictional fixture generator/plan, rights and original provenance retained unchanged with selected manifest SHA 17637c1bb6349ad6d1b1566e923cd4566090b8c1304518edacd70a7d685f0f7d. Native upstream source attribution and MIT/NOTICE preserved. No parent ZIP, actual user content or model material in distributable. Original parent documentation: https://github.com/mitty93-lang/StackWeft/blob/33332380331da7e983e36bf9d1e01aa72d3b8898/releases/readingguide/v0.1.0/README.md
+
+New code canonical attribution grant: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
