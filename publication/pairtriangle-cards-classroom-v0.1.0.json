@@ -1,0 +1,27 @@
+{
+  "id": "pairtriangle-cards-classroom",
+  "title": "PairTriangle Cards Classroom",
+  "version": "0.1.0",
+  "catalogue_id": "SW-18-03",
+  "source": "releases/pairtriangle-cards-classroom/v0.1.0",
+  "zip": "releases/pairtriangle-cards-classroom/StackWeft-PairTriangle-Cards-Classroom-v0.1.0.zip",
+  "sha256": "f6478425941773e1b56b1ee9a8eeecc680d6aa46734cbb4a0ff46683294e7d60",
+  "bytes": 15308,
+  "tests": 5,
+  "commit": "6231dd5c114f82f276cf159c7fc243d56ed11240",
+  "artifact_commit": "6231dd5c114f82f276cf159c7fc243d56ed11240",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/6231dd5c114f82f276cf159c7fc243d56ed11240/releases/pairtriangle-cards-classroom/StackWeft-PairTriangle-Cards-Classroom-v0.1.0.zip",
+  "documentation": "releases/pairtriangle-cards-classroom/v0.1.0/README.md",
+  "license": "MIT and LicenseRef-NULLIFY-Attribution-1.0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 14,
+  "independent_review": "PASS",
+  "scope": "Fictional signed triangular tables, unordered-pair lookup and reversal, symmetric expansion with null diagonal, exact counts and sums; separate literal worksheet and key. Five native tests and 760 independent cases. Exact pure lookup fragment and preserved rights; classroom arithmetic only.",
+  "verification": {
+    "native_tests": 5,
+    "manifest_pins": 14,
+    "crc_entries": 15,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
