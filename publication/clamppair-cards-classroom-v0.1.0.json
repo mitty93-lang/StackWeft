@@ -1,0 +1,27 @@
+{
+  "id": "clamppair-cards-classroom",
+  "title": "ClampPair Cards Classroom",
+  "version": "0.1.0",
+  "catalogue_id": "SW-16-03",
+  "source": "releases/clamppair-cards-classroom/v0.1.0",
+  "zip": "releases/clamppair-cards-classroom/StackWeft-ClampPair-Cards-Classroom-v0.1.0.zip",
+  "sha256": "b994d599b553f94c1368f690db5079334a37348cb0fe8dd996c56d73a0a123e7",
+  "bytes": 15153,
+  "tests": 5,
+  "commit": "26456f27b4b7589c64596a5cc7368766dad89327",
+  "artifact_commit": "26456f27b4b7589c64596a5cc7368766dad89327",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/26456f27b4b7589c64596a5cc7368766dad89327/releases/clamppair-cards-classroom/StackWeft-ClampPair-Cards-Classroom-v0.1.0.zip",
+  "documentation": "releases/clamppair-cards-classroom/v0.1.0/README.md",
+  "license": "MIT and LicenseRef-NULLIFY-Attribution-1.0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 14,
+  "independent_review": "PASS",
+  "scope": "Fictional fixed interval integer pairs, exact clamping adjustments, repeated application and comparison of signed differences, absolute gap contraction and equality; separate literal worksheet and key. Five native tests and 19,881 independent comparisons with assertions enabled. Exact pure min/max expression and preserved rights; classroom arithmetic only.",
+  "verification": {
+    "native_tests": 5,
+    "manifest_pins": 14,
+    "crc_entries": 15,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}

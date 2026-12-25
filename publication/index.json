@@ -3320,7 +3320,7 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "manifest_entries": 15,
       "independent_review": "PASS",
-      "scope": "Invented paired six text panels A\u2013F with fixed IDs and authored order; distinguish moved rows from literal changed-cell text, separate learner worksheet and key. Five native tests, 6,912 builder cell comparisons and 1,152 move witnesses; 5,184 separate literal comparisons and 864 position references. Exact pure fragments and original rights; no actual translation/corpus/records, model, extraction, routing or network.",
+      "scope": "Invented paired six text panels A–F with fixed IDs and authored order; distinguish moved rows from literal changed-cell text, separate learner worksheet and key. Five native tests, 6,912 builder cell comparisons and 1,152 move witnesses; 5,184 separate literal comparisons and 864 position references. Exact pure fragments and original rights; no actual translation/corpus/records, model, extraction, routing or network.",
       "verification": {
         "native_tests": 5,
         "manifest_pins": 15,
@@ -3374,7 +3374,7 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "manifest_entries": 12,
       "independent_review": "PASS",
-      "scope": "Invented A\u2013D number-card sequence frequency, singleton/repeated kinds, repeated membership versus extra copies, separate literal worksheet/key. Five native tests, 5,461 builder toy sequences and 512 separate ordered/reverse counting references. Exact one-line pure arithmetic and original custom grant; no actual records, deduplication/removal, selection, data/policy enforcement, storage or network.",
+      "scope": "Invented A–D number-card sequence frequency, singleton/repeated kinds, repeated membership versus extra copies, separate literal worksheet/key. Five native tests, 5,461 builder toy sequences and 512 separate ordered/reverse counting references. Exact one-line pure arithmetic and original custom grant; no actual records, deduplication/removal, selection, data/policy enforcement, storage or network.",
       "verification": {
         "native_tests": 5,
         "manifest_pins": 12,
@@ -3617,7 +3617,7 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "manifest_entries": 15,
       "independent_review": "PASS",
-      "scope": "Fictional bounded decimal strings \u00b112 with up to eight fractional digits, exact millionfold scale, integrality, signed floor and ceiling bounds on both scales, exact fraction above lower; separate literal worksheet/key. Five native tests, 1,600 builder references and 400 independent exact digit-to-fraction comparisons. Exact original pure arithmetic fragments and rights; no actual measurements, model, runtime or real records.",
+      "scope": "Fictional bounded decimal strings ±12 with up to eight fractional digits, exact millionfold scale, integrality, signed floor and ceiling bounds on both scales, exact fraction above lower; separate literal worksheet/key. Five native tests, 1,600 builder references and 400 independent exact digit-to-fraction comparisons. Exact original pure arithmetic fragments and rights; no actual measurements, model, runtime or real records.",
       "verification": {
         "native_tests": 5,
         "manifest_pins": 15,
@@ -3752,7 +3752,7 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "manifest_entries": 14,
       "independent_review": "PASS",
-      "scope": "Fictional integer number cards 0\u2013999, decimal widths, place values, interval endpoints, steps to next width and grouped positions; separate literal worksheet/key. Five native tests and 6,000 independent arithmetic comparisons. Exact original pure digit-width function and preserved rights; classroom mathematics only.",
+      "scope": "Fictional integer number cards 0–999, decimal widths, place values, interval endpoints, steps to next width and grouped positions; separate literal worksheet/key. Five native tests and 6,000 independent arithmetic comparisons. Exact original pure digit-width function and preserved rights; classroom mathematics only.",
       "verification": {
         "native_tests": 5,
         "manifest_pins": 14,
@@ -3806,7 +3806,7 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "manifest_entries": 13,
       "independent_review": "PASS",
-      "scope": "Fictional A\u2013D symbol sequences and authored per-position sets, prior-set intersection/difference, later versus absent membership and positional witnesses; separate literal worksheet/key. Five native tests and 65,536 independent classroom rows. Exact original set expression and canonical grant; no scheduling, real curriculum or ordering recommendations.",
+      "scope": "Fictional A–D symbol sequences and authored per-position sets, prior-set intersection/difference, later versus absent membership and positional witnesses; separate literal worksheet/key. Five native tests and 65,536 independent classroom rows. Exact original set expression and canonical grant; no scheduling, real curriculum or ordering recommendations.",
       "verification": {
         "native_tests": 5,
         "manifest_pins": 13,
@@ -3861,6 +3861,33 @@
       "manifest_entries": 14,
       "independent_review": "PASS",
       "scope": "Fictional dimensionless base-60 place values, weighted terms, successor and carries, exact reconstruction, separate worksheet and key. Five native tests and 43,200 independent comparisons with assertions enabled. Exact pure notation expression and preserved rights; classroom arithmetic only.",
+      "verification": {
+        "native_tests": 5,
+        "manifest_pins": 14,
+        "crc_entries": 15,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
+    },
+    {
+      "id": "clamppair-cards-classroom",
+      "title": "ClampPair Cards Classroom",
+      "version": "0.1.0",
+      "catalogue_id": "SW-16-03",
+      "source": "releases/clamppair-cards-classroom/v0.1.0",
+      "zip": "releases/clamppair-cards-classroom/StackWeft-ClampPair-Cards-Classroom-v0.1.0.zip",
+      "sha256": "b994d599b553f94c1368f690db5079334a37348cb0fe8dd996c56d73a0a123e7",
+      "bytes": 15153,
+      "tests": 5,
+      "commit": "26456f27b4b7589c64596a5cc7368766dad89327",
+      "artifact_commit": "26456f27b4b7589c64596a5cc7368766dad89327",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/26456f27b4b7589c64596a5cc7368766dad89327/releases/clamppair-cards-classroom/StackWeft-ClampPair-Cards-Classroom-v0.1.0.zip",
+      "documentation": "releases/clamppair-cards-classroom/v0.1.0/README.md",
+      "license": "MIT and LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 14,
+      "independent_review": "PASS",
+      "scope": "Fictional fixed interval integer pairs, exact clamping adjustments, repeated application and comparison of signed differences, absolute gap contraction and equality; separate literal worksheet and key. Five native tests and 19,881 independent comparisons with assertions enabled. Exact pure min/max expression and preserved rights; classroom arithmetic only.",
       "verification": {
         "native_tests": 5,
         "manifest_pins": 14,
