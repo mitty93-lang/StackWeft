@@ -1,0 +1,1 @@
+Five optimized native tests passed, 441 independent integer-algebra reference cases plus native floating original expression cross-check, native CLI replay. Example packet SHA256 851ad6a635a687da5e68287eb12089498a33762ef46fc047c06bd92ce32b76fe
