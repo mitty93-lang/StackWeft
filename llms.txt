@@ -787,3 +787,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 - [TokenPattern Classroom v0.1.0](releases/tokenpattern-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/fe2d32131f30570cf5877ff005465f635b22e5be/releases/tokenpattern-classroom/StackWeft-TokenPattern-Classroom-v0.1.0.zip) · SHA-256 ea9301c0497b7b9c64ab35e1c1ab6b7a0adde69033eed35b0ec95051b596636d.
 
 - [OrdinalShapes Classroom v0.1.0](releases/ordinalshapes-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/4a6fdda94d7b28ea9664652412d69facd0fb5f53/releases/ordinalshapes-classroom/StackWeft-OrdinalShapes-Classroom-v0.1.0.zip) · SHA-256 9e65514f34c58184c3c01b2e8d6208959b3b26ac73b857f7826ea5b1d04e0953.
+
+- [EscapeCards Classroom v0.1.0](releases/escapecards-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9db8bfa806dcf10d81c3842512d04489c653b120/releases/escapecards-classroom/StackWeft-EscapeCards-Classroom-v0.1.0.zip) · SHA-256 1a8ad30abcf5de85a5fb0ea953e4d2e483edc774cb0f9c44ef8afb1388eecef4.

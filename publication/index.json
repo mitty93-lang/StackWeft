@@ -3490,6 +3490,33 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "id": "escapecards-classroom",
+      "title": "EscapeCards Classroom",
+      "version": "0.1.0",
+      "catalogue_id": "SW-16-03",
+      "source": "releases/escapecards-classroom/v0.1.0",
+      "zip": "releases/escapecards-classroom/StackWeft-EscapeCards-Classroom-v0.1.0.zip",
+      "sha256": "1a8ad30abcf5de85a5fb0ea953e4d2e483edc774cb0f9c44ef8afb1388eecef4",
+      "bytes": 14792,
+      "tests": 5,
+      "commit": "9db8bfa806dcf10d81c3842512d04489c653b120",
+      "artifact_commit": "9db8bfa806dcf10d81c3842512d04489c653b120",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/9db8bfa806dcf10d81c3842512d04489c653b120/releases/escapecards-classroom/StackWeft-EscapeCards-Classroom-v0.1.0.zip",
+      "documentation": "releases/escapecards-classroom/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 14,
+      "independent_review": "PASS",
+      "scope": "Fictional fixed ASCII punctuation and letter/number cards with literal character-prefix transformation, marked positions and exact length arithmetic; separate literal worksheet/key. Five native tests, 838 builder references and 6,859 independent three-character witnesses. Exact original pure clean function and rights; no actual rendering, document processing, actual data, model or security control.",
+      "verification": {
+        "native_tests": 5,
+        "manifest_pins": 14,
+        "crc_entries": 15,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
