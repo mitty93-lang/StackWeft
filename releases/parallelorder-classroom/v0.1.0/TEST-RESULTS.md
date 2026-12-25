@@ -1,0 +1,2 @@
+# Builder qualification — 2026-12-25 UTC
+Five clean optimized native tests: 384 independent three-row permutation x six-cell mask cases, 6,912 exact cell comparisons, 1,152 row positions and move witnesses, native excerpt pin/AST inventory, exact CLI replay, literal worksheet/key, malformed and packet cap rejection. Example packet SHA eae596b311ef0c58f4a48eaac532c03872d03a509c9a23cde7053da2719e1133. Separate QA pending.
