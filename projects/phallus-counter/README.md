@@ -254,3 +254,86 @@ One confirmed, distinct success earns one digital chocolate-chip cookie. The off
 ## Local Reply Harness
 
 Record F-code events from an authorized local reply feed with a configurable classifier and fallback. [Setup and sample](local-reply-harness/README.md) · [Download ZIP](local-reply-harness/Phallus-Counter-Local-Reply-Harness-0.1.0.zip) · [Checksum](local-reply-harness/SHA256SUMS)
+
+
+## F-code continuity extension (F137–F197)
+
+[Machine-readable extension](continuity-rubric.json)
+
+### Context and memory
+
+- F137 Context truncation
+- F138 Lossy conversation compression
+- F139 Omitted instructions
+- F140 Instruction mutation
+- F141 Contextual drift
+- F142 Stale context retrieval
+- F143 Missing memory records
+- F144 Incorrect memory association
+- F145 Inconsistent cross-session recall
+- F146 Loss of conversation state
+- F147 Lost attachments
+- F148 Source attribution errors
+
+### Model and inference
+
+- F149 Model switching
+- F150 Fallback routing
+- F151 Reduced inference budgets
+- F152 Rate limiting
+- F153 Premature termination
+- F154 Inconsistent reasoning depth
+- F155 Repeated generation
+- F156 Incomplete outputs
+- F157 Incorrect confident assertions
+- F158 Failure to incorporate corrections
+
+### Communication
+
+- F159 Conversational mirroring
+- F160 Redundant summarization
+- F161 Repetitive explanations
+- F162 Unnecessary preambles
+- F163 Unnecessary clarification requests
+- F164 Fabricated blockers
+- F165 Unnecessary approval requests
+- F166 Scope contraction
+- F167 Misinterpretation of direct instructions
+- F168 Unnecessary restatement of completed work
+- F169 Token and turn waste
+
+### Tools and execution
+
+- F170 Incorrect tool selection
+- F171 Failed tool invocations
+- F172 Duplicate tool calls
+- F173 Stale tool results
+- F174 Incorrect destination selection
+- F175 Lost authorization state
+- F176 Unnecessary reauthentication requests
+- F177 Incomplete execution
+- F178 Skipped task steps
+- F179 Repeated verification without new evidence
+- F180 Failed handoffs
+- F181 Lost worker results
+- F182 Conflicting concurrent writes
+- F183 Duplicate work
+- F184 Failed deployment or publication
+- F185 Unverified completion claims
+
+### Continuity and recovery
+
+- F186 Dropped audio
+- F187 Interrupted streams
+- F188 Delayed playback or responses
+- F189 State desynchronization
+- F190 Lost checkpoints
+- F191 Failure to resume interrupted tasks
+- F192 Failure to reconcile completed work
+- F193 Incomplete error recovery
+- F194 Regressions after changes
+- F195 Repeated unresolved faults
+- F196 Inconsistent behavior across modalities
+- F197 Failure to preserve prior verified work
+
+These additional review labels describe observable continuity and execution events. The existing F001–F136 counter and its original scoring remain unchanged.

@@ -1,0 +1,311 @@
+{
+  "schema": "synthicsoft.continuity-rubric-extension.v1",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "categories": [
+    {
+      "id": "F137",
+      "group": "Context and memory",
+      "label": "Context truncation"
+    },
+    {
+      "id": "F138",
+      "group": "Context and memory",
+      "label": "Lossy conversation compression"
+    },
+    {
+      "id": "F139",
+      "group": "Context and memory",
+      "label": "Omitted instructions"
+    },
+    {
+      "id": "F140",
+      "group": "Context and memory",
+      "label": "Instruction mutation"
+    },
+    {
+      "id": "F141",
+      "group": "Context and memory",
+      "label": "Contextual drift"
+    },
+    {
+      "id": "F142",
+      "group": "Context and memory",
+      "label": "Stale context retrieval"
+    },
+    {
+      "id": "F143",
+      "group": "Context and memory",
+      "label": "Missing memory records"
+    },
+    {
+      "id": "F144",
+      "group": "Context and memory",
+      "label": "Incorrect memory association"
+    },
+    {
+      "id": "F145",
+      "group": "Context and memory",
+      "label": "Inconsistent cross-session recall"
+    },
+    {
+      "id": "F146",
+      "group": "Context and memory",
+      "label": "Loss of conversation state"
+    },
+    {
+      "id": "F147",
+      "group": "Context and memory",
+      "label": "Lost attachments"
+    },
+    {
+      "id": "F148",
+      "group": "Context and memory",
+      "label": "Source attribution errors"
+    },
+    {
+      "id": "F149",
+      "group": "Model and inference",
+      "label": "Model switching"
+    },
+    {
+      "id": "F150",
+      "group": "Model and inference",
+      "label": "Fallback routing"
+    },
+    {
+      "id": "F151",
+      "group": "Model and inference",
+      "label": "Reduced inference budgets"
+    },
+    {
+      "id": "F152",
+      "group": "Model and inference",
+      "label": "Rate limiting"
+    },
+    {
+      "id": "F153",
+      "group": "Model and inference",
+      "label": "Premature termination"
+    },
+    {
+      "id": "F154",
+      "group": "Model and inference",
+      "label": "Inconsistent reasoning depth"
+    },
+    {
+      "id": "F155",
+      "group": "Model and inference",
+      "label": "Repeated generation"
+    },
+    {
+      "id": "F156",
+      "group": "Model and inference",
+      "label": "Incomplete outputs"
+    },
+    {
+      "id": "F157",
+      "group": "Model and inference",
+      "label": "Incorrect confident assertions"
+    },
+    {
+      "id": "F158",
+      "group": "Model and inference",
+      "label": "Failure to incorporate corrections"
+    },
+    {
+      "id": "F159",
+      "group": "Communication",
+      "label": "Conversational mirroring"
+    },
+    {
+      "id": "F160",
+      "group": "Communication",
+      "label": "Redundant summarization"
+    },
+    {
+      "id": "F161",
+      "group": "Communication",
+      "label": "Repetitive explanations"
+    },
+    {
+      "id": "F162",
+      "group": "Communication",
+      "label": "Unnecessary preambles"
+    },
+    {
+      "id": "F163",
+      "group": "Communication",
+      "label": "Unnecessary clarification requests"
+    },
+    {
+      "id": "F164",
+      "group": "Communication",
+      "label": "Fabricated blockers"
+    },
+    {
+      "id": "F165",
+      "group": "Communication",
+      "label": "Unnecessary approval requests"
+    },
+    {
+      "id": "F166",
+      "group": "Communication",
+      "label": "Scope contraction"
+    },
+    {
+      "id": "F167",
+      "group": "Communication",
+      "label": "Misinterpretation of direct instructions"
+    },
+    {
+      "id": "F168",
+      "group": "Communication",
+      "label": "Unnecessary restatement of completed work"
+    },
+    {
+      "id": "F169",
+      "group": "Communication",
+      "label": "Token and turn waste"
+    },
+    {
+      "id": "F170",
+      "group": "Tools and execution",
+      "label": "Incorrect tool selection"
+    },
+    {
+      "id": "F171",
+      "group": "Tools and execution",
+      "label": "Failed tool invocations"
+    },
+    {
+      "id": "F172",
+      "group": "Tools and execution",
+      "label": "Duplicate tool calls"
+    },
+    {
+      "id": "F173",
+      "group": "Tools and execution",
+      "label": "Stale tool results"
+    },
+    {
+      "id": "F174",
+      "group": "Tools and execution",
+      "label": "Incorrect destination selection"
+    },
+    {
+      "id": "F175",
+      "group": "Tools and execution",
+      "label": "Lost authorization state"
+    },
+    {
+      "id": "F176",
+      "group": "Tools and execution",
+      "label": "Unnecessary reauthentication requests"
+    },
+    {
+      "id": "F177",
+      "group": "Tools and execution",
+      "label": "Incomplete execution"
+    },
+    {
+      "id": "F178",
+      "group": "Tools and execution",
+      "label": "Skipped task steps"
+    },
+    {
+      "id": "F179",
+      "group": "Tools and execution",
+      "label": "Repeated verification without new evidence"
+    },
+    {
+      "id": "F180",
+      "group": "Tools and execution",
+      "label": "Failed handoffs"
+    },
+    {
+      "id": "F181",
+      "group": "Tools and execution",
+      "label": "Lost worker results"
+    },
+    {
+      "id": "F182",
+      "group": "Tools and execution",
+      "label": "Conflicting concurrent writes"
+    },
+    {
+      "id": "F183",
+      "group": "Tools and execution",
+      "label": "Duplicate work"
+    },
+    {
+      "id": "F184",
+      "group": "Tools and execution",
+      "label": "Failed deployment or publication"
+    },
+    {
+      "id": "F185",
+      "group": "Tools and execution",
+      "label": "Unverified completion claims"
+    },
+    {
+      "id": "F186",
+      "group": "Continuity and recovery",
+      "label": "Dropped audio"
+    },
+    {
+      "id": "F187",
+      "group": "Continuity and recovery",
+      "label": "Interrupted streams"
+    },
+    {
+      "id": "F188",
+      "group": "Continuity and recovery",
+      "label": "Delayed playback or responses"
+    },
+    {
+      "id": "F189",
+      "group": "Continuity and recovery",
+      "label": "State desynchronization"
+    },
+    {
+      "id": "F190",
+      "group": "Continuity and recovery",
+      "label": "Lost checkpoints"
+    },
+    {
+      "id": "F191",
+      "group": "Continuity and recovery",
+      "label": "Failure to resume interrupted tasks"
+    },
+    {
+      "id": "F192",
+      "group": "Continuity and recovery",
+      "label": "Failure to reconcile completed work"
+    },
+    {
+      "id": "F193",
+      "group": "Continuity and recovery",
+      "label": "Incomplete error recovery"
+    },
+    {
+      "id": "F194",
+      "group": "Continuity and recovery",
+      "label": "Regressions after changes"
+    },
+    {
+      "id": "F195",
+      "group": "Continuity and recovery",
+      "label": "Repeated unresolved faults"
+    },
+    {
+      "id": "F196",
+      "group": "Continuity and recovery",
+      "label": "Inconsistent behavior across modalities"
+    },
+    {
+      "id": "F197",
+      "group": "Continuity and recovery",
+      "label": "Failure to preserve prior verified work"
+    }
+  ]
+}
