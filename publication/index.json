@@ -3328,6 +3328,33 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "id": "wordlayers-classroom",
+      "title": "WordLayers Classroom",
+      "version": "0.1.0",
+      "catalogue_id": "SW-28-05",
+      "source": "releases/wordlayers-classroom/v0.1.0",
+      "zip": "releases/wordlayers-classroom/StackWeft-WordLayers-Classroom-v0.1.0.zip",
+      "sha256": "a539e65f48fc98709aad4fb2175fb133416cb4c64fa2ffc0ddbaeaa380adcccc",
+      "bytes": 15983,
+      "tests": 5,
+      "commit": "c5282092f1b6e89fc05df7eaa6297811ca793afe",
+      "artifact_commit": "c5282092f1b6e89fc05df7eaa6297811ca793afe",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/c5282092f1b6e89fc05df7eaa6297811ca793afe/releases/wordlayers-classroom/StackWeft-WordLayers-Classroom-v0.1.0.zip",
+      "documentation": "releases/wordlayers-classroom/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 14,
+      "independent_review": "PASS",
+      "scope": "Invented nested symbolic word layers and authored Boolean flags, all/shown literal text and whitespace word counts including ancestor flags, separate worksheet and answer key. Five native tests, 128 builder masks/256 views and 864 separately authored multilayer cases. Exact pure original fragments and rights, no actual document/HTML/parser, accessibility conformance or privacy/security mechanism, real records or network.",
+      "verification": {
+        "native_tests": 5,
+        "manifest_pins": 14,
+        "crc_entries": 15,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
