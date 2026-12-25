@@ -1,0 +1,12 @@
+{
+  "id": "SW-09-07",
+  "domain": "Inference and performance",
+  "type": "tool",
+  "name": "Model-serving infrastructure",
+  "research_state": "category_seed",
+  "implementation_state": "not_started",
+  "domain_references": [
+    "OECD-MARKETS",
+    "OECD-AGENTS"
+  ]
+}

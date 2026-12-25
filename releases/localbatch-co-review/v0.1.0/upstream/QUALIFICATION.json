@@ -1,0 +1,28 @@
+{
+  "boundary": "original scoring replay verified separately; fictional tags; no copied data, model, source rows, arbitrary code, network or publication",
+  "candidate": "LocalBatch Recipient Workbench v0.1.0",
+  "canonical_main": "90e9bac7cc522d42d00fe9ba1a1d7175b5e6b1a1",
+  "catalogue_id": "SW-09-07",
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "delivery_sha256": "9f07268551035b6aeb7fe980f6f79df7fc118f0876512d311c4909b60fc5c143",
+  "independent_aligned_reference_rows": 4213,
+  "integrated_tests_passed": 7,
+  "native_replay_rows": 4213,
+  "review_fixture": {
+    "bundle_sha256": "796a2fb99bebdb6373c45974ec66179ac033b9306c8c84b6aa1e079b660398d2",
+    "bytes": 3573,
+    "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+    "delivery_sha256": "9f07268551035b6aeb7fe980f6f79df7fc118f0876512d311c4909b60fc5c143",
+    "schema": "stackweft.recipient-review.v1",
+    "selected_rows": 5,
+    "selection_sha256": "c826bfb3a7ea5808232fc6a96d6b8853fa5a3d9222706b3c270ca44c7b69ec86",
+    "source_rows": 4213,
+    "tags": {
+      "deferred": 2,
+      "flagged": 3,
+      "reviewed": 0
+    },
+    "verified": true
+  },
+  "source_datasets": 5
+}
