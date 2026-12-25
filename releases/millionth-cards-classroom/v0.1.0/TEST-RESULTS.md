@@ -1,0 +1,1 @@
+Five optimized native tests passed, 1600 independent integer digit/fraction references, exact native CLI replay and malformed controls. Example packet SHA256 4ade0e7ce52143fe8b6591115501c764ba0338c5d2009434ea97d9b93bd99b69

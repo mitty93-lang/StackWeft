@@ -1,0 +1,19 @@
+{
+  "schema": "stackweft.millionthcards.lesson.v1",
+  "title": "Invented millionths",
+  "cards": [
+    {
+      "id": "scale",
+      "decimals": [
+        "1.234567",
+        "1.23456789",
+        "-0.00000001",
+        "-1.25",
+        "0",
+        "12",
+        "0.00000100",
+        "-0.0"
+      ]
+    }
+  ]
+}
