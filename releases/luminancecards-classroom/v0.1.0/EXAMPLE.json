@@ -1,0 +1,1 @@
+{"schema":"stackweft.luminancecards.lesson.v1","title":"Invented color-number comparisons","pairs":[{"id":"red-green","left":"#FF0000","right":"#00FF00"},{"id":"blue-gray","left":"#0000FF","right":"#555555"},{"id":"gray-equal","left":"#101010","right":"#101010"},{"id":"black-white","left":"#000000","right":"#FFFFFF"}]}

@@ -1,0 +1,2 @@
+# Builder qualification — 2026-12-25 UTC
+Five optimized native tests: exact native two-fragment source pins and AST inventory, 512 independently evaluated high-precision Decimal luminance references (50 digits; displayed decimal error <= 0.000000000000501), exact channel mean and RGB references, example truth comparisons, plain worksheet/answer separation, malformed input and packet exact CLI verification. Example packet SHA fcd42e82bc5ef57bbc1cdae6e6f06011aa83e1fea935a180dea0e3f9101ae2a4. Separate QA pending.
