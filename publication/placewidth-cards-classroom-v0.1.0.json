@@ -1,0 +1,27 @@
+{
+  "id": "placewidth-cards-classroom",
+  "title": "PlaceWidth Cards Classroom",
+  "version": "0.1.0",
+  "catalogue_id": "SW-11-06",
+  "source": "releases/placewidth-cards-classroom/v0.1.0",
+  "zip": "releases/placewidth-cards-classroom/StackWeft-PlaceWidth-Cards-Classroom-v0.1.0.zip",
+  "sha256": "15d85c9930fe10e88a9bfdcc17302df52df643ba9c74a80dcad0300d88955a91",
+  "bytes": 15007,
+  "tests": 5,
+  "commit": "5585a00a22fab9394802b9a72fc924f9f61e352f",
+  "artifact_commit": "5585a00a22fab9394802b9a72fc924f9f61e352f",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/5585a00a22fab9394802b9a72fc924f9f61e352f/releases/placewidth-cards-classroom/StackWeft-PlaceWidth-Cards-Classroom-v0.1.0.zip",
+  "documentation": "releases/placewidth-cards-classroom/v0.1.0/README.md",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 14,
+  "independent_review": "PASS",
+  "scope": "Fictional integer number cards 0\u2013999, decimal widths, place values, interval endpoints, steps to next width and grouped positions; separate literal worksheet/key. Five native tests and 6,000 independent arithmetic comparisons. Exact original pure digit-width function and preserved rights; classroom mathematics only.",
+  "verification": {
+    "native_tests": 5,
+    "manifest_pins": 14,
+    "crc_entries": 15,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
