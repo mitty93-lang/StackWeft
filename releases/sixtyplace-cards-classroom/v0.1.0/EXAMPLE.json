@@ -1,0 +1,22 @@
+{
+  "schema": "stackweft.sixtyplace.lesson.v1",
+  "title": "Invented base-60 number cards",
+  "cards": [
+    {
+      "id": "ordinary",
+      "number": 17
+    },
+    {
+      "id": "carry",
+      "number": 59
+    },
+    {
+      "id": "double",
+      "number": 3599
+    },
+    {
+      "id": "top",
+      "number": 43199
+    }
+  ]
+}
