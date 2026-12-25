@@ -1,0 +1,7 @@
+# Source lineage and rights
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Exact StackWeft catalogue v0.1.29 Git blob a0ecd7cafec84edf9cb64e1c1a861769726fad4d, https://github.com/mitty93-lang/StackWeft/blob/main/releases/catalogue/v0.1.29/catalogue-v0.1.29.json ; SW-10-03 Application frameworks / Developer platforms and integration, SWO-0072 Streamlit named reference only. No Streamlit software, assets, user data or service used.
+
+Original ShiftPanel v0.1.0 release commit 7180e706971285c4286152897c436538e25b7ad7, exact source Git blob 36ad6babbee3d0e7150c7da11b8da38abbf5824b, SHA256 75b8e235a4eebef58fcccd09e5a98dde040faf91bc569e8201909ed5f51e935b: https://github.com/mitty93-lang/StackWeft/blob/7180e706971285c4286152897c436538e25b7ad7/releases/shiftpanel/v0.1.0/shiftpanel.py . Previous archive index SHA256 154bf26778fec0106392ff1ffdb960560e0068d2b03c203526e986810c0e3555 is reference only. Exact historical source, MIT and provenance retained. New FormStudio imports only original dump, sha and exclusive save; original forecast/training functions not used. No original UCI real records, fitted coefficients, model or inference/training copied or executed. New sample paper token values and labels are original fictional examples.
+
+New first-party code/fixtures use exact canonical Attribution license Git blob 2b2c1c749a61af4c4f1219643cddf56acdf93850 SHA256 fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43; historical MIT retained.
