@@ -3841,6 +3841,33 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "id": "sixtyplace-cards-classroom",
+      "title": "SixtyPlace Cards Classroom",
+      "version": "0.1.0",
+      "catalogue_id": "SW-23-06",
+      "source": "releases/sixtyplace-cards-classroom/v0.1.0",
+      "zip": "releases/sixtyplace-cards-classroom/StackWeft-SixtyPlace-Cards-Classroom-v0.1.0.zip",
+      "sha256": "14339c10a559cb9920ddcd6160478988e3c117526b20c45463b0d93e608947bd",
+      "bytes": 14791,
+      "tests": 5,
+      "commit": "ae797520a803e94f1ee62ba97d0e3df874e94cff",
+      "artifact_commit": "ae797520a803e94f1ee62ba97d0e3df874e94cff",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/ae797520a803e94f1ee62ba97d0e3df874e94cff/releases/sixtyplace-cards-classroom/StackWeft-SixtyPlace-Cards-Classroom-v0.1.0.zip",
+      "documentation": "releases/sixtyplace-cards-classroom/v0.1.0/README.md",
+      "license": "MIT and LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 14,
+      "independent_review": "PASS",
+      "scope": "Fictional dimensionless base-60 place values, weighted terms, successor and carries, exact reconstruction, separate worksheet and key. Five native tests and 43,200 independent comparisons with assertions enabled. Exact pure notation expression and preserved rights; classroom arithmetic only.",
+      "verification": {
+        "native_tests": 5,
+        "manifest_pins": 14,
+        "crc_entries": 15,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
