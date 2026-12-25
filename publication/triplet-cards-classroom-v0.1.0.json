@@ -1,0 +1,27 @@
+{
+  "id": "triplet-cards-classroom",
+  "title": "Triplet Cards Classroom",
+  "version": "0.1.0",
+  "catalogue_id": "SW-16-05",
+  "source": "releases/triplet-cards-classroom/v0.1.0",
+  "zip": "releases/triplet-cards-classroom/StackWeft-Triplet-Cards-Classroom-v0.1.0.zip",
+  "sha256": "376db3a359e29cbf358fcf69c1d00889d203ab21f19b630f7dc2200bf09bde94",
+  "bytes": 14638,
+  "tests": 5,
+  "commit": "72ee814358bafb63fa7b242418bda08dcbb999d5",
+  "artifact_commit": "72ee814358bafb63fa7b242418bda08dcbb999d5",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/72ee814358bafb63fa7b242418bda08dcbb999d5/releases/triplet-cards-classroom/StackWeft-Triplet-Cards-Classroom-v0.1.0.zip",
+  "documentation": "releases/triplet-cards-classroom/v0.1.0/README.md",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 14,
+  "independent_review": "PASS",
+  "scope": "Fictional A/B/0/1 paper-symbol rows with one blank per edge, overlapping three-position windows, explicit positions, distinct and repeated counts and total conservation; separate literal worksheet/key. Five native tests, 5,461 builder references and 49,167 independent symbolic window comparisons. Exact original pure expression and rights; no actual corpus, translation, model or real records.",
+  "verification": {
+    "native_tests": 5,
+    "manifest_pins": 14,
+    "crc_entries": 15,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
