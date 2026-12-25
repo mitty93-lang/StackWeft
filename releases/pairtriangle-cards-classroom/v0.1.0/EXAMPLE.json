@@ -1,0 +1,52 @@
+{
+  "schema": "stackweft.pairtriangle.lesson.v1",
+  "title": "Fold and unfold invented number tables",
+  "cards": [
+    {
+      "id": "small",
+      "lower_triangle": [
+        [],
+        [
+          2
+        ],
+        [
+          -3,
+          4
+        ]
+      ],
+      "first": 1,
+      "second": 3
+    },
+    {
+      "id": "reverse",
+      "lower_triangle": [
+        [],
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          -4,
+          5
+        ]
+      ],
+      "first": 4,
+      "second": 2
+    },
+    {
+      "id": "zero",
+      "lower_triangle": [
+        [],
+        [
+          0
+        ]
+      ],
+      "first": 2,
+      "second": 1
+    }
+  ]
+}

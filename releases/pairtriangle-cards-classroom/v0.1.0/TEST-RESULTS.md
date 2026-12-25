@@ -1,0 +1,1 @@
+Five optimized native tests: exact pure source fragment; 760 independent literal pair-map/table cases; exact sample packet and answer-free worksheet; malformed shape, pair, bounds and duplicate fields; actual CLI replay, bad pin, no overwrite and packet bound. Separate clean archive deterministic rebuild and strict regular-file/root-manifest omission controls.

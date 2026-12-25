@@ -1,0 +1,2 @@
+def pair(m,a,b):
+    return m['pairs'][max(a,b)][min(a,b)]
