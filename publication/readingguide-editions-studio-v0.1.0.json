@@ -1,0 +1,53 @@
+{
+  "id": "readingguide-editions-studio",
+  "title": "ReadingGuide Editions Studio",
+  "version": "0.1.0",
+  "catalogue_id": "SW-16-03",
+  "source": "releases/readingguide-editions-studio/v0.1.0",
+  "zip": "releases/readingguide-editions-studio/StackWeft-ReadingGuide-Editions-Studio-v0.1.0.zip",
+  "sha256": "d5428cd05c0f80c6c8928178524a27b125f5ebcbe4ff9d9fbc283c58c3312841",
+  "bytes": 35022,
+  "tests": 6,
+  "commit": "d8394dbee61d2ab539c05146d2cf2cead99b0c4c",
+  "artifact_commit": "d8394dbee61d2ab539c05146d2cf2cead99b0c4c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/d8394dbee61d2ab539c05146d2cf2cead99b0c4c/releases/readingguide-editions-studio/StackWeft-ReadingGuide-Editions-Studio-v0.1.0.zip",
+  "documentation": "releases/readingguide-editions-studio/v0.1.0/README.md",
+  "license": "MIT and LicenseRef-NULLIFY-Attribution-1.0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 22,
+  "independent_review": "PASS",
+  "scope": "Offline exact ReadingGuide participant and facilitator editions with separate explicit role approval, authored points bound to original guide/note/question, selected-only HTML/JSON, and independent source replay. Actual native fictional note/workspace revisions and exact separate role outputs; no learner assessment, actual people, models, remote services or provider parity.",
+  "verification": {
+    "native_tests": 6,
+    "manifest_pins": 22,
+    "crc_entries": 23,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  },
+  "native_source": {
+    "commit": "33332380331da7e983e36bf9d1e01aa72d3b8898",
+    "path": "releases/readingguide/StackWeft-ReadingGuide-Studio-v0.1.0.zip",
+    "sha256": "7d79dcad2fc289938c1e9058b956f18d9521b88689df33b950fa878256a4bdc7"
+  },
+  "artifact_tree": "03686b8239b18e7f19340f93f4e2171ced060d2a",
+  "base_commit": "2f27b83bdb3561c57a99898e8a7627c148204a49",
+  "catalogue_source": {
+    "commit": "cfcc1dec760797d4a624f8b2253f61df72d9a01f",
+    "git_blob": "a0ecd7cafec84edf9cb64e1c1a861769726fad4d",
+    "category": "SW-16-03 Document authoring"
+  },
+  "qualified_parent_manifest_sha256": "13b3f291a53d52fae8b885929889499fc121fe2f1b31e2c5dd51c7cd3446292b",
+  "selected_native_manifest_sha256": "17637c1bb6349ad6d1b1566e923cd4566090b8c1304518edacd70a7d685f0f7d",
+  "native_fictional_demo": {
+    "guide_sha256": "d16d819416bca1c361134f3d9b6228d28b1978bed8fc28e0b254eeea03448566",
+    "participant": {
+      "bytes": 2046,
+      "sha256": "b61b1c7b38a7fb9c93602d6099e7349d7536bac39bf97d68fe486dbdd446e28a"
+    },
+    "facilitator": {
+      "bytes": 2242,
+      "sha256": "49064b4efa5a697404accd0bca3e7382e4bddc31d9a709ec4af5f3f330588593"
+    }
+  },
+  "independent_acceptance": "PASS exact archive; six tests normal and optimized; actual edited guide revision 2, stale revision 1 rejects; reversed key order accepted, escaped literal HTML, unselected-note omission, participant output unchanged after physical removal of facilitator key, cross-role holds, original v1 exact replay, deterministic rebuild."
+}

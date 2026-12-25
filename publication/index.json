@@ -3895,6 +3895,38 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "id": "readingguide-editions-studio",
+      "title": "ReadingGuide Editions Studio",
+      "version": "0.1.0",
+      "catalogue_id": "SW-16-03",
+      "source": "releases/readingguide-editions-studio/v0.1.0",
+      "zip": "releases/readingguide-editions-studio/StackWeft-ReadingGuide-Editions-Studio-v0.1.0.zip",
+      "sha256": "d5428cd05c0f80c6c8928178524a27b125f5ebcbe4ff9d9fbc283c58c3312841",
+      "bytes": 35022,
+      "tests": 6,
+      "commit": "d8394dbee61d2ab539c05146d2cf2cead99b0c4c",
+      "artifact_commit": "d8394dbee61d2ab539c05146d2cf2cead99b0c4c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/d8394dbee61d2ab539c05146d2cf2cead99b0c4c/releases/readingguide-editions-studio/StackWeft-ReadingGuide-Editions-Studio-v0.1.0.zip",
+      "documentation": "releases/readingguide-editions-studio/v0.1.0/README.md",
+      "license": "MIT and LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 22,
+      "independent_review": "PASS",
+      "scope": "Offline exact ReadingGuide participant and facilitator editions with separate explicit role approval, authored points bound to original guide/note/question, selected-only HTML/JSON, and independent source replay. Actual native fictional note/workspace revisions and exact separate role outputs; no learner assessment, actual people, models, remote services or provider parity.",
+      "verification": {
+        "native_tests": 6,
+        "manifest_pins": 22,
+        "crc_entries": 23,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      },
+      "native_source": {
+        "commit": "33332380331da7e983e36bf9d1e01aa72d3b8898",
+        "path": "releases/readingguide/StackWeft-ReadingGuide-Studio-v0.1.0.zip",
+        "sha256": "7d79dcad2fc289938c1e9058b956f18d9521b88689df33b950fa878256a4bdc7"
+      }
     }
   ]
 }
