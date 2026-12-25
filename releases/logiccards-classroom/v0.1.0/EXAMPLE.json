@@ -1,0 +1,1 @@
+{"schema":"stackweft.logiccards.lesson.v1","title":"Invented logic cards","cases":[{"id":"distribution","symbols":["A","B","C"],"left":"A AND (B OR C)","right":"(A AND B) OR (A AND C)"},{"id":"absorption","symbols":["B","A"],"left":"A OR (A AND B)","right":"A"},{"id":"different","symbols":["A","B","C"],"left":"A OR B AND C","right":"(A OR B) AND C"}]}

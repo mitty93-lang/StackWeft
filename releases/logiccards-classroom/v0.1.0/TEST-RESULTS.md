@@ -1,0 +1,2 @@
+# Builder qualification 2026-12-25 UTC
+Five native tests passed in optimized mode: 3,072 exact direct truth-reference witnesses; native four-section source extraction pin/AST inventory equality and exact absence of full operational source file; original example exact branch and truth equality; malformed inputs and actual CLI build/replay, wrong pin and packet bound. Example packet SHA-256 310109507596426e351447eba80ef724f62ebb34bea5202eb45120f9d85183e5. Separate independent QA pending.
