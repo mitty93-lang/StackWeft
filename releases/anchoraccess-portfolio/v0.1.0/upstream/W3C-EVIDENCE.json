@@ -1,0 +1,14 @@
+{
+  "after": {},
+  "before": {
+    "missing-image-alt": 24,
+    "missing-input-name": 13,
+    "missing-link-name": 4
+  },
+  "resolved": 41,
+  "reversed_introduced": 41,
+  "source_sha256": [
+    "473d7ab9803d84c47391c02ed56ff8b9e9fca953a905a93c479b8111d0a552ff",
+    "c87b97dd849a16df5345cc0300d2c01bab58fc24f8881951ecdbe1d2211e6aee"
+  ]
+}

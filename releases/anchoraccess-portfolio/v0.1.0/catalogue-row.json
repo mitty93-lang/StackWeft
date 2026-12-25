@@ -1,0 +1,27 @@
+{
+  "category": {
+    "id": "SW-28-05",
+    "domain": "Accessibility and inclusion",
+    "type": "service",
+    "name": "Accessibility auditing",
+    "research_state": "category_seed",
+    "implementation_state": "not_started",
+    "domain_references": [
+      "HAI-INDEX",
+      "OECD-MARKETS"
+    ]
+  },
+  "offering": {
+    "id": "SWO-0494",
+    "name": "Pa11y accessibility testing",
+    "provider": "Pa11y project",
+    "category_ids": [
+      "SW-28-05"
+    ],
+    "source_url": "https://pa11y.org/",
+    "capability_sources": {
+      "SW-28-05": "https://pa11y.org/"
+    },
+    "observed_on": "2026-12-13"
+  }
+}
