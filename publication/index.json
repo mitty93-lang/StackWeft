@@ -3320,7 +3320,7 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "manifest_entries": 15,
       "independent_review": "PASS",
-      "scope": "Invented paired six text panels A–F with fixed IDs and authored order; distinguish moved rows from literal changed-cell text, separate learner worksheet and key. Five native tests, 6,912 builder cell comparisons and 1,152 move witnesses; 5,184 separate literal comparisons and 864 position references. Exact pure fragments and original rights; no actual translation/corpus/records, model, extraction, routing or network.",
+      "scope": "Invented paired six text panels A\u2013F with fixed IDs and authored order; distinguish moved rows from literal changed-cell text, separate learner worksheet and key. Five native tests, 6,912 builder cell comparisons and 1,152 move witnesses; 5,184 separate literal comparisons and 864 position references. Exact pure fragments and original rights; no actual translation/corpus/records, model, extraction, routing or network.",
       "verification": {
         "native_tests": 5,
         "manifest_pins": 15,
@@ -3374,7 +3374,7 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "manifest_entries": 12,
       "independent_review": "PASS",
-      "scope": "Invented A–D number-card sequence frequency, singleton/repeated kinds, repeated membership versus extra copies, separate literal worksheet/key. Five native tests, 5,461 builder toy sequences and 512 separate ordered/reverse counting references. Exact one-line pure arithmetic and original custom grant; no actual records, deduplication/removal, selection, data/policy enforcement, storage or network.",
+      "scope": "Invented A\u2013D number-card sequence frequency, singleton/repeated kinds, repeated membership versus extra copies, separate literal worksheet/key. Five native tests, 5,461 builder toy sequences and 512 separate ordered/reverse counting references. Exact one-line pure arithmetic and original custom grant; no actual records, deduplication/removal, selection, data/policy enforcement, storage or network.",
       "verification": {
         "native_tests": 5,
         "manifest_pins": 12,
@@ -3537,6 +3537,33 @@
       "manifest_entries": 14,
       "independent_review": "PASS",
       "scope": "Fictional restricted letter/digit/space/hyphen marks, pure normalization, invalid positions, duplicate canonical marks and explicit set intersections, differences and union; separate literal worksheet/key. Five native tests, 1,555 builder character scan/set references and 1,536 independent notation and paired list comparisons. Exact original pure functions and rights; no actual vault, notes, metadata, identity, models, ranking or real records.",
+      "verification": {
+        "native_tests": 5,
+        "manifest_pins": 14,
+        "crc_entries": 15,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
+    },
+    {
+      "id": "keypath-cards-classroom",
+      "title": "KeyPath Cards Classroom",
+      "version": "0.1.0",
+      "catalogue_id": "SW-16-05",
+      "source": "releases/keypath-cards-classroom/v0.1.0",
+      "zip": "releases/keypath-cards-classroom/StackWeft-KeyPath-Cards-Classroom-v0.1.0.zip",
+      "sha256": "13bf12f1fc02bf3966465f1c5049f45ff82d1acd37c88ee7e0ee2fb3af493f55",
+      "bytes": 14911,
+      "tests": 5,
+      "commit": "8aaf87e6fdc42ff9bdddbaae8a0b08ecc3c194c4",
+      "artifact_commit": "8aaf87e6fdc42ff9bdddbaae8a0b08ecc3c194c4",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/8aaf87e6fdc42ff9bdddbaae8a0b08ecc3c194c4/releases/keypath-cards-classroom/StackWeft-KeyPath-Cards-Classroom-v0.1.0.zip",
+      "documentation": "releases/keypath-cards-classroom/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 14,
+      "independent_review": "PASS",
+      "scope": "Fictional letter/digit/dot/hyphen marks, case-sensitive one-part versus two-part shape, explicit base and child position witnesses, duplicate and other marks, separate literal worksheet/key. Five native tests, 1,555 builder references and 4,096 independent notation and grouping comparisons. Exact original pure regex assignments and preserved rights; no actual translation, parser, model, corpus or real records.",
       "verification": {
         "native_tests": 5,
         "manifest_pins": 14,
