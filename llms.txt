@@ -759,3 +759,5 @@ Project attribution: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
 
 
 - [SpotLedger Classroom v0.1.0](releases/spotledger-classroom/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/66eecaa5d482efc403ba0989f5c83cde47faf139/releases/spotledger-classroom/StackWeft-SpotLedger-Classroom-v0.1.0.zip) · SHA-256 fce8fd74391195f116ae3701c9499047e6457fb9f3d3f4fe5d8a367333fb90bd.
+
+- [CoursePulse Coverage Desk v0.1.0](releases/coursepulse-coverage-desk/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f86beed8d00ffdf9b509b267fc11bce6237b4618/releases/coursepulse-coverage-desk/StackWeft-CoursePulse-Coverage-Desk-v0.1.0.zip) · SHA-256 0b1d517f62b157465fc28301fd917f7f8522a6b0b8908a2f11aa9ba78fa31745.

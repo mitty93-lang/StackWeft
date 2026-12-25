@@ -59,3 +59,5 @@ Use the [R&D sequence](rd-procedure.md), [model release standard](model-release-
 
 
 - [SpotLedger Classroom v0.1.0](../releases/spotledger-classroom/v0.1.0/README.md) Offline fictional bead probability classroom worksheet, pinned answer and separate reveal, two authored submissions and exact arithmetic comparison against a constant baseline. Four tests, 2,002 independent probability checks plus separate fictional seven-bead replay. No actual learner, model, forecast, real selection, asset or provider operation.
+
+- [CoursePulse Coverage Desk v0.1.0](../releases/coursepulse-coverage-desk/v0.1.0/README.md) Offline fictional aggregate classroom weekly coverage, complete zero versus missing values, exact source-revision comparisons, manual review marks and verified CSV/HTML evidence replay. Four native tests, 128 exhaustive presence masks and separate 42-entry revision comparison. No actual learner tracking or forecasting.

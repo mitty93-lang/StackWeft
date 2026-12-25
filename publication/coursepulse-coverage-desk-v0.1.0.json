@@ -1,0 +1,29 @@
+{
+  "id": "coursepulse-coverage-desk",
+  "title": "CoursePulse Coverage Desk",
+  "version": "0.1.0",
+  "catalogue_id": "SW-20-02",
+  "source": "releases/coursepulse-coverage-desk/v0.1.0",
+  "zip": "releases/coursepulse-coverage-desk/StackWeft-CoursePulse-Coverage-Desk-v0.1.0.zip",
+  "sha256": "0b1d517f62b157465fc28301fd917f7f8522a6b0b8908a2f11aa9ba78fa31745",
+  "bytes": 20642,
+  "tests": 4,
+  "commit": "f86beed8d00ffdf9b509b267fc11bce6237b4618",
+  "artifact_commit": "f86beed8d00ffdf9b509b267fc11bce6237b4618",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/f86beed8d00ffdf9b509b267fc11bce6237b4618/releases/coursepulse-coverage-desk/StackWeft-CoursePulse-Coverage-Desk-v0.1.0.zip",
+  "documentation": "releases/coursepulse-coverage-desk/v0.1.0/README.md",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 12,
+  "independent_review": "PASS",
+  "scope": "Offline fictional aggregate classroom weekly coverage, complete zero versus missing values, exact source-revision comparisons, manual review marks and verified CSV/HTML evidence replay. Four native tests, 128 exhaustive presence masks and separate 42-entry revision comparison. No actual learner tracking or forecasting.",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 12,
+    "crc_entries": 13,
+    "independent_presence_masks": 128,
+    "independent_daily_entries": 42,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
