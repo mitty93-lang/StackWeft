@@ -1,0 +1,27 @@
+{
+  "id": "alnumrun-cards-classroom",
+  "title": "AlnumRun Cards Classroom",
+  "version": "0.1.0",
+  "catalogue_id": "SW-30-03",
+  "source": "releases/alnumrun-cards-classroom/v0.1.0",
+  "zip": "releases/alnumrun-cards-classroom/StackWeft-AlnumRun-Cards-Classroom-v0.1.0.zip",
+  "sha256": "0d8445de3a57bdf75b3170654f314f754f1e82f5a75c5003ab447dc7ab55223a",
+  "bytes": 14558,
+  "tests": 5,
+  "commit": "de964a341f02e47db4705a988b3c335ff114482d",
+  "artifact_commit": "de964a341f02e47db4705a988b3c335ff114482d",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/de964a341f02e47db4705a988b3c335ff114482d/releases/alnumrun-cards-classroom/StackWeft-AlnumRun-Cards-Classroom-v0.1.0.zip",
+  "documentation": "releases/alnumrun-cards-classroom/v0.1.0/README.md",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "manifest_entries": 14,
+  "independent_review": "PASS",
+  "scope": "Fictional fixed letter/digit and separator cards, maximal runs with original positions, type transitions, dropped positions and normalized counts; separate literal worksheet/key. Five native tests and 11,111 independent exact comparisons. Exact original pure expression and preserved rights; no actual language commands, agents or action logic.",
+  "verification": {
+    "native_tests": 5,
+    "manifest_pins": 14,
+    "crc_entries": 15,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}

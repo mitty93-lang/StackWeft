@@ -3320,7 +3320,7 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "manifest_entries": 15,
       "independent_review": "PASS",
-      "scope": "Invented paired six text panels A\u2013F with fixed IDs and authored order; distinguish moved rows from literal changed-cell text, separate learner worksheet and key. Five native tests, 6,912 builder cell comparisons and 1,152 move witnesses; 5,184 separate literal comparisons and 864 position references. Exact pure fragments and original rights; no actual translation/corpus/records, model, extraction, routing or network.",
+      "scope": "Invented paired six text panels A–F with fixed IDs and authored order; distinguish moved rows from literal changed-cell text, separate learner worksheet and key. Five native tests, 6,912 builder cell comparisons and 1,152 move witnesses; 5,184 separate literal comparisons and 864 position references. Exact pure fragments and original rights; no actual translation/corpus/records, model, extraction, routing or network.",
       "verification": {
         "native_tests": 5,
         "manifest_pins": 15,
@@ -3374,7 +3374,7 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "manifest_entries": 12,
       "independent_review": "PASS",
-      "scope": "Invented A\u2013D number-card sequence frequency, singleton/repeated kinds, repeated membership versus extra copies, separate literal worksheet/key. Five native tests, 5,461 builder toy sequences and 512 separate ordered/reverse counting references. Exact one-line pure arithmetic and original custom grant; no actual records, deduplication/removal, selection, data/policy enforcement, storage or network.",
+      "scope": "Invented A–D number-card sequence frequency, singleton/repeated kinds, repeated membership versus extra copies, separate literal worksheet/key. Five native tests, 5,461 builder toy sequences and 512 separate ordered/reverse counting references. Exact one-line pure arithmetic and original custom grant; no actual records, deduplication/removal, selection, data/policy enforcement, storage or network.",
       "verification": {
         "native_tests": 5,
         "manifest_pins": 12,
@@ -3617,7 +3617,7 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "manifest_entries": 15,
       "independent_review": "PASS",
-      "scope": "Fictional bounded decimal strings \u00b112 with up to eight fractional digits, exact millionfold scale, integrality, signed floor and ceiling bounds on both scales, exact fraction above lower; separate literal worksheet/key. Five native tests, 1,600 builder references and 400 independent exact digit-to-fraction comparisons. Exact original pure arithmetic fragments and rights; no actual measurements, model, runtime or real records.",
+      "scope": "Fictional bounded decimal strings ±12 with up to eight fractional digits, exact millionfold scale, integrality, signed floor and ceiling bounds on both scales, exact fraction above lower; separate literal worksheet/key. Five native tests, 1,600 builder references and 400 independent exact digit-to-fraction comparisons. Exact original pure arithmetic fragments and rights; no actual measurements, model, runtime or real records.",
       "verification": {
         "native_tests": 5,
         "manifest_pins": 15,
@@ -3672,6 +3672,33 @@
       "manifest_entries": 14,
       "independent_review": "PASS",
       "scope": "Fictional dimensionless twentieth-fraction pairs, plain ratio versus identical positive offset, exact reduced fractions, signed difference and zero-denominator undefined; separate literal worksheet/key. Five native tests and all 441 independent exact fraction comparisons. Exact original pure arithmetic and preserved rights; no physical color, contrast, accessibility conformance, actual records or model.",
+      "verification": {
+        "native_tests": 5,
+        "manifest_pins": 14,
+        "crc_entries": 15,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
+    },
+    {
+      "id": "alnumrun-cards-classroom",
+      "title": "AlnumRun Cards Classroom",
+      "version": "0.1.0",
+      "catalogue_id": "SW-30-03",
+      "source": "releases/alnumrun-cards-classroom/v0.1.0",
+      "zip": "releases/alnumrun-cards-classroom/StackWeft-AlnumRun-Cards-Classroom-v0.1.0.zip",
+      "sha256": "0d8445de3a57bdf75b3170654f314f754f1e82f5a75c5003ab447dc7ab55223a",
+      "bytes": 14558,
+      "tests": 5,
+      "commit": "de964a341f02e47db4705a988b3c335ff114482d",
+      "artifact_commit": "de964a341f02e47db4705a988b3c335ff114482d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/de964a341f02e47db4705a988b3c335ff114482d/releases/alnumrun-cards-classroom/StackWeft-AlnumRun-Cards-Classroom-v0.1.0.zip",
+      "documentation": "releases/alnumrun-cards-classroom/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 14,
+      "independent_review": "PASS",
+      "scope": "Fictional fixed letter/digit and separator cards, maximal runs with original positions, type transitions, dropped positions and normalized counts; separate literal worksheet/key. Five native tests and 11,111 independent exact comparisons. Exact original pure expression and preserved rights; no actual language commands, agents or action logic.",
       "verification": {
         "native_tests": 5,
         "manifest_pins": 14,
