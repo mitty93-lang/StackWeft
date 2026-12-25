@@ -3706,6 +3706,33 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "id": "coordinate-cards-classroom",
+      "title": "Coordinate Cards Classroom",
+      "version": "0.1.0",
+      "catalogue_id": "SW-06-02",
+      "source": "releases/coordinate-cards-classroom/v0.1.0",
+      "zip": "releases/coordinate-cards-classroom/StackWeft-Coordinate-Cards-Classroom-v0.1.0.zip",
+      "sha256": "42c2333281620788003a47ad0408f68c4eb513896dd5779cf0a02362168a26d8",
+      "bytes": 15136,
+      "tests": 5,
+      "commit": "e0f49c1d9c292956987140270001f7b6c2a02f92",
+      "artifact_commit": "e0f49c1d9c292956987140270001f7b6c2a02f92",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/StackWeft/e0f49c1d9c292956987140270001f7b6c2a02f92/releases/coordinate-cards-classroom/StackWeft-Coordinate-Cards-Classroom-v0.1.0.zip",
+      "documentation": "releases/coordinate-cards-classroom/v0.1.0/README.md",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "manifest_entries": 14,
+      "independent_review": "PASS",
+      "scope": "Fictional bounded paper rows with nonzero coordinate pairs, authored proposed positions, order, bounds and zero-value checks, exact reconstructed row and comparison; separate literal worksheet/key. Five native tests and 46,656 independent fixed toy examples. Exact elementary inequality and preserved rights; classroom arithmetic only.",
+      "verification": {
+        "native_tests": 5,
+        "manifest_pins": 14,
+        "crc_entries": 15,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
