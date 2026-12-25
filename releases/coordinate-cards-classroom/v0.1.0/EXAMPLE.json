@@ -1,0 +1,68 @@
+{
+  "schema": "stackweft.coordinatecards.lesson.v1",
+  "title": "Invented coordinate cards",
+  "cards": [
+    {
+      "id": "exact",
+      "row": [
+        0,
+        2,
+        0,
+        3
+      ],
+      "proposed": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "missing",
+      "row": [
+        1,
+        2,
+        0
+      ],
+      "proposed": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "bad",
+      "row": [
+        0,
+        0
+      ],
+      "proposed": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "empty",
+      "row": [
+        0,
+        0
+      ],
+      "proposed": []
+    }
+  ]
+}
