@@ -4042,6 +4042,16 @@
       "sha256": "3ac68d3ab5c55d46398fe40392bd48631c8593c364d4c0e44946fda60cc46cf7",
       "tests": 3,
       "commit": "f63de8a0ba3ae1fa19740262d18cedcbb2de9e13"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossmix",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossmix/v0.1.0",
+      "zip": "releases/batchcapacitylossmix/StackWeft-batchcapacitylossmix-v0.1.0.zip",
+      "sha256": "b2a4effab6acf9e96c9e3b0221af64317ea62f068f6b17ee1e6d7a1d1d37514c",
+      "tests": 3,
+      "commit": "bd6d6f489e171397aff8ccfcb7d95116fb88aa78"
     }
   ]
 }
