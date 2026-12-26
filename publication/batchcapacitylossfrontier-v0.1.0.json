@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossfrontier",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossfrontier/v0.1.0",
+  "zip": "releases/batchcapacitylossfrontier/StackWeft-batchcapacitylossfrontier-v0.1.0.zip",
+  "sha256": "72922be13ac1ff7eb79282766525ea1ce9c684853e3e2fa26d1725db500f7969",
+  "tests": 3,
+  "commit": "2388dd253980a3c4c7a57dc05167804c8bebbc85",
+  "archive_bytes": 145092
+}

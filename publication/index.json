@@ -4022,6 +4022,16 @@
       "sha256": "15f09a53f3c622efdd391fb49167328d6e2b924207a28646cdc3dde117858cad",
       "tests": 3,
       "commit": "957d07b711f32714e5d21dfbd179b5265193323f"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossfrontier",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossfrontier/v0.1.0",
+      "zip": "releases/batchcapacitylossfrontier/StackWeft-batchcapacitylossfrontier-v0.1.0.zip",
+      "sha256": "72922be13ac1ff7eb79282766525ea1ce9c684853e3e2fa26d1725db500f7969",
+      "tests": 3,
+      "commit": "2388dd253980a3c4c7a57dc05167804c8bebbc85"
     }
   ]
 }
