@@ -4082,6 +4082,16 @@
       "sha256": "cb0f8b8031bf29818e7bf4ce0b947c51ff1e794cbf8571fb5262a7f8dbde4726",
       "tests": 3,
       "commit": "6c5f1aab2bba6b8d2377859869ceac918d581802"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossbid",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossbid/v0.1.0",
+      "zip": "releases/batchcapacitylossbid/StackWeft-batchcapacitylossbid-v0.1.0.zip",
+      "sha256": "60d7350adb37a7f2f075f434661649454506dcabf1755143ee427ebc280a45a7",
+      "tests": 3,
+      "commit": "fadae6ee00adc5a09a3f53f3b2f0b304f31ddd59"
     }
   ]
 }

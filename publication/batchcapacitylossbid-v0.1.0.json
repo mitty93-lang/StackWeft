@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossbid",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossbid/v0.1.0",
+  "zip": "releases/batchcapacitylossbid/StackWeft-batchcapacitylossbid-v0.1.0.zip",
+  "sha256": "60d7350adb37a7f2f075f434661649454506dcabf1755143ee427ebc280a45a7",
+  "tests": 3,
+  "commit": "fadae6ee00adc5a09a3f53f3b2f0b304f31ddd59",
+  "archive_bytes": 257078
+}
