@@ -4062,6 +4062,16 @@
       "sha256": "268de4335c387bf7650d9915ead1850353a7717ac5f5048d9bbc04fe582bc14e",
       "tests": 3,
       "commit": "127a87717b256a2a96800a8bfc6c6c9e581087be"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylosssignal",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylosssignal/v0.1.0",
+      "zip": "releases/batchcapacitylosssignal/StackWeft-batchcapacitylosssignal-v0.1.0.zip",
+      "sha256": "520b8e1e5318f57291659dfa7bb1db9a557351447698dcede97248f51bcae075",
+      "tests": 3,
+      "commit": "5002a7a70276dfcadd87d04693063d43ffb7ffc7"
     }
   ]
 }
