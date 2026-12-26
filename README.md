@@ -58,7 +58,7 @@ Synthicsoft Labs' reasoning, memory, context continuity and operational coordina
 
 ## Conversation Practice — supporting evaluation kit
 
-**Rivers–KAIROS Conversation Practice v0.1.0** is an offline practice and evaluation kit. It helps you rehearse when a conversational reply should be direct, when a short joke fits, and when a stop or correction should end the exchange. Each SUARL epoch checks source rights, validates original exercises, and replays cases held out by source and example family. The kit evaluates conversational decisions using the existing model.
+**Rivers–KAIROS Conversation Practice v0.1.0** is an offline practice and evaluation kit. It helps you rehearse when a conversational reply should be direct, when a short joke fits, and when a stop or correction should end the exchange. Each SUARL epoch checks source rights, validates original exercises, and replays cases held out by source and example family. The kit compares fixed decision rules against authored held-out labels.
 
 The first fixture contains four practice examples and 12 synthetic held-out examples. The intent-first rule matched 12 labels, compared with seven for always-direct and three for always-joke. The scores measure agreement with the held-out exercise labels.
 
