@@ -50,7 +50,11 @@ SynthicFold is our company-controlled geometric folding research programme, with
 
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [TheRiversEra research directory](https://github.com/mitty93-lang/TheRiversEra/tree/main/projects/synthicfold-access)
 
-## Rivers–KAIROS Conversation Practice
+## Rivers–KAIROS Framework
+
+Rivers–KAIROS is Synthicsoft Labs' reasoning, memory, context continuity and operational coordination framework. It brings structured reasoning and persistent working context together to support sustained, coherent task execution across changes, interruptions and successive interactions.
+
+**Supporting artifact — Conversation Practice.** The offline kit below exercises one part of the broader framework: conversational intent and response quality. It is not the framework itself.
 
 **Rivers–KAIROS Conversation Practice v0.1.0** is an offline practice and evaluation kit. It helps you rehearse when a conversational reply should be direct, when a short joke fits, and when a stop or correction should end the exchange. Each SUARL epoch checks source rights, validates original exercises, and replays cases held out by source and example family. It does not modify model weights or architecture.
 
