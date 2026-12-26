@@ -1,5 +1,7 @@
 # StackWeft
 
+**Research access:** [SynthicFold — public research access directory](projects/synthicfold-access/README.md). Company-controlled AI-assisted folding research access.
+
 **Latest indexed release: BatchCapacityLossCopyRisk v0.1.0.** Measure how duplicated reports change the value of rechecking reserved inference slots. [Quickstart](releases/batchcapacitylosscopyrisk/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9708b8979358569e2266aa8ec492f1b61b322b82/releases/batchcapacitylosscopyrisk/StackWeft-batchcapacitylosscopyrisk-v0.1.0.zip) · [Release receipt](publication/batchcapacitylosscopyrisk-v0.1.0.json).
 
 **Previous indexed release: BatchCapacityLossRecheck v0.1.0.** Decide when a second noisy report is worth its fee for reserved inference slots. [Quickstart](releases/batchcapacitylossrecheck/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f7ce75ddca73c1bcdfb5fb15279126f5438f54a6/releases/batchcapacitylossrecheck/StackWeft-batchcapacitylossrecheck-v0.1.0.zip) · [Release receipt](publication/batchcapacitylossrecheck-v0.1.0.json).
