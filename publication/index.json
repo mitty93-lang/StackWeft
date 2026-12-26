@@ -4072,6 +4072,16 @@
       "sha256": "520b8e1e5318f57291659dfa7bb1db9a557351447698dcede97248f51bcae075",
       "tests": 3,
       "commit": "5002a7a70276dfcadd87d04693063d43ffb7ffc7"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossaccuracy",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossaccuracy/v0.1.0",
+      "zip": "releases/batchcapacitylossaccuracy/StackWeft-batchcapacitylossaccuracy-v0.1.0.zip",
+      "sha256": "cb0f8b8031bf29818e7bf4ce0b947c51ff1e794cbf8571fb5262a7f8dbde4726",
+      "tests": 3,
+      "commit": "6c5f1aab2bba6b8d2377859869ceac918d581802"
     }
   ]
 }
