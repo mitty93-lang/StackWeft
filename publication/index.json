@@ -4032,6 +4032,16 @@
       "sha256": "72922be13ac1ff7eb79282766525ea1ce9c684853e3e2fa26d1725db500f7969",
       "tests": 3,
       "commit": "2388dd253980a3c4c7a57dc05167804c8bebbc85"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossweights",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossweights/v0.1.0",
+      "zip": "releases/batchcapacitylossweights/StackWeft-batchcapacitylossweights-v0.1.0.zip",
+      "sha256": "3ac68d3ab5c55d46398fe40392bd48631c8593c364d4c0e44946fda60cc46cf7",
+      "tests": 3,
+      "commit": "f63de8a0ba3ae1fa19740262d18cedcbb2de9e13"
     }
   ]
 }
