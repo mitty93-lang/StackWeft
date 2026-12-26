@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossrecheck",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossrecheck/v0.1.0",
+  "zip": "releases/batchcapacitylossrecheck/StackWeft-batchcapacitylossrecheck-v0.1.0.zip",
+  "sha256": "578262df381e43985c691ad270e11d5cfa257acba6b461daba9494abf6f85b04",
+  "tests": 3,
+  "commit": "f7ce75ddca73c1bcdfb5fb15279126f5438f54a6",
+  "archive_bytes": 289271
+}
