@@ -4102,6 +4102,16 @@
       "sha256": "578262df381e43985c691ad270e11d5cfa257acba6b461daba9494abf6f85b04",
       "tests": 3,
       "commit": "f7ce75ddca73c1bcdfb5fb15279126f5438f54a6"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylosscopyrisk",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylosscopyrisk/v0.1.0",
+      "zip": "releases/batchcapacitylosscopyrisk/StackWeft-batchcapacitylosscopyrisk-v0.1.0.zip",
+      "sha256": "f00a6544afce41bec7cd6741b699ba6be91f8e9475ef46be7e679e2b0b9cb5c0",
+      "tests": 3,
+      "commit": "9708b8979358569e2266aa8ec492f1b61b322b82"
     }
   ]
 }
