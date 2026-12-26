@@ -1,20 +1,5 @@
 # StackWeft
 
-## SynthicFold — AI-native protein folding research access
-
-**Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC**
-
-SynthicFold is our company-controlled geometric folding research programme, with free research access as its public goal. Protein structures help scientists understand how living systems work, how molecules interact and how changes in structure relate to disease. Making computational research more accessible can support education, biomedical discovery and collaboration for researchers who lack large institutional budgets.
-
-**Usage:** Researchers can follow the official research-access directory, select approved studies when the live endpoint becomes available, submit research requests, and receive reviewed results through the access layer.
-
-**Implementation:** The company retains the original computation, solver, model parameters and private research assets. A controlled study queue and reviewed-result interface provide research access without distributing the proprietary technology. The access gateway has passed 13 automated tests and a full HTTP lifecycle using a synthetic workflow fixture.
-
-**Public benefit:** Accessible research tools can help universities, students and smaller research teams participate in structural biology and medical discovery research. The programme is designed to widen access to computational research and support collaboration across the scientific community.
-
-[Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [TheRiversEra research directory](https://github.com/mitty93-lang/TheRiversEra/tree/main/projects/synthicfold-access)
-
-
 **Latest indexed release: BatchCapacityLossCopyRisk v0.1.0.** Measure how duplicated reports change the value of rechecking reserved inference slots. [Quickstart](releases/batchcapacitylosscopyrisk/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/9708b8979358569e2266aa8ec492f1b61b322b82/releases/batchcapacitylosscopyrisk/StackWeft-batchcapacitylosscopyrisk-v0.1.0.zip) · [Release receipt](publication/batchcapacitylosscopyrisk-v0.1.0.json).
 
 **Previous indexed release: BatchCapacityLossRecheck v0.1.0.** Decide when a second noisy report is worth its fee for reserved inference slots. [Quickstart](releases/batchcapacitylossrecheck/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f7ce75ddca73c1bcdfb5fb15279126f5438f54a6/releases/batchcapacitylossrecheck/StackWeft-batchcapacitylossrecheck-v0.1.0.zip) · [Release receipt](publication/batchcapacitylossrecheck-v0.1.0.json).
@@ -377,11 +362,25 @@ The release index is the authoritative record of published versions. The histori
 
 **Earlier recovered addition:** [ShiftPanel v0.1.0](releases/shiftpanel/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/7180e706971285c4286152897c436538e25b7ad7/releases/shiftpanel/StackWeft-shiftpanel-v0.1.0.zip) · 7 tests recorded. This is a recovered earlier cycle; it does not replace SpotLedger's chronological release position.
 
-[Model library](#model-library) · [Full release history](#full-release-history)
+[Model library](#model-library) · [Full release history](#full-release-history) · [SynthicFold research access](#synthicfold--ai-native-protein-folding-research-access)
 
 
 
 Free and open-source AI resources and open-weight models by Synthicsoft Labs LLC
+
+## SynthicFold — AI-native protein folding research access
+
+**Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC**
+
+SynthicFold is our company-controlled geometric folding research programme, with free research access as its public goal. Protein structures help scientists understand how living systems work, how molecules interact and how changes in structure relate to disease. Making computational research more accessible can support education, biomedical discovery and collaboration for researchers who lack large institutional budgets.
+
+**Usage:** Researchers can follow the official research-access directory, select approved studies when the live endpoint becomes available, submit research requests, and receive reviewed results through the access layer.
+
+**Implementation:** The company retains the original computation, solver, model parameters and private research assets. A controlled study queue and reviewed-result interface provide research access without distributing the proprietary technology. The access gateway has passed 13 automated tests and a full HTTP lifecycle using a synthetic workflow fixture.
+
+**Public benefit:** Accessible research tools can help universities, students and smaller research teams participate in structural biology and medical discovery research. The programme is designed to widen access to computational research and support collaboration across the scientific community.
+
+[Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [TheRiversEra research directory](https://github.com/mitty93-lang/TheRiversEra/tree/main/projects/synthicfold-access)
 
 ## Rivers–KAIROS Conversation Practice
 
