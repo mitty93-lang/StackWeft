@@ -4112,6 +4112,16 @@
       "sha256": "f00a6544afce41bec7cd6741b699ba6be91f8e9475ef46be7e679e2b0b9cb5c0",
       "tests": 3,
       "commit": "9708b8979358569e2266aa8ec492f1b61b322b82"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylosssecondopinion",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylosssecondopinion/v0.1.0",
+      "zip": "releases/batchcapacitylosssecondopinion/StackWeft-batchcapacitylosssecondopinion-v0.1.0.zip",
+      "sha256": "df95d18c4f8ec6314ed11813874576db5202ffd06a77168aab7285c6d8cd0d3d",
+      "tests": 3,
+      "commit": "1eba7a50a1700e010cac44e76283706366f0a09c"
     }
   ]
 }

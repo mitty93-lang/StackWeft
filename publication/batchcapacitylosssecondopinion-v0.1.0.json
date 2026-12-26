@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylosssecondopinion",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylosssecondopinion/v0.1.0",
+  "zip": "releases/batchcapacitylosssecondopinion/StackWeft-batchcapacitylosssecondopinion-v0.1.0.zip",
+  "sha256": "df95d18c4f8ec6314ed11813874576db5202ffd06a77168aab7285c6d8cd0d3d",
+  "tests": 3,
+  "commit": "1eba7a50a1700e010cac44e76283706366f0a09c",
+  "archive_bytes": 362530
+}
