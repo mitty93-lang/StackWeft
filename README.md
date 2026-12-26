@@ -58,9 +58,9 @@ Synthicsoft Labs' reasoning, memory, context continuity and operational coordina
 
 ## Conversation Practice — supporting evaluation kit
 
-**Rivers–KAIROS Conversation Practice v0.1.0** is an offline practice and evaluation kit. It helps you rehearse when a conversational reply should be direct, when a short joke fits, and when a stop or correction should end the exchange. Each SUARL epoch checks source rights, validates original exercises, and replays cases held out by source and example family. It does not modify model weights or architecture.
+**Rivers–KAIROS Conversation Practice v0.1.0** is an offline practice and evaluation kit. It helps you rehearse when a conversational reply should be direct, when a short joke fits, and when a stop or correction should end the exchange. Each SUARL epoch checks source rights, validates original exercises, and replays cases held out by source and example family. The kit evaluates conversational decisions using the existing model.
 
-The first fixture contains four practice examples and 12 synthetic held-out examples. The intent-first rule matched 12 labels, compared with seven for always-direct and three for always-joke. These results show agreement with the exercise labels. They do not rate humor quality in live conversations.
+The first fixture contains four practice examples and 12 synthetic held-out examples. The intent-first rule matched 12 labels, compared with seven for always-direct and three for always-joke. The scores measure agreement with the held-out exercise labels.
 
 [Practice guide](projects/rivers-kairos-conversation-practice/PRACTICE-GUIDE.md) · [Download ZIP](projects/rivers-kairos-conversation-practice/Rivers-KAIROS-Conversation-Practice-0.1.0.zip) · [Source rights](projects/rivers-kairos-conversation-practice/SOURCE-RIGHTS.json) · [ZIP checksum](projects/rivers-kairos-conversation-practice/RELEASE-SHA256.txt)
 
@@ -78,11 +78,11 @@ An offline strategy learner that uses chocolate-chip cookies (+1) for confirmed 
 
 ## About
 
-StackWeft is an AI market directory and a collection of software and models you can run yourself. Use the [catalogue](releases/catalogue/v0.1.29/README.md) to find products, tools, services and resources by category, with links to their sources. Download a release to run a tool locally or check how an open-weight model was evaluated. The catalogue contains **30 domains, 181 categories, and 676 named offerings**. A listing does not mean StackWeft built that product.
+StackWeft is an AI market directory and a collection of software and models you can run yourself. Use the [catalogue](releases/catalogue/v0.1.29/README.md) to find products, tools, services and resources by category, with links to their sources. Download a release to run a tool locally or check how an open-weight model was evaluated. The catalogue contains **30 domains, 181 categories, and 676 named offerings**. The market catalogue documents public offerings; the release library houses StackWeft's own tools and models.
 
 ### Catalogue and public tools
 
-StackWeft maps the AI marketplace and builds accessible tools, resources and models from its original catalogue. The current catalogue covers 181 categories, with 133 categories carrying linked first-party implementation evidence. The repository records 343 indexed releases and 132 registered model artifacts. Explore the [capability coverage directory](publication/implementation-coverage-current.json), [current release index](publication/index.json), and [model library](models/index.json) to locate the tool or capability relevant to your work.
+StackWeft maps the AI marketplace and builds accessible tools, resources and models from its original catalogue. The current catalogue covers 181 categories, with 133 categories connected to first-party implementations. The repository records 343 indexed releases and 132 registered model artifacts. Explore the [capability coverage directory](publication/implementation-coverage-current.json), [current release index](publication/index.json), and [model library](models/index.json) to locate the tool or capability relevant to your work.
 
 **Local model serving — LocalBatch (SW-09-07).** Registration, verification, version-pinned batch jobs and rollback are available through the documented offline workflow. [Project roadmap and scope](project/ROADMAP.md#next-integrated-milestone-local-model-serving-sw-09-07).
 
@@ -90,7 +90,7 @@ StackWeft maps the AI marketplace and builds accessible tools, resources and mod
 
 Download one ZIP, extract it, and open a terminal in the extracted folder. Both examples use Python 3.10 or newer. They work offline and require no account, API key or extra Python packages.
 
-**Estimate the cost of a measured workload: [RateLedger and catalogue ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cfcc1dec760797d4a624f8b2253f61df72d9a01f/releases/catalogue/StackWeft-catalogue-v0.1.29.zip).** Start here if you need to compare the cost of two runs or check one run against a budget. The example uses measured CPU timings and a published cloud price. It estimates a charge; it does not read a bill or incur any costs.
+**Estimate the cost of a measured workload: [RateLedger and catalogue ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/cfcc1dec760797d4a624f8b2253f61df72d9a01f/releases/catalogue/StackWeft-catalogue-v0.1.29.zip).** Start here if you need to compare the cost of two runs or check one run against a budget. The example uses measured CPU timings and a published cloud price. The offline calculator estimates a charge from these published figures.
 
 ```sh
 python rateledger.py rates.json usage.json --budget warmed USD 0.0002208
@@ -98,7 +98,7 @@ python rateledger.py rates.json usage.json --budget warmed USD 0.0002208
 
 Look for `"passed":true`. The example's warmed workload estimates **USD 0.0002208**, exactly the budget you supplied. The ZIP also contains the searchable catalogue.
 
-**Run a complete open-weight model: [CycleMark ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip).** Start here if you want to see what model weights, a test example and evaluation results look like in a runnable release. CycleMark estimates a performance score for historical computers. It does not benchmark the machine you run it on.
+**Run a complete open-weight model: [CycleMark ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/34add6777ce325780bcc1a6fed8a45133104a693/releases/cyclemark/StackWeft-cyclemark-v0.1.0.zip).** Start here if you want to see what model weights, a test example and evaluation results look like in a runnable release. CycleMark estimates a performance score for historical computers. Its predictions are based on historical computer-performance records.
 
 ```sh
 python inference.py verified-run/example.json
