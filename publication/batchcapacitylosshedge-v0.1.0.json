@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylosshedge",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylosshedge/v0.1.0",
+  "zip": "releases/batchcapacitylosshedge/StackWeft-batchcapacitylosshedge-v0.1.0.zip",
+  "sha256": "378d20a6f2347f3d8e766fe4179c36040d5d2e7c9b10eb79e1ba52ab82a52a00",
+  "tests": 3,
+  "commit": "393c170837f26c5f153cd90e18bf63f8cdf20acc",
+  "archive_bytes": 134515
+}

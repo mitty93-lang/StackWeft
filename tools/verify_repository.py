@@ -1596,11 +1596,50 @@ def verify(root, deep=False):
                 completed = subprocess.run([sys.executable, "test.py"], cwd=root/e["source"],
                                            check=True, timeout=60, capture_output=True, text=True)
                 require(completed.stdout.strip() == "3 CLI fixtures passed", "BatchShapes fixtures did not run")
+            elif (e["id"], e["version"], e["sha256"]) == ('snapshotloom', '0.2.0', 'bc45afc2a1eac0d80fc80a7914ac9069d3b1f413c2715f1c9223bdaab6b90481'):
+                # This standalone script runs assertions at module scope, outside unittest discovery.
+                require(e["source"] == 'releases/snapshotloom/v0.2.0' and e["tests"] == 7, "Standalone studio receipt changed")
+                completed = subprocess.run([sys.executable, "-B", "test_studio.py"], cwd=root/e["source"],
+                                           check=True, timeout=60, capture_output=True, text=True)
+                require(completed.stdout.strip() == 'PASS: exact historical native CSV fixture, immutable versions and parent graph, diff counts 1/1/1, stale/wrong pin/overwrite controls, ref rollback and restart, exact CSV restoration and ZIP, real HTTP forms', "Standalone studio checks did not complete")
+            elif (e["id"], e["version"], e["sha256"]) == ('foldfence', '0.2.0', '8f5e91e883b73b545db726632fbf7e16d8975349901dc6710f9339c097c18a51'):
+                # This standalone script runs assertions at module scope, outside unittest discovery.
+                require(e["source"] == 'releases/foldfence/v0.2.0' and e["tests"] == 10, "Standalone studio receipt changed")
+                completed = subprocess.run([sys.executable, "-B", "test_studio.py"], cwd=root/e["source"],
+                                           check=True, timeout=60, capture_output=True, text=True)
+                require(completed.stdout.strip() == 'PASS actual CLI + loopback forms: native measured 4 rows, hold 2 crossing folds; explicit 3 or 0 selection, history CAS, stale/invalid/export holds, retained row identities, deterministic export and restart', "Standalone studio checks did not complete")
+            elif (e["id"], e["version"], e["sha256"]) == ('canaryweft', '0.2.0', '72a8322528d7795638c17b4d724c317dd5cdc7ab0ef36f3bed065c35c1767524'):
+                # This standalone script runs assertions at module scope, outside unittest discovery.
+                require(e["source"] == 'releases/canaryweft/v0.2.0' and e["tests"] == 8, "Standalone studio receipt changed")
+                completed = subprocess.run([sys.executable, "-B", "test_studio.py"], cwd=root/e["source"],
+                                           check=True, timeout=60, capture_output=True, text=True)
+                require(completed.stdout.strip() == 'PASS: exact 1,968 row native archive and independent rational delta; required missing segment holds, swapped single segment holds despite aggregate pass; persistent immutable pinned policy/runs, same-source compare, deterministic scoped export/replay, hostile CLI and actual optimized HTTP', "Standalone studio checks did not complete")
+            elif (e["id"], e["version"], e["sha256"]) in {
+                ("localbatch-recipient", "0.1.0", "08bc699e3d704e36484f64c15f64b8b71ee3c7d66a7b3574f81d109730cbd370"),
+                ("localbatch-co-review", "0.1.0", "bd278be302abb302437259f9b787419e9b4b56f791f771f961f8bc8b5f557084"),
+            }:
+                import tempfile as packet_temp, os as packet_os, hashlib as packet_hash
+                require(e["source"] == "releases/"+e["id"]+"/v0.1.0" and e["tests"] == 7, "Demo test receipt changed")
+                with packet_temp.TemporaryDirectory() as td:
+                    demo = Path(td).resolve()/"demo"
+                    packet = demo/"results.zip"
+                    pin = "9f07268551035b6aeb7fe980f6f79df7fc118f0876512d311c4909b60fc5c143"
+                    for args in (["demo_setup.py", demo],
+                                 ["delivery.py", "run", demo/"workspace.sqlite", demo/"datasets", demo/"manifest.json",
+                                  "--pin", "5e464a09266b61b1173a80cb7f8d4e12cbadd4f2b89be6c915b59c9d101d3ea8", packet]):
+                        subprocess.run([sys.executable, "-B", *args], cwd=root/"releases/localbatch-delivery/v0.1.0",
+                                       check=True, timeout=60, stdout=subprocess.DEVNULL)
+                    require(packet_hash.sha256(packet.read_bytes()).hexdigest() == pin, "Demo delivery bytes changed")
+                    args = (["test_workbench.py", packet, "--pin", pin] if e["id"] == "localbatch-recipient"
+                            else ["-m", "unittest", "discover", "-q"])
+                    subprocess.run([sys.executable, "-B", *args], cwd=root/e["source"], check=True, timeout=60,
+                                   env={**packet_os.environ, "LOCALBATCH_DEMO_PACKET": str(packet)})
             else:
                 # The full LocalBatch v0.2.0 suite has 40 integration tests and took 140.654s in qualification.
                 # Extend the execution budget only for its exact immutable release; still run every test and fail on timeout.
                 full_localbatch = (e["id"], e["version"], e["sha256"]) == ("localbatch", "0.2.0", "78320695ac844c148c608f7be28afcb7274629a7cdc3d3f908cad72f8595fe89")
-                subprocess.run([sys.executable,"-m","unittest","discover","-q"],cwd=root/e["source"],check=True,timeout=360 if full_localbatch else 60)
+                # Keep bytecode caches out of exact upstream source inventories.
+                subprocess.run([sys.executable,"-B","-m","unittest","discover","-q"],cwd=root/e["source"],check=True,timeout=360 if full_localbatch else 60)
         result["release_test_suites"] = len(entries)
         result["model_inference_runs"] = len(models)
         result["recorded_release_tests"] = sum(e["tests"] for e in entries)
