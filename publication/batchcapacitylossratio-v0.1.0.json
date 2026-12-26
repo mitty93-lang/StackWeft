@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossratio",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossratio/v0.1.0",
+  "zip": "releases/batchcapacitylossratio/StackWeft-batchcapacitylossratio-v0.1.0.zip",
+  "sha256": "15f09a53f3c622efdd391fb49167328d6e2b924207a28646cdc3dde117858cad",
+  "tests": 3,
+  "commit": "957d07b711f32714e5d21dfbd179b5265193323f",
+  "archive_bytes": 140680
+}

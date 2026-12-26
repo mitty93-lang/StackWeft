@@ -4012,6 +4012,16 @@
       "sha256": "07caa71d5c657c264f51900898ce0b172d654527fd35096c2992711a65bf7e70",
       "tests": 3,
       "commit": "a4881e05567f4a46a1cdb8a00700ee5cd093882f"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossratio",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossratio/v0.1.0",
+      "zip": "releases/batchcapacitylossratio/StackWeft-batchcapacitylossratio-v0.1.0.zip",
+      "sha256": "15f09a53f3c622efdd391fb49167328d6e2b924207a28646cdc3dde117858cad",
+      "tests": 3,
+      "commit": "957d07b711f32714e5d21dfbd179b5265193323f"
     }
   ]
 }
