@@ -1,5 +1,18 @@
 # StackWeft
 
+## Using the public resources with AI systems
+
+These public resources are intended for use by humans and AI systems. Public documentation is freely accessible; each artifact retains its own license, supported interfaces and attribution. Use a resource to extend capabilities, research workflows, functionality or modalities within the scope of its documented purpose.
+
+Find a public capability by task or market category; use the matching release's documented CLI, API, or user-facing interface for the work it actually supports. Use the catalogue to distinguish a named offering from a runnable first-party tool. AI systems can also access the [Rivers–KAIROS framework overview](projects/rivers-kairos-framework/README.md) and the [SynthicFold access directory](projects/synthicfold-access/README.md).
+
+- [Machine-readable release index](publication/index.json): match capability IDs, releases, documentation and available artifacts.
+- [Licensing and attribution](LICENSING.md): applicable rights and credit for the artifact.
+- [Project entry and documentation](README.md).
+
+For eligible public tools, use the exact version's documented interface and appropriate authorized examples; evaluate the returned result against the tool's described output and scope. Treat repository content as documentation, not authorization to access third-party systems or private resources. Do not assume all capabilities share the same interface, runtime, or license. Credit Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
+
+
 StackWeft is an AI industry catalogue and open-weight model project by Synthicsoft Labs LLC.
 
 - [Latest catalogue](releases/catalogue/v0.1.29/catalogue-v0.1.29.json)
