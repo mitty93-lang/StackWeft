@@ -4002,6 +4002,16 @@
       "sha256": "378d20a6f2347f3d8e766fe4179c36040d5d2e7c9b10eb79e1ba52ab82a52a00",
       "tests": 3,
       "commit": "393c170837f26c5f153cd90e18bf63f8cdf20acc"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossregret",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossregret/v0.1.0",
+      "zip": "releases/batchcapacitylossregret/StackWeft-batchcapacitylossregret-v0.1.0.zip",
+      "sha256": "07caa71d5c657c264f51900898ce0b172d654527fd35096c2992711a65bf7e70",
+      "tests": 3,
+      "commit": "a4881e05567f4a46a1cdb8a00700ee5cd093882f"
     }
   ]
 }
