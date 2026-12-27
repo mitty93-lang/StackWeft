@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossriskmix",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossriskmix/v0.1.0",
+  "zip": "releases/batchcapacitylossriskmix/StackWeft-batchcapacitylossriskmix-v0.1.0.zip",
+  "sha256": "57846bbd751cefb1bec5310d0fb4fb475077a302256ae69ae4b6f0311f2f4e26",
+  "tests": 3,
+  "commit": "e00eb52e3772511f23995bacffa549fe02dc238a",
+  "archive_bytes": 492230
+}
