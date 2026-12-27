@@ -4192,6 +4192,16 @@
       "sha256": "57846bbd751cefb1bec5310d0fb4fb475077a302256ae69ae4b6f0311f2f4e26",
       "tests": 3,
       "commit": "e00eb52e3772511f23995bacffa549fe02dc238a"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylosseventguard",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylosseventguard/v0.1.0",
+      "zip": "releases/batchcapacitylosseventguard/StackWeft-batchcapacitylosseventguard-v0.1.0.zip",
+      "sha256": "6144e5adc86f091cb1eba12f299ebedd4f0396f5aaab65d113db8aa62f000fdc",
+      "tests": 3,
+      "commit": "4f2bc31721f901f646561f99549c0027d3e25cfe"
     }
   ]
 }
