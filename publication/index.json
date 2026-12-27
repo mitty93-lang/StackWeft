@@ -4152,6 +4152,16 @@
       "sha256": "dd440f2a4e07d7a9b0fe6705eab1b1e00f1e3cd5b1f1ad0da5034eb7dd9038f5",
       "tests": 3,
       "commit": "3843b964db5dc9266d213bda0321f322a8a9e13c"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossplacement",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossplacement/v0.1.0",
+      "zip": "releases/batchcapacitylossplacement/StackWeft-batchcapacitylossplacement-v0.1.0.zip",
+      "sha256": "e6d4d90fcad09ea6f2a544a760fd06d2d4f784c4b62453ee3d2fb06a217e8833",
+      "tests": 3,
+      "commit": "a324502b69f46bfe7620e81b9cd6f5cec4d065de"
     }
   ]
 }
