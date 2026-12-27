@@ -4142,6 +4142,16 @@
       "sha256": "725e3ea05a09634f0d232eb1871e01db09d807a87f61fbb1ef4868516179416d",
       "tests": 3,
       "commit": "5c0d6a4d132e7e58bb4e5d8ee64694df1e4deec8"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossdependencies",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossdependencies/v0.1.0",
+      "zip": "releases/batchcapacitylossdependencies/StackWeft-batchcapacitylossdependencies-v0.1.0.zip",
+      "sha256": "dd440f2a4e07d7a9b0fe6705eab1b1e00f1e3cd5b1f1ad0da5034eb7dd9038f5",
+      "tests": 3,
+      "commit": "3843b964db5dc9266d213bda0321f322a8a9e13c"
     }
   ]
 }
