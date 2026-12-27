@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossjointfailure",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossjointfailure/v0.1.0",
+  "zip": "releases/batchcapacitylossjointfailure/StackWeft-batchcapacitylossjointfailure-v0.1.0.zip",
+  "sha256": "88f9a36b495aab0b5b8501bb3b4f9ed9e90d9a51a47b6264da3fe9400870727c",
+  "tests": 3,
+  "commit": "54eae39e9ea6c792eb1faa16f87fbee3c304d6c7",
+  "archive_bytes": 456726
+}

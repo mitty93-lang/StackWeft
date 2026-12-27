@@ -4172,6 +4172,16 @@
       "sha256": "61e3c43c5bc536d992759a4273422d6049ab51f36938fc132d01f0c2928e513a",
       "tests": 3,
       "commit": "7190220372cbf7268396a0e9317c52c54ae2b1f7"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossjointfailure",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossjointfailure/v0.1.0",
+      "zip": "releases/batchcapacitylossjointfailure/StackWeft-batchcapacitylossjointfailure-v0.1.0.zip",
+      "sha256": "88f9a36b495aab0b5b8501bb3b4f9ed9e90d9a51a47b6264da3fe9400870727c",
+      "tests": 3,
+      "commit": "54eae39e9ea6c792eb1faa16f87fbee3c304d6c7"
     }
   ]
 }
