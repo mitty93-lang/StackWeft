@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylosssourcemenu",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylosssourcemenu/v0.1.0",
+  "zip": "releases/batchcapacitylosssourcemenu/StackWeft-batchcapacitylosssourcemenu-v0.1.0.zip",
+  "sha256": "c305812d33a4bec993d71400b99129fe856abd29e831c4acaef6fd00c88f570a",
+  "tests": 3,
+  "commit": "7710d0d59e2d7b2dbef3c5ff4b25a14684cd988a",
+  "archive_bytes": 331243
+}
