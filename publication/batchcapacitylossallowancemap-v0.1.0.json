@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossallowancemap",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossallowancemap/v0.1.0",
+  "zip": "releases/batchcapacitylossallowancemap/StackWeft-batchcapacitylossallowancemap-v0.1.0.zip",
+  "sha256": "051d1ead006b0b2b69ae16c9d461c55c70f544daa42aa3bbed37c421b3799abc",
+  "tests": 3,
+  "commit": "d16d339dbbbcc47b80b8999e7b44cab0fe7321b6",
+  "archive_bytes": 724576
+}
