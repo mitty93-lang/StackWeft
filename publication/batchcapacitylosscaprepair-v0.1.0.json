@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylosscaprepair",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylosscaprepair/v0.1.0",
+  "zip": "releases/batchcapacitylosscaprepair/StackWeft-batchcapacitylosscaprepair-v0.1.0.zip",
+  "sha256": "9479d9695d222b839aa8ce1377dc23e34db0377a981196c5e15c8190d8ea899e",
+  "tests": 3,
+  "commit": "d5ce7e210b9fde68661e9723a87130d8b37328ab",
+  "archive_bytes": 756704
+}
