@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossoutage",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossoutage/v0.1.0",
+  "zip": "releases/batchcapacitylossoutage/StackWeft-batchcapacitylossoutage-v0.1.0.zip",
+  "sha256": "725e3ea05a09634f0d232eb1871e01db09d807a87f61fbb1ef4868516179416d",
+  "tests": 3,
+  "commit": "5c0d6a4d132e7e58bb4e5d8ee64694df1e4deec8",
+  "archive_bytes": 321745
+}
