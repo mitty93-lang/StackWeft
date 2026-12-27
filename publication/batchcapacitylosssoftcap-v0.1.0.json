@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylosssoftcap",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylosssoftcap/v0.1.0",
+  "zip": "releases/batchcapacitylosssoftcap/StackWeft-batchcapacitylosssoftcap-v0.1.0.zip",
+  "sha256": "3ebb9ed9a76746d0bc9d409ac75377b4891f8e43b876a50689632b437baab29e",
+  "tests": 3,
+  "commit": "284a3272eea768588faed909b6e14bb310f63385",
+  "archive_bytes": 526799
+}
