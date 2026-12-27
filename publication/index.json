@@ -4222,6 +4222,16 @@
       "sha256": "b87e1bdc9bb8a1c051ac287410e92c5e80d9d9a776acd9d6c9fe68ab0c6aca27",
       "tests": 3,
       "commit": "c3eeb36b5b2999b2bdb4c9d2d23361b3730b07b1"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossmovetradeoff",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossmovetradeoff/v0.1.0",
+      "zip": "releases/batchcapacitylossmovetradeoff/StackWeft-batchcapacitylossmovetradeoff-v0.1.0.zip",
+      "sha256": "a339de7c5dbff4b3c41a16835e7331626fc03a2ab534ccedb31eac881cc29ebc",
+      "tests": 3,
+      "commit": "f91cf89bc9eb9a17c570c05116ca10054096fd41"
     }
   ]
 }
