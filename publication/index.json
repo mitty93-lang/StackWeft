@@ -4292,6 +4292,16 @@
       "sha256": "2193d99719767862580efc8bd30f28afb61d06a55d2a8a52048b2cb8dbe28934",
       "tests": 3,
       "commit": "d8f7a1d0cc5e7d325c4f2a59fb12dd63bee38521"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossprefixpath",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossprefixpath/v0.1.0",
+      "zip": "releases/batchcapacitylossprefixpath/StackWeft-batchcapacitylossprefixpath-v0.1.0.zip",
+      "sha256": "45f5e242abd6789b56e0ba6fa886d780599bb780a2313c6f2df4084defb14422",
+      "tests": 3,
+      "commit": "e600b1b4c045e543642fcb3823e227b29a497e77"
     }
   ]
 }
