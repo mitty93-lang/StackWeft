@@ -4272,6 +4272,16 @@
       "sha256": "bee540fd3220908a215a9a8c152abb9d2151e4eade1c6a50da04973b56a25efd",
       "tests": 3,
       "commit": "faa8441afcf67189fc9a3af8b78fb8cf51d08911"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossprefixchoice",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossprefixchoice/v0.1.0",
+      "zip": "releases/batchcapacitylossprefixchoice/StackWeft-batchcapacitylossprefixchoice-v0.1.0.zip",
+      "sha256": "93870f5e98419be5022efd34b79732b29bb6fef8f0d5fd98ba61a51e83024d63",
+      "tests": 3,
+      "commit": "c5aa9916de055dd4f4b7fbab622605e30ba7097c"
     }
   ]
 }
