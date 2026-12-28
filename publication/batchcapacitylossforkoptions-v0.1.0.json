@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkoptions",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkoptions/v0.1.0",
+  "zip": "releases/batchcapacitylossforkoptions/StackWeft-batchcapacitylossforkoptions-v0.1.0.zip",
+  "sha256": "fbeab18124179687e8e37e9acca77cb1410db694dd2e5bfea184197d67859e8f",
+  "tests": 3,
+  "commit": "a99b3db16b7e615179ef5ccae4eb1a7a74335074",
+  "archive_bytes": 818458
+}
