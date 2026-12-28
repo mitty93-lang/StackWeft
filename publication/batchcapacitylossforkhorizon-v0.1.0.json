@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkhorizon",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkhorizon/v0.1.0",
+  "zip": "releases/batchcapacitylossforkhorizon/StackWeft-batchcapacitylossforkhorizon-v0.1.0.zip",
+  "sha256": "38aa56a1e9badbf3ddfd2576f68f05cbd41e852a6250140812a4458741811817",
+  "tests": 3,
+  "commit": "53114ddea6e203b7715dd13123c93ad407ff7e75",
+  "archive_bytes": 269556
+}
