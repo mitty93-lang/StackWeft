@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkhedge",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkhedge/v0.1.0",
+  "zip": "releases/batchcapacitylossforkhedge/StackWeft-batchcapacitylossforkhedge-v0.1.0.zip",
+  "sha256": "f7d022bb3473edb8c1b5dc40aed6126eae4c992ff9e04cd5a644be8a6097c1f6",
+  "tests": 3,
+  "commit": "c731d06bd1ffe900838ef239588c49d4ca581231",
+  "archive_bytes": 770288
+}
