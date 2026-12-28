@@ -4362,6 +4362,16 @@
       "sha256": "7c1fb2280f98b598d64403d2fb0e318a77a33797c3b832cae277052d215e3ae1",
       "tests": 3,
       "commit": "71f2ce45ffcfbe5634235d428bb750823cf3c0bc"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossforkrange",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossforkrange/v0.1.0",
+      "zip": "releases/batchcapacitylossforkrange/StackWeft-batchcapacitylossforkrange-v0.1.0.zip",
+      "sha256": "38db52b3d5ba3fa053237953faa232dd2f02e2666d87e4c7d52a31599a3903b1",
+      "tests": 3,
+      "commit": "b2ec85944c40b85cf36a2380a1291079f9fdd329"
     }
   ]
 }
