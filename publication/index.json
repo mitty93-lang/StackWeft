@@ -4262,6 +4262,16 @@
       "sha256": "dbdee5cfec40dab0825190ff464280560a4940afa98f6e2587ae30fa46f06b55",
       "tests": 3,
       "commit": "c73268ff89d2944a593465441c68497e7096c426"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossfixedorder",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossfixedorder/v0.1.0",
+      "zip": "releases/batchcapacitylossfixedorder/StackWeft-batchcapacitylossfixedorder-v0.1.0.zip",
+      "sha256": "bee540fd3220908a215a9a8c152abb9d2151e4eade1c6a50da04973b56a25efd",
+      "tests": 3,
+      "commit": "faa8441afcf67189fc9a3af8b78fb8cf51d08911"
     }
   ]
 }
