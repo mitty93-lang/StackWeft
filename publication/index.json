@@ -4412,6 +4412,16 @@
       "sha256": "12f52bbb7ce93e11cbe86aa5de0f5b1f046b42e499f43f062c4e1a2fa59b5b94",
       "tests": 3,
       "commit": "30b032ddbf81d14f085ba3261a275e0c597ca6ed"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossforkswitch",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossforkswitch/v0.1.0",
+      "zip": "releases/batchcapacitylossforkswitch/StackWeft-batchcapacitylossforkswitch-v0.1.0.zip",
+      "sha256": "1661d19c6563f1298950777eb10325ded553f7423a197228314095c2861f0e3c",
+      "tests": 3,
+      "commit": "19d6cd1fb66253ad45234481c578be8babbf0245"
     }
   ]
 }
