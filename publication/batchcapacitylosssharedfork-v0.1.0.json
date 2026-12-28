@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylosssharedfork",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylosssharedfork/v0.1.0",
+  "zip": "releases/batchcapacitylosssharedfork/StackWeft-batchcapacitylosssharedfork-v0.1.0.zip",
+  "sha256": "98a2ed320b297a4cbb494537f079ac9dd4de516e37419aa787b8f133eb4f263c",
+  "tests": 3,
+  "commit": "67007a2d1271e2811a4a9cc6989abe76d290aab5",
+  "archive_bytes": 261919
+}
