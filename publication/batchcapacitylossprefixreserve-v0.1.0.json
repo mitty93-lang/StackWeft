@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossprefixreserve",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossprefixreserve/v0.1.0",
+  "zip": "releases/batchcapacitylossprefixreserve/StackWeft-batchcapacitylossprefixreserve-v0.1.0.zip",
+  "sha256": "2193d99719767862580efc8bd30f28afb61d06a55d2a8a52048b2cb8dbe28934",
+  "tests": 3,
+  "commit": "d8f7a1d0cc5e7d325c4f2a59fb12dd63bee38521",
+  "archive_bytes": 279803
+}
