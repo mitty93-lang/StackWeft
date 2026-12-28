@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkstandby",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkstandby/v0.1.0",
+  "zip": "releases/batchcapacitylossforkstandby/StackWeft-batchcapacitylossforkstandby-v0.1.0.zip",
+  "sha256": "b564419c758e99e5281bd5065ad572d4c46085eb5bdbeb2d08d150ca46194235",
+  "tests": 3,
+  "commit": "b9f13a542c538a033d1013ae92eb98c37881d101",
+  "archive_bytes": 699451
+}
