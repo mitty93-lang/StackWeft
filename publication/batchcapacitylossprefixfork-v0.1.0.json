@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossprefixfork",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossprefixfork/v0.1.0",
+  "zip": "releases/batchcapacitylossprefixfork/StackWeft-batchcapacitylossprefixfork-v0.1.0.zip",
+  "sha256": "53f2818602670af23889f4029bc2a1974cdcf90c744bee3c4ccc4c49b8b554d1",
+  "tests": 3,
+  "commit": "51a4243a73dd1c04170f39cd15324facf4bd72fd",
+  "archive_bytes": 256343
+}

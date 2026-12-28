@@ -4302,6 +4302,16 @@
       "sha256": "45f5e242abd6789b56e0ba6fa886d780599bb780a2313c6f2df4084defb14422",
       "tests": 3,
       "commit": "e600b1b4c045e543642fcb3823e227b29a497e77"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossprefixfork",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossprefixfork/v0.1.0",
+      "zip": "releases/batchcapacitylossprefixfork/StackWeft-batchcapacitylossprefixfork-v0.1.0.zip",
+      "sha256": "53f2818602670af23889f4029bc2a1974cdcf90c744bee3c4ccc4c49b8b554d1",
+      "tests": 3,
+      "commit": "51a4243a73dd1c04170f39cd15324facf4bd72fd"
     }
   ]
 }
