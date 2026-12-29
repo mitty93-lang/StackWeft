@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkderate",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkderate/v0.1.0",
+  "zip": "releases/batchcapacitylossforkderate/StackWeft-batchcapacitylossforkderate-v0.1.0.zip",
+  "sha256": "007029cc92f6e26a377eed8b041fc1a7f77364c5d14fc7e9ce1b21cb13504d5a",
+  "tests": 3,
+  "commit": "7f57cc57d9045c01ee3894c1e363df9b524daffc",
+  "archive_bytes": 1549021
+}
