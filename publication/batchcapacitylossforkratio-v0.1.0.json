@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkratio",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkratio/v0.1.0",
+  "zip": "releases/batchcapacitylossforkratio/StackWeft-batchcapacitylossforkratio-v0.1.0.zip",
+  "sha256": "7e8044406e280b2f49ff6dbfc343b62f8ccce96d15cdb3fe76d9db392302411a",
+  "tests": 3,
+  "commit": "14d462b905efa4195c83bac330518b68fd40730b",
+  "archive_bytes": 1649237
+}

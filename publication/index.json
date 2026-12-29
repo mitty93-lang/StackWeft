@@ -4642,6 +4642,16 @@
       "sha256": "201609d64836fdd750f95d9a55d91e9b40c036b4e43cce88506e89236ffdf3e4",
       "tests": 3,
       "commit": "3e3846a96c9d18c835fbed3f8593f76878f309e4"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossforkratio",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossforkratio/v0.1.0",
+      "zip": "releases/batchcapacitylossforkratio/StackWeft-batchcapacitylossforkratio-v0.1.0.zip",
+      "sha256": "7e8044406e280b2f49ff6dbfc343b62f8ccce96d15cdb3fe76d9db392302411a",
+      "tests": 3,
+      "commit": "14d462b905efa4195c83bac330518b68fd40730b"
     }
   ]
 }
