@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkrestore",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkrestore/v0.1.0",
+  "zip": "releases/batchcapacitylossforkrestore/StackWeft-batchcapacitylossforkrestore-v0.1.0.zip",
+  "sha256": "4636be58e38b6241e3a4064548f2bbfc13a5b4bbb06eac306ee2360ccd45197f",
+  "tests": 3,
+  "commit": "9929a6437a82137abce72036d86af49abb4424d5",
+  "archive_bytes": 848498
+}
