@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkretain",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkretain/v0.1.0",
+  "zip": "releases/batchcapacitylossforkretain/StackWeft-batchcapacitylossforkretain-v0.1.0.zip",
+  "sha256": "60b9f1ba41af18751ac685a52de9c2bd07baee4f7790afebe23c025f63f75e52",
+  "tests": 3,
+  "commit": "a07e70938ce1c45611445f43b5782418dbdb6fd5",
+  "archive_bytes": 1320294
+}
