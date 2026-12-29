@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkcurve",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkcurve/v0.1.0",
+  "zip": "releases/batchcapacitylossforkcurve/StackWeft-batchcapacitylossforkcurve-v0.1.0.zip",
+  "sha256": "a60cf9ff2e9fc01f2a155528e76865f5efaf133d67790d925fb75d57cfbb1e66",
+  "tests": 3,
+  "commit": "bb78c0a9b7613f9f9d2cde65de85fd19a364f1cc",
+  "archive_bytes": 1277221
+}
