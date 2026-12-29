@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkspan",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkspan/v0.1.0",
+  "zip": "releases/batchcapacitylossforkspan/StackWeft-batchcapacitylossforkspan-v0.1.0.zip",
+  "sha256": "0bd6785935ed66312b3e0a9840eaea381f443e0fa5639211e30db75782c1531c",
+  "tests": 3,
+  "commit": "424f46b0bc1788ff0e4d01c284aa55072f930190",
+  "archive_bytes": 1157730
+}
