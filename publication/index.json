@@ -4502,6 +4502,16 @@
       "sha256": "d410c91755846dacc657053f640c52b1cb07b838099ac68a3116be34d8d57d5c",
       "tests": 3,
       "commit": "79c37279263de564db97708166e0fc46026d1b82"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossforkduo",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossforkduo/v0.1.0",
+      "zip": "releases/batchcapacitylossforkduo/StackWeft-batchcapacitylossforkduo-v0.1.0.zip",
+      "sha256": "b39761c969fb251657869bce8d9b34d4ae0a95072a64487fd8e4ade541cd40fe",
+      "tests": 3,
+      "commit": "125b9941b288df49f67a880693f613202f564593"
     }
   ]
 }
