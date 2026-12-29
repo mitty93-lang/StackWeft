@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkedit",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkedit/v0.1.0",
+  "zip": "releases/batchcapacitylossforkedit/StackWeft-batchcapacitylossforkedit-v0.1.0.zip",
+  "sha256": "34ebceca7ee0ac662acb30a87298dfbf15ae67c76fcd2484cfd89b39c2f65979",
+  "tests": 3,
+  "commit": "238307564b1ab8a7a2e0589152d1dafcc82510b1",
+  "archive_bytes": 1375831
+}
