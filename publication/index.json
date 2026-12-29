@@ -4482,6 +4482,16 @@
       "sha256": "dea8fbce02e4bf2db8960d76361d51d1302b1485d33f86b75798c1ed503def0c",
       "tests": 3,
       "commit": "2ecda74552a5aa5f8ccb7c47b152c5f6f682b638"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossforkportfolio",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossforkportfolio/v0.1.0",
+      "zip": "releases/batchcapacitylossforkportfolio/StackWeft-batchcapacitylossforkportfolio-v0.1.0.zip",
+      "sha256": "f12ad66265e2e93a0f658702716473a42b509207fee7d8c2cfc9f7baaa4f1e7d",
+      "tests": 3,
+      "commit": "4a3baa1412b32ee804448cabd28e960a22c969b4"
     }
   ]
 }
