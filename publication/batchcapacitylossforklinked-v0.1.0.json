@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforklinked",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforklinked/v0.1.0",
+  "zip": "releases/batchcapacitylossforklinked/StackWeft-batchcapacitylossforklinked-v0.1.0.zip",
+  "sha256": "3878ee5c97a139c1df5f487c8a89ddb701d0a9ef8ec12136a81e9b5ce5cb7c10",
+  "tests": 3,
+  "commit": "16a7df21d0c54163f7bafdae79b4cbc8e9e6b994",
+  "archive_bytes": 1897671
+}
