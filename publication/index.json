@@ -4662,6 +4662,16 @@
       "sha256": "8a888ab3325226c32af8ee0acdc89b1e150fca67d474a6dbff042fc8a4994527",
       "tests": 3,
       "commit": "3192848e29401e14b6e3f22b32cf8e31665737be"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossforkmargin",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossforkmargin/v0.1.0",
+      "zip": "releases/batchcapacitylossforkmargin/StackWeft-batchcapacitylossforkmargin-v0.1.0.zip",
+      "sha256": "42b70efaa97223585538bdd60a456cbe63a558e493a56ba11d2bd137d9149e24",
+      "tests": 3,
+      "commit": "2e766be9efb0782e5feec33f86bfcd8d8e5716aa"
     }
   ]
 }

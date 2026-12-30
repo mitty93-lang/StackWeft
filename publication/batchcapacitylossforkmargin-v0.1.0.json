@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkmargin",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkmargin/v0.1.0",
+  "zip": "releases/batchcapacitylossforkmargin/StackWeft-batchcapacitylossforkmargin-v0.1.0.zip",
+  "sha256": "42b70efaa97223585538bdd60a456cbe63a558e493a56ba11d2bd137d9149e24",
+  "tests": 3,
+  "commit": "2e766be9efb0782e5feec33f86bfcd8d8e5716aa",
+  "archive_bytes": 1683706
+}
