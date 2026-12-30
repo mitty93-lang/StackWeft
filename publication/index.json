@@ -4742,6 +4742,16 @@
       "sha256": "b3005d6f5e544b453f7f62b4ab7b8790e4dd1825cd6b9b126dbc0f2a8c84fb08",
       "tests": 3,
       "commit": "72dcba5076b30d34791f201f6796823a62e9f54d"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossforkrepair",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossforkrepair/v0.1.0",
+      "zip": "releases/batchcapacitylossforkrepair/StackWeft-batchcapacitylossforkrepair-v0.1.0.zip",
+      "sha256": "7bd3c3fdf30da8fb3078e1242e2f6d39315bf14e7d09132370f9b2dda63a6cde",
+      "tests": 3,
+      "commit": "e49533dbf374daaec8d742c116645f0075deb50b"
     }
   ]
 }

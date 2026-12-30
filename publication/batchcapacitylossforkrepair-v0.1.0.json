@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkrepair",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkrepair/v0.1.0",
+  "zip": "releases/batchcapacitylossforkrepair/StackWeft-batchcapacitylossforkrepair-v0.1.0.zip",
+  "sha256": "7bd3c3fdf30da8fb3078e1242e2f6d39315bf14e7d09132370f9b2dda63a6cde",
+  "tests": 3,
+  "commit": "e49533dbf374daaec8d742c116645f0075deb50b",
+  "archive_bytes": 1843714
+}
