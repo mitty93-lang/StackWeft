@@ -4722,6 +4722,16 @@
       "sha256": "e9c18b9cf2a7eb063fe3334c675cc5a3fa887fe70d2c6e24bad5650c2eb92dbd",
       "tests": 3,
       "commit": "a5580382f2757dd1b9819271a3b6283a1bcbec0f"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossforkleast",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossforkleast/v0.1.0",
+      "zip": "releases/batchcapacitylossforkleast/StackWeft-batchcapacitylossforkleast-v0.1.0.zip",
+      "sha256": "d0c7f00b527904654c0c40834e9e225eca224cf709ab8be8b79238a321f329db",
+      "tests": 3,
+      "commit": "fb3836c0fa709cde45f44aade5a0785da3391844"
     }
   ]
 }
