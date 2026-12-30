@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkturn",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkturn/v0.1.0",
+  "zip": "releases/batchcapacitylossforkturn/StackWeft-batchcapacitylossforkturn-v0.1.0.zip",
+  "sha256": "54033bda003038acc637add2c120510d37970497aff4230ec4ce1049e971abb1",
+  "tests": 3,
+  "commit": "ae8d5e62fb1235220a6610090e025cdbea76ea1d",
+  "archive_bytes": 1751283
+}

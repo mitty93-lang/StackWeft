@@ -4692,6 +4692,16 @@
       "sha256": "ed42f1d7c1d01f43ad9b0959c0c617e2119aad05fb53d73425f28c22040f025a",
       "tests": 3,
       "commit": "f05e34a42533dc2f1c336d157701832960758266"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossforkturn",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossforkturn/v0.1.0",
+      "zip": "releases/batchcapacitylossforkturn/StackWeft-batchcapacitylossforkturn-v0.1.0.zip",
+      "sha256": "54033bda003038acc637add2c120510d37970497aff4230ec4ce1049e971abb1",
+      "tests": 3,
+      "commit": "ae8d5e62fb1235220a6610090e025cdbea76ea1d"
     }
   ]
 }
