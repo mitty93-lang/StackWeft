@@ -4712,6 +4712,16 @@
       "sha256": "6a7a25abe92f43f80ec294aa93ed274111e90b4df9a2d8fb1eed9eb39df6cf7f",
       "tests": 3,
       "commit": "7b46c42642b5d33417a535265a2925aed44bb013"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossforkcore",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossforkcore/v0.1.0",
+      "zip": "releases/batchcapacitylossforkcore/StackWeft-batchcapacitylossforkcore-v0.1.0.zip",
+      "sha256": "e9c18b9cf2a7eb063fe3334c675cc5a3fa887fe70d2c6e24bad5650c2eb92dbd",
+      "tests": 3,
+      "commit": "a5580382f2757dd1b9819271a3b6283a1bcbec0f"
     }
   ]
 }
