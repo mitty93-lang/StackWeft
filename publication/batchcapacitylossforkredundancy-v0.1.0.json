@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkredundancy",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkredundancy/v0.1.0",
+  "zip": "releases/batchcapacitylossforkredundancy/StackWeft-batchcapacitylossforkredundancy-v0.1.0.zip",
+  "sha256": "9ac13c9cae150cf5741800d4c6c97443aa9400f3e643264d04934d8c1801e6ba",
+  "tests": 3,
+  "commit": "a00ed0aa85ce927867c46a6c63680b5e5c4d7c5b",
+  "archive_bytes": 992167
+}
