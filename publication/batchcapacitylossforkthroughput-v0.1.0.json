@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkthroughput",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkthroughput/v0.1.0",
+  "zip": "releases/batchcapacitylossforkthroughput/StackWeft-batchcapacitylossforkthroughput-v0.1.0.zip",
+  "sha256": "725b20a3274f547c8609f5a27b270c3969a4df4f28915897b2339e8b6e9bd62f",
+  "tests": 3,
+  "commit": "fdbdcca942bfa1d9caeeb9f6eb4a6e155eef45fe",
+  "archive_bytes": 1027067
+}
