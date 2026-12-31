@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkeffort",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkeffort/v0.1.0",
+  "zip": "releases/batchcapacitylossforkeffort/StackWeft-batchcapacitylossforkeffort-v0.1.0.zip",
+  "sha256": "189024da4aed23ce76f89670772b25b671c695b897f7a6570dae653b3767a278",
+  "tests": 3,
+  "commit": "2abb0063fd2097f505286061a3ff4bf6f36c6bc4",
+  "archive_bytes": 985311
+}
