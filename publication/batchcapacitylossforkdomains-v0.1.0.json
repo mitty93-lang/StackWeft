@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkdomains",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkdomains/v0.1.0",
+  "zip": "releases/batchcapacitylossforkdomains/StackWeft-batchcapacitylossforkdomains-v0.1.0.zip",
+  "sha256": "baa5a9e7ddd2f0cf73a8b9722362afadabc7c5ea590b40de8780ea7c4829866d",
+  "tests": 3,
+  "commit": "87a61dd105ddeb184f037798750d07b64ff9ee42",
+  "archive_bytes": 999873
+}
