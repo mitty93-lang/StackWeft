@@ -4802,6 +4802,16 @@
       "sha256": "9f4599acb4eaca8bee3a35db164dafbc8fb83efc9aa2a592c6e52b11af414605",
       "tests": 3,
       "commit": "a983067e02db4da48b6d633afb55db57636df0dc"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "batchcapacitylossforkreach",
+      "version": "0.1.0",
+      "source": "releases/batchcapacitylossforkreach/v0.1.0",
+      "zip": "releases/batchcapacitylossforkreach/StackWeft-batchcapacitylossforkreach-v0.1.0.zip",
+      "sha256": "b13c1fedc8e2d8d05f7507a9ae003f3ed48131a6fc17ee5c6ebb717377e4666b",
+      "tests": 3,
+      "commit": "86079ea04550c25921fe0ef2eeb699f3af1edf7e"
     }
   ]
 }
