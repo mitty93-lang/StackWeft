@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkbreakpoints",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkbreakpoints/v0.1.0",
+  "zip": "releases/batchcapacitylossforkbreakpoints/StackWeft-batchcapacitylossforkbreakpoints-v0.1.0.zip",
+  "sha256": "9f4599acb4eaca8bee3a35db164dafbc8fb83efc9aa2a592c6e52b11af414605",
+  "tests": 3,
+  "commit": "a983067e02db4da48b6d633afb55db57636df0dc",
+  "archive_bytes": 1413853
+}
