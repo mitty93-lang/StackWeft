@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "attentionpeak",
+  "version": "0.1.0",
+  "source": "releases/attentionpeak/v0.1.0",
+  "zip": "releases/attentionpeak/StackWeft-attentionpeak-v0.1.0.zip",
+  "sha256": "8e72594da1e6895e78374eceb29d994fdaa5895125d8d92daade07d999a8bdb0",
+  "tests": 3,
+  "commit": "f859882ffcb5088b3375f0605f4ca1939b4ebd93",
+  "archive_bytes": 11999
+}

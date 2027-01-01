@@ -6,7 +6,9 @@ StackWeft maps the AI market and publishes runnable software, research tools and
 
 ## Latest releases
 
-**Latest indexed release: AttentionBatch v0.1.0.** Minimize dense attention cells for aligned token batches under row and memory limits. [Quickstart](releases/attentionbatch/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e6140b0f5a01ce6e4775dfd90b25c442ace192bd/releases/attentionbatch/StackWeft-attentionbatch-v0.1.0.zip) · [Release receipt](publication/attentionbatch-v0.1.0.json).
+**Latest indexed release: AttentionPeak v0.1.0.** Find the minimum peak dense attention allocation that fits an inference pass limit. [Quickstart](releases/attentionpeak/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f859882ffcb5088b3375f0605f4ca1939b4ebd93/releases/attentionpeak/StackWeft-attentionpeak-v0.1.0.zip) · [Release receipt](publication/attentionpeak-v0.1.0.json).
+
+**Previous indexed release: AttentionBatch v0.1.0.** Minimize dense attention cells for aligned token batches under row and memory limits. [Quickstart](releases/attentionbatch/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e6140b0f5a01ce6e4775dfd90b25c442ace192bd/releases/attentionbatch/StackWeft-attentionbatch-v0.1.0.zip) · [Release receipt](publication/attentionbatch-v0.1.0.json).
 
 **Previous indexed release: PadBatchAlign v0.1.0.** Plan token batches with aligned tensor widths and count equally efficient sorted partitions. [Quickstart](releases/padbatchalign/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/73f04f4b1799f24bb209931dab24111a81fd4b89/releases/padbatchalign/StackWeft-padbatchalign-v0.1.0.zip) · [Release receipt](publication/padbatchalign-v0.1.0.json).
 
@@ -592,3 +594,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **PadBatchAlign v0.1.0**. Plan token batches with aligned tensor widths and count equally efficient sorted partitions. [Source](https://github.com/mitty93-lang/StackWeft/tree/73f04f4b1799f24bb209931dab24111a81fd4b89/releases/padbatchalign/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/73f04f4b1799f24bb209931dab24111a81fd4b89/releases/padbatchalign/StackWeft-padbatchalign-v0.1.0.zip) · [Receipt](publication/padbatchalign-v0.1.0.json).
 
 - **AttentionBatch v0.1.0**. Minimize dense attention cells for aligned token batches under row and memory limits. [Source](https://github.com/mitty93-lang/StackWeft/tree/e6140b0f5a01ce6e4775dfd90b25c442ace192bd/releases/attentionbatch/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e6140b0f5a01ce6e4775dfd90b25c442ace192bd/releases/attentionbatch/StackWeft-attentionbatch-v0.1.0.zip) · [Receipt](publication/attentionbatch-v0.1.0.json).
+
+- **AttentionPeak v0.1.0**. Find the minimum peak dense attention allocation that fits an inference pass limit. [Source](https://github.com/mitty93-lang/StackWeft/tree/f859882ffcb5088b3375f0605f4ca1939b4ebd93/releases/attentionpeak/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f859882ffcb5088b3375f0605f4ca1939b4ebd93/releases/attentionpeak/StackWeft-attentionpeak-v0.1.0.zip) · [Receipt](publication/attentionpeak-v0.1.0.json).
