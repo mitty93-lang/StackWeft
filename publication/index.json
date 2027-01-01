@@ -4992,6 +4992,16 @@
       "sha256": "e1fac4fd670c5a25dfaf2ed5e13c93daf210e5b6f85d153fe2690724c3a9950c",
       "tests": 3,
       "commit": "38e8904ef198f5eb50764982dea50425ffc83adb"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "attentionregret",
+      "version": "0.1.0",
+      "source": "releases/attentionregret/v0.1.0",
+      "zip": "releases/attentionregret/StackWeft-attentionregret-v0.1.0.zip",
+      "sha256": "3c2a1849fc2072752093271a234b70f7fe0d5d1a02db626d1f6a73c63b95ce09",
+      "tests": 3,
+      "commit": "1ee8789607fa57d7e4ca3707b3015a94fae0c249"
     }
   ]
 }
