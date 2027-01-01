@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "padbatchalign",
+  "version": "0.1.0",
+  "source": "releases/padbatchalign/v0.1.0",
+  "zip": "releases/padbatchalign/StackWeft-padbatchalign-v0.1.0.zip",
+  "sha256": "e08e1748bee33f241bca35f0cb6b0c994d5a73e9d7d68ceb1d4c8f4a9268521a",
+  "tests": 3,
+  "commit": "73f04f4b1799f24bb209931dab24111a81fd4b89",
+  "archive_bytes": 12277
+}
