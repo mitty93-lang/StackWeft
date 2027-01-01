@@ -6,7 +6,9 @@ StackWeft maps the AI market and publishes runnable software, research tools and
 
 ## Latest releases
 
-**Latest indexed release: PadBatchAlign v0.1.0.** Plan token batches with aligned tensor widths and count equally efficient sorted partitions. [Quickstart](releases/padbatchalign/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/73f04f4b1799f24bb209931dab24111a81fd4b89/releases/padbatchalign/StackWeft-padbatchalign-v0.1.0.zip) · [Release receipt](publication/padbatchalign-v0.1.0.json).
+**Latest indexed release: AttentionBatch v0.1.0.** Minimize dense attention cells for aligned token batches under row and memory limits. [Quickstart](releases/attentionbatch/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e6140b0f5a01ce6e4775dfd90b25c442ace192bd/releases/attentionbatch/StackWeft-attentionbatch-v0.1.0.zip) · [Release receipt](publication/attentionbatch-v0.1.0.json).
+
+**Previous indexed release: PadBatchAlign v0.1.0.** Plan token batches with aligned tensor widths and count equally efficient sorted partitions. [Quickstart](releases/padbatchalign/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/73f04f4b1799f24bb209931dab24111a81fd4b89/releases/padbatchalign/StackWeft-padbatchalign-v0.1.0.zip) · [Release receipt](publication/padbatchalign-v0.1.0.json).
 
 **Previous indexed release: PadBatchPlan v0.1.0.** Minimize inference batch count and then padding under a per-batch token budget. [Quickstart](releases/padbatchplan/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/32f28a029de996417f7f5f9eac94ccec2a3bf7dd/releases/padbatchplan/StackWeft-padbatchplan-v0.1.0.zip) · [Release receipt](publication/padbatchplan-v0.1.0.json).
 
@@ -588,3 +590,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **PadBatchPlan v0.1.0**. Minimize inference batch count and then padding under a per-batch token budget. [Source](https://github.com/mitty93-lang/StackWeft/tree/32f28a029de996417f7f5f9eac94ccec2a3bf7dd/releases/padbatchplan/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/32f28a029de996417f7f5f9eac94ccec2a3bf7dd/releases/padbatchplan/StackWeft-padbatchplan-v0.1.0.zip) · [Receipt](publication/padbatchplan-v0.1.0.json).
 
 - **PadBatchAlign v0.1.0**. Plan token batches with aligned tensor widths and count equally efficient sorted partitions. [Source](https://github.com/mitty93-lang/StackWeft/tree/73f04f4b1799f24bb209931dab24111a81fd4b89/releases/padbatchalign/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/73f04f4b1799f24bb209931dab24111a81fd4b89/releases/padbatchalign/StackWeft-padbatchalign-v0.1.0.zip) · [Receipt](publication/padbatchalign-v0.1.0.json).
+
+- **AttentionBatch v0.1.0**. Minimize dense attention cells for aligned token batches under row and memory limits. [Source](https://github.com/mitty93-lang/StackWeft/tree/e6140b0f5a01ce6e4775dfd90b25c442ace192bd/releases/attentionbatch/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e6140b0f5a01ce6e4775dfd90b25c442ace192bd/releases/attentionbatch/StackWeft-attentionbatch-v0.1.0.zip) · [Receipt](publication/attentionbatch-v0.1.0.json).

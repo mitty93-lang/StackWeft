@@ -4942,6 +4942,16 @@
       "sha256": "e08e1748bee33f241bca35f0cb6b0c994d5a73e9d7d68ceb1d4c8f4a9268521a",
       "tests": 3,
       "commit": "73f04f4b1799f24bb209931dab24111a81fd4b89"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "attentionbatch",
+      "version": "0.1.0",
+      "source": "releases/attentionbatch/v0.1.0",
+      "zip": "releases/attentionbatch/StackWeft-attentionbatch-v0.1.0.zip",
+      "sha256": "97bdd4c436534335344246aa4135405ee10586c973ba727e905c06fa23762de7",
+      "tests": 3,
+      "commit": "e6140b0f5a01ce6e4775dfd90b25c442ace192bd"
     }
   ]
 }
