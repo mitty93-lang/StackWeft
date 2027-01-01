@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "lengths": [
+        5,
+        1,
+        6
+      ],
+      "limit": 2,
+      "budget": 16,
+      "align": 4
+    },
+    {
+      "batches": [
+        [
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "padding": 8,
+      "sorted_ways": 1
+    }
+  ],
+  [
+    {
+      "lengths": [
+        2,
+        2,
+        2
+      ],
+      "limit": 2,
+      "budget": 4,
+      "align": 1
+    },
+    {
+      "batches": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "padding": 0,
+      "sorted_ways": 2
+    }
+  ],
+  [
+    {
+      "lengths": [
+        5
+      ],
+      "limit": 2,
+      "budget": 6,
+      "align": 4
+    },
+    null
+  ]
+]
