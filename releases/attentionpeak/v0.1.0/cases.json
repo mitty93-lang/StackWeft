@@ -1,0 +1,53 @@
+[
+  [
+    {
+      "lengths": [
+        5,
+        1,
+        6
+      ],
+      "limit": 2,
+      "passes": 2,
+      "align": 4
+    },
+    {
+      "batches": [
+        [
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "peak": 128
+    }
+  ],
+  [
+    {
+      "lengths": [
+        2,
+        2,
+        2
+      ],
+      "limit": 2,
+      "passes": 1,
+      "align": 1
+    },
+    {
+      "batches": [],
+      "peak": null
+    }
+  ],
+  [
+    {
+      "lengths": [
+        5
+      ],
+      "limit": 0,
+      "passes": 2,
+      "align": 4
+    },
+    null
+  ]
+]
