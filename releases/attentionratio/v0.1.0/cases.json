@@ -1,0 +1,52 @@
+[
+  [
+    {
+      "lengths": [
+        1,
+        4,
+        4
+      ],
+      "limit": 3,
+      "align": 1,
+      "peak": 48,
+      "low": 0,
+      "high": 30
+    },
+    {
+      "ratio": "31/26",
+      "plans": [
+        [
+          2,
+          33
+        ]
+      ]
+    }
+  ],
+  [
+    {
+      "lengths": [
+        5
+      ],
+      "limit": 1,
+      "align": 4,
+      "peak": 25,
+      "low": 1,
+      "high": 2
+    },
+    {
+      "ratio": null,
+      "plans": []
+    }
+  ],
+  [
+    {
+      "lengths": [],
+      "limit": 1,
+      "align": 1,
+      "peak": 1,
+      "low": 4,
+      "high": 3
+    },
+    null
+  ]
+]
