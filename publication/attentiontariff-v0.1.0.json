@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "attentiontariff",
+  "version": "0.1.0",
+  "source": "releases/attentiontariff/v0.1.0",
+  "zip": "releases/attentiontariff/StackWeft-attentiontariff-v0.1.0.zip",
+  "sha256": "e1fac4fd670c5a25dfaf2ed5e13c93daf210e5b6f85d153fe2690724c3a9950c",
+  "tests": 3,
+  "commit": "38e8904ef198f5eb50764982dea50425ffc83adb",
+  "archive_bytes": 12431
+}

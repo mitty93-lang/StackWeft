@@ -4982,6 +4982,16 @@
       "sha256": "abe4758e4d3df9dcb9c86bc95986b755e61b0f80c9bcf8a9c40c0f9cc7b09bd5",
       "tests": 3,
       "commit": "3588d5c5de0d72b2a61c89a2422d1cdecaa3d775"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "attentiontariff",
+      "version": "0.1.0",
+      "source": "releases/attentiontariff/v0.1.0",
+      "zip": "releases/attentiontariff/StackWeft-attentiontariff-v0.1.0.zip",
+      "sha256": "e1fac4fd670c5a25dfaf2ed5e13c93daf210e5b6f85d153fe2690724c3a9950c",
+      "tests": 3,
+      "commit": "38e8904ef198f5eb50764982dea50425ffc83adb"
     }
   ]
 }
