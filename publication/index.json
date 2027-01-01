@@ -4972,6 +4972,16 @@
       "sha256": "c12a302947097a6f4847c8408bdecb3ce23fa4ef57ecba78d19d55cbca09782b",
       "tests": 3,
       "commit": "a7817d37908d49f61422d9c5e8c5e3b6de1cc83e"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "attentionfrontier",
+      "version": "0.1.0",
+      "source": "releases/attentionfrontier/v0.1.0",
+      "zip": "releases/attentionfrontier/StackWeft-attentionfrontier-v0.1.0.zip",
+      "sha256": "abe4758e4d3df9dcb9c86bc95986b755e61b0f80c9bcf8a9c40c0f9cc7b09bd5",
+      "tests": 3,
+      "commit": "3588d5c5de0d72b2a61c89a2422d1cdecaa3d775"
     }
   ]
 }
