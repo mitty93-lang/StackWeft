@@ -1,0 +1,48 @@
+[
+  [
+    {
+      "lengths": [
+        4,
+        1,
+        4
+      ],
+      "limit": 3,
+      "align": 1,
+      "peak": 48
+    },
+    {
+      "frontier": [
+        [
+          1,
+          48
+        ],
+        [
+          2,
+          33
+        ]
+      ]
+    }
+  ],
+  [
+    {
+      "lengths": [
+        5
+      ],
+      "limit": 1,
+      "align": 4,
+      "peak": 25
+    },
+    {
+      "frontier": []
+    }
+  ],
+  [
+    {
+      "lengths": [],
+      "limit": true,
+      "align": 1,
+      "peak": 1
+    },
+    null
+  ]
+]
