@@ -1,0 +1,56 @@
+[
+  [
+    {
+      "lengths": [
+        9,
+        1,
+        8
+      ],
+      "limit": 2,
+      "budget": 18
+    },
+    {
+      "batches": [
+        [
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "padding": 1
+    }
+  ],
+  [
+    {
+      "lengths": [
+        4,
+        4
+      ],
+      "limit": 2,
+      "budget": 7
+    },
+    {
+      "batches": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "padding": 0
+    }
+  ],
+  [
+    {
+      "lengths": [
+        8
+      ],
+      "limit": 2,
+      "budget": 7
+    },
+    null
+  ]
+]
