@@ -1,0 +1,61 @@
+[
+  [
+    {
+      "block": 2,
+      "prompts": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          9
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "original_hits": 0,
+      "optimal_hits": 2,
+      "uncached_tokens": 5
+    }
+  ],
+  [
+    {
+      "block": 1,
+      "prompts": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "order": [
+        0,
+        1
+      ],
+      "original_hits": 1,
+      "optimal_hits": 1,
+      "uncached_tokens": 1
+    }
+  ],
+  [
+    {
+      "block": true,
+      "prompts": []
+    },
+    null
+  ]
+]
