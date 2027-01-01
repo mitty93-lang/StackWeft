@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "batchcapacitylossforkheadroom",
+  "version": "0.1.0",
+  "source": "releases/batchcapacitylossforkheadroom/v0.1.0",
+  "zip": "releases/batchcapacitylossforkheadroom/StackWeft-batchcapacitylossforkheadroom-v0.1.0.zip",
+  "sha256": "5be9b8005e16e39a9e14013eb9302c43c407185112cfc4898f1a8e837825266c",
+  "tests": 3,
+  "commit": "d3b11432a4fb6ae4d112ff487d3867748d7b425d",
+  "archive_bytes": 1034545
+}
