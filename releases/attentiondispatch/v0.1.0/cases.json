@@ -1,0 +1,52 @@
+[
+  [
+    {
+      "lengths": [
+        4,
+        1,
+        4
+      ],
+      "limit": 3,
+      "align": 1,
+      "peak": 48,
+      "launch": 5
+    },
+    {
+      "cost": 43,
+      "batches": [
+        [
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  ],
+  [
+    {
+      "lengths": [
+        5
+      ],
+      "limit": 1,
+      "align": 4,
+      "peak": 25,
+      "launch": 0
+    },
+    {
+      "cost": null,
+      "batches": []
+    }
+  ],
+  [
+    {
+      "lengths": [],
+      "limit": true,
+      "align": 1,
+      "peak": 1,
+      "launch": 0
+    },
+    null
+  ]
+]
