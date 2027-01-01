@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "attentionratio",
+  "version": "0.1.0",
+  "source": "releases/attentionratio/v0.1.0",
+  "zip": "releases/attentionratio/StackWeft-attentionratio-v0.1.0.zip",
+  "sha256": "89746b44d50c03a5b894d85a66a979f032dbde2d5a7db7ff5e61b3427c5ea291",
+  "tests": 3,
+  "commit": "384161e2b3af84c582da7046009aa86ae60c93af",
+  "archive_bytes": 12845
+}
