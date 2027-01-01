@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "promptblockorder",
+  "version": "0.1.0",
+  "source": "releases/promptblockorder/v0.1.0",
+  "zip": "releases/promptblockorder/StackWeft-promptblockorder-v0.1.0.zip",
+  "sha256": "9e12b58835c3a55dd4196e195ecd63bf17f1044f3fac8e04e678c83cbaa526dc",
+  "tests": 3,
+  "commit": "e1d5a1462ea0a097190aa88c1eab52f17cc3c6de",
+  "archive_bytes": 11694
+}
