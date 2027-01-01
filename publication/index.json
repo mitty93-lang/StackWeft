@@ -4922,6 +4922,16 @@
       "sha256": "9e12b58835c3a55dd4196e195ecd63bf17f1044f3fac8e04e678c83cbaa526dc",
       "tests": 3,
       "commit": "e1d5a1462ea0a097190aa88c1eab52f17cc3c6de"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "padbatchplan",
+      "version": "0.1.0",
+      "source": "releases/padbatchplan/v0.1.0",
+      "zip": "releases/padbatchplan/StackWeft-padbatchplan-v0.1.0.zip",
+      "sha256": "eb0d3fdabc8718d8871683ab4064751853598e5f5eb13f84bd0a7ddbbac42d2f",
+      "tests": 3,
+      "commit": "32f28a029de996417f7f5f9eac94ccec2a3bf7dd"
     }
   ]
 }

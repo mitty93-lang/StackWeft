@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "padbatchplan",
+  "version": "0.1.0",
+  "source": "releases/padbatchplan/v0.1.0",
+  "zip": "releases/padbatchplan/StackWeft-padbatchplan-v0.1.0.zip",
+  "sha256": "eb0d3fdabc8718d8871683ab4064751853598e5f5eb13f84bd0a7ddbbac42d2f",
+  "tests": 3,
+  "commit": "32f28a029de996417f7f5f9eac94ccec2a3bf7dd",
+  "archive_bytes": 11646
+}
