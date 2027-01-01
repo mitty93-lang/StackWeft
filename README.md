@@ -6,7 +6,9 @@ StackWeft maps the AI market and publishes runnable software, research tools and
 
 ## Latest releases
 
-**Latest indexed release: AttentionPeak v0.1.0.** Find the minimum peak dense attention allocation that fits an inference pass limit. [Quickstart](releases/attentionpeak/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f859882ffcb5088b3375f0605f4ca1939b4ebd93/releases/attentionpeak/StackWeft-attentionpeak-v0.1.0.zip) · [Release receipt](publication/attentionpeak-v0.1.0.json).
+**Latest indexed release: AttentionDispatch v0.1.0.** Minimize dense attention cells plus a fixed cost per inference batch under a peak cell cap. [Quickstart](releases/attentiondispatch/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/a7817d37908d49f61422d9c5e8c5e3b6de1cc83e/releases/attentiondispatch/StackWeft-attentiondispatch-v0.1.0.zip) · [Release receipt](publication/attentiondispatch-v0.1.0.json).
+
+**Previous indexed release: AttentionPeak v0.1.0.** Find the minimum peak dense attention allocation that fits an inference pass limit. [Quickstart](releases/attentionpeak/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f859882ffcb5088b3375f0605f4ca1939b4ebd93/releases/attentionpeak/StackWeft-attentionpeak-v0.1.0.zip) · [Release receipt](publication/attentionpeak-v0.1.0.json).
 
 **Previous indexed release: AttentionBatch v0.1.0.** Minimize dense attention cells for aligned token batches under row and memory limits. [Quickstart](releases/attentionbatch/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e6140b0f5a01ce6e4775dfd90b25c442ace192bd/releases/attentionbatch/StackWeft-attentionbatch-v0.1.0.zip) · [Release receipt](publication/attentionbatch-v0.1.0.json).
 
@@ -596,3 +598,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **AttentionBatch v0.1.0**. Minimize dense attention cells for aligned token batches under row and memory limits. [Source](https://github.com/mitty93-lang/StackWeft/tree/e6140b0f5a01ce6e4775dfd90b25c442ace192bd/releases/attentionbatch/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/e6140b0f5a01ce6e4775dfd90b25c442ace192bd/releases/attentionbatch/StackWeft-attentionbatch-v0.1.0.zip) · [Receipt](publication/attentionbatch-v0.1.0.json).
 
 - **AttentionPeak v0.1.0**. Find the minimum peak dense attention allocation that fits an inference pass limit. [Source](https://github.com/mitty93-lang/StackWeft/tree/f859882ffcb5088b3375f0605f4ca1939b4ebd93/releases/attentionpeak/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/f859882ffcb5088b3375f0605f4ca1939b4ebd93/releases/attentionpeak/StackWeft-attentionpeak-v0.1.0.zip) · [Receipt](publication/attentionpeak-v0.1.0.json).
+
+- **AttentionDispatch v0.1.0**. Minimize dense attention cells plus a fixed cost per inference batch under a peak cell cap. [Source](https://github.com/mitty93-lang/StackWeft/tree/a7817d37908d49f61422d9c5e8c5e3b6de1cc83e/releases/attentiondispatch/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/StackWeft/a7817d37908d49f61422d9c5e8c5e3b6de1cc83e/releases/attentiondispatch/StackWeft-attentiondispatch-v0.1.0.zip) · [Receipt](publication/attentiondispatch-v0.1.0.json).

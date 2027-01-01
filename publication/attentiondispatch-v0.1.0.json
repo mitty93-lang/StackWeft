@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "attentiondispatch",
+  "version": "0.1.0",
+  "source": "releases/attentiondispatch/v0.1.0",
+  "zip": "releases/attentiondispatch/StackWeft-attentiondispatch-v0.1.0.zip",
+  "sha256": "c12a302947097a6f4847c8408bdecb3ce23fa4ef57ecba78d19d55cbca09782b",
+  "tests": 3,
+  "commit": "a7817d37908d49f61422d9c5e8c5e3b6de1cc83e",
+  "archive_bytes": 11766
+}
