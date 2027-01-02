@@ -1,0 +1,11 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "attentioncapacity",
+  "version": "0.1.0",
+  "source": "releases/attentioncapacity/v0.1.0",
+  "zip": "releases/attentioncapacity/StackWeft-attentioncapacity-v0.1.0.zip",
+  "sha256": "a42e492a14b9b845697f7c0d2ff506ea0e513896e6b6d927a7e1e008a0acf311",
+  "tests": 3,
+  "commit": "b69575e41fc55821407c3808dda2fdc983ec5cdb",
+  "archive_bytes": 11850
+}
