@@ -1,0 +1,59 @@
+[
+  [
+    {
+      "lengths": [
+        1,
+        4,
+        4
+      ],
+      "limit": 3,
+      "align": 1,
+      "peak": 48,
+      "budget": 63
+    },
+    {
+      "overhead": "15",
+      "plans": [
+        [
+          1,
+          48
+        ],
+        [
+          2,
+          33
+        ]
+      ]
+    }
+  ],
+  [
+    {
+      "lengths": [
+        1,
+        4,
+        4
+      ],
+      "limit": 3,
+      "align": 1,
+      "peak": 48,
+      "budget": 32
+    },
+    {
+      "overhead": null,
+      "plans": []
+    }
+  ],
+  [
+    {
+      "lengths": [
+        1,
+        4,
+        4
+      ],
+      "limit": 3,
+      "align": 1,
+      "peak": 48,
+      "budget": true
+    },
+    null
+  ]
+]
