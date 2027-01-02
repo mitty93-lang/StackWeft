@@ -1,0 +1,50 @@
+[
+  [
+    {
+      "lengths": [
+        1,
+        4,
+        4
+      ],
+      "limit": 3,
+      "align": 1,
+      "launch": 20,
+      "budget": 75
+    },
+    {
+      "peak": 32,
+      "work": 73
+    }
+  ],
+  [
+    {
+      "lengths": [
+        1,
+        4,
+        4
+      ],
+      "limit": 3,
+      "align": 1,
+      "launch": 20,
+      "budget": 68
+    },
+    {
+      "peak": 48,
+      "work": 68
+    }
+  ],
+  [
+    {
+      "lengths": [
+        1,
+        4,
+        4
+      ],
+      "limit": 3,
+      "align": 1,
+      "launch": true,
+      "budget": 75
+    },
+    null
+  ]
+]
